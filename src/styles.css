@@ -570,3 +570,12 @@ a.board-row:hover, a.board-row:focus-visible { background: rgba(255, 213, 107, .
   .arrive-rank b { font-size: 1.6rem; }
 }
 .card.pick > .arrive + * { margin-top: .9rem; }
+
+/* 링크 묶음 · 단기 임대 안내 (v0.6 A단계) */
+.linkgroup + .linkgroup { margin-top: .7rem; }
+.linkgroup-title { font-size: .8rem; font-weight: 800; color: var(--text2); margin: .6rem 0 .1rem; letter-spacing: .02em; }
+.linkgroup-title small { font-weight: 600; }
+.staynote { margin: .8rem 0 .2rem; padding: .7rem .85rem; border-radius: 12px; background: var(--sky-soft); font-size: .88rem; }
+.staynote.warn-box { background: var(--warn-bg); color: var(--warn); }
+.staynote p { margin: .15rem 0; }
+.checks-plain { font-size: .88rem; margin-top: .4rem; }

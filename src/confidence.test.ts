@@ -72,8 +72,8 @@ describe("외부 링크", () => {
     expect(flightLinks(region("chiang-mai"), "PUS", "2026-12-01", "2027-01-28")[0].url).toContain("from%20PUS%20to%20CNX");
   });
   it("별도 발권 지역은 구간 링크 3개가 더 붙고, 파타야는 방콕 도착", () => {
-    expect(flightLinks(region("udon-thani"), "ICN", "2026-12-01", "2027-01-28")).toHaveLength(5);
-    expect(flightLinks(region("cebu-city"), "ICN", "2026-12-01", "2027-01-28")).toHaveLength(2);
+    expect(flightLinks(region("udon-thani"), "ICN", "2026-12-01", "2027-01-28")).toHaveLength(7); // 비교 4곳 + 별도 발권 3구간
+    expect(flightLinks(region("cebu-city"), "ICN", "2026-12-01", "2027-01-28")).toHaveLength(4);
     expect(flightLinks(region("pattaya-jomtien"), "ICN", "2026-12-01", "2027-01-28")[0].url).toContain("to%20BKK");
   });
   it("숙소 링크: 태국은 FazWaz, 필리핀은 Dot Property", () => {

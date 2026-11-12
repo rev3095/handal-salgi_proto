@@ -14,6 +14,15 @@ export function googleFlightsOneWayUrl(from: string, to: string, date: string) {
 export function skyscannerUrl(from: string, to: string, out: string, back: string) {
   return `https://www.skyscanner.co.kr/transport/flights/${from.toLowerCase()}/${to.toLowerCase()}/${yymmdd(out)}/${yymmdd(back)}/?adultsv2=1&cabinclass=economy&rtn=1`;
 }
+export function kayakUrl(from: string, to: string, out: string, back: string) {
+  return `https://www.kayak.co.kr/flights/${from}-${to}/${out}/${back}`;
+}
+export function tripFlightUrl(from: string, to: string, out: string, back: string) {
+  return `https://kr.trip.com/flights/showfarefirst?dcity=${from.toLowerCase()}&acity=${to.toLowerCase()}&ddate=${out}&rdate=${back}&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW`;
+}
+export function bookingUrl(place: string, checkin: string, checkout: string) {
+  return `https://www.booking.com/searchresults.ko.html?ss=${encodeURIComponent(place).replace(/%20/g, "+")}&checkin=${checkin}&checkout=${checkout}&group_adults=1&no_rooms=1&group_children=0`;
+}
 export function airbnbUrl(r: Region, checkin: string, checkout: string, monthlyCapManwon?: number | null) {
   return airbnbSearchUrl(r.airbnbPlace, checkin, checkout, monthlyCapManwon ? monthlyCapManwon * 10000 : null);
 }
@@ -21,20 +30,27 @@ export function mapsSearchUrl(query: string) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }
 
-export interface LinkItem { label: string; url: string; hint?: string }
+export interface LinkItem { label: string; url: string; hint?: string; group?: string }
+
+// 2026-11-13 확인: 아래 비교 사이트 주소는 실제로 열어 같은 노선·날짜 검색 결과가 나오는 것을 봤습니다.
+// (네이버 항공권·모몬도는 자동 확인이 막혀 넣지 않았습니다.)
+export const FLIGHT_COMPARE_GROUP = "같은 조건으로 여러 곳 비교";
 
 export function flightLinks(r: Region, origin: string, out: string, back: string): LinkItem[] {
   const f = flights.routes[r.id];
+  const g = FLIGHT_COMPARE_GROUP;
   const items: LinkItem[] = [
-    { label: `구글 항공편 ${origin}→${f.dest}`, url: googleFlightsUrl(origin, f.dest, out, back), hint: `${out} 출국 · ${back} 귀국` },
-    { label: `스카이스캐너 ${origin}→${f.dest}`, url: skyscannerUrl(origin, f.dest, out, back), hint: `${out} ~ ${back}` },
+    { label: `구글 항공편 ${origin}→${f.dest}`, url: googleFlightsUrl(origin, f.dest, out, back), hint: "항공사 운임 위주 · 날짜별 가격 그래프", group: g },
+    { label: `스카이스캐너 ${origin}→${f.dest}`, url: skyscannerUrl(origin, f.dest, out, back), hint: "여행사 운임까지 함께 비교", group: g },
+    { label: `카약 ${origin}→${f.dest}`, url: kayakUrl(origin, f.dest, out, back), hint: "여러 예약 사이트 운임을 한 화면에", group: g },
+    { label: `트립닷컴 ${origin}→${f.dest}`, url: tripFlightUrl(origin, f.dest, out, back), hint: "앞뒤 날짜 운임을 표로 비교", group: g },
   ];
   if (f.access === "separate" && f.via) {
     const { intl, domestic, domesticNote } = f.via;
     items.push(
-      { label: `별도 발권 ① ${origin}→${intl} 왕복`, url: googleFlightsUrl(origin, intl, out, back), hint: "국제선 구간" },
-      { label: `별도 발권 ② ${domestic}→${f.dest} 편도(가는 날)`, url: googleFlightsOneWayUrl(domestic, f.dest, out), hint: `국내선${domesticNote ? `, ${domesticNote}` : ""}` },
-      { label: `별도 발권 ③ ${f.dest}→${domestic} 편도(오는 날)`, url: googleFlightsOneWayUrl(f.dest, domestic, back), hint: "국내선, 귀국 전" }
+      { label: `별도 발권 ① ${origin}→${intl} 왕복`, url: googleFlightsUrl(origin, intl, out, back), hint: "국제선 구간", group: "별도 발권" },
+      { label: `별도 발권 ② ${domestic}→${f.dest} 편도(가는 날)`, url: googleFlightsOneWayUrl(domestic, f.dest, out), hint: `국내선${domesticNote ? `, ${domesticNote}` : ""}`, group: "별도 발권" },
+      { label: `별도 발권 ③ ${f.dest}→${domestic} 편도(오는 날)`, url: googleFlightsOneWayUrl(f.dest, domestic, back), hint: "국내선, 귀국 전", group: "별도 발권" }
     );
   }
   return items;
@@ -72,11 +88,14 @@ export function gymLinks(r: Region, officialGyms: { name: string; url: string }[
 }
 
 export function lodgingLinks(r: Region, checkin: string, checkout: string, monthlyCapManwon?: number | null): LinkItem[] {
+  const book = "한 달 예약 사이트 (날짜 적용)";
+  const local = "현지 월세 (직접 계약)";
   return [
-    { label: "에어비앤비 (집 전체, 날짜 적용)", url: airbnbUrl(r, checkin, checkout, null), hint: `${checkin} ~ ${checkout} · 성인 1명` },
+    { label: "에어비앤비 (집 전체, 날짜 적용)", url: airbnbUrl(r, checkin, checkout, null), hint: `${checkin} ~ ${checkout} · 성인 1명`, group: book },
     ...(monthlyCapManwon
-      ? [{ label: `에어비앤비 (월 ${monthlyCapManwon}만원 이하)`, url: airbnbUrl(r, checkin, checkout, monthlyCapManwon), hint: "가격 상한 적용" }]
+      ? [{ label: `에어비앤비 (월 ${monthlyCapManwon}만원 이하)`, url: airbnbUrl(r, checkin, checkout, monthlyCapManwon), hint: "가격 상한 적용", group: book }]
       : []),
-    { label: `${r.localListing.site} 콘도 임대 목록`, url: r.localListing.url, hint: "지역만 적용 (이 사이트는 날짜 조건을 주소로 받지 않음)" },
+    { label: "부킹닷컴 (아파트·호텔)", url: bookingUrl(r.nameEn, checkin, checkout), hint: "필터에서 '아파트'를 고르면 주방 있는 숙소만", group: book },
+    { label: `${r.localListing.site} 임대 목록`, url: r.localListing.url, hint: "지역만 적용 · 계약 조건은 아래 확인 목록 참고", group: local },
   ];
 }

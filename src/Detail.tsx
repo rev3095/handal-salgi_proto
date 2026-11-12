@@ -10,7 +10,7 @@ import { CostTable, ScoreBreakdown, destCode } from "./Result";
 import { ui } from "./copy";
 import { MapView } from "./MapView";
 import { zoneKo } from "./data";
-import { Bar, Cite, ExtLink, Section, Val, fmt, man } from "./ui";
+import { Bar, Cite, ExtLink, LinkGroups, Section, ShortStayNote, Val, fmt, man } from "./ui";
 
 interface Props { region: Region; result: RegionResult; prefs: Prefs; total: number }
 
@@ -191,9 +191,8 @@ export function Detail({ region: r, result, prefs, total }: Props) {
           <li>{flights.note}</li>
         </ul>
         <h3>내 날짜로 검색 ({prefs.checkin} ~ {prefs.checkout})</h3>
-        <div className="linkgrid">
-          {flightLinks(r, prefs.origin, prefs.checkin, prefs.checkout).map((l) => <ExtLink key={l.label} href={l.url} hint={l.hint}>{l.label}</ExtLink>)}
-        </div>
+        <p className="hint">같은 날짜·노선으로 채운 검색 화면이 열립니다. 사이트마다 잡히는 항공사·여행사가 달라 2~3곳을 같이 보면 최저가를 놓칠 일이 줄어듭니다. 수하물 포함 여부는 결제 전에 확인하세요.</p>
+        <LinkGroups items={flightLinks(r, prefs.origin, prefs.checkin, prefs.checkout)} />
       </Section>
 
       <Section id="sec-home" title="한 달 살 집" sub={`에어비앤비 조사 조건: ${meta.researchWindow.checkin} ~ ${meta.researchWindow.checkout}, 집 전체, 성인 1명, 추천순 첫 페이지`}>
@@ -236,10 +235,21 @@ export function Detail({ region: r, result, prefs, total }: Props) {
           <li>에어비앤비 수치는 추천순 첫 페이지 표본이라 시장 전체 평균이 아닙니다. 공과금 포함, 보증금 없음 조건입니다.</li>
           <li>매물을 직접 보고 계약서에 서명하기 전에는 송금하지 마세요. 첫 3~5박만 예약하고 현지에서 방을 본 뒤 월 계약을 맺는 방법이 안전합니다.</li>
         </ul>
+        {countries[r.country].shortStay && <ShortStayNote rule={countries[r.country].shortStay!} nights={result.nights} />}
         <h3>내 날짜로 검색 ({prefs.checkin} ~ {prefs.checkout})</h3>
-        <div className="linkgrid">
-          {lodgingLinks(r, prefs.checkin, prefs.checkout, capManwon).map((l) => <ExtLink key={l.label} href={l.url} hint={l.hint}>{l.label}</ExtLink>)}
-        </div>
+        <LinkGroups items={lodgingLinks(r, prefs.checkin, prefs.checkout, capManwon)} />
+        <details>
+          <summary>현지 월세로 직접 계약할 때 확인할 것</summary>
+          <ul className="checks-plain">
+            <li>최소 계약 기간: 현지 임대는 장기 계약이 기본인 곳이 많아, 한 달만 빌려주는지 먼저 묻기</li>
+            <li>보증금 액수와 돌려받는 조건·시점(퇴실 점검 방식)</li>
+            <li>전기·수도·인터넷·관리비가 월세에 포함되는지, 따로라면 어떻게 계산하는지</li>
+            <li>외국인에게 임대가 가능한지, 여권 사본 등 필요한 서류</li>
+            <li>건물 규약상 단기 임대가 허용되는지(콘도·아파트)</li>
+            <li>계약서를 받고, 방을 직접 본 뒤에만 송금하기</li>
+          </ul>
+          <p className="hint">이 앱은 현지 매물 가격을 자동으로 가져오지 않습니다. 현지 포털에 공개 API가 없고, 자동 수집은 이용약관 위반이기 때문입니다.</p>
+        </details>
         <p className="hint">가격 상한 {capManwon}만원은 예산의 45%를 숙소에 쓴다고 보고 월 단위로 환산한 값입니다.</p>
       </Section>
 

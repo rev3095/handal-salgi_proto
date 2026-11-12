@@ -75,6 +75,52 @@ export function ExtLink({ href, children, hint }: { href: string; children: Reac
   );
 }
 
+/** 링크를 group 별로 묶어 보여 줍니다. group 이 없으면 한 묶음으로 둡니다. */
+export function LinkGroups({ items }: { items: { label: string; url: string; hint?: string; group?: string }[] }) {
+  const groups: { name: string; list: typeof items }[] = [];
+  for (const it of items) {
+    const name = it.group ?? "";
+    let g = groups.find((x) => x.name === name);
+    if (!g) groups.push((g = { name, list: [] }));
+    g.list.push(it);
+  }
+  return (
+    <>
+      {groups.map((g) => (
+        <div key={g.name} className="linkgroup">
+          {g.name && <p className="linkgroup-title">{g.name} <small>{g.list.length}곳</small></p>}
+          <div className="linkgrid">
+            {g.list.map((l) => <ExtLink key={l.label} href={l.url} hint={l.hint}>{l.label}</ExtLink>)}
+          </div>
+        </div>
+      ))}
+    </>
+  );
+}
+
+/** 단기 임대 법적 제한 안내(조사한 나라만). nights 가 기준 미만이면 경고로 강조합니다. */
+export function ShortStayNote({ rule, nights }: { rule: { minNights: number; text: string; advice: string; src: string[]; date: string }; nights: number }) {
+  const short = nights < rule.minNights;
+  return (
+    <div className={short ? "staynote warn-box" : "staynote"}>
+      <p>
+        <b>{short ? `⚠ ${nights}박은 ${rule.minNights}박 미만입니다. ` : `${rule.minNights}박 미만 임대 주의: `}</b>
+        {rule.text} {short && rule.advice}
+      </p>
+      <p className="hint">
+        출처(법률 해설, 조사 {rule.date}):{" "}
+        {rule.src.map((s, i) => (
+          <span key={s}>
+            {i > 0 && " · "}
+            <a href={meta.sources[s]?.url ?? undefined} target="_blank" rel="noreferrer noopener">{meta.sources[s]?.name ?? s}</a>
+          </span>
+        ))}
+        {" "}· 법률 자문이 아니며 규정은 바뀔 수 있습니다.
+      </p>
+    </div>
+  );
+}
+
 export function Section({ title, children, id, sub, className }: { title: string; children: ReactNode; id?: string; sub?: string; className?: string }) {
   return (
     <section className={className ? `card ${className}` : "card"} id={id}>

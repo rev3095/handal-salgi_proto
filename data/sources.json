@@ -309,6 +309,21 @@
       "name": "외교부 여행경보 보도자료",
       "type": "official",
       "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377690"
+    },
+    "law-th-hotel-act": {
+      "name": "Tilleke & Gibbins: 태국 호텔업 규정과 건물 용도",
+      "type": "guide",
+      "url": "https://www.tilleke.com/insights/operating-hotel-business-new-regulations-using-certain-types-building/2/"
+    },
+    "news-th-str": {
+      "name": "Thailand Business News: 태국 단기 임대의 법적 문제",
+      "type": "guide",
+      "url": "https://www.thailand-business-news.com/law/221411-legal-issues-surrounding-short-term-rentals-in-thailand"
+    },
+    "law-vn-str": {
+      "name": "Baker McKenzie: 호찌민 아파트 단기 임대 시범 사업",
+      "type": "guide",
+      "url": "https://www.bakermckenzie.com/en/insight/publications/alerts/2025/08/vietnam-pilot-scheme-for-short-term-apartment-rentals-in-ho-chi-minh-city"
     }
   }
 }

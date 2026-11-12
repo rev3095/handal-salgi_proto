@@ -88,6 +88,7 @@ function buildSteps(r: Region, res: RegionResult, prefs: Prefs): Step[] {
       estimateNote: lodging?.formula ?? "",
       info: [
         "에어비앤비는 28박 이상이면 월 단위 할인이 붙는 매물이 많습니다. 공과금 포함 여부와 환불 규정을 확인하세요.",
+        ...(countries[r.country].shortStay && res.nights < countries[r.country].shortStay!.minNights ? [`⚠ ${res.nights}박은 ${countries[r.country].shortStay!.minNights}박 미만입니다. ${countries[r.country].shortStay!.advice}`] : []),
         ...r.localRent.slice(0, 1).map((x) => `현지 계약 시세: ${x.text}`),
       ],
       links: lodgingLinks(r, prefs.checkin, prefs.checkout, capManwon),

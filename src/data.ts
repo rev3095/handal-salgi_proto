@@ -19,6 +19,8 @@ export interface CountryConfig {
   zones: Record<string, string>;
   visa: { tiers: VisaTier[] };
   returnTicketNote: string; gymSearchLocal: string;
+  /** 조사한 나라만: 이 박수 미만 단기 임대의 법적 제한 */
+  shortStay?: { minNights: number; text: string; advice: string; src: string[]; date: string };
   links: { esim: { label: string; url: string }; rideHail: { label: string; url: string } };
 }
 export type SourceType = "official" | "stat" | "listing" | "guide" | "unofficial";
