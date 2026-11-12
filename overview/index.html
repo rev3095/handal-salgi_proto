@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한달살기 프로젝트 현황</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* 레이아웃: 앱과 같은 토큰을 쓰는 문서형 한 단 + 화면 갤러리는 가로 스크롤 */
+:root {
+  --bg: #f4f3ef;
+  --surface: #fcfcfb;
+  --line: #dddbd3;
+  --text: #0b0b0b;
+  --text2: #52514e;
+  --accent: #1f5fae;
+  --accent-soft: #e1ecfa;
+  --done: #0c6b3a; --done-bg: #dff3e6;
+  --doing: #8a5a00; --doing-bg: #fbefcf;
+  --todo: #52514e; --todo-bg: #e9e7e1;
+  --c-lodging: #2a78d6; --c-food: #eb6834; --c-gym: #1baf7a; --c-pt: #eda100; --c-flight: #e87ba4; --c-visa: #008300;
+  --gA: #0c6b3a; --gA-bg: #dff3e6; --gB: #1f5fae; --gB-bg: #e1ecfa; --gC: #8a5a00; --gC-bg: #fbefcf; --gD: #a3301f; --gD-bg: #fbe3de; --gX: #52514e; --gX-bg: #e9e7e1;
+  --font-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #111110; --surface: #1a1a19; --line: #34332f; --text: #f0efec; --text2: #c3c2b7; --accent: #7db2f2; --accent-soft: #14294a;
+    --done: #8fe0b0; --done-bg: #12351f; --doing: #f0cf7a; --doing-bg: #3b2e0a; --todo: #c3c2b7; --todo-bg: #2c2b28;
+    --c-lodging: #3987e5; --c-food: #d95926; --c-gym: #199e70; --c-pt: #c98500; --c-flight: #d55181; --c-visa: #008300;
+    --gA: #8fe0b0; --gA-bg: #12351f; --gB: #9cc4f5; --gB-bg: #14294a; --gC: #f0cf7a; --gC-bg: #3b2e0a; --gD: #f5a595; --gD-bg: #46160e; --gX: #c3c2b7; --gX-bg: #2c2b28;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111110; --surface: #1a1a19; --line: #34332f; --text: #f0efec; --text2: #c3c2b7; --accent: #7db2f2; --accent-soft: #14294a;
+  --done: #8fe0b0; --done-bg: #12351f; --doing: #f0cf7a; --doing-bg: #3b2e0a; --todo: #c3c2b7; --todo-bg: #2c2b28;
+  --c-lodging: #3987e5; --c-food: #d95926; --c-gym: #199e70; --c-pt: #c98500; --c-flight: #d55181; --c-visa: #008300;
+  --gA: #8fe0b0; --gA-bg: #12351f; --gB: #9cc4f5; --gB-bg: #14294a; --gC: #f0cf7a; --gC-bg: #3b2e0a; --gD: #f5a595; --gD-bg: #46160e; --gX: #c3c2b7; --gX-bg: #2c2b28;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--text); font: 400 16px/1.65 var(--font-body); word-break: keep-all; overflow-wrap: anywhere; }
+a { color: var(--accent); }
+main { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; display: grid; gap: 48px; }
+h1, h2, h3 { text-wrap: balance; line-height: 1.3; margin: 0; }
+h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em; }
+h3 { font-size: 1rem; font-weight: 600; }
+p { margin: 0; max-width: 68ch; }
+.muted { color: var(--text2); }
+code, .mono { font-family: var(--font-mono); font-size: 0.86em; }
+section { display: grid; gap: 16px; }
+.sec-head { display: grid; gap: 6px; }
+.label { font: 500 0.78rem/1 var(--font-mono); color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* 머리 */
+header.top { display: grid; gap: 14px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.fact { background: var(--surface); padding: 14px 16px; display: grid; gap: 2px; }
+.fact b { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.fact span { font-size: 0.82rem; color: var(--text2); }
+
+/* 진행 */
+.timeline { display: grid; gap: 0; border-left: 2px solid var(--line); margin-left: 8px; }
+.step { position: relative; padding: 0 0 20px 22px; display: grid; gap: 4px; }
+.step::before { content: ""; position: absolute; left: -7px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); border: 2px solid var(--done); }
+.step.doing::before { border-color: var(--doing); background: var(--doing-bg); }
+.step.todo::before { border-color: var(--todo); border-style: dashed; }
+.step-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.ver { font: 500 0.82rem var(--font-mono); color: var(--text2); }
+.pill { font-size: 0.74rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+.pill.done { color: var(--done); background: var(--done-bg); }
+.pill.doing { color: var(--doing); background: var(--doing-bg); }
+.pill.todo { color: var(--todo); background: var(--todo-bg); }
+.step p { font-size: 0.92rem; color: var(--text2); }
+
+/* 흐름 */
+.flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; }
+.node { flex: 1 1 150px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; }
+.node b { font-size: 0.95rem; }
+.node small { color: var(--text2); font-size: 0.8rem; line-height: 1.5; }
+.node.ext { border-style: dashed; }
+.arrow { align-self: center; color: var(--text2); font-family: var(--font-mono); }
+
+/* 갤러리 */
+.gallery { display: flex; gap: 16px; overflow-x: auto; padding: 4px 2px 14px; scroll-snap-type: x mandatory; }
+.shot { margin: 0; flex: 0 0 250px; scroll-snap-align: start; display: grid; gap: 8px; align-content: start; }
+.shot .frame { height: 470px; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.shot img { width: 100%; display: block; }
+.shot h3 { font-size: 0.95rem; }
+.shot p { font-size: 0.82rem; color: var(--text2); }
+.wide { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--surface); }
+.wide img { width: 100%; display: block; }
+
+/* 구성도 */
+.arch { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.col { display: grid; gap: 8px; align-content: start; }
+.col h3 { font-size: 0.85rem; color: var(--text2); font-weight: 600; }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 2px; }
+.box code { color: var(--text); font-weight: 500; }
+.box small { color: var(--text2); font-size: 0.8rem; line-height: 1.5; }
+.box.auto { border-left: 3px solid var(--done); }
+.box.hand { border-left: 3px solid var(--doing); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.82rem; color: var(--text2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+
+/* 표 */
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; min-width: 640px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; color: var(--text2); font-size: 0.8rem; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* 디자인 */
+.tokens { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.token-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; align-content: start; }
+.swatches { display: grid; gap: 6px; }
+.sw { display: flex; align-items: center; gap: 10px; font-size: 0.84rem; }
+.sw i { width: 22px; height: 22px; border-radius: 6px; border: 1px solid var(--line); flex: none; }
+.grades { display: flex; flex-wrap: wrap; gap: 6px; }
+.g { display: inline-flex; align-items: center; justify-content: center; min-width: 28px; height: 22px; padding: 0 7px; border-radius: 6px; font-weight: 700; font-size: 0.78rem; }
+.g-A { background: var(--gA-bg); color: var(--gA); } .g-B { background: var(--gB-bg); color: var(--gB); } .g-C { background: var(--gC-bg); color: var(--gC); } .g-D { background: var(--gD-bg); color: var(--gD); }
+.g-X { background: var(--gX-bg); color: var(--gX); border: 1px dashed var(--text2); }
+.cite-demo { font-size: 0.8rem; color: var(--text2); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.stack-bar { display: flex; gap: 2px; height: 14px; }
+.stack-bar span { display: block; height: 100%; }
+.stack-bar span:first-child { border-radius: 4px 0 0 4px; }
+.pin { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; font-weight: 700; font-size: 12px; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.35); }
+.pin.top { background: #1f5fae; color: #fff; } .pin.norm { background: #fff; color: #0b0b0b; border-color: #1f5fae; } .pin.dim { background: #d6d4cc; color: #52514e; border-color: #96948b; }
+
+/* 남은 일 */
+.todo-list { display: grid; gap: 10px; counter-reset: t; }
+.todo-item { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; }
+.todo-item::before { counter-increment: t; content: counter(t); grid-row: span 2; font: 600 1.1rem var(--font-mono); color: var(--accent); }
+.todo-item p { font-size: 0.9rem; color: var(--text2); }
+.cost { font-size: 0.74rem; font-weight: 600; padding: 1px 7px; border-radius: 999px; margin-left: 6px; vertical-align: 1px; }
+.cost.low { color: var(--done); background: var(--done-bg); } .cost.mid { color: var(--doing); background: var(--doing-bg); } .cost.high { color: var(--gD); background: var(--gD-bg); }
+
+footer { color: var(--text2); font-size: 0.82rem; }
+@media (max-width: 720px) {
+  .arch { grid-template-columns: 1fr; }
+  h1 { font-size: 1.6rem; }
+  main { gap: 40px; padding-top: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<main>
+
+<header class="top">
+  <span class="label">handal-salgi · v0.5.0 · 2026-11-12</span>
+  <h1>한달살기 프로젝트 현황</h1>
+  <p class="muted">조건을 넣으면 1~2개월 살 해외 지역을 추천하고, 항공·숙소·헬스장·입국 절차를 출처와 신뢰도까지 붙여 보여 주는 반응형 웹앱입니다. 결제·로그인 없이 예약은 외부 사이트 링크로 넘깁니다.</p>
+  <div class="facts" role="list">
+    <div class="fact" role="listitem"><b>6개국</b><span>태국·필리핀·베트남·말레이시아·인도네시아·대만</span></div>
+    <div class="fact" role="listitem"><b>18곳</b><span>지역, 권역 13개</span></div>
+    <div class="fact" role="listitem"><b>6개</b><span>화면(조건·추천·지역·상세·예약·계산식)</span></div>
+    <div class="fact" role="listitem"><b>59개</b><span>등록된 출처</span></div>
+    <div class="fact" role="listitem"><b>45개</b><span>자동 테스트, 모두 통과</span></div>
+  </div>
+</header>
+
+<section aria-labelledby="progress">
+  <div class="sec-head">
+    <span class="label">01 진행</span>
+    <h2 id="progress">지금까지의 진행</h2>
+  </div>
+  <div class="timeline">
+    <div class="step"><div class="step-head"><h3>MVP: 추천·지역 상세·출처 표시</h3><span class="ver">v0.1</span><span class="pill done">완료</span></div><p>조건 입력 → 추천(1순위 + 대안 3곳, 비용 분해 차트) → 지역 상세. 가성비·가심비 점수식과 신뢰도 등급(A~D, 미확인) 공개. 태국·필리핀 10곳.</p></div>
+    <div class="step"><div class="step-head"><h3>예약 준비 화면, 앱 설치(PWA)</h3><span class="ver">v0.2</span><span class="pill done">완료</span></div><p>항공·숙소·보험·입국 신고·eSIM·공항 이동·헬스장·비자 8단계와 실제 결제 금액 기록. VS Code에서 작업한 부분.</p></div>
+    <div class="step"><div class="step-head"><h3>품질 기반</h3><span class="ver">v0.2.1</span><span class="pill done">완료</span></div><p>점수·신뢰도·링크 테스트, <code>npm run verify</code>, git 저장소, GitHub Pages 배포 설정(아직 올리지 않음).</p></div>
+    <div class="step"><div class="step-head"><h3>나라 확장 구조</h3><span class="ver">v0.3</span><span class="pill done">완료</span></div><p>통화·비자 단계·링크를 <code>data/countries.json</code>으로 분리. 나라 추가가 코드 수정 없이 데이터 입력만으로 됨.</p></div>
+    <div class="step"><div class="step-head"><h3>실제 지도와 권역</h3><span class="ver">v0.4</span><span class="pill done">완료</span></div><p>OpenStreetMap 지도에 종합 순위 핀. 나라 → 권역(큰 지역)으로 걸러 보기.</p></div>
+    <div class="step"><div class="step-head"><h3>동남아 4개국 8개 도시</h3><span class="ver">v0.5</span><span class="pill done">완료</span></div><p>다낭·나트랑, 쿠알라룸푸르·페낭, 발리 창구·족자카르타, 타이베이·가오슝. 도착비자·관광세 계산, PT 요금 미확인 지역의 추정치 처리.</p></div>
+    <div class="step doing"><div class="step-head"><h3>새 8개 도시 치안 지수</h3><span class="pill doing">대기</span></div><p>Numbeo가 요청을 막고 있어(429) 미수집. 화면에는 미확인, 점수는 중립 50. 풀리면 명령 한 줄로 채움.</p></div>
+    <div class="step todo"><div class="step-head"><h3>배포와 공공 API 전환</h3><span class="pill todo">예정</span></div><p>GitHub에 올려 배포, 외교부 공공데이터 API로 입국·여행경보 자동 수집.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="flow">
+  <div class="sec-head">
+    <span class="label">02 흐름</span>
+    <h2 id="flow">사용자 흐름</h2>
+    <p class="muted">조건은 브라우저에 저장되므로 어느 화면으로 바로 들어가도 마지막 조건으로 다시 계산됩니다.</p>
+  </div>
+  <div class="flow">
+    <div class="node"><b>조건 입력</b><small>날짜·예산·출발 공항·PT 횟수·해변·도시 규모·가중치 6개</small></div>
+    <span class="arrow" aria-hidden="true">→</span>
+    <div class="node"><b>추천 결과</b><small>1순위와 근거, 비용 분해, 대안 3곳, 순위 지도</small></div>
+    <span class="arrow" aria-hidden="true">→</span>
+    <div class="node"><b>지역 상세</b><small>위치·항공·숙소·헬스장·생활·비자·준비물·도착 후</small></div>
+    <span class="arrow" aria-hidden="true">→</span>
+    <div class="node"><b>예약 준비</b><small>8단계 체크, 실제 금액 기록, 예산 대비</small></div>
+    <span class="arrow" aria-hidden="true">→</span>
+    <div class="node ext"><b>외부 사이트</b><small>구글 항공편·스카이스캐너·에어비앤비·매물 사이트·구글 지도·입국 신고 공식 사이트</small></div>
+  </div>
+</section>
+
+<section aria-labelledby="screens">
+  <div class="sec-head">
+    <span class="label">03 화면</span>
+    <h2 id="screens">실제 화면</h2>
+    <p class="muted">지금 앱을 그대로 캡처했습니다(기본 조건: 2026-12-01~2027-01-28, 예산 400만원, 인천 출발). 옆으로 넘겨 보세요.</p>
+  </div>
+  <div class="gallery" tabindex="0" aria-label="화면 캡처 모음">
+    <figure class="shot"><div class="frame"><img src="shots/input.png" alt="조건 입력 화면"></div><h3>조건 입력 <span class="ver">#/</span></h3><p>기간·예산, 목적·취향, 가심비 가중치 세 묶음.</p></figure>
+    <figure class="shot"><div class="frame"><img src="shots/result.png" alt="추천 결과 화면, 1순위 다낭"></div><h3>추천 결과 <span class="ver">#/result</span></h3><p>1순위 다낭 252만원. 근거와 감수할 점, 비용 분해.</p></figure>
+    <figure class="shot"><div class="frame"><img src="shots/regions.png" alt="지역 화면, 지도와 권역별 목록"></div><h3>지역 <span class="ver">#/regions</span></h3><p>순위 핀 지도, 나라·권역 필터, 권역별 목록.</p></figure>
+    <figure class="shot"><div class="frame"><img src="shots/detail.png" alt="다낭 상세 화면"></div><h3>지역 상세 <span class="ver">#/region/da-nang</span></h3><p>모든 수치 옆에 등급·출처·날짜·표본.</p></figure>
+    <figure class="shot"><div class="frame"><img src="shots/plan.png" alt="예약 준비 화면"></div><h3>예약 준비 <span class="ver">#/plan/da-nang</span></h3><p>단계별 권장 시점, 추정 비용, 예약 링크.</p></figure>
+    <figure class="shot"><div class="frame"><img src="shots/method.png" alt="계산식과 신뢰도 화면"></div><h3>계산식 <span class="ver">#/method</span></h3><p>총비용·가심비·가성비·신뢰도 규칙 전부 공개.</p></figure>
+  </div>
+  <div class="wide"><img src="shots/desktop-regions.png" alt="넓은 화면에서 본 지역 지도"></div>
+  <p class="muted">넓은 화면(1280px)에서 본 지역 지도. 휴대폰 폭 375px에서도 가로 스크롤 없이 쓸 수 있게 만들었습니다.</p>
+</section>
+
+<section aria-labelledby="arch">
+  <div class="sec-head">
+    <span class="label">04 구성</span>
+    <h2 id="arch">시스템 구성</h2>
+    <p class="muted">서버 없이 정적 JSON과 브라우저 계산만으로 돌아갑니다. Vite + React + TypeScript, 지도는 Leaflet.</p>
+  </div>
+  <div class="legend"><span><i style="background:var(--done)"></i>스크립트로 자동 갱신</span><span><i style="background:var(--doing)"></i>손으로 조사·갱신</span></div>
+  <div class="arch">
+    <div class="col">
+      <h3>데이터 <code>data/</code></h3>
+      <div class="box hand"><code>countries.json</code><small>나라별 통화·비자 단계·권역·링크</small></div>
+      <div class="box hand"><code>regions.json</code><small>18곳: 물가·숙소·좌표·장단점</small></div>
+      <div class="box hand"><code>flights.json · gyms.json</code><small>항공 경로·요금, 헬스장·PT</small></div>
+      <div class="box hand"><code>entry.json · sources.json</code><small>입국 절차·준비물, 출처 59개</small></div>
+      <div class="box auto"><code>climate · safety · fx</code><small>기후·미세먼지, 치안, 환율</small></div>
+    </div>
+    <div class="col">
+      <h3>계산 <code>src/</code></h3>
+      <div class="box"><code>data.ts</code><small>JSON을 읽어 '출처 달린 값'으로</small></div>
+      <div class="box"><code>scoring.ts</code><small>총비용, 가심비 6항목, 가성비, 종합 점수</small></div>
+      <div class="box"><code>confidence.ts</code><small>출처 유형 + 표본 + 최신성 → 등급</small></div>
+      <div class="box"><code>links.ts</code><small>날짜·지역이 채워진 예약 링크</small></div>
+      <div class="box"><code>*.test.ts</code><small>테스트 45개</small></div>
+    </div>
+    <div class="col">
+      <h3>화면과 도구</h3>
+      <div class="box"><code>InputForm · Result</code><small>조건 입력, 추천 결과</small></div>
+      <div class="box"><code>Regions · MapView</code><small>지도와 권역별 목록</small></div>
+      <div class="box"><code>Detail · Plan · Method</code><small>상세, 예약 준비, 계산식</small></div>
+      <div class="box auto"><code>scripts/fetch-*.mjs</code><small>기후·치안·환율·Numbeo 물가 수집</small></div>
+      <div class="box"><code>scripts/check-data.mjs</code><small>빠진 항목·출처 점검</small></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="coverage">
+  <div class="sec-head">
+    <span class="label">05 데이터</span>
+    <h2 id="coverage">나라별 데이터 현황</h2>
+    <p class="muted">총비용과 순위는 기본 조건(58박) 기준입니다. 비어 있는 값은 숨기지 않고 화면에 '미확인'으로 표시합니다.</p>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>나라</th><th>지역(종합 순위 · 58박 총비용)</th><th>입국</th><th>주요 미확인</th></tr></thead>
+      <tbody>
+        <tr><td>태국</td><td class="num">치앙마이 2위 · 345만원, 우돈타니 · 310만원 외 3곳</td><td>무비자 90일설·30일설 엇갈림</td><td>무비자 일수, 우돈타니 헬스장</td></tr>
+        <tr><td>필리핀</td><td class="num">세부 · 367만원, 다바오 · 388만원 외 3곳</td><td>무비자 30일 + 연장(3,030페소)</td><td>일로일로 헬스장, 일부 PT</td></tr>
+        <tr><td>베트남</td><td class="num">다낭 1위 · 252만원, 나트랑 5위 · 389만원</td><td>무비자 45일, 넘기면 전자비자</td><td>PT 요금(추정치로 계산), 새 도시 치안</td></tr>
+        <tr><td>인도네시아</td><td class="num">발리 창구 3위 · 323만원, 족자카르타 4위 · 246만원</td><td>도착비자 30일(Rp 500,000), 발리 관광세</td><td>도착비자 인상 시행 여부, 새 도시 치안</td></tr>
+        <tr><td>대만</td><td class="num">가오슝 8위 · 426만원, 타이베이 15위 · 601만원</td><td>무비자 90일, 연장 불가</td><td>공항 이동 요금, 새 도시 치안</td></tr>
+        <tr><td>말레이시아</td><td class="num">페낭 16위 · 505만원, 쿠알라룸푸르 18위 · 481만원</td><td>무사증 90일</td><td>KL 고중량 헬스장, 새 도시 치안</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section aria-labelledby="design">
+  <div class="sec-head">
+    <span class="label">06 디자인</span>
+    <h2 id="design">디자인 시스템</h2>
+    <p class="muted">따뜻한 회색 바탕에 파란 강조 하나. 색은 의미가 있는 곳(비용 항목, 신뢰도, 순위)에만 씁니다. 라이트·다크 모두 같은 토큰에서 나옵니다.</p>
+  </div>
+  <div class="tokens">
+    <div class="token-card">
+      <h3>바탕과 강조</h3>
+      <div class="swatches">
+        <div class="sw"><i style="background:#f4f3ef"></i>배경 #f4f3ef</div>
+        <div class="sw"><i style="background:#fcfcfb"></i>카드 #fcfcfb</div>
+        <div class="sw"><i style="background:#dddbd3"></i>선 #dddbd3</div>
+        <div class="sw"><i style="background:#1f5fae"></i>강조 #1f5fae (버튼·링크·1순위)</div>
+        <div class="sw"><i style="background:#9a4a00"></i>경고 #9a4a00</div>
+      </div>
+    </div>
+    <div class="token-card">
+      <h3>비용 항목 (순서 고정)</h3>
+      <div class="stack-bar" aria-hidden="true"><span style="width:38%;background:var(--c-lodging)"></span><span style="width:18%;background:var(--c-food)"></span><span style="width:6%;background:var(--c-gym)"></span><span style="width:14%;background:var(--c-pt)"></span><span style="width:16%;background:var(--c-flight)"></span><span style="width:4%;background:var(--c-visa)"></span></div>
+      <div class="swatches">
+        <div class="sw"><i style="background:var(--c-lodging)"></i>숙소</div>
+        <div class="sw"><i style="background:var(--c-food)"></i>식비</div>
+        <div class="sw"><i style="background:var(--c-gym)"></i>헬스장</div>
+        <div class="sw"><i style="background:var(--c-pt)"></i>PT</div>
+        <div class="sw"><i style="background:var(--c-flight)"></i>항공·이동</div>
+        <div class="sw"><i style="background:var(--c-visa)"></i>비자·입국 비용</div>
+      </div>
+      <p class="muted" style="font-size:.8rem">색각 이상 구분 검사를 통과한 팔레트. 조건이 바뀌어도 숙소는 항상 같은 색.</p>
+    </div>
+    <div class="token-card">
+      <h3>신뢰도 표지</h3>
+      <div class="grades"><span class="g g-A">A</span><span class="g g-B">B</span><span class="g g-C">C</span><span class="g g-D">D</span><span class="g g-X">미확인</span></div>
+      <div class="cite-demo"><span class="g g-A">A</span><span>Numbeo 생활비 · 2026-11-06 · 입력 909건</span></div>
+      <p class="muted" style="font-size:.8rem">모든 수치 옆에 붙고, 누르면 점수 내역(출처 유형 + 표본 + 최신성)이 펼쳐집니다. 미확인은 점선으로 구별.</p>
+    </div>
+    <div class="token-card">
+      <h3>지도 핀</h3>
+      <div class="grades"><span class="pin top">1</span><span class="pin norm">2</span><span class="pin dim">–</span></div>
+      <p class="muted" style="font-size:.8rem">숫자는 현재 조건의 종합 순위. 1순위는 채운 원, 조건에서 제외된 곳은 회색.</p>
+    </div>
+    <div class="token-card">
+      <h3>글자와 배치</h3>
+      <p style="font-size:.9rem">시스템 한글 글꼴(Pretendard·애플 SD 고딕·맑은 고딕). 단어 단위 줄바꿈, 숫자는 고정폭 정렬.</p>
+      <p class="muted" style="font-size:.8rem">휴대폰 우선: 누르는 대상 높이 40px 이상, 375px에서 가로 스크롤 없음.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="next">
+  <div class="sec-head">
+    <span class="label">07 다음</span>
+    <h2 id="next">남은 일</h2>
+    <p class="muted">옆의 표지는 예상 비용(토큰·시간)입니다. 이미 모은 자료로 하는 일은 싸고, 새로 조사하는 일은 비쌉니다.</p>
+  </div>
+  <div class="todo-list">
+    <div class="todo-item"><h3>새 8개 도시 치안 지수 채우기 <span class="cost low">낮음</span></h3><p>Numbeo 차단이 풀리면 <code>npm run data:fetch -- safety --missing</code> 한 줄.</p></div>
+    <div class="todo-item"><h3>외교부 공공데이터 API로 입국·여행경보 수집 <span class="cost low">낮음</span></h3><p>입국허가요건·여행경보·안전정보 3종. 공공데이터포털 키 발급이 필요합니다(직접 신청).</p></div>
+    <div class="todo-item"><h3>GitHub 배포와 휴대폰 설치 확인 <span class="cost low">낮음</span></h3><p>배포 설정은 들어 있음. 저장소를 만들고 올리면 자동 배포.</p></div>
+    <div class="todo-item"><h3>헬스장·PT 조사 범위 정하기 <span class="cost mid">결정 필요</span></h3><p>API가 없는 유일한 항목. 평균 회비는 Numbeo로만, 개별 요금은 추천 상위 2~3곳만 조사하는 안을 권합니다.</p></div>
+    <div class="todo-item"><h3>도시 더 늘리기 <span class="cost high">높음</span></h3><p>도시마다 숙소·항공·헬스장·입국 조사가 필요. 수집 스크립트와 공공 API를 먼저 갖춘 뒤 진행하는 편이 쌉니다.</p></div>
+  </div>
+</section>
+
+<footer>저장소 <code>handal-salgi/</code> · 최근 커밋 ed2da28 · 문서: docs/PRD.md, docs/기획서.md, docs/데이터-출처와-신뢰도.md</footer>
+</main>
+</body>
+</html>
