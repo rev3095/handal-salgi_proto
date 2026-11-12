@@ -7,8 +7,18 @@ import gymsJson from "../data/gyms.json";
 import entryJson from "../data/entry.json";
 import climateJson from "../data/climate.json";
 import safetyJson from "../data/safety.json";
+import countriesJson from "../data/countries.json";
 
-export type Country = "TH" | "PH";
+/** 나라 코드. data/countries.json 의 키입니다(예: "TH"). */
+export type Country = string;
+/** 체류일수 구간별 비자 절차. untilDay 가 null 이면 마지막 단계 */
+export interface VisaTier { untilDay: number | null; score: number; fee: number; text: string; uncertain?: boolean; short?: string; warning?: string; feeNote?: string; stayHint?: string; avoidTip?: string }
+export interface CountryConfig {
+  nameKo: string; currency: string; currencyKo: string;
+  visa: { tiers: VisaTier[] };
+  returnTicketNote: string; gymSearchLocal: string;
+  links: { esim: { label: string; url: string }; rideHail: { label: string; url: string } };
+}
 export type SourceType = "official" | "stat" | "listing" | "guide" | "unofficial";
 export type Flag = "conflict" | "stale" | "imputed";
 
@@ -58,6 +68,8 @@ export interface FlightRoute {
   cheapest: { price: number; route: string };
   alts: { price: number; route: string }[];
   ground: { label: string; currency: string; oneWay: number[] | null; src: string | null; note: string } | null;
+  /** 별도 발권일 때: 국제선 도착 공항과 국내선 출발 공항 */
+  via?: { intl: string; domestic: string; domesticNote?: string };
   tips: string[];
 }
 export interface ClimateMonth { m: number; tmax: number; tmin: number; rainDays: number; precipMm: number; pm25: number | null; days: number }
@@ -88,10 +100,15 @@ export const entry = entryJson as unknown as {
 export const climate = climateJson as unknown as { source: string; airSource: string; fetchedAt: string; period: string; airPeriod: string; regions: Record<string, ClimateMonth[]> };
 export const safety = safetyJson as unknown as { source: string; fetchedAt: string; regions: Record<string, SafetyRow> };
 
+export const countries = Object.fromEntries(Object.entries(countriesJson).filter(([k]) => !k.startsWith("_"))) as unknown as Record<Country, CountryConfig>;
+/** 지역 데이터에 실제로 쓰인 나라 코드(등장 순) */
+export const countryCodes: Country[] = [...new Set(regions.map((r) => r.country))];
+export const countryNames = () => countryCodes.map((c) => countries[c].nameKo).join("·");
+
 export const regionById = (id: string) => regions.find((r) => r.id === id);
-export const curOf = (c: Country) => (c === "TH" ? "THB" : "PHP");
-export const curKo = (c: Country) => (c === "TH" ? "바트" : "페소");
-export const countryKo = (c: Country) => (c === "TH" ? "태국" : "필리핀");
+export const curOf = (c: Country) => countries[c].currency;
+export const curKo = (c: Country) => countries[c].currencyKo;
+export const countryKo = (c: Country) => countries[c].nameKo;
 /** 현지 통화 금액 → 만원 */
 export const toManwon = (amount: number, country: Country) => (amount * fx.krwPer[curOf(country)]) / 10000;
 
@@ -141,7 +158,7 @@ export function safetyDatum(r: Region): Datum {
 export function climateDatum(v: number | null, unit: string, air = false, days = 155): Datum {
   return { v, unit, src: air ? "open-meteo-air" : "open-meteo-archive", url: meta.sources[air ? "open-meteo-air" : "open-meteo-archive"].url, date: (air ? climate.airPeriod : climate.period).split("~")[1], dateLabel: (air ? climate.airPeriod : climate.period).replace(/-\d\d-\d\d/g, "").replace("~", "~") + "년 평균", n: air ? Math.round((days * 3) / 5) : days, nNote: air ? "3년치 시간별 값" : "5년치 일별 값" };
 }
-export function fxDatum(cur: "THB" | "PHP"): Datum {
+export function fxDatum(cur: string): Datum {
   return { v: fx.krwPer[cur], unit: "원", src: "er-api", url: meta.sources["er-api"].url, date: fx.rateDate, n: 1, nNote: "환율 고시값" };
 }
 /** 문장으로 된 사실에 출처 등급을 붙일 때 */

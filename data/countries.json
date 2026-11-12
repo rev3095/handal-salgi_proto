@@ -1,0 +1,39 @@
+{
+  "_설명": "나라별 설정. 계산(통화, 비자 단계)과 링크(eSIM, 차량 호출)에 쓰입니다. 입국 절차 문장은 entry.json 의 countries 에 같은 코드로 둡니다. 나라를 추가하는 방법은 README '나라 추가' 참고.",
+  "TH": {
+    "nameKo": "태국",
+    "currency": "THB",
+    "currencyKo": "바트",
+    "visa": {
+      "_설명": "체류일수(입국일 포함)가 untilDay 이하인 첫 단계를 씁니다. 마지막 단계는 untilDay 를 null 로 둡니다. fee 는 현지 통화.",
+      "tiers": [
+        { "untilDay": 30, "score": 100, "fee": 0, "text": "30일 이하라 연장 절차 없음" },
+        { "untilDay": null, "score": 60, "fee": 0, "uncertain": true, "text": "무비자 일수 미확인(90일이면 절차 없음, 30일이면 연장 1회 필요)", "short": "태국 무비자 일수 미확인", "warning": "태국 무비자 체류 일수가 확정되지 않았습니다. 주한 태국대사관에 확인하세요." }
+      ]
+    },
+    "returnTicketNote": "귀국 항공권을 함께 예약해 두면 입국 심사가 수월합니다.",
+    "gymSearchLocal": "ฟิตเนส",
+    "links": {
+      "esim": { "label": "Airalo 태국 eSIM", "url": "https://www.airalo.com/thailand-esim" },
+      "rideHail": { "label": "Grab (차량 호출)", "url": "https://www.grab.com/th/en/" }
+    }
+  },
+  "PH": {
+    "nameKo": "필리핀",
+    "currency": "PHP",
+    "currencyKo": "페소",
+    "visa": {
+      "tiers": [
+        { "untilDay": 30, "score": 100, "fee": 0, "text": "30일 이하라 연장 절차 없음" },
+        { "untilDay": 59, "score": 60, "fee": 3030, "text": "1차 연장 1회(약 3,030페소)로 59일까지" },
+        { "untilDay": null, "score": 30, "fee": 9660, "text": "59일 초과: 연장 2회 + ACR I-Card", "feeNote": "1차 3,030 + 2차 3,030 + ACR I-Card 3,600페소", "stayHint": "필리핀은 59일을 넘기면 체류 연장이 한 번 더 필요합니다.", "avoidTip": "귀국일을 59일째 이내로 당기면 2차 연장과 ACR I-Card(3,600페소)를 피할 수 있습니다." }
+      ]
+    },
+    "returnTicketNote": "필리핀은 입국 때 귀국(또는 제3국행) 항공권을 요구할 수 있습니다.",
+    "gymSearchLocal": "fitness gym",
+    "links": {
+      "esim": { "label": "Airalo 필리핀 eSIM", "url": "https://www.airalo.com/philippines-esim" },
+      "rideHail": { "label": "Grab (차량 호출)", "url": "https://www.grab.com/ph/" }
+    }
+  }
+}

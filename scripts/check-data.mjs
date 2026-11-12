@@ -6,9 +6,10 @@ import path from "node:path";
 
 const dir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "data");
 const load = async (f) => JSON.parse(await readFile(path.join(dir, f), "utf8"));
-const [regions, sources, flights, gyms, entry, climate, safety, fx] = await Promise.all(
-  ["regions.json", "sources.json", "flights.json", "gyms.json", "entry.json", "climate.json", "safety.json", "fx.json"].map(load)
+const [regions, sources, flights, gyms, entry, climate, safety, fx, countriesRaw] = await Promise.all(
+  ["regions.json", "sources.json", "flights.json", "gyms.json", "entry.json", "climate.json", "safety.json", "fx.json", "countries.json"].map(load)
 );
+const countries = Object.fromEntries(Object.entries(countriesRaw).filter(([k]) => !k.startsWith("_")));
 const errors = [];
 const known = new Set(Object.keys(sources.sources));
 const srcKeys = new Set(["src", "src2", "officialSrc", "source", "airSource"]);
@@ -22,7 +23,26 @@ function walk(node, where) {
     }
 }
 Object.entries({ regions, flights, gyms, entry, climate, safety, fx }).forEach(([n, d]) => walk(d, n));
+// 나라 설정: 통화·환율·비자 단계·링크·입국 절차가 모두 있어야 계산과 화면이 돈다
+for (const [code, c] of Object.entries(countries)) {
+  for (const k of ["nameKo", "currency", "currencyKo", "returnTicketNote", "gymSearchLocal"]) if (!c[k]) errors.push(`countries.${code}: ${k} 없음`);
+  if (!(fx.krwPer[c.currency] > 0)) errors.push(`countries.${code}: fx.json 에 ${c.currency} 환율 없음 (npm run data:fetch fx)`);
+  for (const k of ["esim", "rideHail"]) if (!/^https:\/\//.test(c.links?.[k]?.url ?? "")) errors.push(`countries.${code}: links.${k}.url 없음`);
+  const tiers = c.visa?.tiers ?? [];
+  if (!tiers.length) errors.push(`countries.${code}: visa.tiers 없음`);
+  tiers.forEach((t, i) => {
+    const last = i === tiers.length - 1;
+    if (last !== (t.untilDay == null)) errors.push(`countries.${code}: visa.tiers[${i}] untilDay 는 마지막 단계만 null 이어야 함`);
+    if (i > 0 && !last && !(t.untilDay > tiers[i - 1].untilDay)) errors.push(`countries.${code}: visa.tiers[${i}] untilDay 가 앞 단계보다 커야 함`);
+    if (!(t.score >= 0 && t.score <= 100) || !(t.fee >= 0) || !t.text) errors.push(`countries.${code}: visa.tiers[${i}] score(0~100)·fee·text 확인`);
+  });
+  const e = entry.countries[code];
+  if (!e) errors.push(`countries.${code}: entry.json 의 countries 에 입국 절차 없음`);
+  else for (const k of ["visa", "arrivalForm", "steps", "cautions", "telecom", "transport", "embassyCheck"]) if (!e[k]) errors.push(`entry.countries.${code}: ${k} 없음`);
+}
 for (const r of regions) {
+  if (!countries[r.country]) errors.push(`${r.id}: countries.json 에 없는 나라 "${r.country}"`);
+  if (flights.routes[r.id]?.access === "separate" && !flights.routes[r.id].via) errors.push(`${r.id}: 별도 발권인데 flights.json 에 via(경유 공항) 없음`);
   if (!flights.routes[r.id]) errors.push(`${r.id}: flights.json 에 경로 없음`);
   if (!gyms.regions[r.id]) errors.push(`${r.id}: gyms.json 에 항목 없음`);
   if (climate.regions[r.id]?.length !== 12) errors.push(`${r.id}: climate.json 12개월 자료 없음`);
@@ -35,4 +55,4 @@ if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
 }
-console.log(`데이터 점검 통과: 지역 ${regions.length}곳, 출처 ${known.size}개`);
+console.log(`데이터 점검 통과: 나라 ${Object.keys(countries).length}곳, 지역 ${regions.length}곳, 출처 ${known.size}개`);

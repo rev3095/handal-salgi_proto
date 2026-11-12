@@ -1,5 +1,5 @@
-import { flights } from "./data";
-import { FACTORS, DEFAULT_PREFS, nightsBetween, type Prefs, type FactorKey } from "./scoring";
+import { flights, regions, countries, countryCodes, countryNames } from "./data";
+import { FACTORS, DEFAULT_PREFS, nightsBetween, visaTier, type Prefs, type FactorKey } from "./scoring";
 import { Section } from "./ui";
 
 interface Props { prefs: Prefs; onChange: (p: Prefs) => void; onSubmit: () => void }
@@ -21,7 +21,7 @@ export function InputForm({ prefs, onChange, onSubmit }: Props) {
     >
       <div className="hero">
         <h1>어디서 한 달 살까요?</h1>
-        <p>조건을 넣으면 태국·필리핀 10개 지역을 비용과 만족도로 점수화해 한 곳을 추천합니다. 모든 수치에 출처와 신뢰도가 붙어 있습니다.</p>
+        <p>조건을 넣으면 {countryNames()} {regions.length}개 지역을 비용과 만족도로 점수화해 한 곳을 추천합니다. 모든 수치에 출처와 신뢰도가 붙어 있습니다.</p>
       </div>
 
       <Section title="1. 기간과 예산">
@@ -38,7 +38,7 @@ export function InputForm({ prefs, onChange, onSubmit }: Props) {
         <p className={nights >= 7 && nights <= 180 ? "hint" : "hint err"}>
           {nights > 0 ? `${nights}박 ${nights + 1}일` : "귀국일이 출국일보다 뒤여야 합니다."}
           {nights > 0 && (nights < 7 || nights > 180) && " · 7박~180박 사이로 넣어 주세요."}
-          {nights + 1 > 59 && " · 필리핀은 59일을 넘기면 체류 연장이 한 번 더 필요합니다."}
+          {nights > 0 && countryCodes.map((c) => visaTier(countries[c].visa.tiers, nights + 1).stayHint).filter(Boolean).map((h) => ` · ${h}`)}
         </p>
         <div className="grid2">
           <label>

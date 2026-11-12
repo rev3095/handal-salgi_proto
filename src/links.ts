@@ -1,5 +1,5 @@
 // 외부 예약·검색 사이트로 가는 딥링크. 결제는 전부 외부에서 일어납니다.
-import { airbnbSearchUrl, flights, type Country, type Region } from "./data";
+import { airbnbSearchUrl, countries, flights, type Region } from "./data";
 
 const yymmdd = (d: string) => d.slice(2, 4) + d.slice(5, 7) + d.slice(8, 10);
 
@@ -29,19 +29,19 @@ export function flightLinks(r: Region, origin: string, out: string, back: string
     { label: `구글 항공편 ${origin}→${f.dest}`, url: googleFlightsUrl(origin, f.dest, out, back), hint: `${out} 출국 · ${back} 귀국` },
     { label: `스카이스캐너 ${origin}→${f.dest}`, url: skyscannerUrl(origin, f.dest, out, back), hint: `${out} ~ ${back}` },
   ];
-  if (f.access === "separate") {
+  if (f.access === "separate" && f.via) {
+    const { intl, domestic, domesticNote } = f.via;
     items.push(
-      { label: `별도 발권 ① ${origin}→BKK 왕복`, url: googleFlightsUrl(origin, "BKK", out, back), hint: "국제선 구간" },
-      { label: `별도 발권 ② DMK→${f.dest} 편도(가는 날)`, url: googleFlightsOneWayUrl("DMK", f.dest, out), hint: "국내선, 돈므앙 출발" },
-      { label: `별도 발권 ③ ${f.dest}→DMK 편도(오는 날)`, url: googleFlightsOneWayUrl(f.dest, "DMK", back), hint: "국내선, 귀국 전" }
+      { label: `별도 발권 ① ${origin}→${intl} 왕복`, url: googleFlightsUrl(origin, intl, out, back), hint: "국제선 구간" },
+      { label: `별도 발권 ② ${domestic}→${f.dest} 편도(가는 날)`, url: googleFlightsOneWayUrl(domestic, f.dest, out), hint: `국내선${domesticNote ? `, ${domesticNote}` : ""}` },
+      { label: `별도 발권 ③ ${f.dest}→${domestic} 편도(오는 날)`, url: googleFlightsOneWayUrl(f.dest, domestic, back), hint: "국내선, 귀국 전" }
     );
   }
   return items;
 }
 
 // 생활 인프라 예약·조회 사이트. 2026-11-12에 응답(200)을 확인한 주소만 넣었습니다. 제휴·추적 매개변수 없음.
-const ESIM_URL: Record<Country, string> = { TH: "https://www.airalo.com/thailand-esim", PH: "https://www.airalo.com/philippines-esim" };
-const GRAB_URL: Record<Country, string> = { TH: "https://www.grab.com/th/en/", PH: "https://www.grab.com/ph/" };
+// 나라별 eSIM·차량 호출 주소는 data/countries.json 의 links 에 있습니다.
 const INSURANCE_COMPARE_URL = "https://www.e-insmarket.or.kr/";
 const SAFETY_URL = "https://www.0404.go.kr/";
 
@@ -53,13 +53,13 @@ export function insuranceLinks(): LinkItem[] {
 }
 export function esimLinks(r: Region): LinkItem[] {
   return [
-    { label: `Airalo ${r.country === "TH" ? "태국" : "필리핀"} eSIM`, url: ESIM_URL[r.country], hint: "기간·데이터량별 요금 조회" },
+    { ...countries[r.country].links.esim, hint: "기간·데이터량별 요금 조회" },
     { label: `${r.nameKo} 유심 판매처 지도`, url: mapsSearchUrl(`SIM card shop ${r.nameEn}`), hint: "도착 후 현지 유심을 살 경우" },
   ];
 }
 export function transportLinks(r: Region): LinkItem[] {
   return [
-    { label: "Grab (차량 호출)", url: GRAB_URL[r.country], hint: "앱 설치 후 카드 등록은 출국 전에" },
+    { ...countries[r.country].links.rideHail, hint: "앱 설치 후 카드 등록은 출국 전에" },
     { label: `${r.airport} 공항 → 숙소 경로`, url: `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(`${r.airport} airport`)}&destination=${encodeURIComponent(r.nameEn)}`, hint: "구글 지도 길찾기" },
   ];
 }

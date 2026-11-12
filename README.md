@@ -31,7 +31,7 @@ npm run dev
 ## 폴더
 
 ```
-data/        시드 데이터 (JSON)
+data/        시드 데이터 (JSON). 나라별 규칙은 countries.json
 docs/        PRD, 기획서, 데이터 출처와 신뢰도
 scripts/     데이터 갱신·점검 스크립트
 src/
@@ -79,9 +79,28 @@ npm run data:fetch
 npm run check
 ```
 
-### 지역 추가
+### 지역 추가 (이미 있는 나라)
 
-`data/regions.json`에 항목을 추가하고(좌표 `lat`·`lon`, Numbeo 주소 이름 `numbeoSlug`, 에어비앤비 지역 문자열 `airbnbPlace` 포함), `flights.json`의 `routes`, `gyms.json`의 `regions`에 같은 id로 넣은 뒤 `npm run data:fetch`로 기후·치안을 받습니다. 태국·필리핀 외의 나라는 `entry.json`의 `countries`와 `src/data.ts`의 통화 처리(`curOf`, `curKo`, `countryKo`)를 함께 늘려야 합니다.
+1. `data/regions.json`에 항목을 추가합니다. `country`는 `countries.json`에 있는 코드, 그 밖에 좌표 `lat`·`lon`, Numbeo 주소 이름 `numbeoSlug`, 에어비앤비 지역 문자열 `airbnbPlace`, 도착 공항 `airport`가 필요합니다.
+2. 같은 id로 `data/flights.json`의 `routes`와 `data/gyms.json`의 `regions`에 넣습니다. 별도 발권(`access: "separate"`)이면 `via`에 국제선 도착 공항과 국내선 출발 공항을 적습니다.
+3. `npm run data:fetch`로 기후·치안을 받고 `npm run verify`를 돌립니다.
+
+### 나라 추가
+
+코드는 고치지 않습니다. 데이터 네 곳만 채우면 통화 환산, 비자 비용·점수, 입국 절차 화면, eSIM·차량 호출 링크, 계산식 화면의 나라별 규칙이 따라옵니다.
+
+1. **`data/countries.json`**에 나라 코드(예: `VN`)로 항목을 추가합니다.
+   - `nameKo`, `currency`(ISO 통화 코드), `currencyKo`(화면에 쓰는 통화 이름)
+   - `visa.tiers`: 체류일수(입국일 포함) 구간별 단계. 각 단계에 `untilDay`(그 날까지, 마지막 단계는 `null`), `score`(비자 편의 0~100), `fee`(현지 통화, 누적 금액), `text`. 선택 항목은 `uncertain`(미확정이면 true), `warning`·`short`(미확정일 때 문구), `feeNote`, `stayHint`(조건 입력 화면 안내), `avoidTip`(상세 화면의 일정 조정 안내)
+   - `returnTicketNote`, `gymSearchLocal`(지도 검색용 현지어), `links.esim`, `links.rideHail`
+2. **`data/entry.json`의 `countries`**에 같은 코드로 입국 절차를 적습니다: `visa`(설명 문장, 출처 `src`, 날짜, 표본 `n`), `arrivalForm`, `steps`, `cautions`, `telecom`, `transport`, `embassyCheck`. 기존 나라 항목을 복사해 고치면 됩니다.
+3. **환율**: `npm run data:fetch fx`를 돌리면 `countries.json`에 있는 통화를 모두 받아 `data/fx.json`에 씁니다.
+4. **지역**: 위 '지역 추가' 순서대로 그 나라의 지역을 넣습니다. 새 출처는 `data/sources.json`에 먼저 등록합니다.
+5. `npm run verify`. 데이터 점검이 빠진 항목(환율, 비자 단계 순서, 입국 절차, 경유 공항)을 알려 줍니다.
+
+나라가 늘면 순위가 바뀌므로 `src/scoring.test.ts`의 기대값(1순위 지역, 나라 목록)이 깨집니다. 의도한 변화인지 확인하고 고칩니다.
+
+아직 나라별로 일반화하지 않은 것: 현지 매물 사이트(지역마다 `localListing`에 직접 적음), 준비물 체크리스트의 일부 문장(태국 북부·필리핀 플러그 언급), 조사 메모(`pros`·`cons`).
 
 ## 테스트
 

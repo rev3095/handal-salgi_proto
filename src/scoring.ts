@@ -1,8 +1,8 @@
 // 비용 계산과 가성비·가심비 점수. 계산식 설명: docs/기획서.md, 화면의 '계산식' 탭.
 import {
-  regions, flights, gyms, entry, climate, safety, meta, toManwon, curKo,
+  regions, flights, gyms, entry, climate, safety, meta, toManwon, curKo, countries,
   numbeoDatum, airbnbDatum, budgetListing, listingDatum, flightDatum, ptDatum, safetyDatum, factDatum,
-  type Region, type Datum, type Country,
+  type Region, type Datum, type Country, type VisaTier,
 } from "./data";
 
 export type FactorKey = "climate" | "gym" | "beach" | "convenience" | "safety" | "city";
@@ -124,12 +124,13 @@ export function imputedPt(country: Country): number {
   return known.length % 2 ? known[mid] : (known[mid - 1] + known[mid]) / 2;
 }
 
+/** 체류일수에 해당하는 비자 단계: untilDay 이하인 첫 단계, 없으면 마지막 단계 */
+export function visaTier(tiers: VisaTier[], stayDays: number): VisaTier {
+  return tiers.find((t) => t.untilDay != null && stayDays <= t.untilDay) ?? tiers[tiers.length - 1];
+}
 export function visaInfo(country: Country, stayDays: number) {
-  if (stayDays <= 30) return { score: 100, feeLocal: 0, text: "30일 이하라 연장 절차 없음", uncertain: false };
-  if (country === "TH") return { score: 60, feeLocal: 0, text: "무비자 일수 미확인(90일이면 절차 없음, 30일이면 연장 1회 필요)", uncertain: true };
-  const v = entry.countries.PH.visa;
-  if (stayDays <= v.ext1.untilDay) return { score: 60, feeLocal: v.ext1.fee, text: `1차 연장 1회(약 ${v.ext1.fee.toLocaleString()}페소)로 59일까지`, uncertain: false };
-  return { score: 30, feeLocal: v.ext1.fee + v.ext2.fee + v.ext2.acr, text: "59일 초과: 연장 2회 + ACR I-Card", uncertain: false };
+  const t = visaTier(countries[country].visa.tiers, stayDays);
+  return { score: t.score, feeLocal: t.fee, text: t.text, uncertain: !!t.uncertain, tier: t };
 }
 
 function computeOne(r: Region, p: Prefs): Omit<RegionResult, "gaseongbi" | "final" | "rank" | "penalty" | "overBudget"> {
@@ -207,9 +208,9 @@ function computeOne(r: Region, p: Prefs): Omit<RegionResult, "gaseongbi" | "fina
   const visa = visaInfo(r.country, stayDays);
   const visaSrc = entry.countries[r.country].visa;
   if (visa.feeLocal > 0) {
-    costs.push({ key: "visa", manwon: toManwon(visa.feeLocal, r.country), formula: `${visa.text} = ${visa.feeLocal.toLocaleString()}${cur}`, datum: { v: visa.feeLocal, unit: cur, src: visaSrc.src, date: visaSrc.date, n: 2, nNote: "안내 자료 2건", flag: visaSrc.flag, note: visaSrc.flagNote } });
+    costs.push({ key: "visa", manwon: toManwon(visa.feeLocal, r.country), formula: `${visa.text} = ${visa.feeLocal.toLocaleString()}${cur}`, datum: { v: visa.feeLocal, unit: cur, src: visaSrc.src, date: visaSrc.date, n: visaSrc.n ?? null, nNote: visaSrc.nNote, flag: visaSrc.flag, note: visaSrc.flagNote } });
   }
-  if (visa.uncertain) warnings.push("태국 무비자 체류 일수가 확정되지 않았습니다. 주한 태국대사관에 확인하세요.");
+  if (visa.uncertain) warnings.push(visa.tier.warning ?? `${countries[r.country].nameKo} 무비자 체류 일수가 확정되지 않았습니다. 대사관에 확인하세요.`);
 
   // 조사 시기와 다른 날짜
   const w = meta.researchWindow;
@@ -254,8 +255,8 @@ function computeOne(r: Region, p: Prefs): Omit<RegionResult, "gaseongbi" | "fina
   subs.push({
     key: "safety", score: clamp(0.5 * (sIdx ?? 50) + 0.5 * visa.score),
     detail: `치안 지수 ${sIdx ?? "미확인(50으로 계산)"} × 0.5 + 비자 편의 ${visa.score} × 0.5 (${visa.text})`,
-    datums: [safetyDatum(r), factDatum(visaSrc.src, visaSrc.date, { flag: visaSrc.flag, n: 2 })],
-    uncertain: visa.uncertain ? "태국 무비자 일수 미확인" : undefined,
+    datums: [safetyDatum(r), factDatum(visaSrc.src, visaSrc.date, { flag: visaSrc.flag, n: visaSrc.n ?? null })],
+    uncertain: visa.uncertain ? (visa.tier.short ?? "무비자 일수 미확인") : undefined,
   });
 
   const order = ["big", "mid", "small"];

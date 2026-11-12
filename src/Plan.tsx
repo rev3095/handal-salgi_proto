@@ -2,7 +2,7 @@
 // 예약 순서대로 늘어놓고, 각 단계에서 조회·예약 사이트로 보냅니다. 결제는 전부 외부 사이트에서 합니다.
 // 사용자는 단계마다 상태와 실제 결제 금액을 적고, 그 합계를 추정치·예산과 비교합니다.
 import { useEffect, useMemo, useState } from "react";
-import { countryKo, entry, flights, gyms, toManwon, type Region } from "./data";
+import { countries, countryKo, entry, flights, gyms, toManwon, type Region } from "./data";
 import { visaInfo, type Prefs, type RegionResult } from "./scoring";
 import { esimLinks, flightLinks, gymLinks, insuranceLinks, lodgingLinks, transportLinks, type LinkItem } from "./links";
 import { ExtLink, Section, fmt, man } from "./ui";
@@ -74,7 +74,7 @@ function buildSteps(r: Region, res: RegionResult, prefs: Prefs): Step[] {
       info: [
         `최저가 경로: ${f.cheapest.route}`,
         ...(f.access === "separate" ? ["국제선·국내선을 따로 사야 하는 지역입니다. 연결 시간을 넉넉히 잡으세요."] : []),
-        r.country === "PH" ? "필리핀은 입국 때 귀국(또는 제3국행) 항공권을 요구할 수 있습니다." : "귀국 항공권을 함께 예약해 두면 입국 심사가 수월합니다.",
+        countries[r.country].returnTicketNote,
       ],
       links: flightLinks(r, prefs.origin, prefs.checkin, prefs.checkout),
     },

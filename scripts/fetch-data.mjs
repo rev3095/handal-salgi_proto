@@ -11,6 +11,8 @@ const now = new Date();
 const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`; // 현지 날짜
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36";
 const regions = JSON.parse(await readFile(path.join(dataDir, "regions.json"), "utf8"));
+const countries = JSON.parse(await readFile(path.join(dataDir, "countries.json"), "utf8"));
+const currencies = [...new Set(Object.entries(countries).filter(([k]) => !k.startsWith("_")).map(([, c]) => c.currency))];
 const only = process.argv[2]; // climate | safety | fx (생략하면 전부)
 
 const round = (x, d = 1) => (x == null || Number.isNaN(x) ? null : Math.round(x * 10 ** d) / 10 ** d);
@@ -111,9 +113,11 @@ async function fx() {
     source: "er-api",
     fetchedAt: today,
     rateDate: new Date(j.time_last_update_unix * 1000).toISOString().slice(0, 10),
-    usd: { KRW: krw, THB: j.rates.THB, PHP: j.rates.PHP },
-    krwPer: { THB: round(krw / j.rates.THB, 2), PHP: round(krw / j.rates.PHP, 2), KRW: 1 },
+    usd: { KRW: krw, ...Object.fromEntries(currencies.map((c) => [c, j.rates[c]])) },
+    krwPer: { ...Object.fromEntries(currencies.map((c) => [c, round(krw / j.rates[c], 2)])), KRW: 1 },
   };
+  const missing = currencies.filter((c) => !(j.rates[c] > 0));
+  if (missing.length) throw new Error(`환율 응답에 없는 통화: ${missing.join(", ")}`);
   await writeFile(path.join(dataDir, "fx.json"), JSON.stringify(out, null, 1) + "\n");
   console.log("환율", JSON.stringify(out.krwPer));
 }

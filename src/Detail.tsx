@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import {
-  entry, flights, gyms, fx, safety, meta, countryKo, curKo, curOf, toManwon,
+  entry, flights, gyms, fx, safety, meta, countries, countryKo, curKo, curOf, toManwon,
   numbeoDatum, chickenDatum, airbnbDatum, listingDatum, flightDatum, gymListDatum, ptDatum, safetyDatum, climateDatum, fxDatum, factDatum,
   type Region,
 } from "./data";
@@ -257,7 +257,7 @@ export function Detail({ region: r, result, prefs, total }: Props) {
         <ul className="notes">{g.notes.map((n) => <li key={n}>{n}</li>)}</ul>
         <div className="linkgrid">
           <ExtLink href={mapsSearchUrl(`gym in ${r.nameEn}`)} hint="구글 지도 검색">{r.nameKo} 헬스장 지도</ExtLink>
-          <ExtLink href={mapsSearchUrl(`${r.country === "TH" ? "ฟิตเนส" : "fitness gym"} ${r.nameEn}`)} hint="현지어 검색어">현지어로 검색</ExtLink>
+          <ExtLink href={mapsSearchUrl(`${countries[r.country].gymSearchLocal} ${r.nameEn}`)} hint="현지어 검색어">현지어로 검색</ExtLink>
         </div>
         <details>
           <summary>로컬 헬스장에서 PT 찾는 순서</summary>
@@ -307,13 +307,13 @@ export function Detail({ region: r, result, prefs, total }: Props) {
           <dd>
             <b>{c.visa.freeDays ? `${c.visa.freeDays}일` : "미확정 (90일 또는 30일)"}</b>
             <p>{c.visa.text}</p>
-            <Cite d={factDatum(c.visa.src, c.visa.date, { flag: c.visa.flag, n: 2, nNote: "안내 자료 2건", note: c.visa.flagNote })} />
+            <Cite d={factDatum(c.visa.src, c.visa.date, { flag: c.visa.flag, n: c.visa.n ?? null, nNote: c.visa.nNote, note: c.visa.flagNote })} />
           </dd>
           <dt>내 일정 ({stayDays}일)</dt>
           <dd>
             {visa.text}
             {visa.feeLocal > 0 && <> · {fmt(visa.feeLocal)}{cur} ({won(visa.feeLocal)})</>}
-            {r.country === "PH" && stayDays > 59 && <p className="warn">귀국일을 59일째 이내로 당기면 2차 연장과 ACR I-Card(3,600페소)를 피할 수 있습니다.</p>}
+            {visa.tier.avoidTip && <p className="warn">{visa.tier.avoidTip}</p>}
           </dd>
           <dt>사전 입국 신고</dt>
           <dd>

@@ -1,10 +1,21 @@
-import { meta, fx, type SourceType } from "./data";
+import { meta, fx, countries, countryCodes, type SourceType } from "./data";
 import { TYPE_POINTS, GRADE_CUTS, GRADE_DESC, type Grade } from "./confidence";
 import { FACTORS, type Prefs } from "./scoring";
 import { Section } from "./ui";
 
 export function Method({ prefs }: { prefs: Prefs }) {
   const types = Object.keys(TYPE_POINTS) as SourceType[];
+  // 나라별 규칙은 data/countries.json 에서 읽어 그대로 보여 줍니다.
+  const cs = countryCodes.map((code) => ({ code, ...countries[code] }));
+  const range = (tiers: { untilDay: number | null }[], i: number) => {
+    const from = i === 0 ? 1 : (tiers[i - 1].untilDay as number) + 1;
+    return tiers[i].untilDay == null ? `${from}일 이상` : `${from}~${tiers[i].untilDay}일`;
+  };
+  const visaLines = cs
+    .flatMap((c) => c.visa.tiers.map((t, i) => ({ c, t, i })).filter(({ t }) => t.fee > 0 || t.uncertain).map(({ c, t, i }) => `${c.nameKo} ${range(c.visa.tiers, i)}: ${t.uncertain ? "미확정이라 0원으로 두고 경고 표시" : `${t.fee.toLocaleString()}${c.currencyKo}${t.feeNote ? ` (${t.feeNote})` : ""}`}`))
+    .join("\n           ");
+  const fxLine = cs.map((c) => `1${c.currencyKo} ${fx.krwPer[c.currency]}원`).join(", ");
+  const uncertainVisa = cs.filter((c) => c.visa.tiers.some((t) => t.uncertain)).map((c) => `${c.nameKo} 무비자 일수`);
   return (
     <div className="stack">
       <div className="hero">
@@ -20,13 +31,11 @@ export function Method({ prefs }: { prefs: Prefs }) {
 헬스장   = 월 회비(Numbeo 평균) × 개월 수(숙박일수 ÷ 30 반올림, 최소 1)
 PT       = 회당 요금 × (주 횟수 × 숙박일수 ÷ 7, 반올림)
            요금 미확인 지역은 같은 나라 확인값의 중앙값을 넣고 '추정(D)'으로 표시
-           세부는 1:1 요금 대신 코칭 포함 회비(월 2,200페소)로 계산
+           1:1 요금 대신 코칭 포함 회비만 확인된 지역(현재 세부)은 그 회비로 계산
 항공·이동 = 인천 출발 왕복 최저가 + 확인된 공항버스 왕복
-비자 연장 = 필리핀 31~59일: 1차 연장 3,030페소
-           필리핀 60일 이상: 1차 + 2차 3,030페소 + ACR I-Card 3,600페소
-           태국: 무비자 일수 미확정이라 0원으로 두고 경고 표시
-환율     = 1바트 ${fx.krwPer.THB}원, 1페소 ${fx.krwPer.PHP}원 (${fx.rateDate})`}</pre>
-        <p className="hint">식비는 세 끼를 모두 저렴한 식당에서 먹는다고 본 지수입니다. 직접 요리하면 필리핀 쪽이 더 많이 내려갑니다.</p>
+비자 연장 = ${visaLines}
+환율     = ${fxLine} (${fx.rateDate})`}</pre>
+        <p className="hint">식비는 세 끼를 모두 저렴한 식당에서 먹는다고 본 지수입니다. 직접 요리하면 외식비가 비싼 지역일수록 더 많이 내려갑니다.</p>
       </Section>
 
       <Section title="2. 가심비 (만족도, 0~100)">
@@ -41,7 +50,7 @@ PT       = 회당 요금 × (주 횟수 × 숙박일수 ÷ 7, 반올림)
               <tr><td>헬스 인프라</td><td>{prefs.weights.gym}</td><td>30 + 10×(가격 확인된 헬스장 수, 최대 4) + PT 요금(공식 요금표 15 / 코칭 포함·가이드 10 / 코치 상주 5 / 미확인 0) + 고중량 기구 확인 15</td></tr>
               <tr><td>해변</td><td>{prefs.weights.beach}</td><td>걸어서 가는 해변 도시 100 / 해안 도시지만 해수욕은 근교 50 / 내륙 0. '꼭 필요'를 고르면 내륙은 후보에서 제외</td></tr>
               <tr><td>편의</td><td>{prefs.weights.convenience}</td><td>이동(직항 50 / 방콕 직항+육로 35 / 1회 환승 25 / 별도 발권 10) + 숙소(기본 10 + 후기 있는 저가 매물 15 + 1개월 직접 계약 확인 15 + 매물 공급 많음 10)</td></tr>
-              <tr><td>안전·비자</td><td>{prefs.weights.safety}</td><td>0.5×Numbeo 치안 지수 + 0.5×비자 편의(30일 이하 100 / 태국 31일 이상 60(미확정) / 필리핀 31~59일 60 / 60일 이상 30)</td></tr>
+              <tr><td>안전·비자</td><td>{prefs.weights.safety}</td><td>0.5×Numbeo 치안 지수 + 0.5×비자 편의({cs.map((c) => `${c.nameKo}: ${c.visa.tiers.map((t, i) => `${range(c.visa.tiers, i)} ${t.score}${t.uncertain ? "(미확정)" : ""}`).join(" / ")}`).join(" · ")})</td></tr>
               <tr><td>도시 규모 적합</td><td>{prefs.weights.city}</td><td>선호와 일치 100 / 한 단계 차이 50 / 반대 0 / 선호 없음 50</td></tr>
             </tbody>
           </table>
@@ -105,7 +114,7 @@ PT       = 회당 요금 × (주 횟수 × 숙박일수 ÷ 7, 반올림)
           <li>에어비앤비 수치는 추천순 첫 페이지 18~24건의 표본이라 시장 평균이 아닙니다.</li>
           <li>항공 요금은 인천 출발만 조사했습니다. 다른 공항은 '미확인'으로 두고 총비용에서 뺍니다.</li>
           <li>헬스 인프라 점수는 '확인된 정보의 양'을 반영합니다. 정보가 없는 도시에 좋은 헬스장이 없다는 뜻은 아닙니다.</li>
-          <li>태국 무비자 일수, 외교부 여행경보, 통신·현지 교통 요금은 확인하지 못했습니다.</li>
+          <li>{[...uncertainVisa, "외교부 여행경보", "통신·현지 교통 요금"].join(", ")}은 확인하지 못했습니다.</li>
         </ul>
       </Section>
 

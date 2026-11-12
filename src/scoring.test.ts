@@ -2,8 +2,8 @@
 // 시드 데이터(data/*.json)를 갱신하면 금액이 달라져 일부가 깨질 수 있습니다.
 // 그때는 바뀐 이유를 확인한 뒤 기대값을 고치세요.
 import { describe, expect, it } from "vitest";
-import { regions } from "./data";
-import { DEFAULT_PREFS, FACTORS, climateScore, computeAll, imputedPt, nightsBetween, stayClimate, visaInfo, type Prefs } from "./scoring";
+import { countries, countryCodes, curKo, curOf, countryKo, regions, toManwon, type VisaTier } from "./data";
+import { DEFAULT_PREFS, FACTORS, climateScore, computeAll, imputedPt, nightsBetween, stayClimate, visaInfo, visaTier, type Prefs } from "./scoring";
 
 const prefs = (over: Partial<Prefs> = {}): Prefs => ({ ...DEFAULT_PREFS, ...over, weights: { ...DEFAULT_PREFS.weights, ...(over.weights ?? {}) } });
 const byId = (rs: ReturnType<typeof computeAll>, id: string) => rs.find((r) => r.region.id === id)!;
@@ -114,5 +114,33 @@ describe("비자 규칙과 날짜 계산", () => {
   });
   it("태국: 31일 이상은 미확정으로 표시하고 비용은 0", () => {
     expect(visaInfo("TH", 59)).toMatchObject({ score: 60, feeLocal: 0, uncertain: true });
+  });
+});
+
+describe("나라 설정(data/countries.json)", () => {
+  it("지역에 쓰인 나라는 모두 설정이 있고, 통화·이름을 설정에서 읽는다", () => {
+    expect(countryCodes).toEqual(["TH", "PH"]);
+    for (const r of regions) expect(countries[r.country]).toBeTruthy();
+    expect([curOf("TH"), curKo("TH"), countryKo("TH")]).toEqual(["THB", "바트", "태국"]);
+    expect([curOf("PH"), curKo("PH"), countryKo("PH")]).toEqual(["PHP", "페소", "필리핀"]);
+    expect(toManwon(10000, "TH")).toBeCloseTo(40, 6);
+    expect(toManwon(10000, "PH")).toBeCloseTo(21.3, 6);
+  });
+  it("비자 단계는 untilDay 이하인 첫 단계를 고르고, 넘으면 마지막 단계", () => {
+    // 가상의 나라: 45일 무비자, 90일까지 연장 1회, 그 뒤는 비자 필요
+    const tiers: VisaTier[] = [
+      { untilDay: 45, score: 100, fee: 0, text: "무비자" },
+      { untilDay: 90, score: 70, fee: 500, text: "연장 1회" },
+      { untilDay: null, score: 20, fee: 2000, text: "비자 필요" },
+    ];
+    expect([1, 45, 46, 90, 91, 400].map((d) => visaTier(tiers, d).text)).toEqual(["무비자", "무비자", "연장 1회", "연장 1회", "비자 필요", "비자 필요"]);
+  });
+  it("모든 나라의 비자 단계는 오름차순이고 마지막만 기한이 없다", () => {
+    for (const code of countryCodes) {
+      const tiers = countries[code].visa.tiers;
+      expect(tiers[tiers.length - 1].untilDay).toBeNull();
+      const days = tiers.slice(0, -1).map((t) => t.untilDay as number);
+      expect(days).toEqual([...days].sort((a, b) => a - b));
+    }
   });
 });

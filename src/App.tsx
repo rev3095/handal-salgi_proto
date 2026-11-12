@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { regions, regionById, countryKo, meta } from "./data";
+import { regions, regionById, countryKo, countryNames, meta } from "./data";
 import { DEFAULT_PREFS, computeAll, type Prefs } from "./scoring";
 import { InputForm } from "./InputForm";
 import { Result } from "./Result";
@@ -53,7 +53,7 @@ export default function App() {
     page = (
       <div className="stack">
         <div className="hero">
-          <h1>지역 10곳</h1>
+          <h1>지역 {regions.length}곳</h1>
           <p>현재 조건으로 계산한 종합 점수 순입니다. 조사일 {meta.collectedAt}.</p>
         </div>
         <Section title="전체 지역">
@@ -98,7 +98,7 @@ export default function App() {
       </header>
       <main>{page}</main>
       <footer>
-        <p>태국·필리핀 {regions.length}개 지역 · 조사일 {meta.collectedAt} · 결제·로그인·개인정보 수집 없음. 예약과 결제는 외부 사이트에서 이뤄집니다.</p>
+        <p>{countryNames()} {regions.length}개 지역 · 조사일 {meta.collectedAt} · 결제·로그인·개인정보 수집 없음. 예약과 결제는 외부 사이트에서 이뤄집니다.</p>
         <p>가격은 조회 시점의 값이며 수시로 바뀝니다. 비자·입국 규정은 출국 전에 대사관과 공식 사이트에서 다시 확인하세요.</p>
       </footer>
     </>
