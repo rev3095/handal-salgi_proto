@@ -1104,6 +1104,886 @@
     "pm25": 5,
     "days": 155
    }
+  ],
+  "da-nang": [
+   {
+    "m": 1,
+    "tmax": 23.4,
+    "tmin": 19.3,
+    "rainDays": 19.4,
+    "precipMm": 153,
+    "pm25": 20.3,
+    "days": 155
+   },
+   {
+    "m": 2,
+    "tmax": 24.5,
+    "tmin": 20.2,
+    "rainDays": 14.6,
+    "precipMm": 74,
+    "pm25": 17.4,
+    "days": 141
+   },
+   {
+    "m": 3,
+    "tmax": 26.9,
+    "tmin": 22.1,
+    "rainDays": 12.2,
+    "precipMm": 82,
+    "pm25": 21.5,
+    "days": 155
+   },
+   {
+    "m": 4,
+    "tmax": 30,
+    "tmin": 24.4,
+    "rainDays": 7.8,
+    "precipMm": 78,
+    "pm25": 29.5,
+    "days": 150
+   },
+   {
+    "m": 5,
+    "tmax": 31.8,
+    "tmin": 26,
+    "rainDays": 14.2,
+    "precipMm": 66,
+    "pm25": 20.9,
+    "days": 155
+   },
+   {
+    "m": 6,
+    "tmax": 34.3,
+    "tmin": 27,
+    "rainDays": 12.8,
+    "precipMm": 136,
+    "pm25": 22.5,
+    "days": 150
+   },
+   {
+    "m": 7,
+    "tmax": 33.2,
+    "tmin": 26.5,
+    "rainDays": 15.8,
+    "precipMm": 109,
+    "pm25": 18.7,
+    "days": 155
+   },
+   {
+    "m": 8,
+    "tmax": 34.1,
+    "tmin": 26.7,
+    "rainDays": 15,
+    "precipMm": 111,
+    "pm25": 20.9,
+    "days": 155
+   },
+   {
+    "m": 9,
+    "tmax": 30.8,
+    "tmin": 25.4,
+    "rainDays": 24,
+    "precipMm": 324,
+    "pm25": 15,
+    "days": 150
+   },
+   {
+    "m": 10,
+    "tmax": 28.2,
+    "tmin": 24.1,
+    "rainDays": 28,
+    "precipMm": 631,
+    "pm25": 12.6,
+    "days": 155
+   },
+   {
+    "m": 11,
+    "tmax": 26.7,
+    "tmin": 22.9,
+    "rainDays": 23,
+    "precipMm": 346,
+    "pm25": 15.9,
+    "days": 150
+   },
+   {
+    "m": 12,
+    "tmax": 24.4,
+    "tmin": 21.1,
+    "rainDays": 26.2,
+    "precipMm": 336,
+    "pm25": 16.5,
+    "days": 155
+   }
+  ],
+  "nha-trang": [
+   {
+    "m": 1,
+    "tmax": 26.1,
+    "tmin": 21.2,
+    "rainDays": 10,
+    "precipMm": 67,
+    "pm25": 13.2,
+    "days": 155
+   },
+   {
+    "m": 2,
+    "tmax": 27.3,
+    "tmin": 21.8,
+    "rainDays": 9.8,
+    "precipMm": 45,
+    "pm25": 11.9,
+    "days": 141
+   },
+   {
+    "m": 3,
+    "tmax": 29,
+    "tmin": 22.8,
+    "rainDays": 9.6,
+    "precipMm": 54,
+    "pm25": 15.8,
+    "days": 155
+   },
+   {
+    "m": 4,
+    "tmax": 30.7,
+    "tmin": 24.4,
+    "rainDays": 8.4,
+    "precipMm": 45,
+    "pm25": 16.2,
+    "days": 150
+   },
+   {
+    "m": 5,
+    "tmax": 31.8,
+    "tmin": 25.8,
+    "rainDays": 17,
+    "precipMm": 81,
+    "pm25": 15.2,
+    "days": 155
+   },
+   {
+    "m": 6,
+    "tmax": 33.4,
+    "tmin": 26.3,
+    "rainDays": 10,
+    "precipMm": 44,
+    "pm25": 17.9,
+    "days": 150
+   },
+   {
+    "m": 7,
+    "tmax": 32.8,
+    "tmin": 26,
+    "rainDays": 15,
+    "precipMm": 80,
+    "pm25": 14.2,
+    "days": 155
+   },
+   {
+    "m": 8,
+    "tmax": 32.8,
+    "tmin": 25.9,
+    "rainDays": 11.8,
+    "precipMm": 81,
+    "pm25": 15.3,
+    "days": 155
+   },
+   {
+    "m": 9,
+    "tmax": 31.1,
+    "tmin": 25.2,
+    "rainDays": 22.2,
+    "precipMm": 155,
+    "pm25": 11.6,
+    "days": 150
+   },
+   {
+    "m": 10,
+    "tmax": 29.4,
+    "tmin": 24.3,
+    "rainDays": 24.8,
+    "precipMm": 260,
+    "pm25": 9.1,
+    "days": 155
+   },
+   {
+    "m": 11,
+    "tmax": 27.9,
+    "tmin": 23.5,
+    "rainDays": 22.6,
+    "precipMm": 431,
+    "pm25": 10.2,
+    "days": 150
+   },
+   {
+    "m": 12,
+    "tmax": 26.8,
+    "tmin": 22.6,
+    "rainDays": 17.4,
+    "precipMm": 190,
+    "pm25": 9.3,
+    "days": 155
+   }
+  ],
+  "kuala-lumpur": [
+   {
+    "m": 1,
+    "tmax": 30.3,
+    "tmin": 23.2,
+    "rainDays": 23.8,
+    "precipMm": 261,
+    "pm25": 36.1,
+    "days": 155
+   },
+   {
+    "m": 2,
+    "tmax": 32,
+    "tmin": 23.7,
+    "rainDays": 19.6,
+    "precipMm": 156,
+    "pm25": 38.8,
+    "days": 141
+   },
+   {
+    "m": 3,
+    "tmax": 32,
+    "tmin": 23.8,
+    "rainDays": 25.6,
+    "precipMm": 234,
+    "pm25": 45.6,
+    "days": 155
+   },
+   {
+    "m": 4,
+    "tmax": 31.5,
+    "tmin": 24,
+    "rainDays": 28.4,
+    "precipMm": 316,
+    "pm25": 41,
+    "days": 150
+   },
+   {
+    "m": 5,
+    "tmax": 31.6,
+    "tmin": 24.5,
+    "rainDays": 24.6,
+    "precipMm": 267,
+    "pm25": 39.9,
+    "days": 155
+   },
+   {
+    "m": 6,
+    "tmax": 31.6,
+    "tmin": 24.1,
+    "rainDays": 21.8,
+    "precipMm": 196,
+    "pm25": 44.2,
+    "days": 150
+   },
+   {
+    "m": 7,
+    "tmax": 32.2,
+    "tmin": 24.3,
+    "rainDays": 16.6,
+    "precipMm": 135,
+    "pm25": 42.7,
+    "days": 155
+   },
+   {
+    "m": 8,
+    "tmax": 31.2,
+    "tmin": 23.7,
+    "rainDays": 26.6,
+    "precipMm": 285,
+    "pm25": 40.5,
+    "days": 155
+   },
+   {
+    "m": 9,
+    "tmax": 31.1,
+    "tmin": 23.8,
+    "rainDays": 24.2,
+    "precipMm": 249,
+    "pm25": 41.5,
+    "days": 150
+   },
+   {
+    "m": 10,
+    "tmax": 31.1,
+    "tmin": 23.9,
+    "rainDays": 22.4,
+    "precipMm": 239,
+    "pm25": 38.5,
+    "days": 155
+   },
+   {
+    "m": 11,
+    "tmax": 30.6,
+    "tmin": 23.8,
+    "rainDays": 28,
+    "precipMm": 354,
+    "pm25": 28.9,
+    "days": 150
+   },
+   {
+    "m": 12,
+    "tmax": 30.4,
+    "tmin": 23.6,
+    "rainDays": 26.8,
+    "precipMm": 402,
+    "pm25": 31.2,
+    "days": 155
+   }
+  ],
+  "penang": [
+   {
+    "m": 1,
+    "tmax": 30.2,
+    "tmin": 24.1,
+    "rainDays": 18.8,
+    "precipMm": 139,
+    "pm25": 15.5,
+    "days": 155
+   },
+   {
+    "m": 2,
+    "tmax": 31.1,
+    "tmin": 24.3,
+    "rainDays": 16.2,
+    "precipMm": 155,
+    "pm25": 19.5,
+    "days": 141
+   },
+   {
+    "m": 3,
+    "tmax": 31.4,
+    "tmin": 24.7,
+    "rainDays": 23.8,
+    "precipMm": 228,
+    "pm25": 21.5,
+    "days": 155
+   },
+   {
+    "m": 4,
+    "tmax": 30.5,
+    "tmin": 25,
+    "rainDays": 28.4,
+    "precipMm": 374,
+    "pm25": 19,
+    "days": 150
+   },
+   {
+    "m": 5,
+    "tmax": 30.6,
+    "tmin": 25.6,
+    "rainDays": 25.8,
+    "precipMm": 421,
+    "pm25": 17.9,
+    "days": 155
+   },
+   {
+    "m": 6,
+    "tmax": 30.4,
+    "tmin": 25.4,
+    "rainDays": 23.8,
+    "precipMm": 235,
+    "pm25": 21.2,
+    "days": 150
+   },
+   {
+    "m": 7,
+    "tmax": 30.8,
+    "tmin": 25.6,
+    "rainDays": 17.4,
+    "precipMm": 160,
+    "pm25": 22.6,
+    "days": 155
+   },
+   {
+    "m": 8,
+    "tmax": 30.1,
+    "tmin": 24.9,
+    "rainDays": 26.2,
+    "precipMm": 361,
+    "pm25": 17.7,
+    "days": 155
+   },
+   {
+    "m": 9,
+    "tmax": 29.8,
+    "tmin": 24.8,
+    "rainDays": 24.2,
+    "precipMm": 292,
+    "pm25": 16.8,
+    "days": 150
+   },
+   {
+    "m": 10,
+    "tmax": 29.4,
+    "tmin": 24.5,
+    "rainDays": 27.6,
+    "precipMm": 480,
+    "pm25": 12.6,
+    "days": 155
+   },
+   {
+    "m": 11,
+    "tmax": 29.3,
+    "tmin": 24.5,
+    "rainDays": 28.8,
+    "precipMm": 379,
+    "pm25": 12.3,
+    "days": 150
+   },
+   {
+    "m": 12,
+    "tmax": 29.9,
+    "tmin": 24.4,
+    "rainDays": 21.8,
+    "precipMm": 232,
+    "pm25": 14.2,
+    "days": 155
+   }
+  ],
+  "bali-canggu": [
+   {
+    "m": 1,
+    "tmax": 29.2,
+    "tmin": 24.4,
+    "rainDays": 29.2,
+    "precipMm": 348,
+    "pm25": 9.8,
+    "days": 155
+   },
+   {
+    "m": 2,
+    "tmax": 29.5,
+    "tmin": 24.2,
+    "rainDays": 26.2,
+    "precipMm": 292,
+    "pm25": 12.2,
+    "days": 141
+   },
+   {
+    "m": 3,
+    "tmax": 30.2,
+    "tmin": 24.3,
+    "rainDays": 26.6,
+    "precipMm": 190,
+    "pm25": 12,
+    "days": 155
+   },
+   {
+    "m": 4,
+    "tmax": 30.2,
+    "tmin": 24,
+    "rainDays": 21.2,
+    "precipMm": 135,
+    "pm25": 8.5,
+    "days": 150
+   },
+   {
+    "m": 5,
+    "tmax": 30.4,
+    "tmin": 24.1,
+    "rainDays": 21.6,
+    "precipMm": 92,
+    "pm25": 11.2,
+    "days": 155
+   },
+   {
+    "m": 6,
+    "tmax": 29.9,
+    "tmin": 23.6,
+    "rainDays": 20.2,
+    "precipMm": 69,
+    "pm25": 10.3,
+    "days": 150
+   },
+   {
+    "m": 7,
+    "tmax": 28.8,
+    "tmin": 22.9,
+    "rainDays": 18.2,
+    "precipMm": 70,
+    "pm25": 10.3,
+    "days": 155
+   },
+   {
+    "m": 8,
+    "tmax": 29,
+    "tmin": 22.5,
+    "rainDays": 19.8,
+    "precipMm": 64,
+    "pm25": 11.1,
+    "days": 155
+   },
+   {
+    "m": 9,
+    "tmax": 29.5,
+    "tmin": 22.8,
+    "rainDays": 23.8,
+    "precipMm": 136,
+    "pm25": 11.6,
+    "days": 150
+   },
+   {
+    "m": 10,
+    "tmax": 30.3,
+    "tmin": 23.4,
+    "rainDays": 24,
+    "precipMm": 120,
+    "pm25": 11.9,
+    "days": 155
+   },
+   {
+    "m": 11,
+    "tmax": 30.2,
+    "tmin": 24.1,
+    "rainDays": 26.6,
+    "precipMm": 219,
+    "pm25": 13.4,
+    "days": 150
+   },
+   {
+    "m": 12,
+    "tmax": 29.7,
+    "tmin": 24.4,
+    "rainDays": 27.6,
+    "precipMm": 285,
+    "pm25": 9.9,
+    "days": 155
+   }
+  ],
+  "yogyakarta": [
+   {
+    "m": 1,
+    "tmax": 29.4,
+    "tmin": 22.8,
+    "rainDays": 28,
+    "precipMm": 302,
+    "pm25": 22.3,
+    "days": 155
+   },
+   {
+    "m": 2,
+    "tmax": 29.8,
+    "tmin": 22.9,
+    "rainDays": 26,
+    "precipMm": 359,
+    "pm25": 26.1,
+    "days": 141
+   },
+   {
+    "m": 3,
+    "tmax": 30.2,
+    "tmin": 23,
+    "rainDays": 28.4,
+    "precipMm": 288,
+    "pm25": 28.1,
+    "days": 155
+   },
+   {
+    "m": 4,
+    "tmax": 30.4,
+    "tmin": 23,
+    "rainDays": 25.8,
+    "precipMm": 257,
+    "pm25": 23.4,
+    "days": 150
+   },
+   {
+    "m": 5,
+    "tmax": 30.8,
+    "tmin": 22.9,
+    "rainDays": 20,
+    "precipMm": 196,
+    "pm25": 24.1,
+    "days": 155
+   },
+   {
+    "m": 6,
+    "tmax": 30.6,
+    "tmin": 22.4,
+    "rainDays": 19.4,
+    "precipMm": 168,
+    "pm25": 20.6,
+    "days": 150
+   },
+   {
+    "m": 7,
+    "tmax": 30.2,
+    "tmin": 21,
+    "rainDays": 11.6,
+    "precipMm": 54,
+    "pm25": 15.4,
+    "days": 155
+   },
+   {
+    "m": 8,
+    "tmax": 31,
+    "tmin": 21.2,
+    "rainDays": 13.2,
+    "precipMm": 65,
+    "pm25": 16,
+    "days": 155
+   },
+   {
+    "m": 9,
+    "tmax": 31.3,
+    "tmin": 21.9,
+    "rainDays": 17.6,
+    "precipMm": 117,
+    "pm25": 17,
+    "days": 150
+   },
+   {
+    "m": 10,
+    "tmax": 31.2,
+    "tmin": 22.7,
+    "rainDays": 24.6,
+    "precipMm": 215,
+    "pm25": 21.1,
+    "days": 155
+   },
+   {
+    "m": 11,
+    "tmax": 30.2,
+    "tmin": 23,
+    "rainDays": 27.8,
+    "precipMm": 395,
+    "pm25": 30.1,
+    "days": 150
+   },
+   {
+    "m": 12,
+    "tmax": 30.1,
+    "tmin": 23,
+    "rainDays": 26.2,
+    "precipMm": 281,
+    "pm25": 28.8,
+    "days": 155
+   }
+  ],
+  "taipei": [
+   {
+    "m": 1,
+    "tmax": 18.9,
+    "tmin": 12.9,
+    "rainDays": 10,
+    "precipMm": 50,
+    "pm25": 21.7,
+    "days": 155
+   },
+   {
+    "m": 2,
+    "tmax": 20.2,
+    "tmin": 14,
+    "rainDays": 12.2,
+    "precipMm": 89,
+    "pm25": 21.3,
+    "days": 141
+   },
+   {
+    "m": 3,
+    "tmax": 23.3,
+    "tmin": 15.4,
+    "rainDays": 11.4,
+    "precipMm": 113,
+    "pm25": 25.5,
+    "days": 155
+   },
+   {
+    "m": 4,
+    "tmax": 26.2,
+    "tmin": 18.7,
+    "rainDays": 12.8,
+    "precipMm": 117,
+    "pm25": 29,
+    "days": 150
+   },
+   {
+    "m": 5,
+    "tmax": 28.8,
+    "tmin": 21.6,
+    "rainDays": 18,
+    "precipMm": 248,
+    "pm25": 23.7,
+    "days": 155
+   },
+   {
+    "m": 6,
+    "tmax": 31.7,
+    "tmin": 24.4,
+    "rainDays": 20.4,
+    "precipMm": 221,
+    "pm25": 27.8,
+    "days": 150
+   },
+   {
+    "m": 7,
+    "tmax": 33.4,
+    "tmin": 25.6,
+    "rainDays": 18.8,
+    "precipMm": 176,
+    "pm25": 22.4,
+    "days": 155
+   },
+   {
+    "m": 8,
+    "tmax": 33.4,
+    "tmin": 25.5,
+    "rainDays": 19.8,
+    "precipMm": 166,
+    "pm25": 27.3,
+    "days": 155
+   },
+   {
+    "m": 9,
+    "tmax": 32,
+    "tmin": 24.6,
+    "rainDays": 15.2,
+    "precipMm": 206,
+    "pm25": 15.7,
+    "days": 150
+   },
+   {
+    "m": 10,
+    "tmax": 28.2,
+    "tmin": 22.6,
+    "rainDays": 15.4,
+    "precipMm": 261,
+    "pm25": 15.2,
+    "days": 155
+   },
+   {
+    "m": 11,
+    "tmax": 24.8,
+    "tmin": 19.3,
+    "rainDays": 11.6,
+    "precipMm": 81,
+    "pm25": 16.3,
+    "days": 150
+   },
+   {
+    "m": 12,
+    "tmax": 20.3,
+    "tmin": 15,
+    "rainDays": 13.8,
+    "precipMm": 62,
+    "pm25": 18.2,
+    "days": 155
+   }
+  ],
+  "kaohsiung": [
+   {
+    "m": 1,
+    "tmax": 23.1,
+    "tmin": 15.2,
+    "rainDays": 3.2,
+    "precipMm": 19,
+    "pm25": 26.6,
+    "days": 155
+   },
+   {
+    "m": 2,
+    "tmax": 24.3,
+    "tmin": 16.4,
+    "rainDays": 3,
+    "precipMm": 18,
+    "pm25": 26.3,
+    "days": 141
+   },
+   {
+    "m": 3,
+    "tmax": 26.3,
+    "tmin": 19,
+    "rainDays": 3.4,
+    "precipMm": 24,
+    "pm25": 31.6,
+    "days": 155
+   },
+   {
+    "m": 4,
+    "tmax": 28.6,
+    "tmin": 22.4,
+    "rainDays": 5,
+    "precipMm": 67,
+    "pm25": 31,
+    "days": 150
+   },
+   {
+    "m": 5,
+    "tmax": 30.1,
+    "tmin": 24.6,
+    "rainDays": 14,
+    "precipMm": 167,
+    "pm25": 28,
+    "days": 155
+   },
+   {
+    "m": 6,
+    "tmax": 30.8,
+    "tmin": 26.1,
+    "rainDays": 21.4,
+    "precipMm": 286,
+    "pm25": 17.6,
+    "days": 150
+   },
+   {
+    "m": 7,
+    "tmax": 31.3,
+    "tmin": 26.4,
+    "rainDays": 22.4,
+    "precipMm": 464,
+    "pm25": 22.3,
+    "days": 155
+   },
+   {
+    "m": 8,
+    "tmax": 30.4,
+    "tmin": 26,
+    "rainDays": 22.6,
+    "precipMm": 370,
+    "pm25": 22.8,
+    "days": 155
+   },
+   {
+    "m": 9,
+    "tmax": 30.7,
+    "tmin": 25.8,
+    "rainDays": 20.6,
+    "precipMm": 205,
+    "pm25": 29.9,
+    "days": 150
+   },
+   {
+    "m": 10,
+    "tmax": 29.6,
+    "tmin": 24.2,
+    "rainDays": 14,
+    "precipMm": 250,
+    "pm25": 31.9,
+    "days": 155
+   },
+   {
+    "m": 11,
+    "tmax": 27.6,
+    "tmin": 21.2,
+    "rainDays": 6.6,
+    "precipMm": 61,
+    "pm25": 30.2,
+    "days": 150
+   },
+   {
+    "m": 12,
+    "tmax": 24.9,
+    "tmin": 17.3,
+    "rainDays": 4,
+    "precipMm": 25,
+    "pm25": 25.1,
+    "days": 155
+   }
   ]
  }
 }

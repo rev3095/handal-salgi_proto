@@ -2,40 +2,268 @@
   "_설명": "나라별 설정. 계산(통화, 비자 단계)과 링크(eSIM, 차량 호출)에 쓰입니다. 입국 절차 문장은 entry.json 의 countries 에 같은 코드로 둡니다. 나라를 추가하는 방법은 README '나라 추가' 참고.",
   "TH": {
     "nameKo": "태국",
-    "zones": { "north": "북부", "isan": "이산(동북부)", "gulf": "타이만 연안" },
+    "zones": {
+      "north": "북부",
+      "isan": "이산(동북부)",
+      "gulf": "타이만 연안"
+    },
     "currency": "THB",
     "currencyKo": "바트",
     "visa": {
       "_설명": "체류일수(입국일 포함)가 untilDay 이하인 첫 단계를 씁니다. 마지막 단계는 untilDay 를 null 로 둡니다. fee 는 현지 통화.",
       "tiers": [
-        { "untilDay": 30, "score": 100, "fee": 0, "text": "30일 이하라 연장 절차 없음" },
-        { "untilDay": null, "score": 60, "fee": 0, "uncertain": true, "text": "무비자 일수 미확인(90일이면 절차 없음, 30일이면 연장 1회 필요)", "short": "태국 무비자 일수 미확인", "warning": "태국 무비자 체류 일수가 확정되지 않았습니다. 주한 태국대사관에 확인하세요." }
+        {
+          "untilDay": 30,
+          "score": 100,
+          "fee": 0,
+          "text": "30일 이하라 연장 절차 없음"
+        },
+        {
+          "untilDay": null,
+          "score": 60,
+          "fee": 0,
+          "uncertain": true,
+          "text": "무비자 일수 미확인(90일이면 절차 없음, 30일이면 연장 1회 필요)",
+          "short": "태국 무비자 일수 미확인",
+          "warning": "태국 무비자 체류 일수가 확정되지 않았습니다. 주한 태국대사관에 확인하세요."
+        }
       ]
     },
     "returnTicketNote": "귀국 항공권을 함께 예약해 두면 입국 심사가 수월합니다.",
     "gymSearchLocal": "ฟิตเนส",
     "links": {
-      "esim": { "label": "Airalo 태국 eSIM", "url": "https://www.airalo.com/thailand-esim" },
-      "rideHail": { "label": "Grab (차량 호출)", "url": "https://www.grab.com/th/en/" }
+      "esim": {
+        "label": "Airalo 태국 eSIM",
+        "url": "https://www.airalo.com/thailand-esim"
+      },
+      "rideHail": {
+        "label": "Grab (차량 호출)",
+        "url": "https://www.grab.com/th/en/"
+      }
     }
   },
   "PH": {
     "nameKo": "필리핀",
-    "zones": { "visayas": "비사야", "mindanao": "민다나오" },
+    "zones": {
+      "visayas": "비사야",
+      "mindanao": "민다나오"
+    },
     "currency": "PHP",
     "currencyKo": "페소",
     "visa": {
       "tiers": [
-        { "untilDay": 30, "score": 100, "fee": 0, "text": "30일 이하라 연장 절차 없음" },
-        { "untilDay": 59, "score": 60, "fee": 3030, "text": "1차 연장 1회(약 3,030페소)로 59일까지" },
-        { "untilDay": null, "score": 30, "fee": 9660, "text": "59일 초과: 연장 2회 + ACR I-Card", "feeNote": "1차 3,030 + 2차 3,030 + ACR I-Card 3,600페소", "stayHint": "필리핀은 59일을 넘기면 체류 연장이 한 번 더 필요합니다.", "avoidTip": "귀국일을 59일째 이내로 당기면 2차 연장과 ACR I-Card(3,600페소)를 피할 수 있습니다." }
+        {
+          "untilDay": 30,
+          "score": 100,
+          "fee": 0,
+          "text": "30일 이하라 연장 절차 없음"
+        },
+        {
+          "untilDay": 59,
+          "score": 60,
+          "fee": 3030,
+          "text": "1차 연장 1회(약 3,030페소)로 59일까지"
+        },
+        {
+          "untilDay": null,
+          "score": 30,
+          "fee": 9660,
+          "text": "59일 초과: 연장 2회 + ACR I-Card",
+          "feeNote": "1차 3,030 + 2차 3,030 + ACR I-Card 3,600페소",
+          "stayHint": "필리핀은 59일을 넘기면 체류 연장이 한 번 더 필요합니다.",
+          "avoidTip": "귀국일을 59일째 이내로 당기면 2차 연장과 ACR I-Card(3,600페소)를 피할 수 있습니다."
+        }
       ]
     },
     "returnTicketNote": "필리핀은 입국 때 귀국(또는 제3국행) 항공권을 요구할 수 있습니다.",
     "gymSearchLocal": "fitness gym",
     "links": {
-      "esim": { "label": "Airalo 필리핀 eSIM", "url": "https://www.airalo.com/philippines-esim" },
-      "rideHail": { "label": "Grab (차량 호출)", "url": "https://www.grab.com/ph/" }
+      "esim": {
+        "label": "Airalo 필리핀 eSIM",
+        "url": "https://www.airalo.com/philippines-esim"
+      },
+      "rideHail": {
+        "label": "Grab (차량 호출)",
+        "url": "https://www.grab.com/ph/"
+      }
+    }
+  },
+  "VN": {
+    "nameKo": "베트남",
+    "zones": {
+      "central": "중부",
+      "south-central": "중남부 해안"
+    },
+    "currency": "VND",
+    "currencyKo": "동",
+    "visa": {
+      "tiers": [
+        {
+          "untilDay": 45,
+          "score": 100,
+          "fee": 0,
+          "text": "45일 이하라 무비자"
+        },
+        {
+          "untilDay": 90,
+          "score": 60,
+          "fee": 641000,
+          "text": "전자비자(e-visa) 필요, 단수 25달러",
+          "feeNote": "25달러를 2026-11-12 환율로 환산",
+          "stayHint": "베트남은 45일을 넘기면 출국 전에 전자비자를 받아야 합니다.",
+          "avoidTip": "귀국일을 45일째 이내로 당기면 전자비자 없이 머물 수 있습니다."
+        },
+        {
+          "untilDay": null,
+          "score": 20,
+          "fee": 641000,
+          "uncertain": true,
+          "text": "90일 초과: 전자비자 기간(최대 90일)을 넘음",
+          "short": "베트남 90일 초과 비자 미확인",
+          "warning": "베트남 전자비자는 최대 90일입니다. 그 이상 머물려면 대사관에 확인하세요."
+        }
+      ]
+    },
+    "returnTicketNote": "귀국 항공권을 함께 예약해 두면 입국 심사가 수월합니다.",
+    "gymSearchLocal": "phòng gym",
+    "links": {
+      "esim": {
+        "label": "Airalo 베트남 eSIM",
+        "url": "https://www.airalo.com/vietnam-esim"
+      },
+      "rideHail": {
+        "label": "Grab (차량 호출)",
+        "url": "https://www.grab.com/vn/en/"
+      }
+    }
+  },
+  "MY": {
+    "nameKo": "말레이시아",
+    "zones": {
+      "klang-valley": "클랑밸리(쿠알라룸푸르)",
+      "north": "북부(페낭)"
+    },
+    "currency": "MYR",
+    "currencyKo": "링깃",
+    "visa": {
+      "tiers": [
+        {
+          "untilDay": 90,
+          "score": 100,
+          "fee": 0,
+          "text": "90일 이하라 무사증"
+        },
+        {
+          "untilDay": null,
+          "score": 20,
+          "fee": 0,
+          "uncertain": true,
+          "text": "90일 초과: 연장은 예외적 상황에서만 허용(공식 절차·수수료 미확인)",
+          "short": "말레이시아 90일 초과 미확인",
+          "warning": "말레이시아 무사증은 90일까지입니다. 그 이상은 대사관에 확인하세요."
+        }
+      ]
+    },
+    "returnTicketNote": "입국심사에서 체류 목적·숙소·귀국 항공권을 물을 수 있습니다.",
+    "gymSearchLocal": "pusat kecergasan",
+    "links": {
+      "esim": {
+        "label": "Airalo 말레이시아 eSIM",
+        "url": "https://www.airalo.com/malaysia-esim"
+      },
+      "rideHail": {
+        "label": "Grab (차량 호출)",
+        "url": "https://www.grab.com/my/transport/"
+      }
+    }
+  },
+  "ID": {
+    "nameKo": "인도네시아",
+    "zones": {
+      "bali": "발리",
+      "java": "자와(자바)"
+    },
+    "currency": "IDR",
+    "currencyKo": "루피아",
+    "visa": {
+      "tiers": [
+        {
+          "untilDay": 30,
+          "score": 70,
+          "fee": 500000,
+          "text": "도착비자(VOA) 30일, Rp 500,000"
+        },
+        {
+          "untilDay": 60,
+          "score": 50,
+          "fee": 1000000,
+          "text": "도착비자 + 연장 1회(이민국 방문)",
+          "feeNote": "VOA 500,000 + 연장 500,000",
+          "stayHint": "인도네시아는 무비자가 아니라 도착비자 30일이고, 넘기면 현지 이민국에서 연장해야 합니다."
+        },
+        {
+          "untilDay": null,
+          "score": 10,
+          "fee": 1000000,
+          "uncertain": true,
+          "text": "60일 초과: 도착비자로 불가, 다른 비자 필요(요금 미확인)",
+          "short": "인도네시아 60일 초과 비자 미확인",
+          "warning": "인도네시아 도착비자는 연장을 포함해 60일까지입니다. 그 이상은 다른 비자가 필요합니다.",
+          "avoidTip": "귀국일을 60일째 이내로 당기면 도착비자와 연장 1회로 머물 수 있습니다."
+        }
+      ]
+    },
+    "returnTicketNote": "도착비자에는 귀국(또는 제3국행) 항공권이 필요합니다.",
+    "gymSearchLocal": "tempat gym",
+    "links": {
+      "esim": {
+        "label": "Airalo 인도네시아 eSIM",
+        "url": "https://www.airalo.com/indonesia-esim"
+      },
+      "rideHail": {
+        "label": "Grab (차량 호출, Gojek도 있음)",
+        "url": "https://www.grab.com/id/"
+      }
+    }
+  },
+  "TW": {
+    "nameKo": "대만",
+    "zones": {
+      "north": "북부(타이베이)",
+      "south": "남부(가오슝)"
+    },
+    "currency": "TWD",
+    "currencyKo": "대만달러",
+    "visa": {
+      "tiers": [
+        {
+          "untilDay": 90,
+          "score": 100,
+          "fee": 0,
+          "text": "90일 이하라 무비자"
+        },
+        {
+          "untilDay": null,
+          "score": 20,
+          "fee": 0,
+          "uncertain": true,
+          "text": "90일 초과: 무비자는 연장 불가, 출국 전 비자 필요(종류·수수료 미확인)",
+          "short": "대만 90일 초과 비자 미확인",
+          "warning": "대만 무비자 90일은 연장할 수 없습니다. 그 이상은 주한 타이베이대표부에 확인하세요."
+        }
+      ]
+    },
+    "returnTicketNote": "대만은 확정된 귀국(또는 제3국행) 항공권이 무비자 입국 조건입니다.",
+    "gymSearchLocal": "健身房",
+    "links": {
+      "esim": {
+        "label": "Airalo 대만 eSIM",
+        "url": "https://www.airalo.com/taiwan-esim"
+      },
+      "rideHail": {
+        "label": "Uber (차량 호출)",
+        "url": "https://www.uber.com/tw/en/"
+      }
     }
   }
 }

@@ -4,7 +4,7 @@ import {
   numbeoDatum, chickenDatum, airbnbDatum, listingDatum, flightDatum, gymListDatum, ptDatum, safetyDatum, climateDatum, fxDatum, factDatum,
   type Region,
 } from "./data";
-import { ACCESS_LABEL, imputedPt, stayClimate, visaInfo, type Prefs, type RegionResult } from "./scoring";
+import { ACCESS_LABEL, imputedPtInfo, stayClimate, visaInfo, type Prefs, type RegionResult } from "./scoring";
 import { flightLinks, lodgingLinks, mapsSearchUrl } from "./links";
 import { CostTable, ScoreBreakdown } from "./Result";
 import { MapView } from "./MapView";
@@ -240,7 +240,7 @@ export function Detail({ region: r, result, prefs, total }: Props) {
             </Val>
             <p className="hint">{g.pt.packs}{g.pt.flagNote ? ` · ${g.pt.flagNote}` : ""}</p>
             {g.pt.est != null && g.pt.estNote && <p className="hint">비용 계산에 쓴 값: {g.pt.status === "included" ? "" : `${fmt(g.pt.est)}${cur} — `}{g.pt.estNote}</p>}
-            {g.pt.est == null && <p className="hint">PT를 받는 조건이면 같은 나라 확인값의 중앙값({fmt(imputedPt(r.country))}{cur})을 추정치로 넣고 D등급으로 표시합니다.</p>}
+            {g.pt.est == null && (() => { const im = imputedPtInfo(r.country); return im ? <p className="hint">PT를 받는 조건이면 {im.scope === "all" ? "다른 나라 확인값의 원화 중앙값" : "같은 나라 확인값의 중앙값"}({fmt(im.value)}{cur})을 추정치로 넣고 D등급으로 표시합니다.</p> : <p className="hint">확인된 PT 요금이 없어 총비용에 PT를 넣지 않습니다.</p>; })()}
           </dd>
         </dl>
         {g.gyms.length > 0 ? (
@@ -322,7 +322,7 @@ export function Detail({ region: r, result, prefs, total }: Props) {
         <dl className="kv">
           <dt>무비자 체류</dt>
           <dd>
-            <b>{c.visa.freeDays ? `${c.visa.freeDays}일` : "미확정 (90일 또는 30일)"}</b>
+            <b>{c.visa.freeLabel ?? (c.visa.freeDays ? `${c.visa.freeDays}일` : "미확정")}</b>
             <p>{c.visa.text}</p>
             <Cite d={factDatum(c.visa.src, c.visa.date, { flag: c.visa.flag, n: c.visa.n ?? null, nNote: c.visa.nNote, note: c.visa.flagNote })} />
           </dd>
@@ -330,6 +330,7 @@ export function Detail({ region: r, result, prefs, total }: Props) {
           <dd>
             {visa.text}
             {visa.feeLocal > 0 && <> · {fmt(visa.feeLocal)}{cur} ({won(visa.feeLocal)})</>}
+            {(r.entryFees ?? []).map((x) => <p key={x.name} className="hint">+ {x.name} {fmt(x.fee)}{cur} ({won(x.fee)}) <Cite d={factDatum(x.src, x.date ?? null, { n: 1, url: x.url })} compact /></p>)}
             {visa.tier.avoidTip && <p className="warn">{visa.tier.avoidTip}</p>}
           </dd>
           <dt>사전 입국 신고</dt>

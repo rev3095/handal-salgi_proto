@@ -51,12 +51,16 @@ export interface Region {
   lodging: { reviewedBudget: boolean; monthlyDirect: boolean | null; supplyHigh: boolean };
   summary: string; pros: string[]; cons: string[];
   localRent: { text: string; src: string; date: string | null; n?: number; url?: string }[];
+  /** 그 지역에만 붙는 입국 비용(현지 통화). 예: 발리 관광세 */
+  entryFees?: { name: string; fee: number; src: string; url?: string; date?: string | null }[];
 }
 export interface Gym {
   name: string; area: string; dayPass: number[] | null; monthly: number | null; monthlyRange?: (number | null)[];
   equip: string; heavy: boolean; src?: string; date?: string; n?: number; url?: string; flag?: Flag;
 }
 export interface Pt {
+  /** 출처 원문 주소(출처 목록의 대표 주소와 다를 때) */
+  url?: string;
   status: "official" | "guide" | "included" | "onsite" | "unknown";
   perSession: number[] | null; est: number | null; estNote?: string; includedMonthly?: number;
   packs: string; src: string | null; src2?: string; date: string | null; dateLabel?: string; n: number | null; flag?: Flag; flagNote?: string;
@@ -84,7 +88,7 @@ export const meta = sourcesJson as unknown as {
   types: Record<SourceType, string>;
   sources: Record<string, { name: string; type: SourceType; url: string | null }>;
 };
-export const fx = fxJson as { source: string; fetchedAt: string; rateDate: string; usd: Record<string, number>; krwPer: Record<string, number> };
+export const fx = fxJson as { source: string; fetchedAt: string; rateDate: string; rateDateBy?: Record<string, string>; usd: Record<string, number>; krwPer: Record<string, number> };
 export const flights = flightsJson as unknown as {
   source: string; date: string; origin: string; out: string; back: string; note: string;
   origins: { code: string; name: string; hasData: boolean }[];
@@ -152,7 +156,7 @@ export function gymListDatum(r: Region, g: Gym, v: number | null, unitSuffix = "
 }
 export function ptDatum(r: Region): Datum {
   const pt = gyms.regions[r.id].pt;
-  return { v: pt.est, unit: curKo(r.country) + "/회", src: pt.src, url: pt.src ? meta.sources[pt.src]?.url : null, date: pt.date, dateLabel: pt.dateLabel, n: pt.n, nNote: pt.status === "official" ? "요금표 1건" : pt.n ? `자료 ${pt.n}건` : undefined, flag: pt.flag, note: pt.flagNote };
+  return { v: pt.est, unit: curKo(r.country) + "/회", src: pt.src, url: pt.url ?? (pt.src ? meta.sources[pt.src]?.url : null), date: pt.date, dateLabel: pt.dateLabel, n: pt.n, nNote: pt.status === "official" ? "요금표 1건" : pt.n ? `자료 ${pt.n}건` : undefined, flag: pt.flag, note: pt.flagNote };
 }
 export function safetyDatum(r: Region): Datum {
   const s = safety.regions[r.id];
@@ -162,7 +166,7 @@ export function climateDatum(v: number | null, unit: string, air = false, days =
   return { v, unit, src: air ? "open-meteo-air" : "open-meteo-archive", url: meta.sources[air ? "open-meteo-air" : "open-meteo-archive"].url, date: (air ? climate.airPeriod : climate.period).split("~")[1], dateLabel: (air ? climate.airPeriod : climate.period).replace(/-\d\d-\d\d/g, "").replace("~", "~") + "년 평균", n: air ? Math.round((days * 3) / 5) : days, nNote: air ? "3년치 시간별 값" : "5년치 일별 값" };
 }
 export function fxDatum(cur: string): Datum {
-  return { v: fx.krwPer[cur], unit: "원", src: "er-api", url: meta.sources["er-api"].url, date: fx.rateDate, n: 1, nNote: "환율 고시값" };
+  return { v: fx.krwPer[cur], unit: "원", src: "er-api", url: meta.sources["er-api"].url, date: fx.rateDateBy?.[cur] ?? fx.rateDate, n: 1, nNote: "환율 고시값" };
 }
 /** 문장으로 된 사실에 출처 등급을 붙일 때 */
 export function factDatum(src: string | null, date: string | null = null, extra: Partial<Datum> = {}): Datum {

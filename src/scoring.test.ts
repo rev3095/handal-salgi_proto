@@ -3,7 +3,7 @@
 // 그때는 바뀐 이유를 확인한 뒤 기대값을 고치세요.
 import { describe, expect, it } from "vitest";
 import { countries, countryCodes, curKo, curOf, countryKo, regions, toManwon, type VisaTier } from "./data";
-import { DEFAULT_PREFS, FACTORS, climateScore, computeAll, imputedPt, nightsBetween, stayClimate, visaInfo, visaTier, type Prefs } from "./scoring";
+import { DEFAULT_PREFS, FACTORS, climateScore, computeAll, imputedPt, imputedPtInfo, nightsBetween, stayClimate, visaInfo, visaTier, type Prefs } from "./scoring";
 
 const prefs = (over: Partial<Prefs> = {}): Prefs => ({ ...DEFAULT_PREFS, ...over, weights: { ...DEFAULT_PREFS.weights, ...(over.weights ?? {}) } });
 const byId = (rs: ReturnType<typeof computeAll>, id: string) => rs.find((r) => r.region.id === id)!;
@@ -12,20 +12,22 @@ const cost = (r: ReturnType<typeof byId>, key: string) => r.costs.find((c) => c.
 describe("기본 조건 (58박, 400만원, 인천, PT 없음)", () => {
   const rs = computeAll(prefs());
 
-  it("10개 지역이 모두 계산되고 순위가 1~10이다", () => {
+  it("모든 지역이 계산되고 순위가 1부터 차례로 붙는다", () => {
     expect(rs).toHaveLength(regions.length);
     expect(rs.map((r) => r.rank)).toEqual(regions.map((_, i) => i + 1));
   });
-  it("1순위는 치앙마이, 약 345만원", () => {
-    expect(rs[0].region.id).toBe("chiang-mai");
-    expect(Math.round(rs[0].total)).toBe(345);
-    expect(rs[0].final).toBeCloseTo(93.8, 1);
+  it("1순위는 다낭(약 252만원), 치앙마이는 그대로 345만원", () => {
+    expect(rs[0].region.id).toBe("da-nang");
+    expect(Math.round(rs[0].total)).toBe(252);
+    expect(Math.round(byId(rs, "chiang-mai").total)).toBe(345);
   });
   it("총비용은 항목 합과 같다", () => {
     for (const r of rs) expect(r.total).toBeCloseTo(r.costs.reduce((s, c) => s + c.manwon, 0), 6);
   });
-  it("비용이 가장 싼 곳은 우돈타니", () => {
-    expect([...rs].sort((a, b) => a.total - b.total)[0].region.id).toBe("udon-thani");
+  it("비용이 가장 싼 곳은 족자카르타, 기존 10곳 중에서는 우돈타니", () => {
+    expect([...rs].sort((a, b) => a.total - b.total)[0].region.id).toBe("yogyakarta");
+    const old = rs.filter((r) => r.region.country === "TH" || r.region.country === "PH");
+    expect([...old].sort((a, b) => a.total - b.total)[0].region.id).toBe("udon-thani");
   });
   it("가성비 최고값은 100이고 모든 점수는 0~100", () => {
     expect(Math.max(...rs.map((r) => r.gaseongbi))).toBeCloseTo(100, 6);
@@ -44,10 +46,11 @@ describe("기본 조건 (58박, 400만원, 인천, PT 없음)", () => {
 });
 
 describe("조건을 바꾸면 추천이 달라진다", () => {
-  it("PT 주 3회면 세부시티가 1순위, 치앙마이는 예산 초과 감점", () => {
+  it("PT 주 3회면 다낭(PT는 추정치 포함)이 1순위, 세부는 367만원, 치앙마이는 예산 초과 감점", () => {
     const rs = computeAll(prefs({ ptPerWeek: 3 }));
-    expect(rs[0].region.id).toBe("cebu-city");
-    expect(Math.round(rs[0].total)).toBe(367);
+    expect(rs[0].region.id).toBe("da-nang");
+    expect(Math.round(rs[0].total)).toBe(342);
+    expect(Math.round(byId(rs, "cebu-city").total)).toBe(367);
     const cm = byId(rs, "chiang-mai");
     expect(cm.overBudget).toBeGreaterThan(0);
     expect(cm.penalty).toBeCloseTo(17.7, 1);
@@ -60,21 +63,28 @@ describe("조건을 바꾸면 추천이 달라진다", () => {
   it("PT 요금 미확인 지역은 같은 나라 중앙값을 추정치로 넣고 표시한다", () => {
     expect(imputedPt("TH")).toBe(900);
     expect(imputedPt("PH")).toBe(243);
+    // 베트남은 나라 안에 확인값이 없어 모든 나라 확인값의 원화 중앙값으로 대입하고 0원으로 두지 않는다
+    expect(imputedPt("VN")).toBeNull();
+    expect(imputedPtInfo("VN")?.scope).toBe("all");
+    const dn = byId(computeAll(prefs({ ptPerWeek: 3 })), "da-nang");
+    expect(cost(dn, "pt")!.manwon).toBeGreaterThan(50);
+    expect(cost(dn, "pt")!.datum.flag).toBe("imputed");
     const udon = byId(computeAll(prefs({ ptPerWeek: 3 })), "udon-thani");
     expect(cost(udon, "pt")?.datum.flag).toBe("imputed");
     expect(cost(udon, "pt")?.missing).toBeTruthy();
   });
-  it("해변 '꼭 필요'면 내륙 3곳이 제외되고 맨 아래로 간다", () => {
+  it("해변 '꼭 필요'면 내륙 6곳이 제외되고 맨 아래로 간다", () => {
     const rs = computeAll(prefs({ beach: "must", weights: { ...DEFAULT_PREFS.weights, beach: 5 } }));
     const excluded = rs.filter((r) => r.excluded).map((r) => r.region.id).sort();
-    expect(excluded).toEqual(["chiang-mai", "chiang-rai", "udon-thani"]);
-    expect(rs.slice(-3).every((r) => r.excluded)).toBe(true);
-    expect(rs[0].region.id).toBe("cebu-city");
+    expect(excluded).toEqual(["chiang-mai", "chiang-rai", "kuala-lumpur", "taipei", "udon-thani", "yogyakarta"]);
+    expect(rs.slice(-6).every((r) => r.excluded)).toBe(true);
+    expect(rs[0].region.id).toBe("da-nang");
   });
-  it("저가 매물 기준 + 소도시 선호 + 300만원: 치앙마이 약 221만원", () => {
+  it("저가 매물 기준 + 소도시 선호 + 300만원: 발리 창구 약 206만원, 치앙마이 221만원", () => {
     const rs = computeAll(prefs({ budget: 300, city: "small", lodgingBasis: "budget", weights: { ...DEFAULT_PREFS.weights, city: 3 } }));
-    expect(rs[0].region.id).toBe("chiang-mai");
-    expect(Math.round(rs[0].total)).toBe(221);
+    expect(rs[0].region.id).toBe("bali-canggu");
+    expect(Math.round(rs[0].total)).toBe(206);
+    expect(Math.round(byId(rs, "chiang-mai").total)).toBe(221);
   });
   it("인천이 아닌 공항은 항공 요금이 빠지고 경고가 붙는다", () => {
     const cm = byId(computeAll(prefs({ origin: "PUS" })), "chiang-mai");
@@ -119,7 +129,7 @@ describe("비자 규칙과 날짜 계산", () => {
 
 describe("나라 설정(data/countries.json)", () => {
   it("지역에 쓰인 나라는 모두 설정이 있고, 통화·이름을 설정에서 읽는다", () => {
-    expect(countryCodes).toEqual(["TH", "PH"]);
+    expect(countryCodes).toEqual(["TH", "PH", "VN", "MY", "ID", "TW"]);
     for (const r of regions) expect(countries[r.country]).toBeTruthy();
     expect([curOf("TH"), curKo("TH"), countryKo("TH")]).toEqual(["THB", "바트", "태국"]);
     expect([curOf("PH"), curKo("PH"), countryKo("PH")]).toEqual(["PHP", "페소", "필리핀"]);
@@ -148,5 +158,27 @@ describe("나라 설정(data/countries.json)", () => {
       const days = tiers.slice(0, -1).map((t) => t.untilDay as number);
       expect(days).toEqual([...days].sort((a, b) => a - b));
     }
+  });
+});
+
+describe("새 나라 규칙 (2026-11-12 추가)", () => {
+  it("인도네시아는 무비자가 아니라 30일 이하도 도착비자 비용이 든다", () => {
+    expect(visaInfo("ID", 20)).toMatchObject({ feeLocal: 500000, score: 70 });
+    expect(visaInfo("ID", 59)).toMatchObject({ feeLocal: 1000000 });
+    expect(visaInfo("ID", 61).uncertain).toBe(true);
+  });
+  it("발리는 관광세가 비자·입국 비용에 더해진다", () => {
+    const bali = byId(computeAll(prefs()), "bali-canggu");
+    expect(cost(bali, "visa")!.manwon).toBeCloseTo(toManwon(1000000 + 150000, "ID"), 6);
+    const jogja = byId(computeAll(prefs()), "yogyakarta");
+    expect(cost(jogja, "visa")!.manwon).toBeCloseTo(toManwon(1000000, "ID"), 6);
+  });
+  it("베트남은 45일까지 무비자, 넘기면 전자비자 비용", () => {
+    expect(visaInfo("VN", 45).feeLocal).toBe(0);
+    expect(visaInfo("VN", 59).feeLocal).toBeGreaterThan(0);
+  });
+  it("말레이시아·대만은 59일 체류에 비자 비용이 없다", () => {
+    expect(visaInfo("MY", 59)).toMatchObject({ feeLocal: 0, score: 100 });
+    expect(visaInfo("TW", 59)).toMatchObject({ feeLocal: 0, score: 100 });
   });
 });

@@ -1,6 +1,12 @@
 {
   "collectedAt": "2026-11-12",
-  "researchWindow": { "checkin": "2026-12-01", "checkout": "2027-01-30", "flightOut": "2026-12-01", "flightBack": "2027-01-28", "origin": "ICN" },
+  "researchWindow": {
+    "checkin": "2026-12-01",
+    "checkout": "2027-01-30",
+    "flightOut": "2026-12-01",
+    "flightBack": "2027-01-28",
+    "origin": "ICN"
+  },
   "types": {
     "official": "공식",
     "stat": "통계",
@@ -9,42 +15,300 @@
     "unofficial": "비공식"
   },
   "sources": {
-    "numbeo-col": { "name": "Numbeo 생활비", "type": "stat", "url": "https://www.numbeo.com/cost-of-living/" },
-    "numbeo-crime": { "name": "Numbeo 치안", "type": "stat", "url": "https://www.numbeo.com/crime/" },
-    "er-api": { "name": "open.er-api.com 환율", "type": "stat", "url": "https://open.er-api.com/v6/latest/USD" },
-    "open-meteo-archive": { "name": "Open-Meteo 과거 날씨(ERA5 재분석)", "type": "stat", "url": "https://open-meteo.com/en/docs/historical-weather-api" },
-    "open-meteo-air": { "name": "Open-Meteo 대기질(CAMS)", "type": "stat", "url": "https://open-meteo.com/en/docs/air-quality-api" },
-    "airbnb-search": { "name": "에어비앤비 월 단위 검색", "type": "listing", "url": "https://www.airbnb.co.kr/" },
-    "google-flights": { "name": "구글 항공편 검색", "type": "listing", "url": "https://www.google.com/travel/flights" },
-    "fazwaz": { "name": "FazWaz 매물", "type": "listing", "url": "https://www.fazwaz.com/condo-for-rent/thailand/chiang-mai" },
-    "dotproperty": { "name": "Dot Property PH 매물", "type": "listing", "url": "https://www.dotproperty.com.ph/condos-for-rent/negros-oriental/dumaguete" },
-    "propertyhub": { "name": "PropertyHub 매물", "type": "listing", "url": "https://propertyhub.in.th/en/condo-for-rent/project-d-vieng-santitham-chiangmai" },
-    "guide-monthlycm": { "name": "Monthly Chiang Mai 임대 가이드", "type": "guide", "url": "https://monthlychiangmai.pages.dev/guides/average-rental-costs/" },
-    "guide-superagent-pattaya": { "name": "Superagent 파타야 임대 시세", "type": "guide", "url": "https://www.superagent.co/en/blog/pattaya-condo-rental-market-2026-prices-and-value-for-expats" },
-    "guide-bambooroutes": { "name": "BambooRoutes 후아힌 임대 시세", "type": "guide", "url": "https://bambooroutes.com/blogs/news/hua-hin-rents" },
-    "guide-cityglide": { "name": "CityGlide 치앙마이 헬스장", "type": "guide", "url": "https://www.cityglide.co.th/blog/best-gyms-chiang-mai" },
-    "guide-roamfit-passes": { "name": "RoamFit 치앙마이 일일권·월 회비", "type": "guide", "url": "https://roamfit.net/articles/chiang-mai-gym-day-passes-monthly-memberships" },
-    "guide-roamfit-pt": { "name": "RoamFit 치앙마이 트레이닝 가이드", "type": "guide", "url": "https://roamfit.net/articles/best-gyms-fitness-training-chiang-mai-guide" },
-    "guide-gymmaps": { "name": "GymMaps 치앙마이 가이드", "type": "guide", "url": "https://www.gymmaps.app/blog/training-in-chiang-mai-gym-guide" },
-    "guide-thailandguide": { "name": "Thailand Guide 퍼스널 트레이너", "type": "guide", "url": "https://thailandguide.co.uk/lifestyle/services/personal-trainers-fitness-coaches/" },
-    "guide-cmcitylife": { "name": "Chiang Mai CityLife", "type": "guide", "url": "https://www.chiangmaicitylife.com/citynews/general/new-chang-khian-gym-opens-with-free-drop-in-day-and-half-price-founding-offer/" },
-    "guide-chiangraitimes": { "name": "Chiang Rai Times 헬스장 안내", "type": "guide", "url": "https://www.chiangraitimes.com/chiang-rai-guide/pools-gyms-chiang-rai/" },
-    "guide-roampads": { "name": "Roampads 세부 헬스장", "type": "guide", "url": "https://www.roampads.com/blog/gyms-in-cebu-city" },
-    "guide-camella": { "name": "Camella 다바오 헬스장 기사", "type": "guide", "url": "https://www.camella.com.ph/top-fitness-gyms-in-davao-to-shape-up/" },
-    "guide-tripstore": { "name": "트립스토어 eTravel 가이드", "type": "guide", "url": "https://www.tripstore.kr/blog/%ED%95%84%EB%A6%AC%ED%95%80-%EC%9E%85%EA%B5%AD-%ED%95%84%EC%88%98-%EC%84%9C%EB%A5%98-etravel-2026-%EB%93%B1%EB%A1%9D-%EA%B0%80%EC%9D%B4%EB%93%9C" },
-    "official-bodyfit88": { "name": "Bodyfit88 요금표", "type": "official", "url": "https://www.bodyfit88.com/" },
-    "official-elitegym": { "name": "Elite Gym Pattaya 요금표", "type": "official", "url": "https://elitegympattaya.com/our-rates/" },
-    "official-culturegym": { "name": "Sam's Culture Gym 요금표", "type": "official", "url": "https://www.culturegymph.com/" },
-    "official-fit24": { "name": "Fit24 두마게테", "type": "official", "url": "https://fit24.life/" },
-    "official-tdac": { "name": "태국 TDAC 공식 포털", "type": "official", "url": "https://tdac.immigration.go.th/" },
-    "official-etravel": { "name": "필리핀 eTravel 공식 사이트", "type": "official", "url": "https://etravel.gov.ph/" },
-    "official-mma": { "name": "병무청 국외여행허가 안내", "type": "official", "url": "https://www.mma.go.kr/gwangju/contents.do?mc=mma0000787" },
-    "official-mofa": { "name": "외교부 해외안전여행", "type": "official", "url": "https://www.0404.go.kr/" },
-    "unofficial-tdacinfo": { "name": "tdac.info 한국인 안내(비공식)", "type": "unofficial", "url": "https://tdac.info/ko/arrival-card-for-koreans" },
-    "unofficial-phvisa": { "name": "philippinesembassyinfo.com 체류 연장 안내(제3자)", "type": "unofficial", "url": "https://philippinesembassyinfo.com/visa-extension" },
-    "search-summary": { "name": "검색 결과 요약(원문 미확인)", "type": "unofficial", "url": null },
-    "editorial": { "name": "편집자 분류·일반 관행 정리", "type": "unofficial", "url": null },
-    "report-living": { "name": "이전 조사 보고서: 지역·숙소·헬스장·PT", "type": "unofficial", "url": "https://claude.ai/artifact/QTvwPzDr8f21sucmLsasuk" },
-    "report-travel": { "name": "이전 조사 보고서: 항공·준비물·입출국", "type": "unofficial", "url": "https://claude.ai/artifact/LbQ4LUWog74zEB6ASYpFJV" }
+    "numbeo-col": {
+      "name": "Numbeo 생활비",
+      "type": "stat",
+      "url": "https://www.numbeo.com/cost-of-living/"
+    },
+    "numbeo-crime": {
+      "name": "Numbeo 치안",
+      "type": "stat",
+      "url": "https://www.numbeo.com/crime/"
+    },
+    "er-api": {
+      "name": "open.er-api.com 환율",
+      "type": "stat",
+      "url": "https://open.er-api.com/v6/latest/USD"
+    },
+    "open-meteo-archive": {
+      "name": "Open-Meteo 과거 날씨(ERA5 재분석)",
+      "type": "stat",
+      "url": "https://open-meteo.com/en/docs/historical-weather-api"
+    },
+    "open-meteo-air": {
+      "name": "Open-Meteo 대기질(CAMS)",
+      "type": "stat",
+      "url": "https://open-meteo.com/en/docs/air-quality-api"
+    },
+    "airbnb-search": {
+      "name": "에어비앤비 월 단위 검색",
+      "type": "listing",
+      "url": "https://www.airbnb.co.kr/"
+    },
+    "google-flights": {
+      "name": "구글 항공편 검색",
+      "type": "listing",
+      "url": "https://www.google.com/travel/flights"
+    },
+    "fazwaz": {
+      "name": "FazWaz 매물",
+      "type": "listing",
+      "url": "https://www.fazwaz.com/condo-for-rent/thailand/chiang-mai"
+    },
+    "dotproperty": {
+      "name": "Dot Property PH 매물",
+      "type": "listing",
+      "url": "https://www.dotproperty.com.ph/condos-for-rent/negros-oriental/dumaguete"
+    },
+    "propertyhub": {
+      "name": "PropertyHub 매물",
+      "type": "listing",
+      "url": "https://propertyhub.in.th/en/condo-for-rent/project-d-vieng-santitham-chiangmai"
+    },
+    "guide-monthlycm": {
+      "name": "Monthly Chiang Mai 임대 가이드",
+      "type": "guide",
+      "url": "https://monthlychiangmai.pages.dev/guides/average-rental-costs/"
+    },
+    "guide-superagent-pattaya": {
+      "name": "Superagent 파타야 임대 시세",
+      "type": "guide",
+      "url": "https://www.superagent.co/en/blog/pattaya-condo-rental-market-2026-prices-and-value-for-expats"
+    },
+    "guide-bambooroutes": {
+      "name": "BambooRoutes 후아힌 임대 시세",
+      "type": "guide",
+      "url": "https://bambooroutes.com/blogs/news/hua-hin-rents"
+    },
+    "guide-cityglide": {
+      "name": "CityGlide 치앙마이 헬스장",
+      "type": "guide",
+      "url": "https://www.cityglide.co.th/blog/best-gyms-chiang-mai"
+    },
+    "guide-roamfit-passes": {
+      "name": "RoamFit 치앙마이 일일권·월 회비",
+      "type": "guide",
+      "url": "https://roamfit.net/articles/chiang-mai-gym-day-passes-monthly-memberships"
+    },
+    "guide-roamfit-pt": {
+      "name": "RoamFit 치앙마이 트레이닝 가이드",
+      "type": "guide",
+      "url": "https://roamfit.net/articles/best-gyms-fitness-training-chiang-mai-guide"
+    },
+    "guide-gymmaps": {
+      "name": "GymMaps 치앙마이 가이드",
+      "type": "guide",
+      "url": "https://www.gymmaps.app/blog/training-in-chiang-mai-gym-guide"
+    },
+    "guide-thailandguide": {
+      "name": "Thailand Guide 퍼스널 트레이너",
+      "type": "guide",
+      "url": "https://thailandguide.co.uk/lifestyle/services/personal-trainers-fitness-coaches/"
+    },
+    "guide-cmcitylife": {
+      "name": "Chiang Mai CityLife",
+      "type": "guide",
+      "url": "https://www.chiangmaicitylife.com/citynews/general/new-chang-khian-gym-opens-with-free-drop-in-day-and-half-price-founding-offer/"
+    },
+    "guide-chiangraitimes": {
+      "name": "Chiang Rai Times 헬스장 안내",
+      "type": "guide",
+      "url": "https://www.chiangraitimes.com/chiang-rai-guide/pools-gyms-chiang-rai/"
+    },
+    "guide-roampads": {
+      "name": "Roampads 세부 헬스장",
+      "type": "guide",
+      "url": "https://www.roampads.com/blog/gyms-in-cebu-city"
+    },
+    "guide-camella": {
+      "name": "Camella 다바오 헬스장 기사",
+      "type": "guide",
+      "url": "https://www.camella.com.ph/top-fitness-gyms-in-davao-to-shape-up/"
+    },
+    "guide-tripstore": {
+      "name": "트립스토어 eTravel 가이드",
+      "type": "guide",
+      "url": "https://www.tripstore.kr/blog/%ED%95%84%EB%A6%AC%ED%95%80-%EC%9E%85%EA%B5%AD-%ED%95%84%EC%88%98-%EC%84%9C%EB%A5%98-etravel-2026-%EB%93%B1%EB%A1%9D-%EA%B0%80%EC%9D%B4%EB%93%9C"
+    },
+    "official-bodyfit88": {
+      "name": "Bodyfit88 요금표",
+      "type": "official",
+      "url": "https://www.bodyfit88.com/"
+    },
+    "official-elitegym": {
+      "name": "Elite Gym Pattaya 요금표",
+      "type": "official",
+      "url": "https://elitegympattaya.com/our-rates/"
+    },
+    "official-culturegym": {
+      "name": "Sam's Culture Gym 요금표",
+      "type": "official",
+      "url": "https://www.culturegymph.com/"
+    },
+    "official-fit24": {
+      "name": "Fit24 두마게테",
+      "type": "official",
+      "url": "https://fit24.life/"
+    },
+    "official-tdac": {
+      "name": "태국 TDAC 공식 포털",
+      "type": "official",
+      "url": "https://tdac.immigration.go.th/"
+    },
+    "official-etravel": {
+      "name": "필리핀 eTravel 공식 사이트",
+      "type": "official",
+      "url": "https://etravel.gov.ph/"
+    },
+    "official-mma": {
+      "name": "병무청 국외여행허가 안내",
+      "type": "official",
+      "url": "https://www.mma.go.kr/gwangju/contents.do?mc=mma0000787"
+    },
+    "official-mofa": {
+      "name": "외교부 해외안전여행",
+      "type": "official",
+      "url": "https://www.0404.go.kr/"
+    },
+    "unofficial-tdacinfo": {
+      "name": "tdac.info 한국인 안내(비공식)",
+      "type": "unofficial",
+      "url": "https://tdac.info/ko/arrival-card-for-koreans"
+    },
+    "unofficial-phvisa": {
+      "name": "philippinesembassyinfo.com 체류 연장 안내(제3자)",
+      "type": "unofficial",
+      "url": "https://philippinesembassyinfo.com/visa-extension"
+    },
+    "search-summary": {
+      "name": "검색 결과 요약(원문 미확인)",
+      "type": "unofficial",
+      "url": null
+    },
+    "editorial": {
+      "name": "편집자 분류·일반 관행 정리",
+      "type": "unofficial",
+      "url": null
+    },
+    "report-living": {
+      "name": "이전 조사 보고서: 지역·숙소·헬스장·PT",
+      "type": "unofficial",
+      "url": "https://claude.ai/artifact/QTvwPzDr8f21sucmLsasuk"
+    },
+    "report-travel": {
+      "name": "이전 조사 보고서: 항공·준비물·입출국",
+      "type": "unofficial",
+      "url": "https://claude.ai/artifact/LbQ4LUWog74zEB6ASYpFJV"
+    },
+    "official-gym-site": {
+      "name": "헬스장 공식 요금표",
+      "type": "official",
+      "url": null
+    },
+    "guide-gym-review": {
+      "name": "헬스장 가이드·리뷰 글",
+      "type": "guide",
+      "url": null
+    },
+    "official-vn-visa": {
+      "name": "베트남 관광청 비자 안내",
+      "type": "official",
+      "url": "https://www.vietnam.travel/kr/plan-your-trip/visa-requirements"
+    },
+    "unofficial-vn-evisa": {
+      "name": "vietnamtourism.com 비자 안내(비공식)",
+      "type": "unofficial",
+      "url": "https://www.vietnamtourism.com/ko/vietnam-visa-exemptions-which-nationalities-can-enter-visa-f"
+    },
+    "guide-vn-prearrival": {
+      "name": "Visas News 베트남 사전 입국 신고 보도",
+      "type": "guide",
+      "url": "https://visasnews.com/en/vietnam-expands-pre-arrival-information-system-to-cam-ranh-airport/"
+    },
+    "guide-vn-wego": {
+      "name": "Wego 베트남 디지털 입국카드 안내",
+      "type": "guide",
+      "url": "https://blog.wego.com/vietnam-digital-arrival-card/"
+    },
+    "official-my-visa": {
+      "name": "주코타키나발루 분관 안전공지(무사증 90일)",
+      "type": "official",
+      "url": "https://overseas.mofa.go.kr/my-kk-ko/brd/m_25987/view.do?seq=172"
+    },
+    "official-my-mdac": {
+      "name": "주코타키나발루 분관 MDAC 공지",
+      "type": "official",
+      "url": "https://overseas.mofa.go.kr/my-kk-ko/brd/m_27578/view.do?seq=13111"
+    },
+    "guide-my-overstay": {
+      "name": "Conventus Law 말레이시아 초과체류",
+      "type": "guide",
+      "url": "https://conventuslaw.com/report/overstaying-in-malaysia-a-strict-liability-immigration-offence/"
+    },
+    "guide-my-klia": {
+      "name": "SoyaCincau KLIA Ekspres 요금",
+      "type": "guide",
+      "url": "https://soyacincau.com/2026/10/01/klia-ekspres-and-transit-adult-fares-to-hit-rm65-starting-1st-january-2027/"
+    },
+    "official-tw-boca": {
+      "name": "대만 외교부 영사국 무비자 안내",
+      "type": "official",
+      "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html"
+    },
+    "official-tw-twac": {
+      "name": "대만 이민서 TWAC 공지",
+      "type": "official",
+      "url": "https://www.immigration.gov.tw/5475/5478/141457/142068/398041/"
+    },
+    "guide-tw-pork": {
+      "name": "Focus Taiwan 육류 반입 벌금 보도",
+      "type": "guide",
+      "url": "https://focustaiwan.tw/society/202607050011"
+    },
+    "guide-tw-ecig": {
+      "name": "Taiwan News 전자담배 반입 보도",
+      "type": "guide",
+      "url": "https://www.taiwannews.com.tw/en/news/5117864"
+    },
+    "official-id-b1": {
+      "name": "인도네시아 이민국 B1 도착비자",
+      "type": "official",
+      "url": "https://www.imigrasi.go.id/wna/permohonan-visa-republik-indonesia/b1-visa-saat-kedatangan-wisata"
+    },
+    "official-id-voa-ext": {
+      "name": "인도네시아 마나도 이민국 VOA 연장 안내",
+      "type": "official",
+      "url": "https://manado.imigrasi.go.id/pages/perpanjangan-voa.html"
+    },
+    "guide-id-voa-fee": {
+      "name": "RRI 도착비자 요금 인상 보도",
+      "type": "guide",
+      "url": "https://rri.co.id/en/national/2646854/indonesia-implements-tiered-visa-fees-for-efficient-arrivals"
+    },
+    "official-bali-levy": {
+      "name": "발리 관광세 공식 사이트(Love Bali)",
+      "type": "official",
+      "url": "https://lovebali.baliprov.go.id/"
+    },
+    "guide-bali-levy-scam": {
+      "name": "Bali Travel Life 관광세 안내",
+      "type": "guide",
+      "url": "https://www.bali-travel-life.com/bali-tourism-levy/"
+    },
+    "guide-id-allindonesia": {
+      "name": "Emerhub 발리 입국 안내",
+      "type": "guide",
+      "url": "https://emerhub.com/bali/bali-entry-requirements-and-visas/"
+    },
+    "guide-yia-train": {
+      "name": "What's New Indonesia 족자 공항 이동",
+      "type": "guide",
+      "url": "https://whatsnewindonesia.com/yogyakarta/feature/complete-guide-getting-yia-heart-yogyakarta"
+    },
+    "official-mofa-advisory": {
+      "name": "외교부 여행경보 보도자료",
+      "type": "official",
+      "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377690"
+    }
   }
 }

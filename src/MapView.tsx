@@ -91,7 +91,10 @@ export function MapView({ pins, height = 380, singleZoom = 11, ariaLabel }: Prop
     if (pins.length === 1) m.setView([pins[0].lat, pins[0].lon], singleZoom);
     else if (pins.length > 1) m.fitBounds(L.latLngBounds(pins.map((p) => [p.lat, p.lon] as [number, number])), { padding: [36, 36], maxZoom: 9 });
     // 접힌 상태에서 그려졌을 때 크기를 다시 잰다
-    setTimeout(() => m.invalidateSize(), 0);
+    const t = setTimeout(() => {
+      if (map.current === m) m.invalidateSize();
+    }, 0);
+    return () => clearTimeout(t);
   }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return <div ref={box} className="map" style={{ height }} role="region" aria-label={ariaLabel} />;

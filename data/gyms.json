@@ -2,92 +2,1085 @@
   "note": "monthly·dayPass·perSession 은 현지 통화(TH=바트, PH=페소). null 은 미확인입니다.",
   "regions": {
     "chiang-mai": {
-      "listSrc": ["guide-cityglide", "guide-roamfit-passes", "guide-gymmaps"], "listDate": "2026-08-09", "listN": 3,
+      "listSrc": [
+        "guide-cityglide",
+        "guide-roamfit-passes",
+        "guide-gymmaps"
+      ],
+      "listDate": "2026-08-09",
+      "listN": 3,
       "listNote": "가이드 3곳에 적힌 가격이며 헬스장 공식 요금표는 아닙니다.",
       "gyms": [
-        { "name": "O2 Gym", "area": "비즈니스파크, 나이트바자, 마히돌 (3개 지점)", "dayPass": [60, 60], "monthly": 900, "equip": "스쿼트랙 여러 대, 스미스, 케이블. 비즈니스파크점만 에어컨", "heavy": true },
-        { "name": "Pump Fitness 본점", "area": "창푸악 로드, 창푸악 게이트 근처", "dayPass": [100, 100], "monthly": 1000, "equip": "덤벨 50kg까지. 피크 시간에 비좁음", "heavy": true },
-        { "name": "Wall Fitness", "area": "님만, 마야몰 뒤", "dayPass": [100, 100], "monthly": 1000, "equip": "수입 머신, 덤벨 50kg까지, 에어컨·공기청정기", "heavy": true },
-        { "name": "Gold Hillside Gym", "area": "님만·후에까우, 힐사이드4 콘도 안", "dayPass": [80, 80], "monthly": 1000, "equip": "낡은 기구, 에어컨 없음", "heavy": false },
-        { "name": "Go Gym", "area": "창푸악, 슈퍼하이웨이 옆", "dayPass": [100, 100], "monthly": 1200, "equip": "플레이트 머신, 덤벨 60kg까지, 스쿼트랙 여러 대. 개방형이라 오후에 더움", "heavy": true },
-        { "name": "BoxFit CNX", "area": "창키안, 님만에서 2.5km", "dayPass": null, "monthly": 1200, "equip": "2026년 4월 개장. 연속 회원 1,000바트", "heavy": false, "src": "guide-cmcitylife", "date": "2026-04-26", "n": 1 },
-        { "name": "Pump Fitness 2.0", "area": "치앙마이 게이트 옆, 4개 층", "dayPass": [120, 150], "monthly": 1300, "equip": "신형 기구, 시내에서 근력 기구가 가장 다양하다는 평. 덤벨 50kg까지", "heavy": true },
-        { "name": "Rush Fitness", "area": "마히돌 로드(남쪽)", "dayPass": [150, 150], "monthly": 1499, "equip": "데드리프트·스쿼트 플랫폼 2개, 덤벨 50kg까지, 에어컨", "heavy": true },
-        { "name": "Harris Fitness Center", "area": "캄티업, 구시가지 북쪽", "dayPass": [200, 200], "monthly": 1600, "equip": "프리웨이트, 유산소 기구, 수영장(추가 요금)", "heavy": false },
-        { "name": "Jetts", "area": "원님만 4층, 인덱스리빙몰", "dayPass": [500, 500], "monthly": 1700, "equip": "회원 24시간 이용, 수업 다수. 수리가 느리다는 평", "heavy": false },
-        { "name": "Maxx Fitness", "area": "님만, 마야몰 꼭대기층", "dayPass": [400, 400], "monthly": 2100, "equip": "최신 기구, 강한 에어컨, 그룹 수업", "heavy": false }
+        {
+          "name": "O2 Gym",
+          "area": "비즈니스파크, 나이트바자, 마히돌 (3개 지점)",
+          "dayPass": [
+            60,
+            60
+          ],
+          "monthly": 900,
+          "equip": "스쿼트랙 여러 대, 스미스, 케이블. 비즈니스파크점만 에어컨",
+          "heavy": true
+        },
+        {
+          "name": "Pump Fitness 본점",
+          "area": "창푸악 로드, 창푸악 게이트 근처",
+          "dayPass": [
+            100,
+            100
+          ],
+          "monthly": 1000,
+          "equip": "덤벨 50kg까지. 피크 시간에 비좁음",
+          "heavy": true
+        },
+        {
+          "name": "Wall Fitness",
+          "area": "님만, 마야몰 뒤",
+          "dayPass": [
+            100,
+            100
+          ],
+          "monthly": 1000,
+          "equip": "수입 머신, 덤벨 50kg까지, 에어컨·공기청정기",
+          "heavy": true
+        },
+        {
+          "name": "Gold Hillside Gym",
+          "area": "님만·후에까우, 힐사이드4 콘도 안",
+          "dayPass": [
+            80,
+            80
+          ],
+          "monthly": 1000,
+          "equip": "낡은 기구, 에어컨 없음",
+          "heavy": false
+        },
+        {
+          "name": "Go Gym",
+          "area": "창푸악, 슈퍼하이웨이 옆",
+          "dayPass": [
+            100,
+            100
+          ],
+          "monthly": 1200,
+          "equip": "플레이트 머신, 덤벨 60kg까지, 스쿼트랙 여러 대. 개방형이라 오후에 더움",
+          "heavy": true
+        },
+        {
+          "name": "BoxFit CNX",
+          "area": "창키안, 님만에서 2.5km",
+          "dayPass": null,
+          "monthly": 1200,
+          "equip": "2026년 4월 개장. 연속 회원 1,000바트",
+          "heavy": false,
+          "src": "guide-cmcitylife",
+          "date": "2026-04-26",
+          "n": 1
+        },
+        {
+          "name": "Pump Fitness 2.0",
+          "area": "치앙마이 게이트 옆, 4개 층",
+          "dayPass": [
+            120,
+            150
+          ],
+          "monthly": 1300,
+          "equip": "신형 기구, 시내에서 근력 기구가 가장 다양하다는 평. 덤벨 50kg까지",
+          "heavy": true
+        },
+        {
+          "name": "Rush Fitness",
+          "area": "마히돌 로드(남쪽)",
+          "dayPass": [
+            150,
+            150
+          ],
+          "monthly": 1499,
+          "equip": "데드리프트·스쿼트 플랫폼 2개, 덤벨 50kg까지, 에어컨",
+          "heavy": true
+        },
+        {
+          "name": "Harris Fitness Center",
+          "area": "캄티업, 구시가지 북쪽",
+          "dayPass": [
+            200,
+            200
+          ],
+          "monthly": 1600,
+          "equip": "프리웨이트, 유산소 기구, 수영장(추가 요금)",
+          "heavy": false
+        },
+        {
+          "name": "Jetts",
+          "area": "원님만 4층, 인덱스리빙몰",
+          "dayPass": [
+            500,
+            500
+          ],
+          "monthly": 1700,
+          "equip": "회원 24시간 이용, 수업 다수. 수리가 느리다는 평",
+          "heavy": false
+        },
+        {
+          "name": "Maxx Fitness",
+          "area": "님만, 마야몰 꼭대기층",
+          "dayPass": [
+            400,
+            400
+          ],
+          "monthly": 2100,
+          "equip": "최신 기구, 강한 에어컨, 그룹 수업",
+          "heavy": false
+        }
       ],
-      "pt": { "status": "guide", "perSession": [600, 1500], "est": 900, "estNote": "두 가이드의 범위(600~1,000, 800~1,500)가 겹치는 800~1,000바트의 중간값", "packs": "가이드 기준 회당 600~1,500바트", "src": "guide-thailandguide", "src2": "guide-roamfit-pt", "date": "2026-09-01", "dateLabel": "2026년 2월·9월", "n": 2 },
-      "notes": ["O2 Gym이 산티탐에 있다고 적은 가이드가 있지만 지점을 나열한 다른 가이드에는 없습니다. 도착 후 지도에서 확인하세요."]
+      "pt": {
+        "status": "guide",
+        "perSession": [
+          600,
+          1500
+        ],
+        "est": 900,
+        "estNote": "두 가이드의 범위(600~1,000, 800~1,500)가 겹치는 800~1,000바트의 중간값",
+        "packs": "가이드 기준 회당 600~1,500바트",
+        "src": "guide-thailandguide",
+        "src2": "guide-roamfit-pt",
+        "date": "2026-09-01",
+        "dateLabel": "2026년 2월·9월",
+        "n": 2
+      },
+      "notes": [
+        "O2 Gym이 산티탐에 있다고 적은 가이드가 있지만 지점을 나열한 다른 가이드에는 없습니다. 도착 후 지도에서 확인하세요."
+      ]
     },
     "pattaya-jomtien": {
       "gyms": [
-        { "name": "Elite Gym Pattaya", "area": "파타야", "dayPass": null, "monthly": 2200, "equip": "공식 요금표 확인. 기구 수준은 확인 못함", "heavy": false, "src": "official-elitegym", "date": "2026-11-12", "n": 1, "url": "https://elitegympattaya.com/our-rates/" }
+        {
+          "name": "Elite Gym Pattaya",
+          "area": "파타야",
+          "dayPass": null,
+          "monthly": 2200,
+          "equip": "공식 요금표 확인. 기구 수준은 확인 못함",
+          "heavy": false,
+          "src": "official-elitegym",
+          "date": "2026-11-12",
+          "n": 1,
+          "url": "https://elitegympattaya.com/our-rates/"
+        }
       ],
-      "pt": { "status": "official", "perSession": [1800, 2000], "est": 1800, "estNote": "10회권 18,000바트의 회당 가격", "packs": "1회 2,000바트, 10회 18,000바트", "src": "official-elitegym", "date": "2026-11-12", "n": 1 },
-      "notes": ["좀티엔 로컬 헬스장의 PT 요금은 확인하지 못했습니다."]
+      "pt": {
+        "status": "official",
+        "perSession": [
+          1800,
+          2000
+        ],
+        "est": 1800,
+        "estNote": "10회권 18,000바트의 회당 가격",
+        "packs": "1회 2,000바트, 10회 18,000바트",
+        "src": "official-elitegym",
+        "date": "2026-11-12",
+        "n": 1
+      },
+      "notes": [
+        "좀티엔 로컬 헬스장의 PT 요금은 확인하지 못했습니다."
+      ]
     },
     "hua-hin": {
       "gyms": [
-        { "name": "Bodyfit88", "area": "후아힌", "dayPass": null, "monthly": 1390, "equip": "공식 요금표 확인. 기구 수준은 확인 못함", "heavy": false, "src": "official-bodyfit88", "date": "2026-11-12", "n": 1, "url": "https://www.bodyfit88.com/" }
+        {
+          "name": "Bodyfit88",
+          "area": "후아힌",
+          "dayPass": null,
+          "monthly": 1390,
+          "equip": "공식 요금표 확인. 기구 수준은 확인 못함",
+          "heavy": false,
+          "src": "official-bodyfit88",
+          "date": "2026-11-12",
+          "n": 1,
+          "url": "https://www.bodyfit88.com/"
+        }
       ],
-      "pt": { "status": "official", "perSession": [800, 1000], "est": 800, "estNote": "10회권 8,000바트의 회당 가격", "packs": "1회 1,000바트, 10회 8,000바트", "src": "official-bodyfit88", "date": "2026-11-12", "n": 1 },
+      "pt": {
+        "status": "official",
+        "perSession": [
+          800,
+          1000
+        ],
+        "est": 800,
+        "estNote": "10회권 8,000바트의 회당 가격",
+        "packs": "1회 1,000바트, 10회 8,000바트",
+        "src": "official-bodyfit88",
+        "date": "2026-11-12",
+        "n": 1
+      },
       "notes": []
     },
     "chiang-rai": {
-      "listSrc": ["guide-chiangraitimes"], "listDate": "2026-09-06", "listN": 1,
+      "listSrc": [
+        "guide-chiangraitimes"
+      ],
+      "listDate": "2026-09-06",
+      "listN": 1,
       "listNote": "세 곳의 회비 범위(800~1,000바트)만 확인했고, 헬스장별 금액은 구분하지 못했습니다.",
       "gyms": [
-        { "name": "Pro Gym", "area": "치앙라이", "dayPass": [50, 50], "monthly": null, "monthlyRange": [800, 1000], "equip": "확인 못함", "heavy": false },
-        { "name": "Combo4", "area": "치앙라이", "dayPass": [50, 50], "monthly": null, "monthlyRange": [800, 1000], "equip": "확인 못함", "heavy": false },
-        { "name": "First Serve", "area": "치앙라이", "dayPass": [50, 50], "monthly": null, "monthlyRange": [800, 1000], "equip": "확인 못함", "heavy": false }
+        {
+          "name": "Pro Gym",
+          "area": "치앙라이",
+          "dayPass": [
+            50,
+            50
+          ],
+          "monthly": null,
+          "monthlyRange": [
+            800,
+            1000
+          ],
+          "equip": "확인 못함",
+          "heavy": false
+        },
+        {
+          "name": "Combo4",
+          "area": "치앙라이",
+          "dayPass": [
+            50,
+            50
+          ],
+          "monthly": null,
+          "monthlyRange": [
+            800,
+            1000
+          ],
+          "equip": "확인 못함",
+          "heavy": false
+        },
+        {
+          "name": "First Serve",
+          "area": "치앙라이",
+          "dayPass": [
+            50,
+            50
+          ],
+          "monthly": null,
+          "monthlyRange": [
+            800,
+            1000
+          ],
+          "equip": "확인 못함",
+          "heavy": false
+        }
       ],
-      "pt": { "status": "unknown", "perSession": null, "est": null, "packs": "헬스장 PT 미게시. 무에타이 개인 레슨은 999바트", "src": "guide-chiangraitimes", "date": "2026-09-06", "n": 1 },
+      "pt": {
+        "status": "unknown",
+        "perSession": null,
+        "est": null,
+        "packs": "헬스장 PT 미게시. 무에타이 개인 레슨은 999바트",
+        "src": "guide-chiangraitimes",
+        "date": "2026-09-06",
+        "n": 1
+      },
       "notes": []
     },
     "udon-thani": {
       "gyms": [],
-      "pt": { "status": "unknown", "perSession": null, "est": null, "packs": "확인 못함", "src": null, "date": null, "n": null },
-      "notes": ["헬스장 목록 사이트 접속이 막혀 개별 요금표를 열지 못했습니다. Numbeo 회비(2,575바트)는 범위가 800~5,000바트입니다."]
+      "pt": {
+        "status": "unknown",
+        "perSession": null,
+        "est": null,
+        "packs": "확인 못함",
+        "src": null,
+        "date": null,
+        "n": null
+      },
+      "notes": [
+        "헬스장 목록 사이트 접속이 막혀 개별 요금표를 열지 못했습니다. Numbeo 회비(2,575바트)는 범위가 800~5,000바트입니다."
+      ]
     },
     "cebu-city": {
-      "listSrc": ["guide-roampads"], "listDate": "2025-11-20", "listN": 1,
+      "listSrc": [
+        "guide-roampads"
+      ],
+      "listDate": "2025-11-20",
+      "listN": 1,
       "listNote": "가이드 1곳 기준. 회비 범위는 600~2,300페소입니다.",
       "gyms": [
-        { "name": "Workout Fitness Center", "area": "세부시티", "dayPass": null, "monthly": 999, "equip": "코칭 포함 회비 (첫 달 1,250페소)", "heavy": false },
-        { "name": "StayFit", "area": "세부시티", "dayPass": null, "monthly": 2200, "equip": "코칭 포함 회비", "heavy": false }
+        {
+          "name": "Workout Fitness Center",
+          "area": "세부시티",
+          "dayPass": null,
+          "monthly": 999,
+          "equip": "코칭 포함 회비 (첫 달 1,250페소)",
+          "heavy": false
+        },
+        {
+          "name": "StayFit",
+          "area": "세부시티",
+          "dayPass": null,
+          "monthly": 2200,
+          "equip": "코칭 포함 회비",
+          "heavy": false
+        }
       ],
-      "pt": { "status": "included", "perSession": [0, 0], "est": 0, "estNote": "별도 PT 요금 대신 코칭 포함 회비(StayFit 월 2,200페소)를 헬스장 비용으로 계산", "includedMonthly": 2200, "packs": "코칭 포함 회비: Workout Fitness Center 월 999페소, StayFit 월 2,200페소. 1:1 PT 요금은 확인 못함", "src": "guide-roampads", "date": "2025-11-20", "n": 1 },
-      "notes": ["코칭 포함 회비는 1:1 전담 PT와 다를 수 있습니다. 등록 전에 지도 방식을 확인하세요."]
+      "pt": {
+        "status": "included",
+        "perSession": [
+          0,
+          0
+        ],
+        "est": 0,
+        "estNote": "별도 PT 요금 대신 코칭 포함 회비(StayFit 월 2,200페소)를 헬스장 비용으로 계산",
+        "includedMonthly": 2200,
+        "packs": "코칭 포함 회비: Workout Fitness Center 월 999페소, StayFit 월 2,200페소. 1:1 PT 요금은 확인 못함",
+        "src": "guide-roampads",
+        "date": "2025-11-20",
+        "n": 1
+      },
+      "notes": [
+        "코칭 포함 회비는 1:1 전담 PT와 다를 수 있습니다. 등록 전에 지도 방식을 확인하세요."
+      ]
     },
     "dumaguete": {
       "gyms": [
-        { "name": "Fit24", "area": "두마게테", "dayPass": [250, 250], "monthly": 2100, "equip": "프리랜서 코치 상주", "heavy": false, "src": "official-fit24", "date": "2026-11-12", "n": 1, "url": "https://fit24.life/" }
+        {
+          "name": "Fit24",
+          "area": "두마게테",
+          "dayPass": [
+            250,
+            250
+          ],
+          "monthly": 2100,
+          "equip": "프리랜서 코치 상주",
+          "heavy": false,
+          "src": "official-fit24",
+          "date": "2026-11-12",
+          "n": 1,
+          "url": "https://fit24.life/"
+        }
       ],
-      "pt": { "status": "onsite", "perSession": null, "est": null, "packs": "프리랜서 코치가 상주하나 요금 미게시", "src": "official-fit24", "date": "2026-11-12", "n": 1 },
+      "pt": {
+        "status": "onsite",
+        "perSession": null,
+        "est": null,
+        "packs": "프리랜서 코치가 상주하나 요금 미게시",
+        "src": "official-fit24",
+        "date": "2026-11-12",
+        "n": 1
+      },
       "notes": []
     },
     "davao": {
-      "listSrc": ["guide-camella"], "listDate": "2022-12-31", "listDateLabel": "2022년", "listN": 1,
+      "listSrc": [
+        "guide-camella"
+      ],
+      "listDate": "2022-12-31",
+      "listDateLabel": "2022년",
+      "listN": 1,
       "listNote": "2022년 기사 기준이라 인상됐을 수 있습니다. 회비는 1,000페소부터로 소개됩니다.",
       "gyms": [
-        { "name": "Elevation Fitness", "area": "다바오", "dayPass": null, "monthly": null, "monthlyRange": [1000, null], "equip": "확인 못함", "heavy": false },
-        { "name": "BeeFIT", "area": "다바오", "dayPass": null, "monthly": null, "monthlyRange": [1000, null], "equip": "확인 못함", "heavy": false }
+        {
+          "name": "Elevation Fitness",
+          "area": "다바오",
+          "dayPass": null,
+          "monthly": null,
+          "monthlyRange": [
+            1000,
+            null
+          ],
+          "equip": "확인 못함",
+          "heavy": false
+        },
+        {
+          "name": "BeeFIT",
+          "area": "다바오",
+          "dayPass": null,
+          "monthly": null,
+          "monthlyRange": [
+            1000,
+            null
+          ],
+          "equip": "확인 못함",
+          "heavy": false
+        }
       ],
-      "pt": { "status": "guide", "perSession": [125, 167], "est": 146, "estNote": "12회 1,500~2,000페소의 회당 가격 범위 중간값", "packs": "12회 1,500~2,000페소 (2022년 가격)", "src": "guide-camella", "date": "2022-12-31", "dateLabel": "2022년", "n": 1 },
+      "pt": {
+        "status": "guide",
+        "perSession": [
+          125,
+          167
+        ],
+        "est": 146,
+        "estNote": "12회 1,500~2,000페소의 회당 가격 범위 중간값",
+        "packs": "12회 1,500~2,000페소 (2022년 가격)",
+        "src": "guide-camella",
+        "date": "2022-12-31",
+        "dateLabel": "2022년",
+        "n": 1
+      },
       "notes": []
     },
     "iloilo": {
       "gyms": [],
-      "pt": { "status": "unknown", "perSession": null, "est": null, "packs": "확인 못함", "src": null, "date": null, "n": null },
-      "notes": ["개별 헬스장 요금은 확인하지 못했습니다. Numbeo 평균 회비는 월 900페소입니다."]
+      "pt": {
+        "status": "unknown",
+        "perSession": null,
+        "est": null,
+        "packs": "확인 못함",
+        "src": null,
+        "date": null,
+        "n": null
+      },
+      "notes": [
+        "개별 헬스장 요금은 확인하지 못했습니다. Numbeo 평균 회비는 월 900페소입니다."
+      ]
     },
     "bacolod": {
       "gyms": [
-        { "name": "Sam's Culture Gym", "area": "바콜로드", "dayPass": null, "monthly": 1100, "equip": "가입비 650페소 별도. PT 회수권 유효기간 45일", "heavy": false, "src": "official-culturegym", "date": "2026-11-12", "n": 1, "url": "https://www.culturegymph.com/", "flag": "stale" }
+        {
+          "name": "Sam's Culture Gym",
+          "area": "바콜로드",
+          "dayPass": null,
+          "monthly": 1100,
+          "equip": "가입비 650페소 별도. PT 회수권 유효기간 45일",
+          "heavy": false,
+          "src": "official-culturegym",
+          "date": "2026-11-12",
+          "n": 1,
+          "url": "https://www.culturegymph.com/",
+          "flag": "stale"
+        }
       ],
-      "pt": { "status": "official", "perSession": [325, 340], "est": 340, "estNote": "10회권 3,400페소의 회당 가격", "packs": "10회 3,400페소, 12회 4,000페소, 16회 5,200페소", "src": "official-culturegym", "date": "2026-11-12", "n": 1, "flag": "stale", "flagNote": "2026년 1월 2일부터 인상 예고, 새 금액 미게시" },
+      "pt": {
+        "status": "official",
+        "perSession": [
+          325,
+          340
+        ],
+        "est": 340,
+        "estNote": "10회권 3,400페소의 회당 가격",
+        "packs": "10회 3,400페소, 12회 4,000페소, 16회 5,200페소",
+        "src": "official-culturegym",
+        "date": "2026-11-12",
+        "n": 1,
+        "flag": "stale",
+        "flagNote": "2026년 1월 2일부터 인상 예고, 새 금액 미게시"
+      },
       "notes": []
+    },
+    "da-nang": {
+      "gyms": [
+        {
+          "name": "Pig Gym",
+          "area": "미안(My An)",
+          "dayPass": [
+            100000,
+            100000
+          ],
+          "monthly": 500000,
+          "equip": "2개 층에 머신과 덤벨. 기구가 낡았다는 평",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": "2025-11-29",
+          "n": 1,
+          "url": "https://gist.ly/youtube-summarizer/top-gyms-in-daang-prices-facilities-reviews"
+        },
+        {
+          "name": "Meon Sports Center",
+          "area": "외국인 거주 지역",
+          "dayPass": null,
+          "monthly": 1000000,
+          "equip": "전체 이용 1,000,000동. 덤벨·머신·벤치·유산소",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": "2025-11-29",
+          "n": 1,
+          "url": "https://gist.ly/youtube-summarizer/top-gyms-in-daang-prices-facilities-reviews"
+        },
+        {
+          "name": "Elite Fitness",
+          "area": "한강 인근",
+          "dayPass": null,
+          "monthly": 2500000,
+          "equip": "단기 등록 월 2,500,000동(연 계약 시 월 약 750,000동). 새 기구, 슬레드 트랙. 다른 가이드는 월 800,000동부터로 적어 엇갈림",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": "2025-11-29",
+          "n": 1,
+          "url": "https://gist.ly/youtube-summarizer/top-gyms-in-daang-prices-facilities-reviews",
+          "flag": "conflict"
+        },
+        {
+          "name": "Ecstasy Gym",
+          "area": "하이쩌우, 168 Phan Châu Trinh",
+          "dayPass": [
+            70000,
+            70000
+          ],
+          "monthly": null,
+          "equip": "덤벨 40kg, 스쿼트랙, 바벨 벤치. 2017년 글이라 현재 영업 여부와 가격 미확인",
+          "heavy": true,
+          "src": "guide-gym-review",
+          "date": "2017-01-12",
+          "n": 1,
+          "url": "https://travelgyms.blogspot.com/2017/01/vietnam-ecstasy-gym-nang.html"
+        }
+      ],
+      "pt": {
+        "status": "unknown",
+        "perSession": null,
+        "est": null,
+        "packs": "확인 못함",
+        "src": null,
+        "date": null,
+        "n": null
+      },
+      "notes": [
+        "PT 회당 요금은 찾지 못했습니다. 도시 구분 없는 베트남 일반 참고값은 중급 헬스장 450,000~750,000동/회입니다(CareerLink 2024-10-09).",
+        "헬스장 가격은 유튜브 영상을 요약한 제3자 페이지 기준입니다."
+      ]
+    },
+    "nha-trang": {
+      "gyms": [
+        {
+          "name": "Fit79 Gym Club",
+          "area": "32 Bến Chợ",
+          "dayPass": [
+            50000,
+            50000
+          ],
+          "monthly": null,
+          "equip": "리뷰 기준 스쿼트랙 여러 대, 덤벨 37.5kg. 덥고 지저분하다는 평",
+          "heavy": true,
+          "src": "guide-gym-review",
+          "date": null,
+          "n": 1,
+          "url": "https://gymnavigator.com/gyms/103889/fit79-gym-club"
+        },
+        {
+          "name": "ONLY GYM",
+          "area": "나트랑",
+          "dayPass": null,
+          "monthly": 900000,
+          "equip": "1개월 900,000동, 3개월 2,400,000동. 스쿼트랙·레그프레스. 1:1 PT가 있으나 가격 미기재",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": null,
+          "n": 1,
+          "url": "https://www.daangn.com/kr/group-post/nnnbouc7fmbb/"
+        },
+        {
+          "name": "Olympic Nha Trang Gym & Fitness",
+          "area": "록토(이전 가능성 있음)",
+          "dayPass": [
+            80000,
+            80000
+          ],
+          "monthly": null,
+          "equip": "덤벨 35kg, 스쿼트랙, 바벨 벤치. 2017년 값",
+          "heavy": true,
+          "src": "guide-gym-review",
+          "date": "2017-01-14",
+          "n": 1,
+          "url": "https://travelgyms.blogspot.com/2017/01/vietnam-olympic-nha-trang-gym-fitness.html"
+        },
+        {
+          "name": "Nha Trang Fitness & Spa",
+          "area": "떤럽, 6 Ngô Thời Nhiệm",
+          "dayPass": null,
+          "monthly": null,
+          "equip": "머신 다수와 프리웨이트, 사우나. 가격 미기재",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": "2026-10-15",
+          "n": 1,
+          "url": "https://mytour.vn/vi/blog/bai-viet/5-phong-tap-gym-tot-nhat-tai-nha-trang-mytour.html"
+        }
+      ],
+      "pt": {
+        "status": "unknown",
+        "perSession": null,
+        "est": null,
+        "packs": "회당 요금 미확인. 2017년 블로그의 '개인 트레이너 월 2,400,000동'(회수 미기재)만 있음",
+        "src": null,
+        "date": null,
+        "n": null
+      },
+      "notes": [
+        "가이드(날짜 없음)의 일반 범위는 월 500,000~1,500,000동, 일일권 100,000~200,000동입니다."
+      ]
+    },
+    "kuala-lumpur": {
+      "gyms": [
+        {
+          "name": "Peak Fitness (SOGO KL 등)",
+          "area": "SOGO 쿠알라룸푸르(시내), 체라스",
+          "dayPass": [
+            45,
+            45
+          ],
+          "monthly": 230,
+          "equip": "비회원용 30일 패스 RM230, 1일 RM45(세금 포함, 홈클럽 한정). 기구 중량 정보 없음",
+          "heavy": false,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://peakfitness.com.my/day-passes/"
+        },
+        {
+          "name": "TRIAD",
+          "area": "KLCC (Naza Tower)",
+          "dayPass": [
+            80,
+            80
+          ],
+          "monthly": 330,
+          "equip": "헬스장 전용 1개월 RM330, 1일권 RM80. 기구 상세 미공개",
+          "heavy": false,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://triad.fit/membership/"
+        },
+        {
+          "name": "K Fitness",
+          "area": "세타팍 지점(본점은 페탈링자야)",
+          "dayPass": [
+            30,
+            30
+          ],
+          "monthly": 200,
+          "equip": "1개월 RM200, 1일권 RM30(세타팍 RM25). 기구 상세 없음",
+          "heavy": false,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://kfitness.com.my/pricing/"
+        },
+        {
+          "name": "Celebrity Fitness",
+          "area": "Mid Valley Megamall 등",
+          "dayPass": [
+            60,
+            60
+          ],
+          "monthly": 155,
+          "equip": "'월 RM155부터' 최저가 표기(약정 조건 미기재), 1회 이용은 크레딧당 RM60부터",
+          "heavy": false,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://www.celebrityfitness.com/my/en/membership"
+        }
+      ],
+      "pt": {
+        "status": "official",
+        "perSession": [
+          120,
+          230
+        ],
+        "est": 120,
+        "estNote": "K Fitness 10회권 RM1,200의 회당 가격",
+        "packs": "K Fitness 10회 RM1,200~1,600, TRIAD 10회 RM1,500~2,300(회원권 포함)",
+        "src": "official-gym-site",
+        "url": "https://kfitness.com.my/pricing/",
+        "date": null,
+        "n": 1
+      },
+      "notes": [
+        "KLIA Ekspres 성인 편도 RM55, 2027-01-01부터 RM65 (SoyaCincau 2026-10-01).",
+        "스쿼트랙·플랫폼·덤벨 최대 중량이 글로 확인되는 시내 헬스장은 찾지 못했습니다."
+      ]
+    },
+    "penang": {
+      "gyms": [
+        {
+          "name": "Peak Fitness Gurney Plaza",
+          "area": "거니 플라자 7층, 조지타운",
+          "dayPass": [
+            45,
+            45
+          ],
+          "monthly": 230,
+          "equip": "30일 패스 RM230, 1일 RM45. 2020년 리뷰 기준 덤벨 50kg, 스쿼트랙 2대(현재 구성은 다를 수 있음)",
+          "heavy": true,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://peakfitness.com.my/day-passes/"
+        },
+        {
+          "name": "Team Powerhouse Fitness",
+          "area": "Island Plaza 4층, 탄중 토콩",
+          "dayPass": [
+            30,
+            30
+          ],
+          "monthly": 200,
+          "equip": "스쿼트랙 2대, 데드리프트 플랫폼, 덤벨 100lb. 2020년 리뷰 요금이라 현재가 확인 필요",
+          "heavy": true,
+          "src": "guide-gym-review",
+          "date": "2020-01-11",
+          "n": 1,
+          "url": "https://globalgymbunny.com/team-powerhouse-fitness-penang/"
+        },
+        {
+          "name": "The Underdogs Fitness Center",
+          "area": "젤루통",
+          "dayPass": [
+            50,
+            50
+          ],
+          "monthly": 320,
+          "equip": "드롭인 RM50, 주간 RM120, 1개월 RM320. 기구 목록 없음",
+          "heavy": false,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://theunderdogspenang.com/membership/"
+        },
+        {
+          "name": "The Olympic Gym",
+          "area": "Lebuh Tye Sin, 조지타운",
+          "dayPass": [
+            15,
+            15
+          ],
+          "monthly": null,
+          "equip": "올드스쿨 프리웨이트 헬스장, 에어컨 없음. 월 회비 미확인",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": "2024-09-02",
+          "n": 1,
+          "url": "https://newswav.com/article/top-10-best-private-gyms-in-penang-2024-A2409_Cmr4k7"
+        }
+      ],
+      "pt": {
+        "status": "official",
+        "perSession": [
+          135,
+          180
+        ],
+        "est": 160,
+        "estNote": "The Underdogs 공식 회당 RM160(최소 8회)",
+        "packs": "Align Fitness 10회 RM1,800 / 30회 RM4,500 / 60회 RM8,100, The Underdogs 회당 RM160(최소 8회)",
+        "src": "official-gym-site",
+        "url": "https://theunderdogspenang.com/membership/",
+        "date": null,
+        "n": 1
+      },
+      "notes": [
+        "공항에서 조지타운까지의 이동 요금은 확인하지 못했습니다."
+      ]
+    },
+    "taipei": {
+      "gyms": [
+        {
+          "name": "大安運動中心 (공립)",
+          "area": "다안구",
+          "dayPass": null,
+          "monthly": 1500,
+          "equip": "시간제 NT$50, 30일권 NT$1,500. 프리웨이트 중량 정보 없음 (이용료 NT$50/시간)",
+          "heavy": false,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://www.daansports.com.tw/zh_TW/stadiums/node/1573717144001"
+        },
+        {
+          "name": "北投運動中心 (공립)",
+          "area": "베이터우구",
+          "dayPass": null,
+          "monthly": null,
+          "equip": "시간제 NT$50. 바벨·원판·덤벨, 스쿼트랙, 벤치프레스랙, 스미스머신 명시(중량 수치 없음) (이용료 NT$50/시간)",
+          "heavy": true,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://www.btsport.org.tw/zh-TW/stadiums/id/7/"
+        },
+        {
+          "name": "植健身 Fit Plant Gym",
+          "area": "중산구, 다안구",
+          "dayPass": [
+            200,
+            200
+          ],
+          "monthly": 1288,
+          "equip": "약정 없는 구독 NT$1,288/월(1년 약정 NT$988), 설정비 NT$1,000, 1회 NT$200",
+          "heavy": false,
+          "src": "official-gym-site",
+          "date": "2026-11-01",
+          "n": 1,
+          "url": "https://www.fitplantgym.com/prices/"
+        },
+        {
+          "name": "進化論 Evolution Fitness",
+          "area": "다안구",
+          "dayPass": [
+            150,
+            150
+          ],
+          "monthly": 988,
+          "equip": "6개월 약정 NT$988/월, 가입비 NT$2,500, 일일권 NT$150",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": "2026-01-01",
+          "n": 1,
+          "url": "https://chichihso.com/taipei-gym-recommendation/"
+        }
+      ],
+      "pt": {
+        "status": "guide",
+        "perSession": [
+          1100,
+          2000
+        ],
+        "est": 1500,
+        "estNote": "가이드가 집계한 공개 견적 트레이너 21명의 중앙값",
+        "packs": "회당 NT$1,100~2,000(중앙값 1,500). 12회 회당 1,500, 24회 회당 1,400이 흔하고 장소비 별도인 경우가 있음. 공립 운동센터 1:1 수업은 8회 NT$9,600 등",
+        "src": "guide-gym-review",
+        "url": "https://www.gymnomadtw.com/article/taipei-personal-trainer",
+        "date": "2026-09-11",
+        "n": 21
+      },
+      "notes": [
+        "공립 운동센터(運動中心) 헬스장은 시간제 NT$50이 기본입니다.",
+        "타오위안 공항 MRT 요금·소요 시간은 확인하지 못했습니다."
+      ]
+    },
+    "kaohsiung": {
+      "gyms": [
+        {
+          "name": "鳳山運動園區 (공립)",
+          "area": "펑산구",
+          "dayPass": null,
+          "monthly": 1250,
+          "equip": "시간제 NT$50, 월권 NT$1,250. 기구 사양 미기재 (이용료 NT$50/시간)",
+          "heavy": false,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://wdygsports.com.tw/鳳山運動園區/"
+        },
+        {
+          "name": "苓雅運動中心 (공립)",
+          "area": "링야구",
+          "dayPass": null,
+          "monthly": 1250,
+          "equip": "시간제 NT$50, 월권 NT$1,250. 기구 사양 미기재 (이용료 NT$50/시간)",
+          "heavy": false,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://wdygsports.com.tw/苓雅運動中心/"
+        },
+        {
+          "name": "THEGYM 有家健身",
+          "area": "싼민구, 신싱구, 쭤잉구",
+          "dayPass": [
+            200,
+            200
+          ],
+          "monthly": 600,
+          "equip": "회원 카드 NT$1,000 발급 후 월 NT$600, 비회원 1회 NT$200",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": "2026-01-01",
+          "n": 1,
+          "url": "https://chichihso.com/kaohsiung-gym-recomendation/"
+        },
+        {
+          "name": "麋鹿健身",
+          "area": "쭤잉구",
+          "dayPass": [
+            150,
+            150
+          ],
+          "monthly": 1000,
+          "equip": "단월 NT$1,000, 1회 NT$150(다른 가이드는 NT$200)",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": "2026-06-26",
+          "n": 1,
+          "url": "https://bookfastpos.com/venue-guide/articles-kaohsiung-gyms/"
+        }
+      ],
+      "pt": {
+        "status": "guide",
+        "perSession": [
+          1199,
+          2300
+        ],
+        "est": 1500,
+        "estNote": "가이드에 실린 12회권의 회당 가격(泓荒之力 12회 NT$18,000, Muku Gym 12회 회당 1,500)",
+        "packs": "스튜디오 1:1 회당 NT$1,199~2,300. 12회 NT$18,000 등. 공식 요금표는 찾지 못함",
+        "src": "guide-gym-review",
+        "url": "https://bookfastpos.com/venue-guide/articles-kaohsiung-gyms/",
+        "date": "2026-06-26",
+        "n": 2
+      },
+      "notes": [
+        "고중량 기구가 글로 확인되는 헬스장은 찾지 못했습니다.",
+        "공항은 MRT 홍선과 연결된다고 하나 요금·소요 시간은 확인하지 못했습니다."
+      ]
+    },
+    "bali-canggu": {
+      "gyms": [
+        {
+          "name": "Body Factory Bali",
+          "area": "창구 Jl. Nelayan",
+          "dayPass": null,
+          "monthly": 2490000,
+          "equip": "Silver(헬스+클래스) 4주 Rp 2,490,000++(세금·봉사료 별도로 보임). 덤벨 50kg, 스쿼트랙 다수(리뷰 기준)",
+          "heavy": true,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://www.bodyfactorybali.com/gym-memberships"
+        },
+        {
+          "name": "Avenue Fitness Canggu",
+          "area": "창구 Jl. Pantai Batu Bolong",
+          "dayPass": [
+            250000,
+            250000
+          ],
+          "monthly": 1800000,
+          "equip": "1개월 1,800,000, 1일 250,000(공식). 3층, 프리웨이트·머신. 고중량 근거 없음",
+          "heavy": false,
+          "src": "official-gym-site",
+          "date": null,
+          "n": 1,
+          "url": "https://avenuefitnessbali.com/membership/"
+        },
+        {
+          "name": "Obsidian Gym",
+          "area": "페레레난 Jl. Raya Canggu",
+          "dayPass": [
+            440000,
+            440000
+          ],
+          "monthly": 2700000,
+          "equip": "덤벨 최대 100kg, 약 6,000㎡. 월 회비는 가이드마다 1,980,000~2,700,000으로 엇갈림",
+          "heavy": true,
+          "src": "guide-gym-review",
+          "date": "2026-11-03",
+          "n": 1,
+          "url": "https://johnnyafrica.com/best-gyms-bali-canggu-seminyak-kuta-ubud",
+          "flag": "conflict"
+        },
+        {
+          "name": "Elite Fit Bali",
+          "area": "페레레난 Jl. Sempol",
+          "dayPass": [
+            350000,
+            350000
+          ],
+          "monthly": 2200000,
+          "equip": "덤벨 최대 70kg, 스쿼트랙, 스미스 머신",
+          "heavy": true,
+          "src": "guide-gym-review",
+          "date": "2026-01-19",
+          "n": 1,
+          "url": "https://thehoneycombers.com/bali/best-gyms-bali-work-out-stay-fit/"
+        }
+      ],
+      "pt": {
+        "status": "official",
+        "perSession": [
+          440000,
+          1300000
+        ],
+        "est": 440000,
+        "estNote": "Obsidian 10회 4,400,000의 회당 가격",
+        "packs": "Obsidian 1회 550,000·10회 4,400,000, Wanderlust 1회 750,000~1,300,000(공식)",
+        "src": "official-gym-site",
+        "url": "https://www.obsidian-bali.com/blog-obsidian/why-obsidian-is-the-best-gym-in-bali-for-personal-training",
+        "date": null,
+        "n": 2
+      },
+      "notes": [
+        "로컬 저가 헬스장 Victory Fitness Club은 월 150,000(가이드, 날짜 없음).",
+        "공항↔창구 이동 요금은 확인하지 못했습니다."
+      ]
+    },
+    "yogyakarta": {
+      "gyms": [
+        {
+          "name": "Surya Gym",
+          "area": "만트리제론 Jl. Parangtritis",
+          "dayPass": [
+            25000,
+            25000
+          ],
+          "monthly": 150000,
+          "equip": "덤벨 최대 50kg, 케이블 크로스오버. 정식 PT 없음",
+          "heavy": true,
+          "src": "guide-gym-review",
+          "date": "2026-07-12",
+          "n": 1,
+          "url": "https://jogjasatu.id/detail/45272/10-tempat-olahraga-dan-gym-murah-di-di-yogyakarta-lengkap-dengan-harga-2026"
+        },
+        {
+          "name": "Fitnes Gue",
+          "area": "Jl. Pingit",
+          "dayPass": [
+            30000,
+            30000
+          ],
+          "monthly": 200000,
+          "equip": "캘리스데닉스·파워리프팅 중심(상세 없음)",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": "2026-07-12",
+          "n": 1,
+          "url": "https://jogjasatu.id/detail/45272/10-tempat-olahraga-dan-gym-murah-di-di-yogyakarta-lengkap-dengan-harga-2026"
+        },
+        {
+          "name": "Master Gym Jogja",
+          "area": "슬레만 Ngaglik",
+          "dayPass": [
+            50000,
+            50000
+          ],
+          "monthly": 200000,
+          "equip": "가입비 25,000 별도. PT 있음(요금 미기재)",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": "2025-02-12",
+          "n": 1,
+          "url": "https://latihanfisik.com/gym-detail/master-gym-jogja/"
+        },
+        {
+          "name": "Athletic Fitness Gym Jogja",
+          "area": "슬레만 Ngaglik",
+          "dayPass": [
+            30000,
+            30000
+          ],
+          "monthly": 170000,
+          "equip": "가입비 없음. PT 있음(요금 미기재)",
+          "heavy": false,
+          "src": "guide-gym-review",
+          "date": "2025-09-28",
+          "n": 1,
+          "url": "https://latihanfisik.com/gym-detail/athletic-fitness-gym-jogja/"
+        }
+      ],
+      "pt": {
+        "status": "guide",
+        "perSession": [
+          165000,
+          165000
+        ],
+        "est": 165000,
+        "estNote": "FIT HUB 전국 공통 '회당 165,000부터'(족자 전용 요금 아님)",
+        "packs": "FIT HUB 회당 165,000부터, 4~96회 패키지(금액 미공개)",
+        "src": "official-gym-site",
+        "url": "https://fithub.id/en/trainer",
+        "date": null,
+        "n": 1
+      },
+      "notes": [
+        "스쿼트랙·데드리프트 플랫폼이 있는 Fitness Corner Seturan은 시간제(1시간 Rp 20,000)만 확인했습니다."
+      ]
     }
   },
   "howToFindPt": [

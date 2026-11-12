@@ -246,6 +246,184 @@
       "tips": [
         "첫 도착 공항에서 입국심사를 받고 짐을 찾은 뒤 국내선으로 다시 부칩니다."
       ]
+    },
+    "da-nang": {
+      "dest": "DAD",
+      "access": "direct",
+      "cheapest": {
+        "price": 383500,
+        "route": "인천→베트남항공 직항"
+      },
+      "alts": [
+        {
+          "price": 399700,
+          "route": "홍콩익스프레스 HKG 경유"
+        },
+        {
+          "price": 404176,
+          "route": "비엣젯 직항"
+        }
+      ],
+      "ground": null,
+      "tips": [
+        "구글 항공편 첫 화면에 ₩326,392부터 표시(해당 편은 목록에서 못 봄). 앱의 금액은 목록에서 직접 본 최저가입니다."
+      ]
+    },
+    "nha-trang": {
+      "dest": "CXR",
+      "access": "direct",
+      "cheapest": {
+        "price": 431737,
+        "route": "인천→비엣젯 직항"
+      },
+      "alts": [
+        {
+          "price": 472700,
+          "route": "이스타항공 직항"
+        },
+        {
+          "price": 492400,
+          "route": "에어서울 직항"
+        }
+      ],
+      "ground": null,
+      "tips": [
+        "구글 항공편 첫 화면에 ₩375,561부터 표시. 앱의 금액은 목록에서 직접 본 최저가입니다."
+      ]
+    },
+    "kuala-lumpur": {
+      "dest": "KUL",
+      "access": "direct",
+      "cheapest": {
+        "price": 521400,
+        "route": "인천→에어아시아 직항"
+      },
+      "alts": [
+        {
+          "price": 509040,
+          "route": "베트남항공 HAN 경유(17시간 55분 대기)"
+        },
+        {
+          "price": 600586,
+          "route": "바틱에어 직항"
+        }
+      ],
+      "ground": {
+        "label": "KLIA Ekspres 공항철도",
+        "currency": "MYR",
+        "oneWay": [
+          55,
+          65
+        ],
+        "src": "guide-my-klia",
+        "note": "성인 편도 RM55, 2027-01-01부터 RM65"
+      },
+      "tips": []
+    },
+    "penang": {
+      "dest": "PEN",
+      "access": "connect",
+      "cheapest": {
+        "price": 467000,
+        "route": "인천→홍콩익스프레스 HKG 경유(6시간 25분)"
+      },
+      "alts": [
+        {
+          "price": 562100,
+          "route": "중국남방항공 CAN 경유"
+        },
+        {
+          "price": 642400,
+          "route": "싱가포르항공 SIN 경유"
+        }
+      ],
+      "ground": null,
+      "tips": []
+    },
+    "bali-canggu": {
+      "dest": "DPS",
+      "access": "direct",
+      "cheapest": {
+        "price": 605204,
+        "route": "인천→동방항공 PVG 경유"
+      },
+      "alts": [
+        {
+          "price": 743800,
+          "route": "제주항공 직항"
+        },
+        {
+          "price": 871600,
+          "route": "대한항공 직항"
+        }
+      ],
+      "ground": null,
+      "tips": [
+        "구글 항공편 첫 화면에 ₩444,503부터 표시. 앱의 금액은 목록에서 직접 본 최저가입니다."
+      ]
+    },
+    "yogyakarta": {
+      "dest": "YIA",
+      "access": "connect",
+      "cheapest": {
+        "price": 795700,
+        "route": "인천→스쿳 TPE·SIN 2회 경유"
+      },
+      "alts": [
+        {
+          "price": 936679,
+          "route": "에어아시아 KUL 경유"
+        }
+      ],
+      "ground": {
+        "label": "공항철도(KA Bandara)",
+        "currency": "IDR",
+        "oneWay": [
+          20000,
+          50000
+        ],
+        "src": "guide-yia-train",
+        "note": "투구역까지 35~40분"
+      },
+      "tips": [
+        "12/2~1/29로 하루 늦추면 ₩496,221 표시"
+      ]
+    },
+    "taipei": {
+      "dest": "TPE",
+      "access": "direct",
+      "cheapest": {
+        "price": 395100,
+        "route": "인천→홍콩익스프레스 HKG 경유"
+      },
+      "alts": [
+        {
+          "price": 457467,
+          "route": "타이거에어 타이완 직항"
+        },
+        {
+          "price": 484600,
+          "route": "진에어 직항"
+        }
+      ],
+      "ground": null,
+      "tips": []
+    },
+    "kaohsiung": {
+      "dest": "KHH",
+      "access": "direct",
+      "cheapest": {
+        "price": 396100,
+        "route": "인천→홍콩익스프레스 HKG 경유"
+      },
+      "alts": [
+        {
+          "price": 602200,
+          "route": "에바항공 직항"
+        }
+      ],
+      "ground": null,
+      "tips": []
     }
   }
 }

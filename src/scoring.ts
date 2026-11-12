@@ -45,7 +45,7 @@ export const DEFAULT_PREFS: Prefs = {
 
 export const COST_KEYS = ["lodging", "food", "gym", "pt", "flight", "visa"] as const;
 export type CostKey = (typeof COST_KEYS)[number];
-export const COST_LABEL: Record<CostKey, string> = { lodging: "숙소", food: "식비", gym: "헬스장", pt: "PT", flight: "항공·이동", visa: "비자 연장" };
+export const COST_LABEL: Record<CostKey, string> = { lodging: "숙소", food: "식비", gym: "헬스장", pt: "PT", flight: "항공·이동", visa: "비자·입국 비용" };
 
 export interface CostItem { key: CostKey; manwon: number; formula: string; datum: Datum; missing?: string }
 export interface SubScore { key: FactorKey; score: number; detail: string; datums: Datum[]; uncertain?: string }
@@ -112,16 +112,37 @@ const ACCESS_POINTS = { direct: 50, "direct-bus": 35, connect: 25, separate: 10 
 export const ACCESS_LABEL = { direct: "직항 있음", "direct-bus": "방콕 직항 + 육로 이동", connect: "1회 환승(연결 발권)", separate: "별도 발권 + 공항 간 이동" } as const;
 
 /** PT 요금이 확인되지 않은 지역에 대입할 값: 같은 나라에서 확인된 회당 요금의 중앙값 */
-export function imputedPt(country: Country): number {
+export function imputedPt(country: Country): number | null {
   const known = regions
     .filter((r) => r.country === country)
     .map((r) => gyms.regions[r.id].pt)
     .filter((p) => p.est != null && p.status !== "included")
     .map((p) => p.est as number)
     .sort((a, b) => a - b);
-  if (!known.length) return 0;
+  if (!known.length) return null;
   const mid = Math.floor(known.length / 2);
   return known.length % 2 ? known[mid] : (known[mid - 1] + known[mid]) / 2;
+}
+const median = (xs: number[]) => {
+  const a = [...xs].sort((x, y) => x - y);
+  const m = Math.floor(a.length / 2);
+  return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2;
+};
+/**
+ * PT 요금 대입값과 그 범위. 같은 나라 확인값의 중앙값을 먼저 쓰고,
+ * 나라 안에 확인값이 없으면 모든 나라 확인값을 원화로 바꾼 중앙값을 현지 통화로 되돌려 쓴다.
+ * (요금을 모르는 지역이 PT 0원으로 싸 보여 이기는 것을 막기 위함)
+ */
+export function imputedPtInfo(country: Country): { value: number; scope: "country" | "all" } | null {
+  const own = imputedPt(country);
+  if (own != null) return { value: own, scope: "country" };
+  const krw = regions
+    .map((r) => ({ r, p: gyms.regions[r.id].pt }))
+    .filter(({ p }) => p.est != null && p.status !== "included")
+    .map(({ r, p }) => toManwon(p.est as number, r.country));
+  if (!krw.length) return null;
+  const perUnit = toManwon(1, country);
+  return { value: Math.round(median(krw) / perUnit / 1000) * 1000, scope: "all" };
 }
 
 /** 체류일수에 해당하는 비자 단계: untilDay 이하인 첫 단계, 없으면 마지막 단계 */
@@ -175,11 +196,16 @@ function computeOne(r: Region, p: Prefs): Omit<RegionResult, "gaseongbi" | "fina
       costs.push({ key: "pt", manwon: toManwon(g.pt.est * sessions, r.country), formula: `회당 ${g.pt.est.toLocaleString()}${cur} × ${sessions}회`, datum: ptDatum(r) });
       if (g.pt.flag === "stale") warnings.push("PT 요금은 인상이 예고된 이전 가격입니다.");
     } else {
-      const est = imputedPt(r.country);
-      costs.push({
+      const info = imputedPtInfo(r.country);
+      const est = info?.value ?? null;
+      const scopeTxt = info?.scope === "all" ? "다른 나라 확인값의 원화 중앙값" : "같은 나라 확인값의 중앙값";
+      if (est == null) {
+        costs.push({ key: "pt", manwon: 0, formula: "PT 요금 미확인(같은 나라에도 확인값 없음) — 총비용에서 빠짐", datum: { v: null, unit: cur + "/회", src: null }, missing: "PT 요금 미확인" });
+        warnings.push("PT 요금을 확인하지 못해 총비용에 PT가 들어 있지 않습니다.");
+      } else costs.push({
         key: "pt", manwon: toManwon(est * sessions, r.country), formula: `추정 회당 ${est.toLocaleString()}${cur} × ${sessions}회`,
-        datum: { v: est, unit: cur + "/회", src: "editorial", date: meta.collectedAt, n: null, flag: "imputed", nNote: "같은 나라 확인값의 중앙값" },
-        missing: "이 지역 PT 요금은 미확인이라 같은 나라 확인값의 중앙값을 넣었습니다.",
+        datum: { v: est, unit: cur + "/회", src: "editorial", date: meta.collectedAt, n: null, flag: "imputed", nNote: scopeTxt },
+        missing: `이 지역 PT 요금은 미확인이라 ${scopeTxt}을 넣었습니다.`,
       });
       warnings.push("PT 요금 미확인: 추정값으로 계산했습니다.");
     }
@@ -207,8 +233,11 @@ function computeOne(r: Region, p: Prefs): Omit<RegionResult, "gaseongbi" | "fina
   // 비자
   const visa = visaInfo(r.country, stayDays);
   const visaSrc = entry.countries[r.country].visa;
-  if (visa.feeLocal > 0) {
-    costs.push({ key: "visa", manwon: toManwon(visa.feeLocal, r.country), formula: `${visa.text} = ${visa.feeLocal.toLocaleString()}${cur}`, datum: { v: visa.feeLocal, unit: cur, src: visaSrc.src, date: visaSrc.date, n: visaSrc.n ?? null, nNote: visaSrc.nNote, flag: visaSrc.flag, note: visaSrc.flagNote } });
+  const extra = r.entryFees ?? [];
+  const entryTotal = visa.feeLocal + extra.reduce((s, x) => s + x.fee, 0);
+  if (entryTotal > 0) {
+    const parts = [...(visa.feeLocal > 0 ? [`${visa.text} ${visa.feeLocal.toLocaleString()}${cur}`] : []), ...extra.map((x) => `${x.name} ${x.fee.toLocaleString()}${cur}`)];
+    costs.push({ key: "visa", manwon: toManwon(entryTotal, r.country), formula: `${parts.join(" + ")}${parts.length > 1 ? ` = ${entryTotal.toLocaleString()}${cur}` : ""}`, datum: { v: entryTotal, unit: cur, src: visa.feeLocal > 0 ? visaSrc.src : extra[0]?.src ?? visaSrc.src, date: visaSrc.date, n: visaSrc.n ?? null, nNote: visaSrc.nNote, flag: visaSrc.flag, note: visaSrc.flagNote } });
   }
   if (visa.uncertain) warnings.push(visa.tier.warning ?? `${countries[r.country].nameKo} 무비자 체류 일수가 확정되지 않았습니다. 대사관에 확인하세요.`);
 

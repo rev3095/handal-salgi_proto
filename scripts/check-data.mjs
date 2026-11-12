@@ -11,6 +11,7 @@ const [regions, sources, flights, gyms, entry, climate, safety, fx, countriesRaw
 );
 const countries = Object.fromEntries(Object.entries(countriesRaw).filter(([k]) => !k.startsWith("_")));
 const errors = [];
+const warnings = [];
 const known = new Set(Object.keys(sources.sources));
 const srcKeys = new Set(["src", "src2", "officialSrc", "source", "airSource"]);
 function walk(node, where) {
@@ -47,11 +48,12 @@ for (const r of regions) {
   if (!flights.routes[r.id]) errors.push(`${r.id}: flights.json 에 경로 없음`);
   if (!gyms.regions[r.id]) errors.push(`${r.id}: gyms.json 에 항목 없음`);
   if (climate.regions[r.id]?.length !== 12) errors.push(`${r.id}: climate.json 12개월 자료 없음`);
-  if (!safety.regions[r.id]) errors.push(`${r.id}: safety.json 에 항목 없음`);
+  if (!safety.regions[r.id]) warnings.push(`${r.id}: 치안 지수 없음(화면에 미확인, 계산은 중립 50) — npm run data:fetch -- safety --missing`);
   if (!(r.airbnb.median > 0)) errors.push(`${r.id}: 에어비앤비 중앙값 없음`);
   if (!r.airbnb.listings.length) errors.push(`${r.id}: 저가 매물 없음`);
 }
 if (!(fx.krwPer.THB > 0 && fx.krwPer.PHP > 0)) errors.push("fx.json: 환율 없음");
+if (warnings.length) console.warn(["경고:", ...warnings].join(String.fromCharCode(10)));
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
