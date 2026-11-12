@@ -1,0 +1,458 @@
+{
+ "_note": "2026-11-12 조사 원자료. 에어비앤비: 12/1~1/30, 집 전체, 성인 1명, 첫 페이지. 금액은 원/월.",
+ "numbeo": {
+  "da-nang": {
+   "slug": "Da-Nang",
+   "cur": "VND",
+   "meal": 60000,
+   "gym": 1072857.14,
+   "gymRange": [
+    350000,
+    2000000
+   ],
+   "rentCenter": 14268681.87,
+   "rentOutside": 9225720.11,
+   "chickenKg": 109111.11,
+   "entries": 746,
+   "contributors": 78,
+   "month": "2026-11"
+  },
+  "nha-trang": {
+   "slug": "Nha-Trang",
+   "cur": "VND",
+   "meal": 70000,
+   "gym": 572000,
+   "gymRange": [
+    100000,
+    888000
+   ],
+   "rentCenter": 10496864,
+   "rentOutside": 7096835.89,
+   "chickenKg": 80500,
+   "entries": 254,
+   "contributors": 26,
+   "month": "2026-10"
+  },
+  "kuala-lumpur": {
+   "slug": "Kuala-Lumpur",
+   "cur": "MYR",
+   "meal": 20,
+   "gym": 166.74,
+   "gymRange": [
+    80,
+    299
+   ],
+   "rentCenter": 2810,
+   "rentOutside": 1448.82,
+   "chickenKg": 17.95,
+   "entries": 1338,
+   "contributors": 155,
+   "month": "2026-11"
+  },
+  "penang": {
+   "slug": "Penang",
+   "cur": "MYR",
+   "meal": 15,
+   "gym": 171.29,
+   "gymRange": [
+    25,
+    250
+   ],
+   "rentCenter": 1691.11,
+   "rentOutside": 1178,
+   "chickenKg": 17.99,
+   "entries": 562,
+   "contributors": 26,
+   "month": "2026-11"
+  },
+  "bali-canggu": {
+   "slug": "Denpasar",
+   "cur": "IDR",
+   "meal": 35000,
+   "gym": 438789.47,
+   "gymRange": [
+    275000,
+    1930000
+   ],
+   "rentCenter": 6385714.29,
+   "rentOutside": 2778000,
+   "chickenKg": 62666.67,
+   "entries": 336,
+   "contributors": 17,
+   "month": "2026-11",
+   "note": "창구는 Numbeo에 없어 덴파사르 값"
+  },
+  "yogyakarta": {
+   "slug": "Yogyakarta",
+   "cur": "IDR",
+   "meal": 20000,
+   "gym": 293230.77,
+   "gymRange": [
+    200000,
+    450000
+   ],
+   "rentCenter": 3443333.33,
+   "rentOutside": 2375000,
+   "chickenKg": 53166.67,
+   "entries": 337,
+   "contributors": 23,
+   "month": "2026-11"
+  },
+  "taipei": {
+   "slug": "Taipei",
+   "cur": "TWD",
+   "meal": 150,
+   "gym": 1262.87,
+   "gymRange": [
+    949,
+    1600
+   ],
+   "rentCenter": 31375,
+   "rentOutside": 15000,
+   "chickenKg": 313.89,
+   "entries": 1257,
+   "contributors": 127,
+   "month": "2026-11"
+  },
+  "kaohsiung": {
+   "slug": "Kaohsiung",
+   "cur": "TWD",
+   "meal": 135,
+   "gym": 1233.33,
+   "gymRange": [
+    998,
+    1600
+   ],
+   "rentCenter": 14609.09,
+   "rentOutside": 10750,
+   "chickenKg": 252.5,
+   "entries": 576,
+   "contributors": 30,
+   "month": "2026-11"
+  }
+ },
+ "fxToday": {
+  "date": "2026-11-12",
+  "THB": 39.63522,
+  "PHP": 21.11359,
+  "VND": 0.0521,
+  "MYR": 328.44563,
+  "IDR": 0.07357,
+  "TWD": 40.65093
+ },
+ "airbnb": {
+  "da-nang": {
+   "place": "Da-Nang--Vietnam",
+   "main": {
+    "n": 18,
+    "low": 402915,
+    "median": 749335.5,
+    "high": 1409808,
+    "note": "price_max=5,000,000(사실상 상한 없음) 첫 페이지. 최저가는 호이안 매물 포함"
+   },
+   "mainNote": "첫 페이지가 두 번 비어 나옴. 재시도 필요",
+   "budget": [
+    {
+     "name": "세일러스 홈 - 드래곤 브리지 300m (선짜군)",
+     "id": "1389166206163296493",
+     "price": 552349,
+     "rating": 4.83,
+     "reviews": 42
+    }
+   ],
+   "budgetNote": "최저가(402,915원, 후기 3)는 호이안 매물이라 제외"
+  },
+  "nha-trang": {
+   "place": "Nha-Trang--Vietnam",
+   "main": {
+    "n": 24,
+    "low": 618266,
+    "median": 1413886.5,
+    "high": 2158593
+   },
+   "budget": [
+    {
+     "name": "리트리트 가든 듀플렉스 50m2 - 플랫 5",
+     "id": "1497453151464873940",
+     "price": 366265,
+     "rating": 4.7,
+     "reviews": 10
+    },
+    {
+     "name": "D.101 아파트 침실 1개, 발코니 있음",
+     "id": "49082644",
+     "price": 618266,
+     "rating": 4.6,
+     "reviews": 5
+    }
+   ]
+  },
+  "kuala-lumpur": {
+   "place": "Kuala-Lumpur--Malaysia",
+   "main": {
+    "n": 24,
+    "low": 977356,
+    "median": 1550917.5,
+    "high": 2762910
+   },
+   "mainNote": "검색이 부킷빈탕 일대로 잡힘",
+   "budget": [
+    {
+     "name": "글렌이글스 근처 미니 스튜디오, KLCC까지 10분",
+     "id": "1193378474046398515",
+     "price": 781831,
+     "rating": 4.7,
+     "reviews": 10
+    },
+    {
+     "name": "아늑한 아파트 @ 쿠알라룸푸르 시티 센터 KLCC",
+     "id": "40251685",
+     "price": 869653,
+     "rating": 4.55,
+     "reviews": 20
+    }
+   ]
+  },
+  "penang": {
+   "place": "George-Town--Penang--Malaysia",
+   "main": {
+    "n": 24,
+    "low": 832054,
+    "median": 1866781.5,
+    "high": 2479552
+   },
+   "budget": [
+    {
+     "name": "공항 근처의 작은 숙소 (바얀 르파스)",
+     "id": "1653975929660440940",
+     "price": 734967,
+     "rating": 4.67,
+     "reviews": 9
+    },
+    {
+     "name": "BudgetHome 21 (아이르 이탐·팔림)",
+     "id": "14749489",
+     "price": 832054,
+     "rating": 4.81,
+     "reviews": 27
+    }
+   ]
+  },
+  "bali-canggu": {
+   "place": "Canggu--Bali--Indonesia",
+   "main": {
+    "n": 24,
+    "low": 444028,
+    "median": 1049714,
+    "high": 3217623
+   },
+   "budget": [
+    {
+     "name": "대나무 산장 B",
+     "id": "1116928281365664903",
+     "price": 444028,
+     "rating": 4.93,
+     "reviews": 27
+    },
+    {
+     "name": "발리 전통 주택",
+     "id": "1401259056808145627",
+     "price": 549413,
+     "rating": 4.94,
+     "reviews": 18
+    }
+   ],
+   "budgetNote": "상한 없는 첫 페이지의 후기 있는 최저가"
+  },
+  "yogyakarta": {
+   "place": "Yogyakarta--Indonesia",
+   "main": {
+    "n": 24,
+    "low": 352566,
+    "median": 665359,
+    "high": 1689423
+   },
+   "budget": [
+    {
+     "name": "Apartmen Taman Melati Yogyakarta",
+     "id": "633086783108243985",
+     "price": 352566,
+     "rating": 4.49,
+     "reviews": 35
+    },
+    {
+     "name": "(V09) V 아파트 욕야카르타",
+     "id": "35052617",
+     "price": 388423,
+     "rating": 4.91,
+     "reviews": 115
+    }
+   ],
+   "budgetNote": "상한 없는 첫 페이지의 후기 있는 최저가"
+  },
+  "taipei": {
+   "place": "Taipei--Taiwan",
+   "main": {
+    "n": 24,
+    "low": 1031807,
+    "median": 2301985.5,
+    "high": 4023298
+   },
+   "budget": [
+    {
+     "name": "레트로 스튜디오 @ 시먼 MRT",
+     "id": "1012783072523130365",
+     "price": 1321728,
+     "rating": 4.88,
+     "reviews": 8
+    },
+    {
+     "name": "파종 3B",
+     "id": "1118532541078523624",
+     "price": 1830433,
+     "rating": 4.8,
+     "reviews": 15
+    }
+   ],
+   "budgetNote": "월 100만원 이하 검색은 2건뿐이고 시 외곽 통나무집이라 제외. 첫 페이지의 후기 있는 최저가"
+  },
+  "kaohsiung": {
+   "place": "Kaohsiung--Taiwan",
+   "main": {
+    "n": 18,
+    "low": 567041,
+    "median": 1451023.5,
+    "high": 5858349
+   },
+   "budget": [
+    {
+     "name": "초소형 주택의 현대적인 편안함",
+     "id": "1113427525337188306",
+     "price": 581904,
+     "rating": 5,
+     "reviews": 3
+    }
+   ],
+   "budgetNote": "더 싼 매물 2건은 타이난(NCKU 근처)·샤오류추라 제외. 이 매물의 정확한 위치는 미확인"
+  }
+ },
+ "flights": {
+  "_note": "구글 항공편 ICN 출발 2026-12-01~2027-01-28 왕복, 2026-11-12 조회. 목록에서 직접 본 최저가 일정",
+  "da-nang": {
+   "dest": "DAD",
+   "price": 383500,
+   "route": "베트남항공 직항",
+   "alts": [
+    [
+     399700,
+     "홍콩익스프레스 HKG 경유"
+    ],
+    [
+     404176,
+     "비엣젯 직항"
+    ]
+   ],
+   "headline": "₩326,392부터 표시(해당 편은 목록에서 못 봄)"
+  },
+  "nha-trang": {
+   "dest": "CXR",
+   "price": 431737,
+   "route": "비엣젯 직항",
+   "alts": [
+    [
+     472700,
+     "이스타항공 직항"
+    ],
+    [
+     492400,
+     "에어서울 직항"
+    ]
+   ],
+   "headline": "₩375,561부터 표시"
+  },
+  "kuala-lumpur": {
+   "dest": "KUL",
+   "price": 521400,
+   "route": "에어아시아 직항",
+   "alts": [
+    [
+     509040,
+     "베트남항공 HAN 경유(17시간 55분 대기)"
+    ],
+    [
+     600586,
+     "바틱에어 직항"
+    ]
+   ]
+  },
+  "penang": {
+   "dest": "PEN",
+   "price": 467000,
+   "route": "홍콩익스프레스 HKG 경유(6시간 25분)",
+   "alts": [
+    [
+     562100,
+     "중국남방항공 CAN 경유"
+    ],
+    [
+     642400,
+     "싱가포르항공 SIN 경유"
+    ]
+   ]
+  },
+  "bali-canggu": {
+   "dest": "DPS",
+   "price": 605204,
+   "route": "동방항공 PVG 경유",
+   "alts": [
+    [
+     743800,
+     "제주항공 직항"
+    ],
+    [
+     871600,
+     "대한항공 직항"
+    ]
+   ],
+   "headline": "₩444,503부터 표시"
+  },
+  "yogyakarta": {
+   "dest": "YIA",
+   "price": 795700,
+   "route": "스쿳 TPE·SIN 2회 경유",
+   "alts": [
+    [
+     936679,
+     "에어아시아 KUL 경유"
+    ]
+   ],
+   "tip": "12/2~1/29로 하루 늦추면 ₩496,221 표시"
+  },
+  "taipei": {
+   "dest": "TPE",
+   "price": 395100,
+   "route": "홍콩익스프레스 HKG 경유",
+   "alts": [
+    [
+     457467,
+     "타이거에어 타이완 직항"
+    ],
+    [
+     484600,
+     "진에어 직항"
+    ]
+   ]
+  },
+  "kaohsiung": {
+   "dest": "KHH",
+   "price": 396100,
+   "route": "홍콩익스프레스 HKG 경유",
+   "alts": [
+    [
+     602200,
+     "에바항공 직항"
+    ]
+   ]
+  }
+ }
+}

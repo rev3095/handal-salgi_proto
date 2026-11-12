@@ -1,0 +1,101 @@
+{
+  "MY": {
+    "visa": {"freeDays": 90, "text": "한-말레이시아 사증면제협정에 따라 관광 등 비영리 목적으로 최대 90일 무사증 체류. 90일을 넘기는 연장은 예외적 상황에서만 허용된다고 하며 공식 수수료는 확인하지 못했습니다.", "srcUrl": "https://overseas.mofa.go.kr/my-kk-ko/brd/m_25987/view.do?seq=172", "srcType": "official", "date": "2025-09-12", "srcName": "주코타키나발루 분관 안전공지"},
+    "arrivalForm": {"name": "MDAC (말레이시아 디지털 입국카드)", "url": "https://imigresen-online.imi.gov.my/mdac/main", "fee": 0, "when": "도착 3일 전부터 제출(제출 시점은 가이드 기준, 무료는 공관 공지로 확인)", "srcUrl": "https://overseas.mofa.go.kr/my-kk-ko/brd/m_27578/view.do?seq=13111", "srcType": "official"},
+    "steps": [["출국 전 여권 확인", "입국일 기준 여권 유효기간 6개월 이상이 필요하고 긴급여권으로는 입국할 수 없다고 안내됩니다(가이드 기준, 공식 확인 아님)."], ["도착 3일 이내 MDAC 제출", "공식 사이트에서 무료로 등록하고 완료 화면을 저장합니다."], ["입국심사", "여권과 MDAC 등록 여부를 확인받습니다. 체류 목적·숙소·귀국 항공권을 물을 수 있습니다."], ["수하물 수취와 세관", "신고할 물품이 없으면 세관을 통과합니다."]],
+    "cautions": [["MDAC는 무료입니다. 한국 공관이 사칭·유료 대행 사이트 8곳을 공지했으니 공식 주소만 쓰세요.", "https://overseas.mofa.go.kr/my-kk-ko/brd/m_27578/view.do?seq=13111", "official"], ["무사증 90일은 비영리 목적 한정입니다. 현지에서 돈을 받고 일하면 처벌 대상이 될 수 있습니다.", "https://overseas.mofa.go.kr/my-kk-ko/brd/m_25987/view.do?seq=172", "official"], ["초과 체류는 무겁게 처벌된다고 합니다(2022년 법률 글 기준). 90일 안에 출국하도록 일정을 잡으세요.", "https://conventuslaw.com/report/overstaying-in-malaysia-a-strict-liability-immigration-offence/", "guide"]],
+    "esim": "https://www.airalo.com/malaysia-esim", "rideHail": ["Grab (차량 호출)", "https://www.grab.com/my/transport/"], "gymSearchLocal": "pusat kecergasan", "embassyCheck": "주말레이시아 대한민국 대사관, 말레이시아 이민국(imi.gov.my)",
+    "cities": {
+      "kuala-lumpur": {
+        "gyms": [
+          {"name": "Peak Fitness (SOGO KL 등)", "area": "SOGO 쿠알라룸푸르(시내), 체라스", "monthly": 230, "dayPass": 45, "equip": "비회원용 30일 패스 RM230, 1일 RM45(세금 포함, 홈클럽 한정). 기구 중량 정보 없음", "heavy": false, "url": "https://peakfitness.com.my/day-passes/", "srcType": "official", "date": null},
+          {"name": "TRIAD", "area": "KLCC (Naza Tower)", "monthly": 330, "dayPass": 80, "equip": "헬스장 전용 1개월 RM330, 1일권 RM80. 기구 상세 미공개", "heavy": false, "url": "https://triad.fit/membership/", "srcType": "official", "date": null},
+          {"name": "K Fitness", "area": "세타팍 지점(본점은 페탈링자야)", "monthly": 200, "dayPass": 30, "equip": "1개월 RM200, 1일권 RM30(세타팍 RM25). 기구 상세 없음", "heavy": false, "url": "https://kfitness.com.my/pricing/", "srcType": "official", "date": null},
+          {"name": "Celebrity Fitness", "area": "Mid Valley Megamall 등", "monthly": 155, "dayPass": 60, "equip": "'월 RM155부터' 최저가 표기(약정 조건 미기재), 1회 이용은 크레딧당 RM60부터", "heavy": false, "url": "https://www.celebrityfitness.com/my/en/membership", "srcType": "official", "date": null}
+        ],
+        "pt": {"min": 120, "max": 230, "est": 120, "estNote": "K Fitness 10회권 RM1,200의 회당 가격", "packs": "K Fitness 10회 RM1,200~1,600, TRIAD 10회 RM1,500~2,300(회원권 포함)", "url": "https://kfitness.com.my/pricing/", "srcType": "official", "date": null},
+        "localListing": ["Mudah.my", "https://www.mudah.my/kuala-lumpur/apartment-condominium-for-rent"],
+        "notes": ["KLIA Ekspres 성인 편도 RM55, 2027-01-01부터 RM65 (SoyaCincau 2026-10-01).", "스쿼트랙·플랫폼·덤벨 최대 중량이 글로 확인되는 시내 헬스장은 찾지 못했습니다."],
+        "ground": {"label": "KLIA Ekspres (공항철도)", "oneWay": [55, 65], "url": "https://soyacincau.com/2026/10/01/klia-ekspres-and-transit-adult-fares-to-hit-rm65-starting-1st-january-2027/", "date": "2026-10-01", "srcType": "guide"}
+      },
+      "penang": {
+        "gyms": [
+          {"name": "Peak Fitness Gurney Plaza", "area": "거니 플라자 7층, 조지타운", "monthly": 230, "dayPass": 45, "equip": "30일 패스 RM230, 1일 RM45. 2020년 리뷰 기준 덤벨 50kg, 스쿼트랙 2대(현재 구성은 다를 수 있음)", "heavy": true, "url": "https://peakfitness.com.my/day-passes/", "srcType": "official", "date": null},
+          {"name": "Team Powerhouse Fitness", "area": "Island Plaza 4층, 탄중 토콩", "monthly": 200, "dayPass": 30, "equip": "스쿼트랙 2대, 데드리프트 플랫폼, 덤벨 100lb. 2020년 리뷰 요금이라 현재가 확인 필요", "heavy": true, "url": "https://globalgymbunny.com/team-powerhouse-fitness-penang/", "srcType": "guide", "date": "2020-01-11"},
+          {"name": "The Underdogs Fitness Center", "area": "젤루통", "monthly": 320, "dayPass": 50, "equip": "드롭인 RM50, 주간 RM120, 1개월 RM320. 기구 목록 없음", "heavy": false, "url": "https://theunderdogspenang.com/membership/", "srcType": "official", "date": null},
+          {"name": "The Olympic Gym", "area": "Lebuh Tye Sin, 조지타운", "monthly": null, "dayPass": 15, "equip": "올드스쿨 프리웨이트 헬스장, 에어컨 없음. 월 회비 미확인", "heavy": false, "url": "https://newswav.com/article/top-10-best-private-gyms-in-penang-2024-A2409_Cmr4k7", "srcType": "guide", "date": "2024-09-02"}
+        ],
+        "pt": {"min": 135, "max": 180, "est": 160, "estNote": "The Underdogs 공식 회당 RM160(최소 8회)", "packs": "Align Fitness 10회 RM1,800 / 30회 RM4,500 / 60회 RM8,100, The Underdogs 회당 RM160(최소 8회)", "url": "https://theunderdogspenang.com/membership/", "srcType": "official", "date": null},
+        "localListing": ["Mudah.my", "https://www.mudah.my/penang/apartment-condominium-for-rent"],
+        "notes": ["공항에서 조지타운까지의 이동 요금은 확인하지 못했습니다."]
+      }
+    },
+    "unverified": ["외교부 여행경보", "90일 초과 절차·수수료", "여권 6개월 요건의 공식 근거", "KL 고중량 헬스장"]
+  },
+  "TW": {
+    "visa": {"freeDays": 90, "text": "한국 여권은 무비자 90일 대상입니다. 여권 잔여 유효기간 6개월 이상과 확정된 귀국(또는 제3국행) 항공권이 조건이며, 체류 기간은 도착 다음 날부터 세고 연장할 수 없습니다.", "srcUrl": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html", "srcType": "official", "date": "2026-07-17", "srcName": "대만 외교부 영사국"},
+    "arrivalForm": {"name": "TWAC (온라인 입국신고서)", "url": "https://twac.immigration.gov.tw/", "fee": 0, "when": "도착 3일 전부터 온라인 제출. 2025-10-01부터 종이 입국카드를 대체", "srcUrl": "https://www.immigration.gov.tw/5475/5478/141457/142068/398041/", "srcType": "official", "date": "2025-09-21"},
+    "steps": [["출발 전 서류 확인", "여권 잔여 유효기간 6개월 이상과 90일 안에 출국하는 확정 항공권을 준비합니다."], ["TWAC 온라인 제출", "도착 3일 전부터 공식 사이트에서 무료로 입국신고서를 작성합니다."], ["입국심사", "여권을 제시하고 무비자 90일 체류 허가를 받습니다."], ["세관·검역", "육류 가공품과 전자담배는 가져가지 않습니다. 적발되면 고액 벌금이 부과됩니다."]],
+    "cautions": [["돼지고기 등 육류 제품 반입 금지. 아프리카돼지열병 발생 지역 제품은 1인당 NT$200,000 벌금(2026-07-05 보도).", "https://focustaiwan.tw/society/202607050011", "guide", "2026-07-05"], ["전자담배·가열담배는 반입과 사용이 금지되며 NT$50,000~5,000,000 벌금(2024-03-19 보도, 공식 페이지 미확인).", "https://www.taiwannews.com.tw/en/news/5117864", "guide", "2024-03-19"], ["무비자 90일은 연장할 수 없고 확정된 출국 티켓이 입국 조건입니다.", "https://www.boca.gov.tw/cp-149-4486-7785a-2.html", "official", "2026-07-17"]],
+    "esim": "https://www.airalo.com/taiwan-esim", "rideHail": ["Uber (차량 호출)", "https://www.uber.com/tw/en/"], "gymSearchLocal": "健身房", "embassyCheck": "주한 타이베이대표부(입국·비자), 주타이베이 대한민국 대표부(현지 영사 조력)",
+    "cities": {
+      "taipei": {
+        "gyms": [
+          {"name": "大安運動中心 (공립)", "area": "다안구", "monthly": 1500, "dayPass": 50, "dayUnit": "시간당", "equip": "시간제 NT$50, 30일권 NT$1,500. 프리웨이트 중량 정보 없음", "heavy": false, "url": "https://www.daansports.com.tw/zh_TW/stadiums/node/1573717144001", "srcType": "official", "date": null},
+          {"name": "北投運動中心 (공립)", "area": "베이터우구", "monthly": null, "dayPass": 50, "dayUnit": "시간당", "equip": "시간제 NT$50. 바벨·원판·덤벨, 스쿼트랙, 벤치프레스랙, 스미스머신 명시(중량 수치 없음)", "heavy": true, "url": "https://www.btsport.org.tw/zh-TW/stadiums/id/7/", "srcType": "official", "date": null},
+          {"name": "植健身 Fit Plant Gym", "area": "중산구, 다안구", "monthly": 1288, "dayPass": 200, "equip": "약정 없는 구독 NT$1,288/월(1년 약정 NT$988), 설정비 NT$1,000, 1회 NT$200", "heavy": false, "url": "https://www.fitplantgym.com/prices/", "srcType": "official", "date": "2026-11-01"},
+          {"name": "進化論 Evolution Fitness", "area": "다안구", "monthly": 988, "dayPass": 150, "equip": "6개월 약정 NT$988/월, 가입비 NT$2,500, 일일권 NT$150", "heavy": false, "url": "https://chichihso.com/taipei-gym-recommendation/", "srcType": "guide", "date": "2026-01-01"}
+        ],
+        "pt": {"min": 1100, "max": 2000, "est": 1500, "estNote": "가이드가 집계한 공개 견적 트레이너 21명의 중앙값", "packs": "회당 NT$1,100~2,000(중앙값 1,500). 12회 회당 1,500, 24회 회당 1,400이 흔하고 장소비 별도인 경우가 있음. 공립 운동센터 1:1 수업은 8회 NT$9,600 등", "url": "https://www.gymnomadtw.com/article/taipei-personal-trainer", "srcType": "guide", "date": "2026-09-11", "n": 21},
+        "localListing": ["591 租屋網", "https://rent.591.com.tw/list?region=1"],
+        "notes": ["공립 운동센터(運動中心) 헬스장은 시간제 NT$50이 기본입니다.", "타오위안 공항 MRT 요금·소요 시간은 확인하지 못했습니다."]
+      },
+      "kaohsiung": {
+        "gyms": [
+          {"name": "鳳山運動園區 (공립)", "area": "펑산구", "monthly": 1250, "dayPass": 50, "dayUnit": "시간당", "equip": "시간제 NT$50, 월권 NT$1,250. 기구 사양 미기재", "heavy": false, "url": "https://wdygsports.com.tw/鳳山運動園區/", "srcType": "official", "date": null},
+          {"name": "苓雅運動中心 (공립)", "area": "링야구", "monthly": 1250, "dayPass": 50, "dayUnit": "시간당", "equip": "시간제 NT$50, 월권 NT$1,250. 기구 사양 미기재", "heavy": false, "url": "https://wdygsports.com.tw/苓雅運動中心/", "srcType": "official", "date": null},
+          {"name": "THEGYM 有家健身", "area": "싼민구, 신싱구, 쭤잉구", "monthly": 600, "dayPass": 200, "equip": "회원 카드 NT$1,000 발급 후 월 NT$600, 비회원 1회 NT$200", "heavy": false, "url": "https://chichihso.com/kaohsiung-gym-recomendation/", "srcType": "guide", "date": "2026-01-01"},
+          {"name": "麋鹿健身", "area": "쭤잉구", "monthly": 1000, "dayPass": 150, "equip": "단월 NT$1,000, 1회 NT$150(다른 가이드는 NT$200)", "heavy": false, "url": "https://bookfastpos.com/venue-guide/articles-kaohsiung-gyms/", "srcType": "guide", "date": "2026-06-26"}
+        ],
+        "pt": {"min": 1199, "max": 2300, "est": 1500, "estNote": "가이드에 실린 12회권의 회당 가격(泓荒之力 12회 NT$18,000, Muku Gym 12회 회당 1,500)", "packs": "스튜디오 1:1 회당 NT$1,199~2,300. 12회 NT$18,000 등. 공식 요금표는 찾지 못함", "url": "https://bookfastpos.com/venue-guide/articles-kaohsiung-gyms/", "srcType": "guide", "date": "2026-06-26", "n": 2},
+        "localListing": ["591 租屋網", "https://rent.591.com.tw/list?region=17"],
+        "notes": ["고중량 기구가 글로 확인되는 헬스장은 찾지 못했습니다.", "공항은 MRT 홍선과 연결된다고 하나 요금·소요 시간은 확인하지 못했습니다."]
+      }
+    },
+    "unverified": ["외교부 여행경보", "90일 초과 시 비자 종류·수수료", "공항 이동 요금"]
+  },
+  "VN": {
+    "visa": {"freeDays": 45, "text": "한국 여권은 최대 45일 무비자 체류(2023-08-15 시행). 46~90일은 입국 전에 전자비자(e-visa, 최대 90일)를 받아야 합니다. 전자비자 수수료는 단수 25달러, 복수 50달러로 안내되나 정부 포털 본문에서는 확인하지 못했습니다.", "srcUrl": "https://www.vietnam.travel/kr/plan-your-trip/visa-requirements", "srcType": "official", "date": null, "srcName": "베트남 관광청 공식 포털"},
+    "over": {"untilDay": 90, "feeUSD": 25, "srcUrl": "https://www.vietnamtourism.com/ko/vietnam-visa-exemptions-which-nationalities-can-enter-visa-f", "srcType": "unofficial", "date": "2026-10-24"},
+    "arrivalForm": {"name": "사전 입국 신고 (Pre-Arrival Information)", "url": "https://prearrival.immigration.gov.vn/", "fee": 0, "when": "도착 72시간 전부터 온라인 제출 후 QR 저장. 다낭·깜란(나트랑) 공항 적용", "srcUrl": "https://visasnews.com/en/vietnam-expands-pre-arrival-information-system-to-cam-ranh-airport/", "srcType": "guide", "date": "2026-06-22"},
+    "steps": [["체류 일수 확인", "45일 이내면 무비자, 46~90일이면 출발 전에 전자비자를 공식 포털에서 신청합니다."], ["사전 입국 신고", "도착 72시간 전부터 공식 사이트에서 무료로 제출하고 QR 코드를 저장합니다."], ["입국심사", "여권과 QR 코드(전자비자 소지자는 출력본 또는 화면)를 제시합니다."], ["수하물 수취와 세관", "신고할 물품이 없으면 그대로 나갑니다."]],
+    "cautions": [["사전 입국 신고는 비자가 아닙니다. 무비자·전자비자와 별개로 제출해야 합니다.", "https://blog.wego.com/vietnam-digital-arrival-card/", "guide", "2026-05-11"], ["무비자 45일 뒤 출국했다가 다시 무비자로 들어올 때 30일 대기 규정이 적용되는지 자료가 엇갈립니다. 60일 안팎이면 처음부터 전자비자를 받는 편이 안전합니다.", "https://www.vietnamtourism.com/ko/vietnam-visa-exemptions-which-nationalities-can-enter-visa-f", "unofficial", "2026-10-24"], ["전자비자는 베트남 출입국관리국 공식 사이트에서만 신청하세요.", "https://www.vietnam.travel/kr/plan-your-trip/visa-requirements", "official", null]],
+    "esim": "https://www.airalo.com/vietnam-esim", "rideHail": ["Grab (차량 호출)", "https://www.grab.com/vn/en/"], "gymSearchLocal": "phòng gym", "embassyCheck": "주한 베트남 대사관, 주베트남 대한민국 대사관",
+    "cities": {
+      "da-nang": {
+        "gyms": [
+          {"name": "Pig Gym", "area": "미안(My An)", "monthly": 500000, "dayPass": 100000, "equip": "2개 층에 머신과 덤벨. 기구가 낡았다는 평", "heavy": false, "url": "https://gist.ly/youtube-summarizer/top-gyms-in-daang-prices-facilities-reviews", "srcType": "guide", "date": "2025-11-29"},
+          {"name": "Meon Sports Center", "area": "외국인 거주 지역", "monthly": 1000000, "dayPass": null, "equip": "전체 이용 1,000,000동. 덤벨·머신·벤치·유산소", "heavy": false, "url": "https://gist.ly/youtube-summarizer/top-gyms-in-daang-prices-facilities-reviews", "srcType": "guide", "date": "2025-11-29"},
+          {"name": "Elite Fitness", "area": "한강 인근", "monthly": 2500000, "dayPass": null, "equip": "단기 등록 월 2,500,000동(연 계약 시 월 약 750,000동). 새 기구, 슬레드 트랙. 다른 가이드는 월 800,000동부터로 적어 엇갈림", "heavy": false, "url": "https://gist.ly/youtube-summarizer/top-gyms-in-daang-prices-facilities-reviews", "srcType": "guide", "date": "2025-11-29", "flag": "conflict"},
+          {"name": "Ecstasy Gym", "area": "하이쩌우, 168 Phan Châu Trinh", "monthly": null, "dayPass": 70000, "equip": "덤벨 40kg, 스쿼트랙, 바벨 벤치. 2017년 글이라 현재 영업 여부와 가격 미확인", "heavy": true, "url": "https://travelgyms.blogspot.com/2017/01/vietnam-ecstasy-gym-nang.html", "srcType": "guide", "date": "2017-01-12"}
+        ],
+        "pt": null,
+        "localListing": ["Homedy", "https://homedy.com/cho-thue-can-ho-da-nang"],
+        "notes": ["PT 회당 요금은 찾지 못했습니다. 도시 구분 없는 베트남 일반 참고값은 중급 헬스장 450,000~750,000동/회입니다(CareerLink 2024-10-09).", "헬스장 가격은 유튜브 영상을 요약한 제3자 페이지 기준입니다."]
+      },
+      "nha-trang": {
+        "gyms": [
+          {"name": "Fit79 Gym Club", "area": "32 Bến Chợ", "monthly": null, "dayPass": 50000, "equip": "리뷰 기준 스쿼트랙 여러 대, 덤벨 37.5kg. 덥고 지저분하다는 평", "heavy": true, "url": "https://gymnavigator.com/gyms/103889/fit79-gym-club", "srcType": "guide", "date": null},
+          {"name": "ONLY GYM", "area": "나트랑", "monthly": 900000, "dayPass": null, "equip": "1개월 900,000동, 3개월 2,400,000동. 스쿼트랙·레그프레스. 1:1 PT가 있으나 가격 미기재", "heavy": false, "url": "https://www.daangn.com/kr/group-post/nnnbouc7fmbb/", "srcType": "guide", "date": null},
+          {"name": "Olympic Nha Trang Gym & Fitness", "area": "록토(이전 가능성 있음)", "monthly": null, "dayPass": 80000, "equip": "덤벨 35kg, 스쿼트랙, 바벨 벤치. 2017년 값", "heavy": true, "url": "https://travelgyms.blogspot.com/2017/01/vietnam-olympic-nha-trang-gym-fitness.html", "srcType": "guide", "date": "2017-01-14"},
+          {"name": "Nha Trang Fitness & Spa", "area": "떤럽, 6 Ngô Thời Nhiệm", "monthly": null, "dayPass": null, "equip": "머신 다수와 프리웨이트, 사우나. 가격 미기재", "heavy": false, "url": "https://mytour.vn/vi/blog/bai-viet/5-phong-tap-gym-tot-nhat-tai-nha-trang-mytour.html", "srcType": "guide", "date": "2026-10-15"}
+        ],
+        "pt": null,
+        "ptNote": "회당 요금 미확인. 2017년 블로그의 '개인 트레이너 월 2,400,000동'(회수 미기재)만 있음",
+        "localListing": ["Dot Property Vietnam", "https://www.dotproperty.com.vn/en/condos-for-rent/khanh-hoa/nha-trang"],
+        "notes": ["가이드(날짜 없음)의 일반 범위는 월 500,000~1,500,000동, 일일권 100,000~200,000동입니다."]
+      }
+    },
+    "unverified": ["외교부 여행경보", "두 도시의 PT 회당 요금", "전자비자 수수료의 정부 공식 확인", "무비자 재입국 30일 대기 규정", "공항 이동 요금"]
+  }
+}
