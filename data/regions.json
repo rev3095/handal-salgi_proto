@@ -1,6 +1,6 @@
 [
   {
-    "id": "chiang-mai", "nameKo": "치앙마이", "nameEn": "Chiang Mai", "country": "TH", "area": "산티탐·창푸악",
+    "id": "chiang-mai", "zone": "north", "nameKo": "치앙마이", "nameEn": "Chiang Mai", "country": "TH", "area": "산티탐·창푸악",
     "lat": 18.79, "lon": 98.98, "numbeoSlug": "Chiang-Mai", "airport": "CNX", "airbnbPlace": "Chiang-Mai--Thailand",
     "cityClass": "mid", "beachLevel": 0,
     "localListing": { "site": "FazWaz", "url": "https://www.fazwaz.com/condo-for-rent/thailand/chiang-mai" },
@@ -21,7 +21,7 @@
     ]
   },
   {
-    "id": "pattaya-jomtien", "nameKo": "파타야 좀티엔", "nameEn": "Pattaya (Jomtien)", "country": "TH", "area": "좀티엔 해변",
+    "id": "pattaya-jomtien", "zone": "gulf", "nameKo": "파타야 좀티엔", "nameEn": "Pattaya (Jomtien)", "country": "TH", "area": "좀티엔 해변",
     "lat": 12.89, "lon": 100.88, "numbeoSlug": "Pattaya", "airport": "BKK", "airbnbPlace": "Jomtien-Beach--Pattaya--Thailand",
     "cityClass": "mid", "beachLevel": 2,
     "localListing": { "site": "FazWaz", "url": "https://www.fazwaz.com/condo-for-rent/thailand/chon-buri/pattaya" },
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "id": "hua-hin", "nameKo": "후아힌", "nameEn": "Hua Hin", "country": "TH", "area": "시내·농깨",
+    "id": "hua-hin", "zone": "gulf", "nameKo": "후아힌", "nameEn": "Hua Hin", "country": "TH", "area": "시내·농깨",
     "lat": 12.57, "lon": 99.96, "numbeoSlug": "Hua-Hin", "airport": "BKK", "airbnbPlace": "Hua-Hin--Thailand",
     "cityClass": "small", "beachLevel": 2,
     "localListing": { "site": "FazWaz", "url": "https://www.fazwaz.com/condo-for-rent/thailand/prachuap-khiri-khan/hua-hin" },
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "id": "chiang-rai", "nameKo": "치앙라이", "nameEn": "Chiang Rai", "country": "TH", "area": "시내",
+    "id": "chiang-rai", "zone": "north", "nameKo": "치앙라이", "nameEn": "Chiang Rai", "country": "TH", "area": "시내",
     "lat": 19.91, "lon": 99.83, "numbeoSlug": "Chiang-Rai-Thailand", "airport": "CEI", "airbnbPlace": "Chiang-Rai--Thailand",
     "cityClass": "small", "beachLevel": 0,
     "localListing": { "site": "FazWaz", "url": "https://www.fazwaz.com/condo-for-rent/thailand/chiang-rai" },
@@ -77,7 +77,7 @@
     "localRent": []
   },
   {
-    "id": "udon-thani", "nameKo": "우돈타니", "nameEn": "Udon Thani", "country": "TH", "area": "시내",
+    "id": "udon-thani", "zone": "isan", "nameKo": "우돈타니", "nameEn": "Udon Thani", "country": "TH", "area": "시내",
     "lat": 17.41, "lon": 102.79, "numbeoSlug": "Udon-Thani", "airport": "UTH", "airbnbPlace": "Udon-Thani--Thailand",
     "cityClass": "small", "beachLevel": 0,
     "localListing": { "site": "FazWaz", "url": "https://www.fazwaz.com/condo-for-rent/thailand/udon-thani" },
@@ -94,7 +94,7 @@
     "localRent": []
   },
   {
-    "id": "cebu-city", "nameKo": "세부시티", "nameEn": "Cebu City", "country": "PH", "area": "IT 파크·만다우에",
+    "id": "cebu-city", "zone": "visayas", "nameKo": "세부시티", "nameEn": "Cebu City", "country": "PH", "area": "IT 파크·만다우에",
     "lat": 10.32, "lon": 123.89, "numbeoSlug": "Cebu", "airport": "CEB", "airbnbPlace": "Cebu-City--Philippines",
     "cityClass": "big", "beachLevel": 1,
     "localListing": { "site": "Dot Property", "url": "https://www.dotproperty.com.ph/condos-for-rent/cebu/cebu-city" },
@@ -113,7 +113,7 @@
     ]
   },
   {
-    "id": "dumaguete", "nameKo": "두마게테", "nameEn": "Dumaguete", "country": "PH", "area": "시내·시불란",
+    "id": "dumaguete", "zone": "visayas", "nameKo": "두마게테", "nameEn": "Dumaguete", "country": "PH", "area": "시내·시불란",
     "lat": 9.31, "lon": 123.31, "numbeoSlug": "Dumaguete", "airport": "DGT", "airbnbPlace": "Dumaguete--Philippines",
     "cityClass": "small", "beachLevel": 1,
     "localListing": { "site": "Dot Property", "url": "https://www.dotproperty.com.ph/condos-for-rent/negros-oriental/dumaguete" },
@@ -132,7 +132,7 @@
     ]
   },
   {
-    "id": "davao", "nameKo": "다바오", "nameEn": "Davao", "country": "PH", "area": "시내",
+    "id": "davao", "zone": "mindanao", "nameKo": "다바오", "nameEn": "Davao", "country": "PH", "area": "시내",
     "lat": 7.07, "lon": 125.61, "numbeoSlug": "Davao", "airport": "DVO", "airbnbPlace": "Davao-City--Philippines",
     "cityClass": "big", "beachLevel": 1,
     "localListing": { "site": "Dot Property", "url": "https://www.dotproperty.com.ph/condos-for-rent/davao-del-sur/davao-city" },
@@ -149,7 +149,7 @@
     "localRent": []
   },
   {
-    "id": "iloilo", "nameKo": "일로일로", "nameEn": "Iloilo", "country": "PH", "area": "시내",
+    "id": "iloilo", "zone": "visayas", "nameKo": "일로일로", "nameEn": "Iloilo", "country": "PH", "area": "시내",
     "lat": 10.72, "lon": 122.56, "numbeoSlug": "Iloilo", "airport": "ILO", "airbnbPlace": "Iloilo-City--Philippines",
     "cityClass": "mid", "beachLevel": 1,
     "localListing": { "site": "Dot Property", "url": "https://www.dotproperty.com.ph/condos-for-rent/iloilo/iloilo-city" },
@@ -166,7 +166,7 @@
     "localRent": []
   },
   {
-    "id": "bacolod", "nameKo": "바콜로드", "nameEn": "Bacolod", "country": "PH", "area": "시내",
+    "id": "bacolod", "zone": "visayas", "nameKo": "바콜로드", "nameEn": "Bacolod", "country": "PH", "area": "시내",
     "lat": 10.68, "lon": 122.95, "numbeoSlug": "Bacolod", "airport": "BCD", "airbnbPlace": "Bacolod--Philippines",
     "cityClass": "mid", "beachLevel": 1,
     "localListing": { "site": "Dot Property", "url": "https://www.dotproperty.com.ph/condos-for-rent/negros-occidental/bacolod" },

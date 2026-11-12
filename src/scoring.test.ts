@@ -126,6 +126,12 @@ describe("나라 설정(data/countries.json)", () => {
     expect(toManwon(10000, "TH")).toBeCloseTo(40, 6);
     expect(toManwon(10000, "PH")).toBeCloseTo(21.3, 6);
   });
+  it("모든 지역은 자기 나라에 정의된 권역에 속하고 좌표가 있다", () => {
+    for (const r of regions) {
+      expect(countries[r.country].zones[r.zone], r.id).toBeTruthy();
+      expect(Math.abs(r.lat) <= 90 && Math.abs(r.lon) <= 180, r.id).toBe(true);
+    }
+  });
   it("비자 단계는 untilDay 이하인 첫 단계를 고르고, 넘으면 마지막 단계", () => {
     // 가상의 나라: 45일 무비자, 90일까지 연장 1회, 그 뒤는 비자 필요
     const tiers: VisaTier[] = [

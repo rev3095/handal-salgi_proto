@@ -42,6 +42,8 @@ src/
   InputForm.tsx  조건 입력
   Result.tsx     추천 결과, 비용 차트
   Detail.tsx     지역 상세
+  Regions.tsx    지역 화면(지도 + 권역별 목록)
+  MapView.tsx    지도(OpenStreetMap + Leaflet)
   Method.tsx     계산식·신뢰도 설명
   Plan.tsx       예약 준비(단계별 조회·예약 링크, 상태·실제 금액 기록)
 public/      PWA 매니페스트, 아이콘, 서비스 워커
@@ -81,7 +83,7 @@ npm run check
 
 ### 지역 추가 (이미 있는 나라)
 
-1. `data/regions.json`에 항목을 추가합니다. `country`는 `countries.json`에 있는 코드, 그 밖에 좌표 `lat`·`lon`, Numbeo 주소 이름 `numbeoSlug`, 에어비앤비 지역 문자열 `airbnbPlace`, 도착 공항 `airport`가 필요합니다.
+1. `data/regions.json`에 항목을 추가합니다. `country`는 `countries.json`에 있는 코드, `zone`은 그 나라 `zones`에 있는 권역, 그 밖에 좌표 `lat`·`lon`, Numbeo 주소 이름 `numbeoSlug`, 에어비앤비 지역 문자열 `airbnbPlace`, 도착 공항 `airport`가 필요합니다.
 2. 같은 id로 `data/flights.json`의 `routes`와 `data/gyms.json`의 `regions`에 넣습니다. 별도 발권(`access: "separate"`)이면 `via`에 국제선 도착 공항과 국내선 출발 공항을 적습니다.
 3. `npm run data:fetch`로 기후·치안을 받고 `npm run verify`를 돌립니다.
 
@@ -91,6 +93,7 @@ npm run check
 
 1. **`data/countries.json`**에 나라 코드(예: `VN`)로 항목을 추가합니다.
    - `nameKo`, `currency`(ISO 통화 코드), `currencyKo`(화면에 쓰는 통화 이름)
+   - `zones`: 큰 권역의 id와 이름(예: `"north": "북부"`). 지역 화면의 권역 구분과 지도 필터에 쓰입니다
    - `visa.tiers`: 체류일수(입국일 포함) 구간별 단계. 각 단계에 `untilDay`(그 날까지, 마지막 단계는 `null`), `score`(비자 편의 0~100), `fee`(현지 통화, 누적 금액), `text`. 선택 항목은 `uncertain`(미확정이면 true), `warning`·`short`(미확정일 때 문구), `feeNote`, `stayHint`(조건 입력 화면 안내), `avoidTip`(상세 화면의 일정 조정 안내)
    - `returnTicketNote`, `gymSearchLocal`(지도 검색용 현지어), `links.esim`, `links.rideHail`
 2. **`data/entry.json`의 `countries`**에 같은 코드로 입국 절차를 적습니다: `visa`(설명 문장, 출처 `src`, 날짜, 표본 `n`), `arrivalForm`, `steps`, `cautions`, `telecom`, `transport`, `embassyCheck`. 기존 나라 항목을 복사해 고치면 됩니다.

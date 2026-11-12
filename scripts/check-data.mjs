@@ -41,6 +41,7 @@ for (const [code, c] of Object.entries(countries)) {
   else for (const k of ["visa", "arrivalForm", "steps", "cautions", "telecom", "transport", "embassyCheck"]) if (!e[k]) errors.push(`entry.countries.${code}: ${k} 없음`);
 }
 for (const r of regions) {
+  if (countries[r.country] && !countries[r.country].zones?.[r.zone]) errors.push(`${r.id}: countries.json 의 ${r.country}.zones 에 없는 권역 "${r.zone}"`);
   if (!countries[r.country]) errors.push(`${r.id}: countries.json 에 없는 나라 "${r.country}"`);
   if (flights.routes[r.id]?.access === "separate" && !flights.routes[r.id].via) errors.push(`${r.id}: 별도 발권인데 flights.json 에 via(경유 공항) 없음`);
   if (!flights.routes[r.id]) errors.push(`${r.id}: flights.json 에 경로 없음`);

@@ -2,6 +2,7 @@
   "_설명": "나라별 설정. 계산(통화, 비자 단계)과 링크(eSIM, 차량 호출)에 쓰입니다. 입국 절차 문장은 entry.json 의 countries 에 같은 코드로 둡니다. 나라를 추가하는 방법은 README '나라 추가' 참고.",
   "TH": {
     "nameKo": "태국",
+    "zones": { "north": "북부", "isan": "이산(동북부)", "gulf": "타이만 연안" },
     "currency": "THB",
     "currencyKo": "바트",
     "visa": {
@@ -20,6 +21,7 @@
   },
   "PH": {
     "nameKo": "필리핀",
+    "zones": { "visayas": "비사야", "mindanao": "민다나오" },
     "currency": "PHP",
     "currencyKo": "페소",
     "visa": {

@@ -7,12 +7,14 @@ import {
 import { ACCESS_LABEL, imputedPt, stayClimate, visaInfo, type Prefs, type RegionResult } from "./scoring";
 import { flightLinks, lodgingLinks, mapsSearchUrl } from "./links";
 import { CostTable, ScoreBreakdown } from "./Result";
+import { MapView } from "./MapView";
+import { zoneKo } from "./data";
 import { Bar, Cite, ExtLink, Section, Val, fmt, man } from "./ui";
 
 interface Props { region: Region; result: RegionResult; prefs: Prefs; total: number }
 
 const TABS = [
-  ["sum", "요약"], ["flight", "항공"], ["home", "숙소"], ["gym", "헬스장·PT"], ["life", "생활"], ["entry", "비자·입국"], ["check", "준비물"], ["after", "도착 후"],
+  ["sum", "요약"], ["map", "위치"], ["flight", "항공"], ["home", "숙소"], ["gym", "헬스장·PT"], ["life", "생활"], ["entry", "비자·입국"], ["check", "준비물"], ["after", "도착 후"],
 ] as const;
 
 function Checklist({ storageKey, groups }: { storageKey: string; groups: { title: string; items: string[] }[] }) {
@@ -116,6 +118,21 @@ export function Detail({ region: r, result, prefs, total }: Props) {
           </div>
         </div>
         <p className="hint">장단점 문장의 근거: <Cite d={factDatum("report-living", meta.collectedAt)} /></p>
+      </Section>
+
+      <Section id="sec-map" title="위치" sub={`${countryKo(r.country)} · ${zoneKo(r)} · ${r.area}`}>
+        <MapView
+          height={300}
+          singleZoom={11}
+          ariaLabel={`${r.nameKo} 지도`}
+          pins={[{ id: r.id, lat: r.lat, lon: r.lon, label: "●", title: `${r.nameKo} (${r.nameEn})`, lines: [r.area], tone: "top", actions: [{ label: "구글 지도", href: mapsSearchUrl(r.nameEn), external: true }] }]}
+        />
+        <div className="linkgrid">
+          <ExtLink href={mapsSearchUrl(r.nameEn)} hint="구글 지도에서 동네·거리 보기">{r.nameKo} 지도 열기</ExtLink>
+          <ExtLink href={mapsSearchUrl(`gym in ${r.nameEn}`)} hint="헬스장 위치와 후기">헬스장 지도</ExtLink>
+          <ExtLink href={`https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(`${r.airport} airport`)}&destination=${encodeURIComponent(r.nameEn)}`} hint="공항에서 가는 길">{r.airport} 공항 → {r.nameKo}</ExtLink>
+        </div>
+        <p className="hint">핀은 도시 중심 좌표입니다. 헬스장·숙소의 정확한 위치는 구글 지도에서 확인하세요.</p>
       </Section>
 
       <Section id="sec-flight" title="항공" sub={`조사 조건: ${flights.origin} 출발, ${flights.out} 출국 ~ ${flights.back} 귀국 왕복`}>

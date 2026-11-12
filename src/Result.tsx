@@ -3,6 +3,7 @@ import { countryKo } from "./data";
 import { COST_KEYS, COST_LABEL, FACTORS, reasons, type Prefs, type RegionResult, type CostKey } from "./scoring";
 import { Bar, Cite, ExtLink, Section, fmt, man } from "./ui";
 import { flightLinks, lodgingLinks } from "./links";
+import { ResultsMap } from "./Regions";
 
 interface Props { prefs: Prefs; results: RegionResult[]; go: (hash: string) => void }
 
@@ -248,6 +249,10 @@ export function Result({ prefs, results, go }: Props) {
 
       <Section title="10개 지역 총비용 비교" sub={`${top.nights}박 기준, 종합 점수 순`}>
         <CostChart results={results} budget={prefs.budget} highlight={top.region.id} />
+      </Section>
+
+      <Section title="지도에서 보기" sub="숫자는 종합 순위입니다. 핀을 누르면 비용과 점수가 나옵니다.">
+        <ResultsMap results={results} height={340} />
       </Section>
 
       <Section title="전체 순위" sub="가성비 = (가심비 ÷ 총비용)을 후보 중 최고값이 100이 되게 환산한 값">

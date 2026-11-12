@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
-import { regions, regionById, countryKo, countryNames, meta } from "./data";
+import { regions, regionById, countryNames, meta } from "./data";
 import { DEFAULT_PREFS, computeAll, type Prefs } from "./scoring";
 import { InputForm } from "./InputForm";
 import { Result } from "./Result";
 import { Detail } from "./Detail";
 import { Method } from "./Method";
 import { Plan } from "./Plan";
-import { Bar, Section, man } from "./ui";
+import { Regions } from "./Regions";
 
 const KEY = "handal-prefs-v1";
 
@@ -49,31 +49,7 @@ export default function App() {
   else if (route === "region" && id && regionById(id)) {
     const r = regionById(id)!;
     page = <Detail key={id} region={r} result={results.find((x) => x.region.id === id)!} prefs={prefs} total={results.filter((x) => !x.excluded).length} />;
-  } else if (route === "regions")
-    page = (
-      <div className="stack">
-        <div className="hero">
-          <h1>지역 {regions.length}곳</h1>
-          <p>현재 조건으로 계산한 종합 점수 순입니다. 조사일 {meta.collectedAt}.</p>
-        </div>
-        <Section title="전체 지역">
-          <div className="ranklist">
-            {results.map((r) => (
-              <a className={`rank${r.excluded ? " dim" : ""}`} key={r.region.id} href={`#/region/${r.region.id}`}>
-                <span className="rank-n">{r.excluded ? "제외" : r.rank}</span>
-                <span className="rank-main">
-                  <b>{r.region.nameKo}</b> <small>{countryKo(r.region.country)} · {man(r.total)}</small>
-                  <span className="hint">{r.region.summary}</span>
-                  <Bar value={r.gaseongbi} cls="f-val" label="가성비" />
-                  <Bar value={r.gasimbi} cls="f-sat" label="가심비" />
-                </span>
-                <span className="rank-score">{r.excluded ? "—" : r.final.toFixed(1)}</span>
-              </a>
-            ))}
-          </div>
-        </Section>
-      </div>
-    );
+  } else if (route === "regions") page = <Regions results={results} />;
   else if (route === "method") page = <Method prefs={prefs} />;
   else if (route === "plan") page = <Plan prefs={prefs} results={results} regionId={id && regionById(id) ? id : undefined} go={go} />;
   else page = <InputForm prefs={prefs} onChange={setPrefs} onSubmit={() => go("#/result")} />;

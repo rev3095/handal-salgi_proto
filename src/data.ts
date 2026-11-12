@@ -15,6 +15,8 @@ export type Country = string;
 export interface VisaTier { untilDay: number | null; score: number; fee: number; text: string; uncertain?: boolean; short?: string; warning?: string; feeNote?: string; stayHint?: string; avoidTip?: string }
 export interface CountryConfig {
   nameKo: string; currency: string; currencyKo: string;
+  /** 큰 권역: id → 이름 */
+  zones: Record<string, string>;
   visa: { tiers: VisaTier[] };
   returnTicketNote: string; gymSearchLocal: string;
   links: { esim: { label: string; url: string }; rideHail: { label: string; url: string } };
@@ -40,7 +42,7 @@ export interface Datum {
 
 export interface Listing { name: string; url: string; price: number; rating: number | null; reviews: number }
 export interface Region {
-  id: string; nameKo: string; nameEn: string; country: Country; area: string;
+  id: string; nameKo: string; nameEn: string; country: Country; /** 나라 안의 큰 권역. countries.json 의 zones 키 */ zone: string; area: string;
   lat: number; lon: number; numbeoSlug: string; airport: string; airbnbPlace: string;
   cityClass: "big" | "mid" | "small"; beachLevel: 0 | 1 | 2;
   localListing: { site: string; url: string };
@@ -109,6 +111,7 @@ export const regionById = (id: string) => regions.find((r) => r.id === id);
 export const curOf = (c: Country) => countries[c].currency;
 export const curKo = (c: Country) => countries[c].currencyKo;
 export const countryKo = (c: Country) => countries[c].nameKo;
+export const zoneKo = (r: Region) => countries[r.country].zones[r.zone] ?? r.zone;
 /** 현지 통화 금액 → 만원 */
 export const toManwon = (amount: number, country: Country) => (amount * fx.krwPer[curOf(country)]) / 10000;
 
