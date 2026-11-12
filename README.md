@@ -21,6 +21,7 @@ npm run dev
 | 명령 | 하는 일 |
 | --- | --- |
 | `npm run dev` | 개발 서버 |
+| `npm run editor` | 개발 서버를 띄우고 데이터 편집기(`/editor.html`)를 엶 |
 | `npm run build` | 타입 검사 후 `dist/`에 정적 파일 생성 (아무 정적 호스팅에나 올릴 수 있음) |
 | `npm run preview` | 빌드 결과 미리 보기 |
 | `npm run check` | 시드 데이터 점검(지역별 항목 누락, 등록되지 않은 출처 id) |
@@ -34,7 +35,7 @@ npm run dev
 ```
 data/        시드 데이터 (JSON). 나라별 규칙은 countries.json
 docs/        PRD, 기획서, 데이터 출처와 신뢰도
-scripts/     데이터 갱신·점검 스크립트
+scripts/     데이터 갱신·점검 스크립트, 편집기 저장 API(editor-plugin.mjs)
 src/
   data.ts        JSON 읽기, 출처 달린 값(Datum) 만들기
   scoring.ts     총비용, 가심비, 가성비, 종합 점수
@@ -47,6 +48,7 @@ src/
   MapView.tsx    지도(OpenStreetMap + Leaflet)
   Method.tsx     계산식·신뢰도 설명
   Plan.tsx       예약 준비(단계별 조회·예약 링크, 상태·실제 금액 기록)
+  editor/        데이터 편집기(editor.html, 개발 서버 전용)
 public/      PWA 매니페스트, 아이콘, 서비스 워커
 ```
 
@@ -81,6 +83,24 @@ npm run data:fetch
 ```bash
 npm run check
 ```
+
+### 데이터 편집기
+
+JSON 을 직접 고치지 않고 브라우저에서 고칠 수 있습니다.
+
+```bash
+npm run editor
+```
+
+브라우저에 http://localhost:5190/editor.html 이 열립니다(포트가 쓰이고 있으면 터미널에 나온 번호). 이미 `npm run dev` 를 띄워 두었다면 그 주소 뒤에 `/editor.html` 을 붙여 열면 됩니다.
+
+- 왼쪽에서 `data/` 의 JSON 파일을 고릅니다. 새로 생긴 파일(예: `ui.json`)도 자동으로 목록에 나옵니다.
+- 탭: **양식**(regions·countries·sources 전용), **글자만**(문장만 모아 고치기, ui.json 기본), **전체 항목**(어떤 파일이든 트리로), **JSON 원문**(문법 오류가 난 줄을 빨갛게 표시).
+- 숫자 칸을 비우면 `null`(미확인)로 저장됩니다. 0 을 넣지 마세요.
+- **점검 후 저장**을 누르면 `npm run check` 와 같은 규칙(`scripts/check-data-lib.mjs`)으로 점검하고, 오류가 있으면 저장하지 않습니다. 고친 곳만 보고 0 으로 바꾼 값, 숫자를 바꿨는데 그대로인 조사 날짜, 비어 있는 출처 id, 사라진 `{중괄호}` 자리표시도 경고합니다.
+- 저장하면 2칸 들여쓰기로 쓰고, 덮어쓰기 전 원본을 `data/.backup/파일이름.시각.json` 에 남깁니다(git 에는 올라가지 않음). 되돌리려면 백업 파일을 원래 이름으로 복사합니다.
+- 저장 API(`/__editor/...`)는 `vite` 개발 서버에만 붙고, `data/` 바로 아래 `.json` 파일만 읽고 씁니다. `npm run build` 결과물에는 편집기가 들어가지 않습니다.
+- 저장한 뒤에도 커밋 전에는 `npm run verify` 를 돌리세요.
 
 ### 지역 추가 (이미 있는 나라)
 
