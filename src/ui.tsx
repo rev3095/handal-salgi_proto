@@ -75,9 +75,9 @@ export function ExtLink({ href, children, hint }: { href: string; children: Reac
   );
 }
 
-export function Section({ title, children, id, sub }: { title: string; children: ReactNode; id?: string; sub?: string }) {
+export function Section({ title, children, id, sub, className }: { title: string; children: ReactNode; id?: string; sub?: string; className?: string }) {
   return (
-    <section className="card" id={id}>
+    <section className={className ? `card ${className}` : "card"} id={id}>
       <h2>{title}</h2>
       {sub && <p className="sub">{sub}</p>}
       {children}

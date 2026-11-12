@@ -6,7 +6,8 @@ import {
 } from "./data";
 import { ACCESS_LABEL, imputedPtInfo, stayClimate, visaInfo, type Prefs, type RegionResult } from "./scoring";
 import { flightLinks, lodgingLinks, mapsSearchUrl } from "./links";
-import { CostTable, ScoreBreakdown } from "./Result";
+import { CostTable, ScoreBreakdown, destCode } from "./Result";
+import { ui } from "./copy";
 import { MapView } from "./MapView";
 import { zoneKo } from "./data";
 import { Bar, Cite, ExtLink, Section, Val, fmt, man } from "./ui";
@@ -66,12 +67,27 @@ export function Detail({ region: r, result, prefs, total }: Props) {
   return (
     <div className="stack">
       <section className="card pick">
-        <p className="eyebrow">
-          {countryKo(r.country)} · {result.excluded ? "조건에서 제외됨" : `종합 ${result.rank}위 / ${total}곳`}
-        </p>
-        <h1>
-          {r.nameKo} <small>{r.nameEn} · {r.area}</small>
-        </h1>
+        <div className="arrive">
+          <div className="arrive-top">
+            <span>{ui.pages.detail.kicker}</span>
+            <span>{countryKo(r.country)} · {zoneKo(r)}</span>
+          </div>
+          <div className="arrive-main">
+            <span className="arrive-code">{destCode(r)}</span>
+            <h1 className="arrive-city">
+              {r.nameKo} <small>{r.nameEn} · {r.area}</small>
+            </h1>
+            <span className="arrive-rank">
+              {result.excluded ? <>조건에서<br />제외</> : <><b>{result.rank}</b><small>위 / {total}곳</small></>}
+            </span>
+          </div>
+          <dl className="arrive-meta">
+            <div><dt>총비용</dt><dd>{man(result.total)}</dd></div>
+            <div><dt>종합</dt><dd>{result.excluded ? "—" : result.final.toFixed(1)}</dd></div>
+            <div><dt>체류</dt><dd>{result.nights}박</dd></div>
+            <div><dt>입국</dt><dd>{visa.feeLocal > 0 ? "비자 비용 있음" : "비자 비용 없음"}</dd></div>
+          </dl>
+        </div>
         <p>{r.summary}</p>
         {result.excluded && <p className="warn">{result.excluded}</p>}
         <div className="linkrow">

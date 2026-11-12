@@ -2,6 +2,7 @@ import { meta, fx, countries, countryCodes, type SourceType } from "./data";
 import { TYPE_POINTS, GRADE_CUTS, GRADE_DESC, type Grade } from "./confidence";
 import { FACTORS, type Prefs } from "./scoring";
 import { Section } from "./ui";
+import { ui } from "./copy";
 
 export function Method({ prefs }: { prefs: Prefs }) {
   const types = Object.keys(TYPE_POINTS) as SourceType[];
@@ -19,7 +20,8 @@ export function Method({ prefs }: { prefs: Prefs }) {
   return (
     <div className="stack">
       <div className="hero">
-        <h1>계산식과 신뢰도 규칙</h1>
+        <p className="kicker">{ui.pages.method.kicker}</p>
+        <h1>{ui.pages.method.title}</h1>
         <p>추천은 아래 식 그대로 계산합니다. 숨은 보정값은 없습니다.</p>
       </div>
 

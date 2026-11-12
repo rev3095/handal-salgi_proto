@@ -15,11 +15,26 @@
     "skip": "건너뛰기"
   },
   "nav": {
-    "input": { "ko": "조건", "en": "Check-in" },
-    "result": { "ko": "추천", "en": "Boarding" },
-    "regions": { "ko": "지역", "en": "Destinations" },
-    "plan": { "ko": "예약", "en": "Booking" },
-    "method": { "ko": "계산식", "en": "Info" }
+    "input": {
+      "ko": "조건",
+      "en": "Check-in"
+    },
+    "result": {
+      "ko": "추천",
+      "en": "Boarding"
+    },
+    "regions": {
+      "ko": "지역",
+      "en": "Destinations"
+    },
+    "plan": {
+      "ko": "예약",
+      "en": "Booking"
+    },
+    "method": {
+      "ko": "계산식",
+      "en": "Info"
+    }
   },
   "home": {
     "kicker": "CHECK-IN · 탑승 수속",
@@ -38,5 +53,22 @@
   "footer": [
     "{countries} {count}개 지역 · 조사일 {date} · 결제·로그인·개인정보 수집 없음. 예약과 결제는 외부 사이트에서 이뤄집니다.",
     "가격은 조회 시점의 값이며 수시로 바뀝니다. 비자·입국 규정은 출국 전에 대사관과 공식 사이트에서 다시 확인하세요."
-  ]
+  ],
+  "pages": {
+    "detail": {
+      "kicker": "ARRIVAL · 도착 안내"
+    },
+    "regions": {
+      "kicker": "DESTINATIONS · 목적지",
+      "title": "지역 {count}곳"
+    },
+    "plan": {
+      "kicker": "BOARDING STEPS · 탑승 수속",
+      "title": "예약 준비"
+    },
+    "method": {
+      "kicker": "INFORMATION · 안내",
+      "title": "계산식과 신뢰도 규칙"
+    }
+  }
 }

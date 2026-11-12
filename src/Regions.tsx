@@ -5,6 +5,8 @@ import type { RegionResult } from "./scoring";
 import { MapView, type Pin } from "./MapView";
 import { mapsSearchUrl } from "./links";
 import { Bar, Section, man } from "./ui";
+import { ui, t } from "./copy";
+import { destCode } from "./Result";
 
 export function regionPin(r: RegionResult, top: boolean): Pin {
   const g = r.region;
@@ -58,7 +60,8 @@ export function Regions({ results }: { results: RegionResult[] }) {
   return (
     <div className="stack">
       <div className="hero">
-        <h1>지역 {regions.length}곳</h1>
+        <p className="kicker">{ui.pages.regions.kicker}</p>
+        <h1>{t(ui.pages.regions.title)}</h1>
         <p>지도의 숫자는 현재 조건으로 계산한 종합 순위입니다. 핀을 누르면 비용과 점수가 나옵니다. 조사일 {meta.collectedAt}.</p>
       </div>
 
@@ -97,7 +100,7 @@ export function Regions({ results }: { results: RegionResult[] }) {
                   <a className={`rank${r.excluded ? " dim" : ""}`} key={r.region.id} href={`#/region/${r.region.id}`}>
                     <span className="rank-n">{r.excluded ? "제외" : r.rank}</span>
                     <span className="rank-main">
-                      <b>{r.region.nameKo}</b> <small>{r.region.area} · {man(r.total)}</small>
+                      <span className="code-chip">{destCode(r.region)}</span> <b>{r.region.nameKo}</b> <small>{r.region.area} · {man(r.total)}</small>
                       <span className="hint">{r.region.summary}</span>
                       <Bar value={r.gaseongbi} cls="f-val" label="가성비" />
                       <Bar value={r.gasimbi} cls="f-sat" label="가심비" />

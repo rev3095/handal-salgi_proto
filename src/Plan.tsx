@@ -6,6 +6,7 @@ import { countries, countryKo, entry, flights, gyms, toManwon, type Region } fro
 import { visaInfo, type Prefs, type RegionResult } from "./scoring";
 import { esimLinks, flightLinks, gymLinks, insuranceLinks, lodgingLinks, transportLinks, type LinkItem } from "./links";
 import { ExtLink, Section, fmt, man } from "./ui";
+import { ui } from "./copy";
 
 type Status = "todo" | "looked" | "booked" | "skip";
 const STATUS_LABEL: Record<Status, string> = { todo: "할 일", looked: "조회함", booked: "예약 완료", skip: "필요 없음" };
@@ -204,7 +205,8 @@ export function Plan({ prefs, results, regionId, go }: Props) {
   return (
     <div className="stack">
       <div className="hero">
-        <h1>예약 준비</h1>
+        <p className="kicker">{ui.pages.plan.kicker}</p>
+        <h1>{ui.pages.plan.title}</h1>
         <p>
           한 지역을 정해 예약 순서대로 조회하고, 예약을 마치면 실제 결제 금액을 적어 두세요. 결제는 각 사이트에서 하며, 이 앱은 아무것도 결제하거나 전송하지 않습니다.
         </p>
@@ -257,7 +259,7 @@ export function Plan({ prefs, results, regionId, go }: Props) {
         const s = stateOf(st.id, st.notNeeded);
         const overdue = st.due && s.status !== "booked" && s.status !== "skip" && st.due < now;
         return (
-          <Section key={st.id} id={`step-${st.id}`} title={`${i + 1}. ${st.title}`}>
+          <Section key={st.id} id={`step-${st.id}`} title={`${i + 1}. ${st.title}`} className={`plan-card s-${s.status}`}>
             <div className={`plan-step s-${s.status}`}>
               <p className="sub">
                 {st.when}
