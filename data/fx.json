@@ -1,0 +1,7 @@
+{
+ "source": "er-api",
+ "fetchedAt": "2026-11-12",
+ "rateDate": "2026-11-11",
+ "usd": { "KRW": 1341.69, "THB": 33.55, "PHP": 63.02 },
+ "krwPer": { "THB": 40.0, "PHP": 21.3, "KRW": 1 }
+}

@@ -1,0 +1,150 @@
+// 정적 JSON 시드 데이터를 읽어 타입을 붙이고, 화면에서 쓰는 '출처 달린 값(Datum)'으로 바꿉니다.
+import regionsJson from "../data/regions.json";
+import sourcesJson from "../data/sources.json";
+import fxJson from "../data/fx.json";
+import flightsJson from "../data/flights.json";
+import gymsJson from "../data/gyms.json";
+import entryJson from "../data/entry.json";
+import climateJson from "../data/climate.json";
+import safetyJson from "../data/safety.json";
+
+export type Country = "TH" | "PH";
+export type SourceType = "official" | "stat" | "listing" | "guide" | "unofficial";
+export type Flag = "conflict" | "stale" | "imputed";
+
+/** 출처·날짜·표본이 붙은 값 하나. v 가 null 이면 '미확인'입니다. */
+export interface Datum {
+  v: number | null;
+  unit: string;
+  src: string | null;
+  url?: string | null;
+  date?: string | null;
+  dateLabel?: string;
+  n?: number | null;
+  nNote?: string;
+  flag?: Flag;
+  note?: string;
+  /** 숫자가 아닌 사실(문장)에 등급만 붙일 때 true */
+  known?: boolean;
+}
+
+export interface Listing { name: string; url: string; price: number; rating: number | null; reviews: number }
+export interface Region {
+  id: string; nameKo: string; nameEn: string; country: Country; area: string;
+  lat: number; lon: number; numbeoSlug: string; airport: string; airbnbPlace: string;
+  cityClass: "big" | "mid" | "small"; beachLevel: 0 | 1 | 2;
+  localListing: { site: string; url: string };
+  numbeo: { date: string; n: number; nNote: string; rentCenter: number; rentOutside: number; gym: number; gymRange: number[] | null; meal: number; chickenKrw: number | null };
+  airbnb: { n: number | null; nNote: string; low: number | null; median: number; high: number | null; listings: Listing[] };
+  lodging: { reviewedBudget: boolean; monthlyDirect: boolean | null; supplyHigh: boolean };
+  summary: string; pros: string[]; cons: string[];
+  localRent: { text: string; src: string; date: string | null; n?: number; url?: string }[];
+}
+export interface Gym {
+  name: string; area: string; dayPass: number[] | null; monthly: number | null; monthlyRange?: (number | null)[];
+  equip: string; heavy: boolean; src?: string; date?: string; n?: number; url?: string; flag?: Flag;
+}
+export interface Pt {
+  status: "official" | "guide" | "included" | "onsite" | "unknown";
+  perSession: number[] | null; est: number | null; estNote?: string; includedMonthly?: number;
+  packs: string; src: string | null; src2?: string; date: string | null; dateLabel?: string; n: number | null; flag?: Flag; flagNote?: string;
+}
+export interface GymRegion {
+  listSrc?: string[]; listDate?: string; listDateLabel?: string; listN?: number; listNote?: string;
+  gyms: Gym[]; pt: Pt; notes: string[];
+}
+export interface FlightRoute {
+  dest: string; access: "direct" | "direct-bus" | "connect" | "separate";
+  cheapest: { price: number; route: string };
+  alts: { price: number; route: string }[];
+  ground: { label: string; currency: string; oneWay: number[] | null; src: string | null; note: string } | null;
+  tips: string[];
+}
+export interface ClimateMonth { m: number; tmax: number; tmin: number; rainDays: number; precipMm: number; pm25: number | null; days: number }
+export interface SafetyRow { url: string; safetyIndex: number | null; crimeIndex: number | null; safeDay: number | null; safeNight: number | null; contributors: number | null; lastUpdate: string | null }
+
+export const regions = regionsJson as unknown as Region[];
+export const meta = sourcesJson as unknown as {
+  collectedAt: string;
+  researchWindow: { checkin: string; checkout: string; flightOut: string; flightBack: string; origin: string };
+  types: Record<SourceType, string>;
+  sources: Record<string, { name: string; type: SourceType; url: string | null }>;
+};
+export const fx = fxJson as { source: string; fetchedAt: string; rateDate: string; usd: Record<string, number>; krwPer: Record<string, number> };
+export const flights = flightsJson as unknown as {
+  source: string; date: string; origin: string; out: string; back: string; note: string;
+  origins: { code: string; name: string; hasData: boolean }[];
+  routes: Record<string, FlightRoute>;
+};
+export const gyms = gymsJson as unknown as { note: string; regions: Record<string, GymRegion>; howToFindPt: string[] };
+export const entry = entryJson as unknown as {
+  countries: Record<Country, any>;
+  military: { src: string; items: string[] };
+  checklist: { src: string; note: string; groups: { title: string; items: string[] }[] };
+  departure: { src: string; note: string; steps: { t: string; d: string }[] };
+  afterArrival: { src: string; note: string; groups: { title: string; items: string[] }[] };
+  returnHome: { src: string; steps: { t: string; d: string }[] };
+};
+export const climate = climateJson as unknown as { source: string; airSource: string; fetchedAt: string; period: string; airPeriod: string; regions: Record<string, ClimateMonth[]> };
+export const safety = safetyJson as unknown as { source: string; fetchedAt: string; regions: Record<string, SafetyRow> };
+
+export const regionById = (id: string) => regions.find((r) => r.id === id);
+export const curOf = (c: Country) => (c === "TH" ? "THB" : "PHP");
+export const curKo = (c: Country) => (c === "TH" ? "바트" : "페소");
+export const countryKo = (c: Country) => (c === "TH" ? "태국" : "필리핀");
+/** 현지 통화 금액 → 만원 */
+export const toManwon = (amount: number, country: Country) => (amount * fx.krwPer[curOf(country)]) / 10000;
+
+// ---- Datum 생성기 ----
+const numbeoUrl = (r: Region) => `https://www.numbeo.com/cost-of-living/in/${r.numbeoSlug}?displayCurrency=${curOf(r.country)}`;
+
+export function numbeoDatum(r: Region, field: "rentCenter" | "rentOutside" | "gym" | "meal"): Datum {
+  return { v: r.numbeo[field], unit: curKo(r.country), src: "numbeo-col", url: numbeoUrl(r), date: r.numbeo.date, n: r.numbeo.n, nNote: r.numbeo.nNote };
+}
+export function chickenDatum(r: Region): Datum {
+  return { v: r.numbeo.chickenKrw, unit: "원", src: "numbeo-col", url: numbeoUrl(r), date: r.numbeo.date, n: r.numbeo.n, nNote: r.numbeo.nNote };
+}
+export function airbnbSearchUrl(place: string, checkin: string, checkout: string, priceMax?: number | null) {
+  const p = new URLSearchParams({ checkin, checkout, adults: "1" });
+  let u = `https://www.airbnb.co.kr/s/${place}/homes?${p.toString()}&room_types%5B%5D=Entire%20home%2Fapt`;
+  if (priceMax && priceMax > 0) u += `&price_max=${Math.round(priceMax)}`;
+  return u;
+}
+export function airbnbDatum(r: Region, field: "median" | "low" | "high"): Datum {
+  const w = meta.researchWindow;
+  return { v: r.airbnb[field], unit: "만원/월", src: "airbnb-search", url: airbnbSearchUrl(r.airbnbPlace, w.checkin, w.checkout), date: meta.collectedAt, n: r.airbnb.n, nNote: r.airbnb.nNote };
+}
+/** 후기 있는 최저가 매물(없으면 후기 없는 최저가) */
+export function budgetListing(r: Region): Listing {
+  return r.airbnb.listings.find((l) => l.reviews > 0) ?? r.airbnb.listings[0];
+}
+export function listingDatum(l: Listing): Datum {
+  return { v: l.price, unit: "만원/월", src: "airbnb-search", url: l.url, date: meta.collectedAt, n: 1, nNote: l.reviews > 0 ? `매물 1건 · 평점 ${l.rating} (후기 ${l.reviews})` : "매물 1건 · 후기 없음" };
+}
+export function flightDatum(r: Region): Datum {
+  const f = flights.routes[r.id];
+  return { v: f.cheapest.price, unit: "원", src: "google-flights", url: `https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights from ${flights.origin} to ${f.dest} on ${flights.out} through ${flights.back}`)}&curr=KRW&hl=ko`, date: flights.date, n: 1, nNote: `조회 1회 · ${flights.out}~${flights.back}` };
+}
+export function gymListDatum(r: Region, g: Gym, v: number | null, unitSuffix = ""): Datum {
+  const gr = gyms.regions[r.id];
+  const src = g.src ?? gr.listSrc?.[0] ?? null;
+  return { v, unit: curKo(r.country) + unitSuffix, src, url: g.url ?? (src ? meta.sources[src]?.url : null), date: g.date ?? gr.listDate ?? null, dateLabel: g.date ? undefined : gr.listDateLabel, n: g.n ?? gr.listN ?? null, nNote: g.src ? "요금표 1건" : `가이드 ${gr.listN ?? "?"}곳`, flag: g.flag };
+}
+export function ptDatum(r: Region): Datum {
+  const pt = gyms.regions[r.id].pt;
+  return { v: pt.est, unit: curKo(r.country) + "/회", src: pt.src, url: pt.src ? meta.sources[pt.src]?.url : null, date: pt.date, dateLabel: pt.dateLabel, n: pt.n, nNote: pt.status === "official" ? "요금표 1건" : pt.n ? `자료 ${pt.n}건` : undefined, flag: pt.flag, note: pt.flagNote };
+}
+export function safetyDatum(r: Region): Datum {
+  const s = safety.regions[r.id];
+  return { v: s?.safetyIndex ?? null, unit: "점", src: "numbeo-crime", url: s?.url, date: safety.fetchedAt, n: s?.contributors ?? null, nNote: s?.contributors ? `입력자 ${s.contributors}명` : "입력자 수 미수집" };
+}
+export function climateDatum(v: number | null, unit: string, air = false, days = 155): Datum {
+  return { v, unit, src: air ? "open-meteo-air" : "open-meteo-archive", url: meta.sources[air ? "open-meteo-air" : "open-meteo-archive"].url, date: (air ? climate.airPeriod : climate.period).split("~")[1], dateLabel: (air ? climate.airPeriod : climate.period).replace(/-\d\d-\d\d/g, "").replace("~", "~") + "년 평균", n: air ? Math.round((days * 3) / 5) : days, nNote: air ? "3년치 시간별 값" : "5년치 일별 값" };
+}
+export function fxDatum(cur: "THB" | "PHP"): Datum {
+  return { v: fx.krwPer[cur], unit: "원", src: "er-api", url: meta.sources["er-api"].url, date: fx.rateDate, n: 1, nNote: "환율 고시값" };
+}
+/** 문장으로 된 사실에 출처 등급을 붙일 때 */
+export function factDatum(src: string | null, date: string | null = null, extra: Partial<Datum> = {}): Datum {
+  return { v: null, known: !!src, unit: "", src, url: src ? meta.sources[src]?.url : null, date, ...extra };
+}

@@ -1,0 +1,101 @@
+{
+  "note": "monthly·dayPass·perSession 은 현지 통화(TH=바트, PH=페소). null 은 미확인입니다.",
+  "regions": {
+    "chiang-mai": {
+      "listSrc": ["guide-cityglide", "guide-roamfit-passes", "guide-gymmaps"], "listDate": "2026-08-09", "listN": 3,
+      "listNote": "가이드 3곳에 적힌 가격이며 헬스장 공식 요금표는 아닙니다.",
+      "gyms": [
+        { "name": "O2 Gym", "area": "비즈니스파크, 나이트바자, 마히돌 (3개 지점)", "dayPass": [60, 60], "monthly": 900, "equip": "스쿼트랙 여러 대, 스미스, 케이블. 비즈니스파크점만 에어컨", "heavy": true },
+        { "name": "Pump Fitness 본점", "area": "창푸악 로드, 창푸악 게이트 근처", "dayPass": [100, 100], "monthly": 1000, "equip": "덤벨 50kg까지. 피크 시간에 비좁음", "heavy": true },
+        { "name": "Wall Fitness", "area": "님만, 마야몰 뒤", "dayPass": [100, 100], "monthly": 1000, "equip": "수입 머신, 덤벨 50kg까지, 에어컨·공기청정기", "heavy": true },
+        { "name": "Gold Hillside Gym", "area": "님만·후에까우, 힐사이드4 콘도 안", "dayPass": [80, 80], "monthly": 1000, "equip": "낡은 기구, 에어컨 없음", "heavy": false },
+        { "name": "Go Gym", "area": "창푸악, 슈퍼하이웨이 옆", "dayPass": [100, 100], "monthly": 1200, "equip": "플레이트 머신, 덤벨 60kg까지, 스쿼트랙 여러 대. 개방형이라 오후에 더움", "heavy": true },
+        { "name": "BoxFit CNX", "area": "창키안, 님만에서 2.5km", "dayPass": null, "monthly": 1200, "equip": "2026년 4월 개장. 연속 회원 1,000바트", "heavy": false, "src": "guide-cmcitylife", "date": "2026-04-26", "n": 1 },
+        { "name": "Pump Fitness 2.0", "area": "치앙마이 게이트 옆, 4개 층", "dayPass": [120, 150], "monthly": 1300, "equip": "신형 기구, 시내에서 근력 기구가 가장 다양하다는 평. 덤벨 50kg까지", "heavy": true },
+        { "name": "Rush Fitness", "area": "마히돌 로드(남쪽)", "dayPass": [150, 150], "monthly": 1499, "equip": "데드리프트·스쿼트 플랫폼 2개, 덤벨 50kg까지, 에어컨", "heavy": true },
+        { "name": "Harris Fitness Center", "area": "캄티업, 구시가지 북쪽", "dayPass": [200, 200], "monthly": 1600, "equip": "프리웨이트, 유산소 기구, 수영장(추가 요금)", "heavy": false },
+        { "name": "Jetts", "area": "원님만 4층, 인덱스리빙몰", "dayPass": [500, 500], "monthly": 1700, "equip": "회원 24시간 이용, 수업 다수. 수리가 느리다는 평", "heavy": false },
+        { "name": "Maxx Fitness", "area": "님만, 마야몰 꼭대기층", "dayPass": [400, 400], "monthly": 2100, "equip": "최신 기구, 강한 에어컨, 그룹 수업", "heavy": false }
+      ],
+      "pt": { "status": "guide", "perSession": [600, 1500], "est": 900, "estNote": "두 가이드의 범위(600~1,000, 800~1,500)가 겹치는 800~1,000바트의 중간값", "packs": "가이드 기준 회당 600~1,500바트", "src": "guide-thailandguide", "src2": "guide-roamfit-pt", "date": "2026-09-01", "dateLabel": "2026년 2월·9월", "n": 2 },
+      "notes": ["O2 Gym이 산티탐에 있다고 적은 가이드가 있지만 지점을 나열한 다른 가이드에는 없습니다. 도착 후 지도에서 확인하세요."]
+    },
+    "pattaya-jomtien": {
+      "gyms": [
+        { "name": "Elite Gym Pattaya", "area": "파타야", "dayPass": null, "monthly": 2200, "equip": "공식 요금표 확인. 기구 수준은 확인 못함", "heavy": false, "src": "official-elitegym", "date": "2026-11-12", "n": 1, "url": "https://elitegympattaya.com/our-rates/" }
+      ],
+      "pt": { "status": "official", "perSession": [1800, 2000], "est": 1800, "estNote": "10회권 18,000바트의 회당 가격", "packs": "1회 2,000바트, 10회 18,000바트", "src": "official-elitegym", "date": "2026-11-12", "n": 1 },
+      "notes": ["좀티엔 로컬 헬스장의 PT 요금은 확인하지 못했습니다."]
+    },
+    "hua-hin": {
+      "gyms": [
+        { "name": "Bodyfit88", "area": "후아힌", "dayPass": null, "monthly": 1390, "equip": "공식 요금표 확인. 기구 수준은 확인 못함", "heavy": false, "src": "official-bodyfit88", "date": "2026-11-12", "n": 1, "url": "https://www.bodyfit88.com/" }
+      ],
+      "pt": { "status": "official", "perSession": [800, 1000], "est": 800, "estNote": "10회권 8,000바트의 회당 가격", "packs": "1회 1,000바트, 10회 8,000바트", "src": "official-bodyfit88", "date": "2026-11-12", "n": 1 },
+      "notes": []
+    },
+    "chiang-rai": {
+      "listSrc": ["guide-chiangraitimes"], "listDate": "2026-09-06", "listN": 1,
+      "listNote": "세 곳의 회비 범위(800~1,000바트)만 확인했고, 헬스장별 금액은 구분하지 못했습니다.",
+      "gyms": [
+        { "name": "Pro Gym", "area": "치앙라이", "dayPass": [50, 50], "monthly": null, "monthlyRange": [800, 1000], "equip": "확인 못함", "heavy": false },
+        { "name": "Combo4", "area": "치앙라이", "dayPass": [50, 50], "monthly": null, "monthlyRange": [800, 1000], "equip": "확인 못함", "heavy": false },
+        { "name": "First Serve", "area": "치앙라이", "dayPass": [50, 50], "monthly": null, "monthlyRange": [800, 1000], "equip": "확인 못함", "heavy": false }
+      ],
+      "pt": { "status": "unknown", "perSession": null, "est": null, "packs": "헬스장 PT 미게시. 무에타이 개인 레슨은 999바트", "src": "guide-chiangraitimes", "date": "2026-09-06", "n": 1 },
+      "notes": []
+    },
+    "udon-thani": {
+      "gyms": [],
+      "pt": { "status": "unknown", "perSession": null, "est": null, "packs": "확인 못함", "src": null, "date": null, "n": null },
+      "notes": ["헬스장 목록 사이트 접속이 막혀 개별 요금표를 열지 못했습니다. Numbeo 회비(2,575바트)는 범위가 800~5,000바트입니다."]
+    },
+    "cebu-city": {
+      "listSrc": ["guide-roampads"], "listDate": "2025-11-20", "listN": 1,
+      "listNote": "가이드 1곳 기준. 회비 범위는 600~2,300페소입니다.",
+      "gyms": [
+        { "name": "Workout Fitness Center", "area": "세부시티", "dayPass": null, "monthly": 999, "equip": "코칭 포함 회비 (첫 달 1,250페소)", "heavy": false },
+        { "name": "StayFit", "area": "세부시티", "dayPass": null, "monthly": 2200, "equip": "코칭 포함 회비", "heavy": false }
+      ],
+      "pt": { "status": "included", "perSession": [0, 0], "est": 0, "estNote": "별도 PT 요금 대신 코칭 포함 회비(StayFit 월 2,200페소)를 헬스장 비용으로 계산", "includedMonthly": 2200, "packs": "코칭 포함 회비: Workout Fitness Center 월 999페소, StayFit 월 2,200페소. 1:1 PT 요금은 확인 못함", "src": "guide-roampads", "date": "2025-11-20", "n": 1 },
+      "notes": ["코칭 포함 회비는 1:1 전담 PT와 다를 수 있습니다. 등록 전에 지도 방식을 확인하세요."]
+    },
+    "dumaguete": {
+      "gyms": [
+        { "name": "Fit24", "area": "두마게테", "dayPass": [250, 250], "monthly": 2100, "equip": "프리랜서 코치 상주", "heavy": false, "src": "official-fit24", "date": "2026-11-12", "n": 1, "url": "https://fit24.life/" }
+      ],
+      "pt": { "status": "onsite", "perSession": null, "est": null, "packs": "프리랜서 코치가 상주하나 요금 미게시", "src": "official-fit24", "date": "2026-11-12", "n": 1 },
+      "notes": []
+    },
+    "davao": {
+      "listSrc": ["guide-camella"], "listDate": "2022-12-31", "listDateLabel": "2022년", "listN": 1,
+      "listNote": "2022년 기사 기준이라 인상됐을 수 있습니다. 회비는 1,000페소부터로 소개됩니다.",
+      "gyms": [
+        { "name": "Elevation Fitness", "area": "다바오", "dayPass": null, "monthly": null, "monthlyRange": [1000, null], "equip": "확인 못함", "heavy": false },
+        { "name": "BeeFIT", "area": "다바오", "dayPass": null, "monthly": null, "monthlyRange": [1000, null], "equip": "확인 못함", "heavy": false }
+      ],
+      "pt": { "status": "guide", "perSession": [125, 167], "est": 146, "estNote": "12회 1,500~2,000페소의 회당 가격 범위 중간값", "packs": "12회 1,500~2,000페소 (2022년 가격)", "src": "guide-camella", "date": "2022-12-31", "dateLabel": "2022년", "n": 1 },
+      "notes": []
+    },
+    "iloilo": {
+      "gyms": [],
+      "pt": { "status": "unknown", "perSession": null, "est": null, "packs": "확인 못함", "src": null, "date": null, "n": null },
+      "notes": ["개별 헬스장 요금은 확인하지 못했습니다. Numbeo 평균 회비는 월 900페소입니다."]
+    },
+    "bacolod": {
+      "gyms": [
+        { "name": "Sam's Culture Gym", "area": "바콜로드", "dayPass": null, "monthly": 1100, "equip": "가입비 650페소 별도. PT 회수권 유효기간 45일", "heavy": false, "src": "official-culturegym", "date": "2026-11-12", "n": 1, "url": "https://www.culturegymph.com/", "flag": "stale" }
+      ],
+      "pt": { "status": "official", "perSession": [325, 340], "est": 340, "estNote": "10회권 3,400페소의 회당 가격", "packs": "10회 3,400페소, 12회 4,000페소, 16회 5,200페소", "src": "official-culturegym", "date": "2026-11-12", "n": 1, "flag": "stale", "flagNote": "2026년 1월 2일부터 인상 예고, 새 금액 미게시" },
+      "notes": []
+    }
+  },
+  "howToFindPt": [
+    "지도에서 후보 3곳 고르기: 구글 지도에서 숙소 주변을 현지어로 검색합니다. 태국은 “ฟิตเนส”, “ยิม”, 필리핀은 “gym”, “fitness gym”. 리뷰에 trainer, coach가 언급된 곳을 고릅니다.",
+    "메신저로 요금 묻기: 헬스장 페이스북 페이지나 LINE(태국), 페이스북 메신저(필리핀)로 월 회비, PT 1회 가격, 10회권 가격과 유효기간을 묻습니다.",
+    "일일권으로 방문하기: 일일권은 태국 50~150바트, 필리핀 30~270페소입니다. 프런트에서 트레이너 요금표를 받고 기구와 혼잡도를 직접 봅니다.",
+    "트레이너 유형 확인하기: 헬스장 소속 트레이너의 회수권, 회비에 코칭이 포함된 곳, 헬스장에 상주하는 프리랜서 코치 세 가지가 있습니다.",
+    "1회 체험 후 회수권 사기: 2개월 체류면 10~16회권이 맞고, 유효기간이 체류 기간 안에 들어오는지 확인합니다.",
+    "결제와 취소 규정 확인하기: 태국은 카드 결제 시 3~4% 수수료가 붙어 현금이 유리하고, 24시간 이내 취소는 1회 차감이 일반적입니다. PT 요금에 월 회비가 포함되는지도 묻습니다."
+  ]
+}

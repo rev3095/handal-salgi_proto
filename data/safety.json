@@ -1,0 +1,96 @@
+{
+ "source": "numbeo-crime",
+ "fetchedAt": "2026-11-12",
+ "regions": {
+  "chiang-mai": {
+   "url": "https://www.numbeo.com/crime/in/Chiang-Mai",
+   "safetyIndex": 78.07,
+   "crimeIndex": 21.93,
+   "safeDay": 92.87,
+   "safeNight": 81.09,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "pattaya-jomtien": {
+   "url": "https://www.numbeo.com/crime/in/Pattaya",
+   "safetyIndex": 55.08,
+   "crimeIndex": 44.92,
+   "safeDay": 76.75,
+   "safeNight": 53.02,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "hua-hin": {
+   "url": "https://www.numbeo.com/crime/in/Hua-Hin",
+   "safetyIndex": 68.75,
+   "crimeIndex": 31.25,
+   "safeDay": 82.61,
+   "safeNight": 68.86,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "chiang-rai": {
+   "url": "https://www.numbeo.com/crime/in/Chiang-Rai-Thailand",
+   "safetyIndex": 88.51,
+   "crimeIndex": 11.49,
+   "safeDay": 98.33,
+   "safeNight": 96.67,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "udon-thani": {
+   "url": "https://www.numbeo.com/crime/in/Udon-Thani",
+   "safetyIndex": 81.56,
+   "crimeIndex": 18.44,
+   "safeDay": 88.33,
+   "safeNight": 71.67,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "cebu-city": {
+   "url": "https://www.numbeo.com/crime/in/Cebu",
+   "safetyIndex": 51.09,
+   "crimeIndex": 48.91,
+   "safeDay": 67.74,
+   "safeNight": 45.3,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "dumaguete": {
+   "url": "https://www.numbeo.com/crime/in/Dumaguete",
+   "safetyIndex": 64.85,
+   "crimeIndex": 35.15,
+   "safeDay": 85.5,
+   "safeNight": 65.71,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "davao": {
+   "url": "https://www.numbeo.com/crime/in/Davao",
+   "safetyIndex": 71.01,
+   "crimeIndex": 28.99,
+   "safeDay": 80.57,
+   "safeNight": 73.05,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "iloilo": {
+   "url": "https://www.numbeo.com/crime/in/Iloilo",
+   "safetyIndex": 60.76,
+   "crimeIndex": 39.24,
+   "safeDay": 70.66,
+   "safeNight": 60.53,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "bacolod": {
+   "url": "https://www.numbeo.com/crime/in/Bacolod",
+   "safetyIndex": 49.13,
+   "crimeIndex": 50.87,
+   "safeDay": 70.13,
+   "safeNight": 48.77,
+   "contributors": null,
+   "lastUpdate": null
+  }
+ }
+}

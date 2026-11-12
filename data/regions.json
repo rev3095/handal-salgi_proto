@@ -1,0 +1,185 @@
+[
+  {
+    "id": "chiang-mai", "nameKo": "치앙마이", "nameEn": "Chiang Mai", "country": "TH", "area": "산티탐·창푸악",
+    "lat": 18.79, "lon": 98.98, "numbeoSlug": "Chiang-Mai", "airport": "CNX", "airbnbPlace": "Chiang-Mai--Thailand",
+    "cityClass": "mid", "beachLevel": 0,
+    "localListing": { "site": "FazWaz", "url": "https://www.fazwaz.com/condo-for-rent/thailand/chiang-mai" },
+    "numbeo": { "date": "2026-11-06", "n": 909, "nNote": "입력 909건", "rentCenter": 16550, "rentOutside": 10643, "gym": 1453, "gymRange": [990, 2500], "meal": 72.5, "chickenKrw": 3700 },
+    "airbnb": { "n": 18, "nNote": "첫 페이지 18건", "low": 51.6, "median": 121.4, "high": 209.3,
+      "listings": [
+        { "name": "Nimman 근처(월간 렌트 할인)", "url": "https://www.airbnb.co.kr/rooms/1568838310846112183", "price": 57.0, "rating": 5.0, "reviews": 4 },
+        { "name": "209 무에타이 체육관 근처, 장기 숙박", "url": "https://www.airbnb.co.kr/rooms/1062019800630929808", "price": 66.6, "rating": 5.0, "reviews": 7 }
+      ] },
+    "lodging": { "reviewedBudget": true, "monthlyDirect": true, "supplyHigh": true },
+    "summary": "식비가 가장 싸고 헬스장 정보가 가장 많은 내륙 도시. 12~1월이 성수기입니다.",
+    "pros": ["식당 한 끼와 닭가슴살 값이 10곳 중 최저 수준", "가격이 확인된 웨이트 헬스장 11곳(월 900~2,100바트)", "FazWaz 콘도 매물 1,675건, 1개월 단위 계약 가능"],
+    "cons": ["12~1월 최성수기라 숙소 할인이 적음", "바다 없음", "님만은 같은 방이 산티탐의 약 2배", "2~4월은 미세먼지가 심해짐"],
+    "localRent": [
+      { "text": "산티탐 1베드 연 계약 8,000~14,000바트, 님만 12,000~22,000바트", "src": "guide-monthlycm", "date": null },
+      { "text": "1개월 계약 할증 +20~40%, 보증금 1~2개월치와 전기요금(콘도 7~8바트/유닛) 별도", "src": "guide-monthlycm", "date": null },
+      { "text": "산티탐 d'Vieng Santitham 1베드 37~38㎡ 월 13,000~17,000바트 (11월 1~11일 등록 5건, 최소 계약 기간 표시 없음)", "src": "propertyhub", "date": "2026-11-11", "n": 5 }
+    ]
+  },
+  {
+    "id": "pattaya-jomtien", "nameKo": "파타야 좀티엔", "nameEn": "Pattaya (Jomtien)", "country": "TH", "area": "좀티엔 해변",
+    "lat": 12.89, "lon": 100.88, "numbeoSlug": "Pattaya", "airport": "BKK", "airbnbPlace": "Jomtien-Beach--Pattaya--Thailand",
+    "cityClass": "mid", "beachLevel": 2,
+    "localListing": { "site": "FazWaz", "url": "https://www.fazwaz.com/condo-for-rent/thailand/chon-buri/pattaya" },
+    "numbeo": { "date": "2026-11-06", "n": 734, "nNote": "입력 734건", "rentCenter": 19938, "rentOutside": 13477, "gym": 1529, "gymRange": null, "meal": 100, "chickenKrw": 3450 },
+    "airbnb": { "n": 24, "nNote": "첫 페이지 24건", "low": 61.2, "median": 171.0, "high": 387.7,
+      "listings": [
+        { "name": "좀티엔 신축 아파트", "url": "https://www.airbnb.co.kr/rooms/1051176677738661759", "price": 57.9, "rating": 4.6, "reviews": 5 },
+        { "name": "좀티엔 아파트 스튜디오", "url": "https://www.airbnb.co.kr/rooms/1037009330937999940", "price": 58.7, "rating": 5.0, "reviews": 4 }
+      ] },
+    "lodging": { "reviewedBudget": true, "monthlyDirect": false, "supplyHigh": false },
+    "summary": "해변 생활이 되는 도시. 숙소 중앙값이 높아 저가 매물을 먼저 잡아야 합니다.",
+    "pros": ["걸어서 가는 해변", "방콕 직항 + 공항버스 약 2시간으로 이동이 단순", "월 60만원 안팎의 후기 있는 매물 확인"],
+    "cons": ["에어비앤비 중앙값이 월 171만원으로 10곳 중 최고", "직접 계약은 1년을 요구하는 집주인이 많음", "수도·전기 추가금이 월 1,500~3,000바트 붙는 건물이 있음", "좀티엔 로컬 헬스장 PT 요금은 확인 못함"],
+    "localRent": [
+      { "text": "좀티엔 1베드 연 계약 10,000~16,000바트 (파타야 중심보다 10~15% 저렴), 1개월 계약 할증 +15~20%", "src": "guide-superagent-pattaya", "date": "2026-04-24" }
+    ]
+  },
+  {
+    "id": "hua-hin", "nameKo": "후아힌", "nameEn": "Hua Hin", "country": "TH", "area": "시내·농깨",
+    "lat": 12.57, "lon": 99.96, "numbeoSlug": "Hua-Hin", "airport": "BKK", "airbnbPlace": "Hua-Hin--Thailand",
+    "cityClass": "small", "beachLevel": 2,
+    "localListing": { "site": "FazWaz", "url": "https://www.fazwaz.com/condo-for-rent/thailand/prachuap-khiri-khan/hua-hin" },
+    "numbeo": { "date": "2026-11-10", "n": 319, "nNote": "입력 319건", "rentCenter": 19520, "rentOutside": 18350, "gym": 1573, "gymRange": null, "meal": 110, "chickenKrw": 3300 },
+    "airbnb": { "n": 22, "nNote": "첫 페이지 22건", "low": 63.3, "median": 167.8, "high": 365.0,
+      "listings": [
+        { "name": "소이 7 방 2개 아파트", "url": "https://www.airbnb.co.kr/rooms/11445689", "price": 55.6, "rating": 4.33, "reviews": 9 },
+        { "name": "정원 스튜디오", "url": "https://www.airbnb.co.kr/rooms/12347214", "price": 59.8, "rating": 4.2, "reviews": 15 }
+      ] },
+    "lodging": { "reviewedBudget": true, "monthlyDirect": true, "supplyHigh": false },
+    "summary": "조용한 해변 소도시. 공식 요금표가 있는 헬스장과 PT를 확인했습니다.",
+    "pros": ["조용한 해변 소도시", "최소 계약 1개월로 표시된 콘도 매물 확인(30㎡, 연 계약가 월 37.7만원)", "Bodyfit88 공식 요금표로 PT 10회 8,000바트 확인"],
+    "cons": ["외곽 월세도 중심과 비슷하게 비쌈", "에어비앤비 중앙값 월 167.8만원", "방콕에서 오는 버스 요금은 확인 못함"],
+    "localRent": [
+      { "text": "스튜디오 14,900바트, 1베드 21,100바트 (연 계약 시세)", "src": "guide-bambooroutes", "date": "2026-09-21" },
+      { "text": "Baan Peang Ploen 1베드 30㎡: 최소 계약 1개월 표시, 1년 계약 기준 월 37.7만원, 입주 가능일 2027-01-13", "src": "fazwaz", "date": "2026-11-12", "n": 1, "url": "https://www.fazwaz.com/property-rent/1-bedroom-condo-for-rent-at-baan-peang-ploen-in-nong-kae-hua-hin-u6795640" }
+    ]
+  },
+  {
+    "id": "chiang-rai", "nameKo": "치앙라이", "nameEn": "Chiang Rai", "country": "TH", "area": "시내",
+    "lat": 19.91, "lon": 99.83, "numbeoSlug": "Chiang-Rai-Thailand", "airport": "CEI", "airbnbPlace": "Chiang-Rai--Thailand",
+    "cityClass": "small", "beachLevel": 0,
+    "localListing": { "site": "FazWaz", "url": "https://www.fazwaz.com/condo-for-rent/thailand/chiang-rai" },
+    "numbeo": { "date": "2026-10-02", "n": 7, "nNote": "입력자 7~18명(정확한 수 미기록, 낮은 쪽으로 계산)", "rentCenter": 7750, "rentOutside": 5167, "gym": 1200, "gymRange": null, "meal": 72.5, "chickenKrw": null },
+    "airbnb": { "n": null, "nNote": "첫 페이지 18~24건(정확한 수 미기록)", "low": null, "median": 129.8, "high": null,
+      "listings": [
+        { "name": "정원 전망 객실", "url": "https://www.airbnb.co.kr/rooms/1306821250369107860", "price": 55.8, "rating": 4.83, "reviews": 6 },
+        { "name": "퐁아르가드하우스", "url": "https://www.airbnb.co.kr/rooms/29992422", "price": 84.2, "rating": 4.95, "reviews": 86 }
+      ] },
+    "lodging": { "reviewedBudget": true, "monthlyDirect": null, "supplyHigh": false },
+    "summary": "치안 지수가 가장 높은 북부 소도시. 헬스장 PT 요금은 게시된 곳이 없습니다.",
+    "pros": ["Numbeo 치안 지수 10곳 중 최고", "식당 한 끼 72.5바트로 치앙마이와 같은 수준", "로컬 헬스장 월 800~1,000바트, 일일권 50바트"],
+    "cons": ["헬스장 PT 요금 미게시", "인천에서 방콕 경유 별도 발권(공항 간 이동 필요)", "통계 입력자가 적어 물가 수치 신뢰도가 낮음", "바다 없음"],
+    "localRent": []
+  },
+  {
+    "id": "udon-thani", "nameKo": "우돈타니", "nameEn": "Udon Thani", "country": "TH", "area": "시내",
+    "lat": 17.41, "lon": 102.79, "numbeoSlug": "Udon-Thani", "airport": "UTH", "airbnbPlace": "Udon-Thani--Thailand",
+    "cityClass": "small", "beachLevel": 0,
+    "localListing": { "site": "FazWaz", "url": "https://www.fazwaz.com/condo-for-rent/thailand/udon-thani" },
+    "numbeo": { "date": "2026-10-21", "n": 7, "nNote": "입력자 7명", "rentCenter": 6000, "rentOutside": 3700, "gym": 2575, "gymRange": [800, 5000], "meal": 80, "chickenKrw": null },
+    "airbnb": { "n": null, "nNote": "첫 페이지 18~24건(정확한 수 미기록)", "low": null, "median": 90.9, "high": null,
+      "listings": [
+        { "name": "앰비언스 게스트하우스 객실 5", "url": "https://www.airbnb.co.kr/rooms/926508587220326818", "price": 43.4, "rating": 4.75, "reviews": 16 },
+        { "name": "Forest in Town Cabin 1", "url": "https://www.airbnb.co.kr/rooms/22553699", "price": 46.7, "rating": 4.57, "reviews": 37 }
+      ] },
+    "lodging": { "reviewedBudget": true, "monthlyDirect": null, "supplyHigh": false },
+    "summary": "생활비만 보면 10곳 중 가장 싼 이산 지방 도시. 헬스장 정보는 거의 확인하지 못했습니다.",
+    "pros": ["2개월 총비용(숙소·식비·헬스장) 10곳 중 최저", "숙소 중앙값 월 90.9만원, 저가 매물 43.4만원"],
+    "cons": ["헬스장 개별 요금과 PT 요금 미확인", "Numbeo 헬스장 회비 범위가 800~5,000바트로 넓음(입력자 7명)", "인천에서 방콕 경유 별도 발권(공항 간 이동 필요)", "저가 매물은 게스트하우스 객실이라 주방 유무 확인 필요", "바다 없음"],
+    "localRent": []
+  },
+  {
+    "id": "cebu-city", "nameKo": "세부시티", "nameEn": "Cebu City", "country": "PH", "area": "IT 파크·만다우에",
+    "lat": 10.32, "lon": 123.89, "numbeoSlug": "Cebu", "airport": "CEB", "airbnbPlace": "Cebu-City--Philippines",
+    "cityClass": "big", "beachLevel": 1,
+    "localListing": { "site": "Dot Property", "url": "https://www.dotproperty.com.ph/condos-for-rent/cebu/cebu-city" },
+    "numbeo": { "date": "2026-11-10", "n": 695, "nNote": "입력 695건", "rentCenter": 31033, "rentOutside": 20700, "gym": 2241, "gymRange": [495, 2500], "meal": 250, "chickenKrw": 6000 },
+    "airbnb": { "n": 24, "nNote": "첫 페이지 24건(막탄 제외)", "low": 70.6, "median": 102.3, "high": 162.1,
+      "listings": [
+        { "name": "아비다 타워 2", "url": "https://www.airbnb.co.kr/rooms/19023211", "price": 64.4, "rating": 4.9, "reviews": 10 },
+        { "name": "IT 파크 아비다 리알라", "url": "https://www.airbnb.co.kr/rooms/29272791", "price": 70.6, "rating": 4.77, "reviews": 22 }
+      ] },
+    "lodging": { "reviewedBudget": true, "monthlyDirect": false, "supplyHigh": true },
+    "summary": "인천 직항이 있는 필리핀 대도시. 코칭이 포함된 헬스장 회비가 있어 PT를 받을수록 유리합니다.",
+    "pros": ["인천 직항(세부퍼시픽·제주항공)", "콘도 공급이 많아 숙소 가격 편차가 작음(71~162만원)", "코칭 포함 회비 헬스장 확인(월 999~2,200페소)", "헬스장이 딸린 콘도 매물 2건 확인"],
+    "cons": ["대도시라 조용한 로컬 분위기와는 거리가 있음", "헬스장 평균 회비 2,241페소로 필리핀에서 비싼 편", "30일을 넘기면 체류 연장 필요", "해수욕 해변은 막탄 등 근교로 이동"],
+    "localRent": [
+      { "text": "IT 파크 스튜디오 연 계약 호가 20,000~33,000페소 (검색 결과 요약에서 본 값, 매물 페이지 미확인)", "src": "search-summary", "date": null }
+    ]
+  },
+  {
+    "id": "dumaguete", "nameKo": "두마게테", "nameEn": "Dumaguete", "country": "PH", "area": "시내·시불란",
+    "lat": 9.31, "lon": 123.31, "numbeoSlug": "Dumaguete", "airport": "DGT", "airbnbPlace": "Dumaguete--Philippines",
+    "cityClass": "small", "beachLevel": 1,
+    "localListing": { "site": "Dot Property", "url": "https://www.dotproperty.com.ph/condos-for-rent/negros-oriental/dumaguete" },
+    "numbeo": { "date": "2026-11-11", "n": 11, "nNote": "입력자 11명(입력 105건)", "rentCenter": 18900, "rentOutside": 17667, "gym": 2250, "gymRange": [2100, 3000], "meal": 316, "chickenKrw": 4680 },
+    "airbnb": { "n": 24, "nNote": "첫 페이지 24건", "low": 74.2, "median": 104.0, "high": 189.7,
+      "listings": [
+        { "name": "시불란 아파트 유닛 3 (옆 마을 시불란)", "url": "https://www.airbnb.co.kr/rooms/8804710", "price": 40.0, "rating": 4.58, "reviews": 38 },
+        { "name": "방 4 킹사이즈", "url": "https://www.airbnb.co.kr/rooms/42298611", "price": 72.9, "rating": 4.86, "reviews": 36 }
+      ] },
+    "lodging": { "reviewedBudget": true, "monthlyDirect": false, "supplyHigh": false },
+    "summary": "조용한 대학 도시. 통계 입력자가 적어 헬스장 회비가 실제보다 높게 잡혔을 수 있습니다.",
+    "pros": ["조용한 소도시", "후기 38건인 월 40만원 매물(옆 마을 시불란)", "Fit24에 프리랜서 코치 상주"],
+    "cons": ["Numbeo 입력자 11명으로 통계 신뢰도 낮음", "식당 한 끼 316페소, 헬스장 2,250페소로 비싸게 잡힘", "Dot Property 콘도 매물 1건뿐", "PT 요금 미게시", "30일을 넘기면 체류 연장 필요"],
+    "localRent": [
+      { "text": "Marina Spatial 침실 2개 월 30,000페소, 선납 1개월 + 보증금 1개월", "src": "dotproperty", "date": "2026-11-12", "n": 1 }
+    ]
+  },
+  {
+    "id": "davao", "nameKo": "다바오", "nameEn": "Davao", "country": "PH", "area": "시내",
+    "lat": 7.07, "lon": 125.61, "numbeoSlug": "Davao", "airport": "DVO", "airbnbPlace": "Davao-City--Philippines",
+    "cityClass": "big", "beachLevel": 1,
+    "localListing": { "site": "Dot Property", "url": "https://www.dotproperty.com.ph/condos-for-rent/davao-del-sur/davao-city" },
+    "numbeo": { "date": "2026-11-10", "n": 277, "nNote": "입력 277건", "rentCenter": 23780, "rentOutside": 14783, "gym": 800, "gymRange": [400, 1000], "meal": 350, "chickenKrw": 7030 },
+    "airbnb": { "n": 24, "nNote": "첫 페이지 24건", "low": 51.6, "median": 94.9, "high": 187.3,
+      "listings": [
+        { "name": "그린 스튜디오", "url": "https://www.airbnb.co.kr/rooms/1601154080925707908", "price": 53.1, "rating": 4.96, "reviews": 24 },
+        { "name": "공항 근처 스튜디오", "url": "https://www.airbnb.co.kr/rooms/35536920", "price": 55.4, "rating": 4.73, "reviews": 154 }
+      ] },
+    "lodging": { "reviewedBudget": true, "monthlyDirect": false, "supplyHigh": false },
+    "summary": "숙소와 헬스장 회비가 필리핀에서 가장 싼 대도시. 외식비가 가장 비쌉니다.",
+    "pros": ["필리핀 5곳 중 숙소 중앙값 최저(94.9만원)", "헬스장 월 800페소로 10곳 중 최저", "PT 12회 1,500~2,000페소(2022년 자료)", "필리핀 5곳 중 치안 지수 최고"],
+    "cons": ["식당 한 끼 350페소, 닭가슴살 1kg 7,030원으로 식비 최고", "PT 요금이 2022년 자료라 인상됐을 수 있음", "민다나오 지역이므로 외교부 여행경보를 출국 전 확인해야 함(이번 조사에서 미확인)", "30일을 넘기면 체류 연장 필요"],
+    "localRent": []
+  },
+  {
+    "id": "iloilo", "nameKo": "일로일로", "nameEn": "Iloilo", "country": "PH", "area": "시내",
+    "lat": 10.72, "lon": 122.56, "numbeoSlug": "Iloilo", "airport": "ILO", "airbnbPlace": "Iloilo-City--Philippines",
+    "cityClass": "mid", "beachLevel": 1,
+    "localListing": { "site": "Dot Property", "url": "https://www.dotproperty.com.ph/condos-for-rent/iloilo/iloilo-city" },
+    "numbeo": { "date": "2026-11-10", "n": 205, "nNote": "입력 205건", "rentCenter": 28900, "rentOutside": 19840, "gym": 900, "gymRange": null, "meal": 200, "chickenKrw": 6170 },
+    "airbnb": { "n": 24, "nNote": "첫 페이지 24건", "low": 54.5, "median": 115.3, "high": 171.6,
+      "listings": [
+        { "name": "다락방 홈스테이", "url": "https://www.airbnb.co.kr/rooms/44309036", "price": 54.5, "rating": 4.92, "reviews": 135 },
+        { "name": "해피 누크", "url": "https://www.airbnb.co.kr/rooms/1459762711905645240", "price": 75.4, "rating": 4.83, "reviews": 6 }
+      ] },
+    "lodging": { "reviewedBudget": true, "monthlyDirect": false, "supplyHigh": false },
+    "summary": "대도시가 아닌 '적당한 로컬' 조건에 가장 맞는 필리핀 도시. 헬스장 개별 정보는 확인하지 못했습니다.",
+    "pros": ["헬스장 월 900페소", "식당 한 끼 200페소로 조사한 필리핀 도시 중 낮은 편", "후기 135건인 월 54.5만원 매물"],
+    "cons": ["헬스장 개별 요금과 PT 요금 미확인", "숙소 중앙값 115.3만원", "달걀 12개 4,600원으로 비쌈", "마닐라 환승 필요", "30일을 넘기면 체류 연장 필요"],
+    "localRent": []
+  },
+  {
+    "id": "bacolod", "nameKo": "바콜로드", "nameEn": "Bacolod", "country": "PH", "area": "시내",
+    "lat": 10.68, "lon": 122.95, "numbeoSlug": "Bacolod", "airport": "BCD", "airbnbPlace": "Bacolod--Philippines",
+    "cityClass": "mid", "beachLevel": 1,
+    "localListing": { "site": "Dot Property", "url": "https://www.dotproperty.com.ph/condos-for-rent/negros-occidental/bacolod" },
+    "numbeo": { "date": "2026-10-02", "n": 7, "nNote": "입력자 7~18명(정확한 수 미기록, 낮은 쪽으로 계산)", "rentCenter": 22500, "rentOutside": 13000, "gym": 1000, "gymRange": null, "meal": 185, "chickenKrw": null },
+    "airbnb": { "n": null, "nNote": "첫 페이지 18~24건(정확한 수 미기록)", "low": null, "median": 144.9, "high": null,
+      "listings": [
+        { "name": "메사비레 레지던스 원룸", "url": "https://www.airbnb.co.kr/rooms/716475912280079802", "price": 63.9, "rating": null, "reviews": 0 },
+        { "name": "도심 근처 콘도", "url": "https://www.airbnb.co.kr/rooms/48371753", "price": 81.8, "rating": null, "reviews": 0 }
+      ] },
+    "lodging": { "reviewedBudget": false, "monthlyDirect": false, "supplyHigh": false },
+    "summary": "PT 요금표가 공개된 헬스장이 있는 도시. 숙소는 매물이 적고 후기 있는 저가 매물이 없습니다.",
+    "pros": ["Sam's Culture Gym 공식 요금표: PT 10회 3,400페소", "식당 한 끼 185페소로 필리핀 5곳 중 최저", "헬스장 월 1,000~1,100페소"],
+    "cons": ["매물이 적고 후기 있는 저가 매물이 없어 숙소 위험이 가장 큼", "숙소 중앙값 144.9만원으로 필리핀 5곳 중 최고", "PT 요금은 2026년 1월 인상 예고 후 새 금액 미게시", "Numbeo 치안 지수 10곳 중 최저", "30일을 넘기면 체류 연장 필요"],
+    "localRent": []
+  }
+]

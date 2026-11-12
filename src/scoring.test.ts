@@ -1,0 +1,118 @@
+// 점수 계산이 조용히 바뀌는 것을 막는 테스트. 기획서 2.5절의 시나리오를 그대로 옮겼습니다.
+// 시드 데이터(data/*.json)를 갱신하면 금액이 달라져 일부가 깨질 수 있습니다.
+// 그때는 바뀐 이유를 확인한 뒤 기대값을 고치세요.
+import { describe, expect, it } from "vitest";
+import { regions } from "./data";
+import { DEFAULT_PREFS, FACTORS, climateScore, computeAll, imputedPt, nightsBetween, stayClimate, visaInfo, type Prefs } from "./scoring";
+
+const prefs = (over: Partial<Prefs> = {}): Prefs => ({ ...DEFAULT_PREFS, ...over, weights: { ...DEFAULT_PREFS.weights, ...(over.weights ?? {}) } });
+const byId = (rs: ReturnType<typeof computeAll>, id: string) => rs.find((r) => r.region.id === id)!;
+const cost = (r: ReturnType<typeof byId>, key: string) => r.costs.find((c) => c.key === key);
+
+describe("기본 조건 (58박, 400만원, 인천, PT 없음)", () => {
+  const rs = computeAll(prefs());
+
+  it("10개 지역이 모두 계산되고 순위가 1~10이다", () => {
+    expect(rs).toHaveLength(regions.length);
+    expect(rs.map((r) => r.rank)).toEqual(regions.map((_, i) => i + 1));
+  });
+  it("1순위는 치앙마이, 약 345만원", () => {
+    expect(rs[0].region.id).toBe("chiang-mai");
+    expect(Math.round(rs[0].total)).toBe(345);
+    expect(rs[0].final).toBeCloseTo(93.8, 1);
+  });
+  it("총비용은 항목 합과 같다", () => {
+    for (const r of rs) expect(r.total).toBeCloseTo(r.costs.reduce((s, c) => s + c.manwon, 0), 6);
+  });
+  it("비용이 가장 싼 곳은 우돈타니", () => {
+    expect([...rs].sort((a, b) => a.total - b.total)[0].region.id).toBe("udon-thani");
+  });
+  it("가성비 최고값은 100이고 모든 점수는 0~100", () => {
+    expect(Math.max(...rs.map((r) => r.gaseongbi))).toBeCloseTo(100, 6);
+    for (const r of rs) {
+      for (const v of [r.gaseongbi, r.gasimbi, r.final, ...r.subs.map((s) => s.score)]) {
+        expect(v).toBeGreaterThanOrEqual(0);
+        expect(v).toBeLessThanOrEqual(100);
+      }
+      expect(r.subs.map((s) => s.key)).toEqual(FACTORS.map((f) => f.key));
+    }
+  });
+  it("필리핀은 59일 체류에 1차 연장 3,030페소가 붙고 태국은 비자 비용이 없다", () => {
+    expect(cost(byId(rs, "cebu-city"), "visa")?.manwon).toBeCloseTo((3030 * 21.3) / 10000, 6);
+    expect(cost(byId(rs, "chiang-mai"), "visa")).toBeUndefined();
+  });
+});
+
+describe("조건을 바꾸면 추천이 달라진다", () => {
+  it("PT 주 3회면 세부시티가 1순위, 치앙마이는 예산 초과 감점", () => {
+    const rs = computeAll(prefs({ ptPerWeek: 3 }));
+    expect(rs[0].region.id).toBe("cebu-city");
+    expect(Math.round(rs[0].total)).toBe(367);
+    const cm = byId(rs, "chiang-mai");
+    expect(cm.overBudget).toBeGreaterThan(0);
+    expect(cm.penalty).toBeCloseTo(17.7, 1);
+  });
+  it("세부는 PT를 코칭 포함 회비로 계산한다(PT 0원, 헬스장 2,200페소 × 2개월)", () => {
+    const cebu = byId(computeAll(prefs({ ptPerWeek: 3 })), "cebu-city");
+    expect(cost(cebu, "pt")?.manwon).toBe(0);
+    expect(cost(cebu, "gym")?.manwon).toBeCloseTo((2200 * 2 * 21.3) / 10000, 6);
+  });
+  it("PT 요금 미확인 지역은 같은 나라 중앙값을 추정치로 넣고 표시한다", () => {
+    expect(imputedPt("TH")).toBe(900);
+    expect(imputedPt("PH")).toBe(243);
+    const udon = byId(computeAll(prefs({ ptPerWeek: 3 })), "udon-thani");
+    expect(cost(udon, "pt")?.datum.flag).toBe("imputed");
+    expect(cost(udon, "pt")?.missing).toBeTruthy();
+  });
+  it("해변 '꼭 필요'면 내륙 3곳이 제외되고 맨 아래로 간다", () => {
+    const rs = computeAll(prefs({ beach: "must", weights: { ...DEFAULT_PREFS.weights, beach: 5 } }));
+    const excluded = rs.filter((r) => r.excluded).map((r) => r.region.id).sort();
+    expect(excluded).toEqual(["chiang-mai", "chiang-rai", "udon-thani"]);
+    expect(rs.slice(-3).every((r) => r.excluded)).toBe(true);
+    expect(rs[0].region.id).toBe("cebu-city");
+  });
+  it("저가 매물 기준 + 소도시 선호 + 300만원: 치앙마이 약 221만원", () => {
+    const rs = computeAll(prefs({ budget: 300, city: "small", lodgingBasis: "budget", weights: { ...DEFAULT_PREFS.weights, city: 3 } }));
+    expect(rs[0].region.id).toBe("chiang-mai");
+    expect(Math.round(rs[0].total)).toBe(221);
+  });
+  it("인천이 아닌 공항은 항공 요금이 빠지고 경고가 붙는다", () => {
+    const cm = byId(computeAll(prefs({ origin: "PUS" })), "chiang-mai");
+    expect(cost(cm, "flight")?.manwon).toBe(0);
+    expect(cost(cm, "flight")?.missing).toBeTruthy();
+    expect(cm.warnings.some((w) => w.includes("출발 공항"))).toBe(true);
+  });
+  it("3월의 치앙마이는 더위와 미세먼지로 기후 점수가 크게 떨어진다", () => {
+    const dec = stayClimate("chiang-mai", "2026-12-01", "2027-01-28")!;
+    const mar = stayClimate("chiang-mai", "2027-03-01", "2027-03-31")!;
+    expect(Math.round(climateScore(dec).score)).toBe(82);
+    expect(Math.round(climateScore(mar).score)).toBe(27);
+  });
+  it("예산을 줄이면 감점이 커지고 40점에서 멈춘다", () => {
+    const cm = (b: number) => byId(computeAll(prefs({ budget: b })), "chiang-mai").penalty;
+    expect(cm(400)).toBe(0);
+    expect(cm(300)).toBeGreaterThan(cm(330));
+    expect(cm(100)).toBe(40);
+  });
+  it("가성비 비중 100%면 종합 = 가성비 − 감점", () => {
+    for (const r of computeAll(prefs({ alpha: 100 }))) expect(r.final).toBeCloseTo(Math.max(0, r.gaseongbi - r.penalty), 6);
+  });
+});
+
+describe("비자 규칙과 날짜 계산", () => {
+  it("숙박일수", () => {
+    expect(nightsBetween("2026-12-01", "2027-01-28")).toBe(58);
+    expect(nightsBetween("2027-03-01", "2027-03-31")).toBe(30);
+  });
+  it("30일 이하는 두 나라 모두 절차 없음", () => {
+    expect(visaInfo("PH", 30)).toMatchObject({ score: 100, feeLocal: 0 });
+    expect(visaInfo("TH", 30)).toMatchObject({ score: 100, feeLocal: 0 });
+  });
+  it("필리핀: 59일까지 1차 연장, 60일부터 2차 연장과 ACR I-Card", () => {
+    expect(visaInfo("PH", 59)).toMatchObject({ score: 60, feeLocal: 3030 });
+    expect(visaInfo("PH", 60)).toMatchObject({ score: 30, feeLocal: 3030 + 3030 + 3600 });
+  });
+  it("태국: 31일 이상은 미확정으로 표시하고 비용은 0", () => {
+    expect(visaInfo("TH", 59)).toMatchObject({ score: 60, feeLocal: 0, uncertain: true });
+  });
+});

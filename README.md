@@ -1,0 +1,112 @@
+# 한달살기
+
+조건(예산, 날짜, 출발 공항, 헬스·PT, 해변, 도시 규모)을 넣으면 태국·필리핀 10개 지역을 가성비와 가심비로 점수화해 한 곳을 추천하고, 그 지역의 항공·숙소·헬스장·입국 절차를 출처·신뢰도와 함께 보여 주는 반응형 웹앱입니다. 지역을 정하면 **예약 준비** 화면에서 항공 → 숙소 → 보험 → 입국 신고 → 통신 → 교통 → 헬스장 → 비자 순서로 조회·예약 사이트에 연결하고, 예약 상태와 실제 결제 금액을 적어 예산과 비교할 수 있습니다. 결제·로그인·개인정보 수집은 없고, 예약과 결제는 외부 사이트에서 합니다.
+
+휴대폰에서는 브라우저 메뉴의 **홈 화면에 추가**로 앱처럼 설치할 수 있고(PWA), 배포 빌드는 한 번 연 뒤 오프라인에서도 열립니다.
+
+## 실행
+
+Node 18 이상이 필요합니다.
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+터미널에 나오는 주소(기본 http://localhost:5190)를 브라우저에서 엽니다. 포트가 쓰이고 있으면 Vite가 다음 번호로 띄웁니다.
+
+| 명령 | 하는 일 |
+| --- | --- |
+| `npm run dev` | 개발 서버 |
+| `npm run build` | 타입 검사 후 `dist/`에 정적 파일 생성 (아무 정적 호스팅에나 올릴 수 있음) |
+| `npm run preview` | 빌드 결과 미리 보기 |
+| `npm run check` | 시드 데이터 점검(지역별 항목 누락, 등록되지 않은 출처 id) |
+| `npm test` | 점수 계산·신뢰도 등급·외부 링크 테스트 (`npm run test:watch`는 저장할 때마다 다시 실행) |
+| `npm run verify` | 데이터 점검 → 테스트 → 빌드를 한 번에. 커밋 전과 데이터 갱신 뒤에 돌립니다 |
+| `npm run data:fetch` | 기후·치안·환율 다시 받기 |
+
+## 폴더
+
+```
+data/        시드 데이터 (JSON)
+docs/        PRD, 기획서, 데이터 출처와 신뢰도
+scripts/     데이터 갱신·점검 스크립트
+src/
+  data.ts        JSON 읽기, 출처 달린 값(Datum) 만들기
+  scoring.ts     총비용, 가심비, 가성비, 종합 점수
+  confidence.ts  신뢰도 등급 규칙
+  links.ts       외부 예약·검색 링크
+  InputForm.tsx  조건 입력
+  Result.tsx     추천 결과, 비용 차트
+  Detail.tsx     지역 상세
+  Method.tsx     계산식·신뢰도 설명
+  Plan.tsx       예약 준비(단계별 조회·예약 링크, 상태·실제 금액 기록)
+public/      PWA 매니페스트, 아이콘, 서비스 워커
+```
+
+## 데이터 갱신
+
+### 자동으로 갱신되는 것
+
+```bash
+npm run data:fetch
+```
+
+- `data/climate.json`: Open-Meteo에서 5년치 일별 기온·강수, 3년치 PM2.5를 받아 달별 평균으로 저장
+- `data/safety.json`: Numbeo 치안 지수
+- `data/fx.json`: open.er-api.com 환율
+
+하나만 받으려면 `npm run data:fetch climate`처럼 이름(climate, safety, fx)을 붙입니다. 실패한 항목은 기존 파일을 그대로 둡니다.
+
+주의: 환율을 갱신하면 현지 통화로 저장된 값(식비, 헬스장, PT, 비자)의 원화 환산이 바뀝니다. 에어비앤비·항공은 원화로 조회한 값이라 바뀌지 않습니다.
+
+### 손으로 갱신하는 것
+
+에어비앤비, 구글 항공편, 헬스장 요금은 자동 수집이 막혀 있거나 약관상 부적절해 직접 열어 보고 고칩니다.
+
+1. **숙소** (`data/regions.json`의 `airbnb`): 앱의 지역 상세 → 숙소 → 에어비앤비 링크를 열어 첫 페이지 월 요금의 중앙값·최저·최고·건수를 적고, 후기 있는 최저가 매물 2건을 `listings`에 넣습니다. 조사 날짜 조건을 바꿨다면 `data/sources.json`의 `researchWindow`도 고칩니다.
+2. **물가** (`regions.json`의 `numbeo`): Numbeo 도시 페이지에서 월세·헬스장·한 끼 값과 갱신일(`date`), 입력 건수(`n`)를 옮깁니다.
+3. **항공** (`data/flights.json`): 구글 항공편 링크를 열어 최저가와 경로를 적고, 맨 위 `date`, `out`, `back`을 조회 조건에 맞춥니다.
+4. **헬스장·PT** (`data/gyms.json`): 헬스장마다 `monthly`, `dayPass`, 출처(`src`)와 날짜(`date`)를 적습니다. PT는 `status`(official / guide / included / onsite / unknown), 회당 범위 `perSession`, 계산에 쓸 값 `est`를 넣습니다. 확인하지 못한 값은 `null`로 둡니다. 지어내지 않습니다.
+5. **입국 규정** (`data/entry.json`): 무비자 일수, 연장 수수료, 사전 입국 신고 안내.
+6. **새 출처**는 `data/sources.json`의 `sources`에 id, 이름, 유형(official / stat / listing / guide / unofficial), 주소를 먼저 등록합니다.
+7. 마지막에 `data/sources.json`의 `collectedAt`을 고치고 점검합니다.
+
+```bash
+npm run check
+```
+
+### 지역 추가
+
+`data/regions.json`에 항목을 추가하고(좌표 `lat`·`lon`, Numbeo 주소 이름 `numbeoSlug`, 에어비앤비 지역 문자열 `airbnbPlace` 포함), `flights.json`의 `routes`, `gyms.json`의 `regions`에 같은 id로 넣은 뒤 `npm run data:fetch`로 기후·치안을 받습니다. 태국·필리핀 외의 나라는 `entry.json`의 `countries`와 `src/data.ts`의 통화 처리(`curOf`, `curKo`, `countryKo`)를 함께 늘려야 합니다.
+
+## 테스트
+
+`src/scoring.test.ts`와 `src/confidence.test.ts`가 기획서 2.5절의 시나리오(기본 조건 1순위, PT 주 3회, 해변 필수, 저가 매물, 3월 기후)와 비자 규칙, 신뢰도 등급 예시, 링크 형식을 고정해 둡니다. 계산식을 고치거나 나라를 추가할 때 점수가 의도치 않게 바뀌면 여기서 걸립니다.
+
+시드 데이터를 갱신하면 금액 기대값(예: 치앙마이 345만원)이 깨질 수 있습니다. 바뀐 이유를 확인한 뒤 기대값을 고칩니다.
+
+## 배포
+
+`npm run build` 결과물(`dist/`)은 정적 파일이라 어디에나 올릴 수 있습니다. 주소 경로에 상관없이 열리도록 상대 경로(`base: "./"`)로 빌드합니다.
+
+GitHub Pages용 설정이 들어 있습니다(`.github/workflows/ci.yml`).
+
+1. GitHub에 저장소를 만들고 이 폴더를 `main` 브랜치로 올립니다.
+2. 저장소 Settings → Pages → Source를 "GitHub Actions"로 바꿉니다.
+3. 이후 `main`에 올릴 때마다 점검·테스트·빌드를 통과하면 자동으로 배포됩니다. PR에서는 점검만 돌고 배포하지 않습니다.
+
+홈 화면 설치와 오프라인 열람(서비스 워커)은 배포 빌드에서만 켜지고 HTTPS 주소가 필요합니다. 배포한 뒤 휴대폰 크롬·사파리에서 확인하세요.
+
+## 문서
+
+- [docs/PRD.md](docs/PRD.md): 문제, 대상 사용자, 시나리오, 범위, 스스로 정한 결정과 이유
+- [docs/기획서.md](docs/기획서.md): 화면과 흐름, 점수 계산식, 데이터 모델, 외부 링크 설계
+- [docs/데이터-출처와-신뢰도.md](docs/데이터-출처와-신뢰도.md): 출처, 수집일, 신뢰도 규칙, 미확인 목록, 한계
+
+## 유의
+
+가격은 조회 시점의 값이며 수시로 바뀝니다. 비자·입국 규정은 비공식 자료 기준인 항목이 많으니 출국 전에 대사관과 공식 사이트에서 다시 확인하세요. 입력한 조건과 체크리스트는 브라우저 저장소에만 남고 어디에도 전송되지 않습니다.
