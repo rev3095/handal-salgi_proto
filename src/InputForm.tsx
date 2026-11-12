@@ -1,4 +1,5 @@
-import { flights, regions, countries, countryCodes, countryNames } from "./data";
+import { flights, countries, countryCodes } from "./data";
+import { ui, t } from "./copy";
 import { FACTORS, DEFAULT_PREFS, nightsBetween, visaTier, type Prefs, type FactorKey } from "./scoring";
 import { Section } from "./ui";
 
@@ -20,8 +21,9 @@ export function InputForm({ prefs, onChange, onSubmit }: Props) {
       }}
     >
       <div className="hero">
-        <h1>어디서 한 달 살까요?</h1>
-        <p>조건을 넣으면 {countryNames()} {regions.length}개 지역을 비용과 만족도로 점수화해 한 곳을 추천합니다. 모든 수치에 출처와 신뢰도가 붙어 있습니다.</p>
+        <p className="kicker">{ui.home.kicker}</p>
+        <h1>{ui.home.title}</h1>
+        <p>{t(ui.home.lead)}</p>
       </div>
 
       <Section title="1. 기간과 예산">
@@ -128,13 +130,13 @@ export function InputForm({ prefs, onChange, onSubmit }: Props) {
 
       <div className="actions">
         <button type="button" className="btn ghost" onClick={() => onChange(DEFAULT_PREFS)}>
-          기본값으로
+          {ui.home.reset}
         </button>
         <button type="submit" className="btn primary" disabled={!valid}>
-          추천 받기
+          {ui.home.submit} →
         </button>
       </div>
-      <p className="hint center">입력한 조건은 이 브라우저 안에서만 계산에 쓰이고 어디에도 전송되지 않습니다. 로그인·결제 기능은 없습니다.</p>
+      <p className="hint center">{ui.home.privacy}</p>
     </form>
   );
 }

@@ -1,0 +1,42 @@
+{
+  "_note": "화면 문구. {countries} {count} 같은 중괄호는 앱이 실제 값으로 바꿉니다. 수치는 넣지 마세요(수치는 다른 데이터 파일에서 출처와 함께 나옵니다).",
+  "brand": {
+    "name": "한달살기",
+    "tagline": "ONE MONTH ABROAD",
+    "flightNo": "HS 030"
+  },
+  "intro": {
+    "enabled": true,
+    "kicker": "NOW BOARDING · 탑승 안내",
+    "title": "한달살기",
+    "subtitle": "창밖 구름 너머, 한 달 살아 볼 도시를 찾으러 갑니다.",
+    "route": "ICN → 동남아 {count}개 도시",
+    "cta": "탑승하기",
+    "skip": "건너뛰기"
+  },
+  "nav": {
+    "input": { "ko": "조건", "en": "Check-in" },
+    "result": { "ko": "추천", "en": "Boarding" },
+    "regions": { "ko": "지역", "en": "Destinations" },
+    "plan": { "ko": "예약", "en": "Booking" },
+    "method": { "ko": "계산식", "en": "Info" }
+  },
+  "home": {
+    "kicker": "CHECK-IN · 탑승 수속",
+    "title": "어디서 한 달 살까요?",
+    "lead": "조건을 넣으면 {countries} {count}개 지역을 비용과 만족도로 점수화해 한 곳을 추천합니다. 모든 수치에 출처와 신뢰도가 붙어 있습니다.",
+    "submit": "추천 받기",
+    "reset": "기본값으로",
+    "privacy": "입력한 조건은 이 브라우저 안에서만 계산에 쓰이고 어디에도 전송되지 않습니다. 로그인·결제 기능은 없습니다."
+  },
+  "result": {
+    "passLabel": "BOARDING PASS",
+    "pickLabel": "추천 1순위",
+    "boardTitle": "DEPARTURES · 전체 순위",
+    "boardSub": "종합 점수 순입니다. 줄을 누르면 지역 상세로 갑니다."
+  },
+  "footer": [
+    "{countries} {count}개 지역 · 조사일 {date} · 결제·로그인·개인정보 수집 없음. 예약과 결제는 외부 사이트에서 이뤄집니다.",
+    "가격은 조회 시점의 값이며 수시로 바뀝니다. 비자·입국 규정은 출국 전에 대사관과 공식 사이트에서 다시 확인하세요."
+  ]
+}

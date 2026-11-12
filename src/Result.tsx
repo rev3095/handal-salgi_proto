@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { countryKo } from "./data";
+import { countryKo, flights, type Region } from "./data";
+import { ui } from "./copy";
 import { COST_KEYS, COST_LABEL, FACTORS, reasons, type Prefs, type RegionResult, type CostKey } from "./scoring";
 import { Bar, Cite, ExtLink, Section, fmt, man } from "./ui";
 import { flightLinks, lodgingLinks } from "./links";
@@ -148,6 +149,75 @@ export function ScoreBreakdown({ r, prefs }: { r: RegionResult; prefs: Prefs }) 
   );
 }
 
+/** 도착 공항 코드(항공 노선 자료가 있으면 그 목적지, 없으면 지역의 공항) */
+export const destCode = (r: Region) => flights.routes[r.id]?.dest ?? r.airport;
+const md = (d: string) => d.slice(5).replace("-", ".");
+
+/** 추천 1순위를 탑승권 모양으로 보여 줍니다. 칸의 값은 모두 계산 결과에서 옵니다. */
+function BoardingPass({ r, prefs }: { r: RegionResult; prefs: Prefs }) {
+  const origin = flights.origins.find((o) => o.code === prefs.origin);
+  return (
+    <div className="pass">
+      <div className="pass-main">
+        <div className="pass-head">
+          <span className="pass-brand">✈ {ui.brand.name}</span>
+          <span>{ui.result.passLabel}</span>
+        </div>
+        <div className="pass-route">
+          <div className="pass-city">
+            <span className="pass-code">{prefs.origin}</span>
+            <span>{origin?.name ?? prefs.origin}</span>
+          </div>
+          <div className="pass-path" aria-hidden="true"><span>✈</span></div>
+          <div className="pass-city to">
+            <span className="pass-code">{destCode(r.region)}</span>
+            <span>{r.region.nameKo}</span>
+          </div>
+        </div>
+        <dl className="pass-fields">
+          <div><dt>출국</dt><dd>{md(prefs.checkin)}</dd></div>
+          <div><dt>귀국</dt><dd>{md(prefs.checkout)}</dd></div>
+          <div><dt>체류</dt><dd>{r.nights}박</dd></div>
+          <div><dt>나라</dt><dd>{countryKo(r.region.country)}</dd></div>
+          <div><dt>총비용</dt><dd>{man(r.total)}</dd></div>
+          <div><dt>종합</dt><dd>{r.final.toFixed(1)}</dd></div>
+        </dl>
+      </div>
+      <div className="pass-stub">
+        <span className="pass-stub-l">{ui.result.pickLabel}</span>
+        <span className="pass-rank">{r.rank}</span>
+        <span className="pass-stub-l">{destCode(r.region)}</span>
+        <span className="barcode" aria-hidden="true" />
+      </div>
+    </div>
+  );
+}
+
+/** 공항 출발 안내판 모양의 전체 순위 */
+function DepartureBoard({ results, budget }: { results: RegionResult[]; budget: number }) {
+  return (
+    <div className="board" role="list">
+      <div className="board-row board-headrow" aria-hidden="true">
+        <span>순위</span><span>목적지</span><span>편</span><span className="num">비용</span><span className="num">종합</span><span>상태</span>
+      </div>
+      {results.map((r) => {
+        const status = r.excluded ? ["제외", "st-off"] : r.overBudget > 0 ? ["예산 초과", "st-warn"] : r.total <= budget * 0.85 ? ["여유", "st-good"] : ["탑승 가능", "st-ok"];
+        return (
+          <a role="listitem" className={`board-row${r.excluded ? " dim" : ""}`} key={r.region.id} href={`#/region/${r.region.id}`}
+            aria-label={`${r.excluded ? "제외" : r.rank + "위"} ${r.region.nameKo}, ${countryKo(r.region.country)}, ${man(r.total)}, 종합 ${r.excluded ? "없음" : r.final.toFixed(1)}, ${status[0]}${r.excluded ? ", " + r.excluded : ""}`}>
+            <span className="b-rank">{r.excluded ? "—" : String(r.rank).padStart(2, "0")}</span>
+            <span className="b-dest"><b>{r.region.nameKo}</b><small>{countryKo(r.region.country)}</small></span>
+            <span className="b-code">{destCode(r.region)}</span>
+            <span className="num">{fmt(Math.round(r.total))}<small>만</small></span>
+            <span className="num b-score">{r.excluded ? "—" : r.final.toFixed(1)}</span>
+            <span className={`b-status ${status[1]}`}>{status[0]}</span>
+          </a>
+        );
+      })}
+    </div>
+  );
+}
+
 export function Result({ prefs, results, go }: Props) {
   const pool = results.filter((r) => !r.excluded);
   const top = pool[0];
@@ -173,8 +243,8 @@ export function Result({ prefs, results, go }: Props) {
       </div>
 
       <section className="card pick">
-        <p className="eyebrow">추천 1순위 · {countryKo(top.region.country)}</p>
-        <h1>
+        <BoardingPass r={top} prefs={prefs} />
+        <h1 className="pick-title">
           {top.region.nameKo} <small>{top.region.nameEn} · {top.region.area}</small>
         </h1>
         <p>{top.region.summary}</p>
@@ -247,7 +317,7 @@ export function Result({ prefs, results, go }: Props) {
         )}
       </Section>
 
-      <Section title="10개 지역 총비용 비교" sub={`${top.nights}박 기준, 종합 점수 순`}>
+      <Section title={`${results.length}개 지역 총비용 비교`} sub={`${top.nights}박 기준, 종합 점수 순`}>
         <CostChart results={results} budget={prefs.budget} highlight={top.region.id} />
       </Section>
 
@@ -255,21 +325,8 @@ export function Result({ prefs, results, go }: Props) {
         <ResultsMap results={results} height={340} />
       </Section>
 
-      <Section title="전체 순위" sub="가성비 = (가심비 ÷ 총비용)을 후보 중 최고값이 100이 되게 환산한 값">
-        <div className="ranklist">
-          {results.map((r) => (
-            <a className={`rank${r.excluded ? " dim" : ""}`} key={r.region.id} href={`#/region/${r.region.id}`}>
-              <span className="rank-n">{r.excluded ? "제외" : r.rank}</span>
-              <span className="rank-main">
-                <b>{r.region.nameKo}</b> <small>{countryKo(r.region.country)} · {man(r.total)}{r.overBudget > 0 ? ` · 예산 초과 −${r.penalty.toFixed(1)}` : ""}</small>
-                {r.excluded && <small className="warn"> · {r.excluded}</small>}
-                <Bar value={r.gaseongbi} cls="f-val" label="가성비" />
-                <Bar value={r.gasimbi} cls="f-sat" label="가심비" />
-              </span>
-              <span className="rank-score">{r.excluded ? "—" : r.final.toFixed(1)}</span>
-            </a>
-          ))}
-        </div>
+      <Section title={ui.result.boardTitle} sub={`${ui.result.boardSub} 비용 단위는 만원, 상태의 '여유'는 예산의 85% 이하입니다.`}>
+        <DepartureBoard results={results} budget={prefs.budget} />
         {excluded.length > 0 && <p className="hint">제외된 지역 {excluded.length}곳은 필수 조건에 맞지 않아 순위에서 뺐습니다.</p>}
         <p className="hint">
           점수 계산식 전체는 <a href="#/method">계산식·신뢰도</a>에서 볼 수 있습니다.

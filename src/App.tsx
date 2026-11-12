@@ -1,5 +1,7 @@
-import { useEffect, useMemo, useState } from "react";
-import { regions, regionById, countryNames, meta } from "./data";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { regionById } from "./data";
+import { ui, t } from "./copy";
+import { Intro } from "./Intro";
 import { DEFAULT_PREFS, computeAll, type Prefs } from "./scoring";
 import { InputForm } from "./InputForm";
 import { Result } from "./Result";
@@ -40,6 +42,9 @@ export default function App() {
   useEffect(() => {
     try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch { /* 무시 */ }
   }, [prefs]);
+  // 첫 화면(#/)으로 들어오면 인트로를 보여 준다. 다른 주소로 바로 들어온 경우는 건너뛴다.
+  const [intro, setIntro] = useState(() => ui.intro.enabled && (window.location.hash || "#/") === "#/");
+  const closeIntro = useCallback(() => setIntro(false), []);
   const results = useMemo(() => computeAll(prefs), [prefs]);
   const go = (h: string) => { window.location.hash = h; };
 
@@ -54,28 +59,39 @@ export default function App() {
   else if (route === "plan") page = <Plan prefs={prefs} results={results} regionId={id && regionById(id) ? id : undefined} go={go} />;
   else page = <InputForm prefs={prefs} onChange={setPrefs} onSubmit={() => go("#/result")} />;
 
-  const nav: [string, string, boolean][] = [
-    ["#/", "조건", !route],
-    ["#/result", "추천", route === "result"],
-    ["#/regions", "지역", route === "regions" || route === "region"],
-    ["#/plan", "예약", route === "plan"],
-    ["#/method", "계산식", route === "method"],
+  const nav: [string, { ko: string; en: string }, boolean][] = [
+    ["#/", ui.nav.input, !route],
+    ["#/result", ui.nav.result, route === "result"],
+    ["#/regions", ui.nav.regions, route === "regions" || route === "region"],
+    ["#/plan", ui.nav.plan, route === "plan"],
+    ["#/method", ui.nav.method, route === "method"],
   ];
 
   return (
     <>
+      {intro && <Intro onDone={closeIntro} />}
       <header className="top">
-        <a className="brand" href="#/">한달살기</a>
+        <a className="brand" href="#/">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 12c0-.6-.5-1-1-1h-5L10 3H8l2.5 8H6L4.5 9H3l1 3-1 3h1.5L6 13h4.5L8 21h2l5-8h5c.5 0 1-.4 1-1z" fill="currentColor" /></svg>
+          <span>{ui.brand.name}</span>
+        </a>
         <nav aria-label="주 메뉴">
           {nav.map(([h, l, on]) => (
-            <a key={h} href={h} className={on ? "on" : ""} aria-current={on ? "page" : undefined}>{l}</a>
+            <a key={h} href={h} className={on ? "on" : ""} aria-current={on ? "page" : undefined}>
+              <span className="nav-ko">{l.ko}</span>
+              <span className="nav-en" aria-hidden="true">{l.en}</span>
+            </a>
           ))}
         </nav>
       </header>
       <main>{page}</main>
       <footer>
-        <p>{countryNames()} {regions.length}개 지역 · 조사일 {meta.collectedAt} · 결제·로그인·개인정보 수집 없음. 예약과 결제는 외부 사이트에서 이뤄집니다.</p>
-        <p>가격은 조회 시점의 값이며 수시로 바뀝니다. 비자·입국 규정은 출국 전에 대사관과 공식 사이트에서 다시 확인하세요.</p>
+        {ui.footer.map((line) => <p key={line}>{t(line)}</p>)}
+        {ui.intro.enabled && (
+          <p>
+            <button type="button" className="linkbtn" onClick={() => { window.scrollTo(0, 0); setIntro(true); }}>인트로 다시 보기</button>
+          </p>
+        )}
       </footer>
     </>
   );
