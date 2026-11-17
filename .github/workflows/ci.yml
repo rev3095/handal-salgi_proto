@@ -1,5 +1,7 @@
 # 푸시·PR마다 데이터 점검, 테스트, 빌드를 돌리고, main 브랜치는 GitHub Pages에 배포합니다.
-# 배포를 켜려면 저장소 Settings → Pages → Source 를 "GitHub Actions" 로 바꾸세요.
+# 배포를 켜려면 (1) 저장소 Settings → Pages → Source 를 "GitHub Actions" 로 바꾸고
+# (2) Settings → Secrets and variables → Actions → Variables 에 PAGES_ENABLED=true 를 추가하세요.
+# 비공개 저장소의 Pages 는 GitHub 유료 요금제(Pro 이상)가 필요합니다.
 name: CI
 on:
   push:
@@ -27,13 +29,13 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run verify
-      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+      - if: vars.PAGES_ENABLED == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
   deploy:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: vars.PAGES_ENABLED == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: verify
     runs-on: ubuntu-latest
     environment:
