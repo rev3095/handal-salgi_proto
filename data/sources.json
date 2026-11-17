@@ -324,6 +324,46 @@
       "name": "Baker McKenzie: 호찌민 아파트 단기 임대 시범 사업",
       "type": "guide",
       "url": "https://www.bakermckenzie.com/en/insight/publications/alerts/2025/08/vietnam-pilot-scheme-for-short-term-apartment-rentals-in-ho-chi-minh-city"
+    },
+    "gov-taipei-str": {
+      "name": "타이베이시 관광전파국: 불법 단기 임대 단속 안내",
+      "type": "official",
+      "url": "https://www.travel.taipei/en/news/details/67587"
+    },
+    "news-tw-str": {
+      "name": "Taipei Times: 불법 단기 숙박 광고 벌금",
+      "type": "guide",
+      "url": "https://taipeitimes.com/News/taiwan/archives/2023/02/12/2003794216"
+    },
+    "news-my-str": {
+      "name": "The Star: 말레이시아 단기 임대 지침 마무리 중",
+      "type": "guide",
+      "url": "https://www.thestar.com.my/news/nation/2026/10/26/guidelines-to-regulate-short-term-rental-accommodation-being-finalised"
+    },
+    "law-my-penang": {
+      "name": "Chambers: 페낭 단기 숙박 지침 해설",
+      "type": "guide",
+      "url": "https://chambers.com/articles/navigating-penang-s-guidelines-to-short-term-accommodation-2"
+    },
+    "law-ph-condo": {
+      "name": "Respicio & Co.: 필리핀 콘도 단기 임대 해설",
+      "type": "guide",
+      "url": "https://www.respicio.ph/commentaries/can-a-tenant-use-your-condo-for-short-term-rentals-without-consent"
+    },
+    "news-ph-bir": {
+      "name": "Philstar: 세부 국세청의 미등록 단기 임대 단속",
+      "type": "guide",
+      "url": "https://www.philstar.com/the-freeman/cebu-news/2024/10/10/2391521/bir-7-stepping-crackdown-unregistered-airbnb-units"
+    },
+    "news-id-bali": {
+      "name": "Honeycombers: 발리 단기 임대 규제 현황",
+      "type": "guide",
+      "url": "https://thehoneycombers.com/bali/bali-plans-to-ban-airbnb-in-2026/"
+    },
+    "guide-id-bali": {
+      "name": "Bukit Vista: 발리 단기 임대 규제 정리(2026-08)",
+      "type": "guide",
+      "url": "https://www.bukitvista.com/?p=114190"
     }
   }
 }

@@ -99,13 +99,13 @@ export function LinkGroups({ items }: { items: { label: string; url: string; hin
 }
 
 /** 단기 임대 법적 제한 안내(조사한 나라만). nights 가 기준 미만이면 경고로 강조합니다. */
-export function ShortStayNote({ rule, nights }: { rule: { minNights: number; text: string; advice: string; src: string[]; date: string }; nights: number }) {
-  const short = nights < rule.minNights;
+export function ShortStayNote({ rule, nights }: { rule: { minNights: number | null; text: string; advice: string; src: string[]; date: string }; nights: number }) {
+  const short = rule.minNights != null && nights < rule.minNights;
   return (
     <div className={short ? "staynote warn-box" : "staynote"}>
       <p>
-        <b>{short ? `⚠ ${nights}박은 ${rule.minNights}박 미만입니다. ` : `${rule.minNights}박 미만 임대 주의: `}</b>
-        {rule.text} {short && rule.advice}
+        <b>{short ? `⚠ ${nights}박은 ${rule.minNights}박 미만입니다. ` : rule.minNights != null ? `${rule.minNights}박 미만 임대 주의: ` : "단기 임대 주의: "}</b>
+        {rule.text} {(short || rule.minNights == null) && rule.advice}
       </p>
       <p className="hint">
         출처(법률 해설, 조사 {rule.date}):{" "}

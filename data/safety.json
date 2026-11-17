@@ -91,6 +91,78 @@
    "safeNight": 48.77,
    "contributors": null,
    "lastUpdate": null
+  },
+  "da-nang": {
+   "url": "https://www.numbeo.com/crime/in/Da-Nang",
+   "safetyIndex": 76.88,
+   "crimeIndex": 23.12,
+   "safeDay": 92.22,
+   "safeNight": 72.51,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "nha-trang": {
+   "url": "https://www.numbeo.com/crime/in/Nha-Trang",
+   "safetyIndex": 61.69,
+   "crimeIndex": 38.31,
+   "safeDay": 88.71,
+   "safeNight": 56.45,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "kuala-lumpur": {
+   "url": "https://www.numbeo.com/crime/in/Kuala-Lumpur",
+   "safetyIndex": 41.05,
+   "crimeIndex": 58.95,
+   "safeDay": 56.79,
+   "safeNight": 31.95,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "penang": {
+   "url": "https://www.numbeo.com/crime/in/Penang",
+   "safetyIndex": 70.59,
+   "crimeIndex": 29.41,
+   "safeDay": 84.62,
+   "safeNight": 58.34,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "bali-canggu": {
+   "url": "https://www.numbeo.com/crime/in/Denpasar",
+   "safetyIndex": 72.97,
+   "crimeIndex": 27.03,
+   "safeDay": 85.64,
+   "safeNight": 64.64,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "yogyakarta": {
+   "url": "https://www.numbeo.com/crime/in/Yogyakarta",
+   "safetyIndex": 63.19,
+   "crimeIndex": 36.81,
+   "safeDay": 82.12,
+   "safeNight": 56.99,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "taipei": {
+   "url": "https://www.numbeo.com/crime/in/Taipei",
+   "safetyIndex": 83.52,
+   "crimeIndex": 16.48,
+   "safeDay": 92.88,
+   "safeNight": 84.97,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "kaohsiung": {
+   "url": "https://www.numbeo.com/crime/in/Kaohsiung",
+   "safetyIndex": 79.37,
+   "crimeIndex": 20.63,
+   "safeDay": 86.11,
+   "safeNight": 78.52,
+   "contributors": null,
+   "lastUpdate": null
   }
  }
 }
