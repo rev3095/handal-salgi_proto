@@ -136,11 +136,28 @@ npm run editor
 
 `npm run build` 결과물(`dist/`)은 정적 파일이라 어디에나 올릴 수 있습니다. 주소 경로에 상관없이 열리도록 상대 경로(`base: "./"`)로 빌드합니다.
 
-GitHub Pages용 설정이 들어 있습니다(`.github/workflows/ci.yml`).
+### 지금 쓰는 방법: Cloudflare Pages (직접 업로드)
 
-1. GitHub에 저장소를 만들고 이 폴더를 `main` 브랜치로 올립니다.
-2. 저장소 Settings → Pages → Source를 "GitHub Actions"로 바꿉니다.
-3. 이후 `main`에 올릴 때마다 점검·테스트·빌드를 통과하면 자동으로 배포됩니다. PR에서는 점검만 돌고 배포하지 않습니다.
+- 주소: https://handal-salgi.pages.dev/
+- 저장소: 비공개 `rev3095/handal-salgi`
+- 배포는 손으로 합니다. 푸시만으로는 배포되지 않습니다.
+
+```bash
+npm run verify
+npx wrangler@4 pages deploy dist --project-name handal-salgi --branch main
+```
+
+- 처음 한 번은 `npx wrangler@4 login`으로 Cloudflare 계정 승인이 필요합니다. 기본 브라우저에 승인 화면이 뜹니다.
+- 프로젝트는 기존 Pages 방식으로 만들었습니다(`pages project create --force`, 2026-11-18). 새로 만들 때만 `--force`가 필요하고, 배포 명령에는 붙이지 않습니다.
+- 데이터 편집기(`editor.html`)는 빌드에 들어가지 않아 배포 사이트에는 없습니다.
+
+### 다른 방법: GitHub Pages (지금은 꺼 둠)
+
+설정은 `.github/workflows/ci.yml`에 들어 있습니다. 비공개 저장소에서 Pages를 쓰려면 GitHub 유료 요금제가 필요해서 꺼 두었습니다. 푸시할 때마다 점검·테스트·빌드는 그대로 돕니다.
+
+켜려면 두 가지를 바꿉니다.
+1. 저장소 Settings → Pages → Source를 "GitHub Actions"로 바꿉니다.
+2. Settings → Secrets and variables → Actions → Variables에 `PAGES_ENABLED=true`를 추가합니다.
 
 홈 화면 설치와 오프라인 열람(서비스 워커)은 배포 빌드에서만 켜지고 HTTPS 주소가 필요합니다. 배포한 뒤 휴대폰 크롬·사파리에서 확인하세요.
 
