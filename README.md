@@ -136,11 +136,15 @@ npm run editor
 
 `npm run build` 결과물(`dist/`)은 정적 파일이라 어디에나 올릴 수 있습니다. 주소 경로에 상관없이 열리도록 상대 경로(`base: "./"`)로 빌드합니다.
 
-### 지금 쓰는 방법: Cloudflare Pages (직접 업로드)
+### 지금 쓰는 방법: Cloudflare Pages (자동 배포)
 
 - 주소: https://handal-salgi.pages.dev/
 - 저장소: 비공개 `rev3095/handal-salgi`
-- 배포는 손으로 합니다. 푸시만으로는 배포되지 않습니다.
+- `main`에 푸시하면 GitHub Actions가 점검·테스트·빌드를 통과한 뒤 자동으로 배포합니다(`.github/workflows/ci.yml`).
+- 필요한 값: 저장소 비밀값 `CLOUDFLARE_API_TOKEN`(권한은 계정 · Cloudflare Pages · 편집 하나, IP 제한 없음), 저장소 변수 `CLOUDFLARE_ACCOUNT_ID`. 토큰이 없거나 만료되면 배포만 건너뛰고 CI는 통과합니다.
+- 토큰을 다시 발급했으면 `gh secret set CLOUDFLARE_API_TOKEN --repo rev3095/handal-salgi`로 바꿔 넣습니다.
+
+손으로 배포할 때(내 PC에서 바로 올리기):
 
 ```bash
 npm run verify
