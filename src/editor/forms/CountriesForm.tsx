@@ -1,10 +1,11 @@
-// countries.json: 나라를 골라 그 나라 설정을 고칩니다(통화, 권역, 비자 단계, 링크).
+// countries.json: 나라를 골라 그 나라 설정을 고칩니다(통화, 권역, 비자 단계, 링크, 단기 임대 규정).
 import { useState } from "react";
 import { isObj, setIn, type J, type JObj } from "../json";
 import { Fld } from "../fields";
 import { JsonTree } from "../JsonTree";
 
-const KNOWN = new Set(["nameKo", "currency", "currencyKo", "zones", "visa", "returnTicketNote", "gymSearchLocal", "links"]);
+const KNOWN = new Set(["nameKo", "currency", "currencyKo", "zones", "visa", "returnTicketNote", "gymSearchLocal", "links", "shortStay"]);
+const today = () => new Date().toISOString().slice(0, 10);
 
 export function CountriesForm({ doc, set }: { doc: J; set: (d: J) => void }) {
   const codes = isObj(doc) ? Object.keys(doc).filter((k) => !k.startsWith("_")) : [];
@@ -15,7 +16,7 @@ export function CountriesForm({ doc, set }: { doc: J; set: (d: J) => void }) {
     const k = prompt("새 나라 코드(영문 대문자 2자리, 예: KH)")?.trim().toUpperCase();
     if (!k) return;
     if (k in doc) return alert("이미 있는 코드입니다.");
-    set({ ...doc, [k]: { nameKo: "", zones: {}, currency: "", currencyKo: "", visa: { tiers: [{ untilDay: null, score: null, fee: null, text: "" }] }, returnTicketNote: "", gymSearchLocal: "", links: { esim: { label: "", url: "" }, rideHail: { label: "", url: "" } } } });
+    set({ ...doc, [k]: { nameKo: "", zones: {}, currency: "", currencyKo: "", visa: { tiers: [{ untilDay: null, score: null, fee: null, text: "" }] }, returnTicketNote: "", gymSearchLocal: "", links: { esim: { label: "", url: "" }, rideHail: { label: "", url: "" } }, shortStay: { minNights: null, text: "", advice: "", src: [], date: today() } } });
     setCode(k);
     alert("빈 나라 설정을 추가했습니다. entry.json 의 countries 와 fx.json 환율도 있어야 점검을 통과합니다.");
   };
@@ -63,6 +64,34 @@ export function CountriesForm({ doc, set }: { doc: J; set: (d: J) => void }) {
                 </div>
               ))}
             </div>
+          </fieldset>
+          <fieldset>
+            <legend>단기 임대 규정 · 숙소 화면과 계획표의 경고에 씀 · 출처 id 는 sources.json 에 있어야 함</legend>
+            {isObj(c.shortStay) ? (
+              <>
+                <div className="ed-grid">
+                  <Fld doc={doc} set={set} path={p("shortStay", "minNights")} kind="num" hint="이 박수 미만이면 경고. 기준이 없으면 비움(안내만 표시)" />
+                  <Fld doc={doc} set={set} path={p("shortStay", "date")} kind="text" hint="YYYY-MM-DD, 조사한 날" />
+                  <label className="ed-fld">
+                    <span className="ed-lab">출처 id (쉼표로 구분)</span>
+                    <input
+                      className="ed-in"
+                      defaultValue={Array.isArray((c.shortStay as JObj).src) ? ((c.shortStay as JObj).src as J[]).join(", ") : ""}
+                      key={code}
+                      onBlur={(e) => set(setIn(doc, p("shortStay", "src"), e.target.value.split(",").map((s) => s.trim()).filter(Boolean)))}
+                    />
+                    <small className="ed-hint">예: law-ph-condo, news-ph-bir · 칸을 벗어나면 반영</small>
+                  </label>
+                </div>
+                <Fld doc={doc} set={set} path={p("shortStay", "text")} kind="text" multiline />
+                <Fld doc={doc} set={set} path={p("shortStay", "advice")} kind="text" multiline />
+                <button type="button" className="danger" onClick={() => {
+                  if (confirm("이 나라의 단기 임대 규정을 지울까요?")) set(setIn(doc, [code], Object.fromEntries(Object.entries(c).filter(([k]) => k !== "shortStay"))));
+                }}>규정 지우기</button>
+              </>
+            ) : (
+              <button type="button" className="ed-add" onClick={() => set(setIn(doc, p("shortStay"), { minNights: null, text: "", advice: "", src: [], date: today() }))}>+ 단기 임대 규정 추가</button>
+            )}
           </fieldset>
           {Object.keys(rest).length > 0 && (
             <fieldset>

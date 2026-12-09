@@ -12,7 +12,7 @@ import { TextForm } from "./forms/TextForm";
 type Tab = "form" | "text" | "tree" | "raw";
 const FILE_INFO: Record<string, string> = {
   "regions.json": "지역 목록(물가·숙소·소개)",
-  "countries.json": "나라 설정(통화·권역·비자·링크)",
+  "countries.json": "나라 설정(통화·권역·비자·링크·단기 임대)",
   "sources.json": "출처 목록",
   "entry.json": "입국 절차·준비 목록",
   "flights.json": "항공권",

@@ -18,11 +18,12 @@ export function checkData(d) {
       if (node && typeof node === "object")
         for (const [k, v] of Object.entries(node)) {
           if (srcKeys.has(k) && typeof v === "string" && !known.has(v)) errors.push(`${where}.${k}: 등록되지 않은 출처 "${v}"`);
+          if (srcKeys.has(k) && Array.isArray(v)) v.forEach((s) => known.has(s) || errors.push(`${where}.${k}: 등록되지 않은 출처 "${s}"`));
           if (k === "listSrc") (Array.isArray(v) ? v : []).forEach((s) => known.has(s) || errors.push(`${where}.listSrc: 등록되지 않은 출처 "${s}"`));
           walk(v, `${where}.${k}`);
         }
     };
-    Object.entries({ regions, flights, gyms, entry, climate, safety, fx }).forEach(([n, x]) => walk(x, n));
+    Object.entries({ regions, flights, gyms, entry, climate, safety, fx, countries }).forEach(([n, x]) => walk(x, n));
     // 나라 설정: 통화·환율·비자 단계·링크·입국 절차가 모두 있어야 계산과 화면이 돈다
     for (const [code, c] of Object.entries(countries)) {
       for (const k of ["nameKo", "currency", "currencyKo", "returnTicketNote", "gymSearchLocal"]) if (!c[k]) errors.push(`countries.${code}: ${k} 없음`);
@@ -36,6 +37,13 @@ export function checkData(d) {
         if (i > 0 && !last && !(t.untilDay > tiers[i - 1].untilDay)) errors.push(`countries.${code}: visa.tiers[${i}] untilDay 가 앞 단계보다 커야 함`);
         if (!(t.score >= 0 && t.score <= 100) || !(t.fee >= 0) || !t.text) errors.push(`countries.${code}: visa.tiers[${i}] score(0~100)·fee·text 확인`);
       });
+      const ss = c.shortStay;
+      if (ss) {
+        if (!(ss.minNights === null || (Number.isInteger(ss.minNights) && ss.minNights > 0))) errors.push(`countries.${code}: shortStay.minNights 는 양의 정수이거나 null(안내만)`);
+        if (!ss.text || !ss.advice) errors.push(`countries.${code}: shortStay.text·advice 없음`);
+        if (!Array.isArray(ss.src) || !ss.src.length) errors.push(`countries.${code}: shortStay.src(출처 id 목록) 없음`);
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(ss.date ?? "")) errors.push(`countries.${code}: shortStay.date 는 YYYY-MM-DD`);
+      } else warnings.push(`countries.${code}: 단기 임대 규정(shortStay) 없음`);
       const e = entry.countries?.[code];
       if (!e) errors.push(`countries.${code}: entry.json 의 countries 에 입국 절차 없음`);
       else for (const k of ["visa", "arrivalForm", "steps", "cautions", "telecom", "transport", "embassyCheck"]) if (!e[k]) errors.push(`entry.countries.${code}: ${k} 없음`);

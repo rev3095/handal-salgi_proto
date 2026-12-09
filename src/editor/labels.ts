@@ -14,5 +14,9 @@ export const LABELS: Record<string, string> = {
   links: "링크", esim: "eSIM", rideHail: "차량 호출", label: "표시 이름", type: "유형", source: "출처 id", fetchedAt: "받은 날짜", note: "메모",
   collectedAt: "조사 날짜(에어비앤비 등)", researchWindow: "조사 조건", checkin: "체크인", checkout: "체크아웃", flightOut: "출국편", flightBack: "귀국편", origin: "출발 공항",
   sources: "출처 목록", types: "출처 유형",
+  shortStay: "단기 임대 규정", minNights: "최소 박수(비우면 안내만)", advice: "권하는 대처",
+  dest: "도착 공항", via: "경유 공항", access: "항공편 종류", routes: "지역별 항공 경로", origins: "출발 공항 목록",
+  howToFindPt: "PT 찾는 법", checklist: "준비 목록", departure: "출국", afterArrival: "도착 후", returnHome: "귀국", military: "병역", groups: "묶음", items: "항목", title: "제목",
+  brand: "브랜드", intro: "인트로", nav: "메뉴", home: "첫 화면", result: "결과 화면", footer: "바닥글", pages: "화면별 제목", kicker: "작은 제목", subtitle: "부제", cta: "버튼 문구", enabled: "켜기",
 };
 export const label = (k: string | number) => (typeof k === "number" ? `${k + 1}번` : LABELS[k] ? `${LABELS[k]}` : k);
