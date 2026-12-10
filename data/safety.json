@@ -163,6 +163,42 @@
    "safeNight": 78.52,
    "contributors": null,
    "lastUpdate": null
+  },
+  "tokyo": {
+   "url": "https://www.numbeo.com/crime/in/Tokyo",
+   "safetyIndex": 75.46,
+   "crimeIndex": 24.54,
+   "safeDay": 78.81,
+   "safeNight": 72.93,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "osaka": {
+   "url": "https://www.numbeo.com/crime/in/Osaka",
+   "safetyIndex": 67.49,
+   "crimeIndex": 32.51,
+   "safeDay": 70.48,
+   "safeNight": 62.14,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "fukuoka": {
+   "url": "https://www.numbeo.com/crime/in/Fukuoka",
+   "safetyIndex": 85.3,
+   "crimeIndex": 14.7,
+   "safeDay": 86.14,
+   "safeNight": 76.14,
+   "contributors": null,
+   "lastUpdate": null
+  },
+  "sapporo": {
+   "url": "https://www.numbeo.com/crime/in/Sapporo",
+   "safetyIndex": 92.98,
+   "crimeIndex": 7.02,
+   "safeDay": 93.85,
+   "safeNight": 87.6,
+   "contributors": null,
+   "lastUpdate": null
   }
  }
 }

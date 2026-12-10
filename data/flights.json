@@ -424,6 +424,116 @@
       ],
       "ground": null,
       "tips": []
+    },
+    "tokyo": {
+      "dest": "NRT",
+      "access": "direct",
+      "cheapest": {
+        "price": 524875,
+        "route": "인천→나리타 직항 제주항공(다구간 함께 예약)"
+      },
+      "alts": [
+        {
+          "price": 555992,
+          "route": "제주항공 직항(일반 왕복)"
+        },
+        {
+          "price": 570692,
+          "route": "에어부산 직항"
+        }
+      ],
+      "ground": null,
+      "tips": [
+        "일본 노선은 2027-01-10~02-09 왕복으로 2026-12-10에 조회했습니다(다른 나라와 조회 날짜가 다름)."
+      ]
+    },
+    "osaka": {
+      "dest": "KIX",
+      "access": "direct",
+      "cheapest": {
+        "price": 484053,
+        "route": "인천→간사이 직항 피치항공"
+      },
+      "alts": [
+        {
+          "price": 503100,
+          "route": "대한항공 직항"
+        },
+        {
+          "price": 529104,
+          "route": "에어서울 직항"
+        }
+      ],
+      "ground": null,
+      "tips": [
+        "일본 노선은 2027-01-10~02-09 왕복으로 2026-12-10에 조회했습니다(다른 나라와 조회 날짜가 다름)."
+      ]
+    },
+    "fukuoka": {
+      "dest": "FUK",
+      "access": "direct",
+      "cheapest": {
+        "price": 482880,
+        "route": "인천→후쿠오카 직항 진에어(다구간 함께 예약)"
+      },
+      "alts": [
+        {
+          "price": 488507,
+          "route": "Trinity Airways 직항"
+        },
+        {
+          "price": 605500,
+          "route": "에어부산 직항"
+        }
+      ],
+      "ground": null,
+      "tips": [
+        "일본 노선은 2027-01-10~02-09 왕복으로 2026-12-10에 조회했습니다(다른 나라와 조회 날짜가 다름)."
+      ]
+    },
+    "sapporo": {
+      "dest": "CTS",
+      "access": "direct",
+      "cheapest": {
+        "price": 586467,
+        "route": "인천→신치토세 직항 제주항공"
+      },
+      "alts": [
+        {
+          "price": 596917,
+          "route": "PARATA AIR 직항"
+        },
+        {
+          "price": 856500,
+          "route": "진에어 직항"
+        }
+      ],
+      "ground": null,
+      "tips": [
+        "일본 노선은 2027-01-10~02-09 왕복으로 2026-12-10에 조회했습니다(다른 나라와 조회 날짜가 다름)."
+      ]
+    },
+    "naha": {
+      "dest": "OKA",
+      "access": "direct",
+      "cheapest": {
+        "price": 523728,
+        "route": "인천→나하 직항 Trinity Airways"
+      },
+      "alts": [
+        {
+          "price": 527719,
+          "route": "제주항공 직항"
+        },
+        {
+          "price": 733300,
+          "route": "대한항공 직항"
+        }
+      ],
+      "ground": null,
+      "tips": [
+        "일본 노선은 2027-01-10~02-09 왕복으로 2026-12-10에 조회했습니다(다른 나라와 조회 날짜가 다름)."
+      ]
     }
   }
 }

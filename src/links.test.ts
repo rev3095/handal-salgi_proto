@@ -22,8 +22,8 @@ describe("예약 연결 링크 (A단계)", () => {
     expect(booking.url).toContain("checkout=2027-01-28");
     expect(booking.url).not.toContain("%20");
   });
-  it("단기 임대 규정은 6개국 모두 있고 출처가 붙어 있다", () => {
-    expect(Object.entries(countries).filter(([, c]) => c.shortStay).map(([k]) => k).sort()).toEqual(["ID", "MY", "PH", "TH", "TW", "VN"]);
+  it("단기 임대 규정은 7개국 모두 있고 출처가 붙어 있다", () => {
+    expect(Object.entries(countries).filter(([, c]) => c.shortStay).map(([k]) => k).sort()).toEqual(["ID", "JP", "MY", "PH", "TH", "TW", "VN"]);
     for (const c of Object.values(countries)) if (c.shortStay) expect(c.shortStay.src.length).toBeGreaterThan(0);
   });
 });

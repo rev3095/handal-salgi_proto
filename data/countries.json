@@ -324,5 +324,58 @@
       ],
       "date": "2026-11-18"
     }
+  },
+  "JP": {
+    "nameKo": "일본",
+    "zones": {
+      "kanto": "간토(도쿄)",
+      "kansai": "간사이(오사카)",
+      "kyushu": "규슈(후쿠오카)",
+      "hokkaido": "홋카이도(삿포로)",
+      "okinawa": "오키나와(나하)"
+    },
+    "currency": "JPY",
+    "currencyKo": "엔",
+    "visa": {
+      "tiers": [
+        {
+          "untilDay": 90,
+          "score": 100,
+          "fee": 0,
+          "text": "90일 이하라 무비자(단기 체재)"
+        },
+        {
+          "untilDay": null,
+          "score": 20,
+          "fee": 0,
+          "uncertain": true,
+          "text": "90일 초과: 단기 체재로는 머물 수 없음(연장·비자 종류 미확인)",
+          "short": "일본 90일 초과 미확인",
+          "warning": "일본 무비자 단기 체재는 1회 90일 이내입니다. 그 이상은 주한 일본대사관에 확인하세요."
+        }
+      ]
+    },
+    "returnTicketNote": "일본은 입국심사에서 귀국 항공권을 물을 수 있습니다(무비자 조건 문구는 공식 페이지를 직접 열지 못해 미확인).",
+    "gymSearchLocal": "ジム",
+    "links": {
+      "esim": {
+        "label": "Airalo 일본 eSIM",
+        "url": "https://www.airalo.com/japan-esim"
+      },
+      "rideHail": {
+        "label": "GO (택시 호출)",
+        "url": "https://go.goinc.jp/"
+      }
+    },
+    "shortStay": {
+      "minNights": 30,
+      "text": "일본은 숙박료를 받고 사람을 묵게 하려면 여관업 허가나 민박 신고가 필요하고, 민박 신고 물건은 연 180일 상한이 있습니다. 1개월 이상 임대차인 먼슬리 맨션은 여관업이 아닌 것이 원칙입니다.",
+      "advice": "30박 미만이면 민박 신고 번호나 여관업 허가가 표시된 숙소를 고르세요. 한 달 이상이면 먼슬리 맨션(30일~)이 기본입니다.",
+      "src": [
+        "mlit-minpaku-overview",
+        "fukuoka-city-shukuhakuzei-qa"
+      ],
+      "date": "2026-12-10"
+    }
   }
 }

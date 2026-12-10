@@ -1355,5 +1355,360 @@
       "에어비앤비 표본 18건"
     ],
     "localRent": []
+  },
+  {
+    "id": "tokyo",
+    "nameKo": "도쿄",
+    "nameEn": "Tokyo",
+    "zone": "kanto",
+    "area": "신주쿠·나카노",
+    "lat": 35.69,
+    "lon": 139.7,
+    "numbeoSlug": "Tokyo",
+    "airport": "NRT",
+    "airbnbPlace": "Tokyo--Japan",
+    "cityClass": "big",
+    "beachLevel": 0,
+    "localListing": {
+      "site": "グッドマンスリー",
+      "url": "https://www.good-monthly.com/tokyo/"
+    },
+    "numbeo": {
+      "date": "2026-12-10",
+      "n": 1403,
+      "nNote": "입력 1403건(168명)",
+      "rentCenter": 207210.53,
+      "rentOutside": 113742.86,
+      "gym": 8875.79,
+      "gymRange": [
+        3280,
+        14300
+      ],
+      "meal": 1200,
+      "chickenKrw": 9347
+    },
+    "airbnb": {
+      "n": 24,
+      "nNote": "첫 페이지 24건(2027-01-10~02-09, airbnb.co.kr)",
+      "low": 82.6,
+      "median": 137.8,
+      "high": 248.2,
+      "listings": [
+        {
+          "name": "나카노, 신주쿠 5분·나카노 브로드웨이 근처",
+          "url": "https://www.airbnb.co.kr/rooms/1003857448488170548",
+          "price": 101.7,
+          "rating": 4.37,
+          "reviews": 115
+        },
+        {
+          "name": "오오쿠보역 4분, 주방 완비 독채",
+          "url": "https://www.airbnb.co.kr/rooms/1722160669804279432",
+          "price": 82.6,
+          "rating": 0,
+          "reviews": 0
+        }
+      ]
+    },
+    "lodging": {
+      "reviewedBudget": true,
+      "monthlyDirect": true,
+      "supplyHigh": true
+    },
+    "summary": "먼슬리 맨션과 직거래 매물이 가장 많은 대도시. 숙소·식비가 일본 5곳 중 비싼 편입니다.",
+    "pros": [
+      "무비자 90일",
+      "인천 직항 2시간대, 왕복 52만 원대(1월)",
+      "로컬 먼슬리·셰어하우스 매물이 가장 많음"
+    ],
+    "cons": [
+      "Numbeo 도심 원룸 월 20.7만 엔으로 5곳 중 최고",
+      "겨울이 춥고 해변 없음"
+    ],
+    "localRent": [],
+    "country": "JP"
+  },
+  {
+    "id": "osaka",
+    "nameKo": "오사카",
+    "nameEn": "Osaka",
+    "zone": "kansai",
+    "area": "난바·덴노지",
+    "lat": 34.67,
+    "lon": 135.5,
+    "numbeoSlug": "Osaka",
+    "airport": "KIX",
+    "airbnbPlace": "Osaka--Japan",
+    "cityClass": "big",
+    "beachLevel": 0,
+    "localListing": {
+      "site": "グッドマンスリー",
+      "url": "https://www.good-monthly.com/osaka/"
+    },
+    "numbeo": {
+      "date": "2026-12-10",
+      "n": 543,
+      "nNote": "입력 543건(18명)",
+      "rentCenter": 120750,
+      "rentOutside": 81262.5,
+      "gym": 8449.33,
+      "gymRange": [
+        3280,
+        11600
+      ],
+      "meal": 1000,
+      "chickenKrw": 12113
+    },
+    "airbnb": {
+      "n": 24,
+      "nNote": "첫 페이지 24건(2027-01-10~02-09, airbnb.co.kr)",
+      "low": 56.3,
+      "median": 103.5,
+      "high": 168,
+      "listings": [
+        {
+          "name": "쓰텐카쿠, 역 8분 아카츠키 하우스 203",
+          "url": "https://www.airbnb.co.kr/rooms/40085384",
+          "price": 56.3,
+          "rating": 4.83,
+          "reviews": 181
+        },
+        {
+          "name": "쓰텐카쿠, 역 8분 아카츠키 하우스 101",
+          "url": "https://www.airbnb.co.kr/rooms/40079441",
+          "price": 78.7,
+          "rating": 4.75,
+          "reviews": 154
+        }
+      ]
+    },
+    "lodging": {
+      "reviewedBudget": true,
+      "monthlyDirect": true,
+      "supplyHigh": true
+    },
+    "summary": "에어비앤비 중앙값이 일본 5곳 중 가장 싸고 항공도 저렴한 대도시.",
+    "pros": [
+      "에어비앤비 월 중앙값 약 104만 원(일본 최저)",
+      "인천↔간사이 왕복 48만 원대(1월)",
+      "공립 트레이닝장 1회 600엔"
+    ],
+    "cons": [
+      "특구 민박 신규 접수 종료로 단기 숙소 규제가 강해짐",
+      "해변 없음"
+    ],
+    "localRent": [],
+    "country": "JP"
+  },
+  {
+    "id": "fukuoka",
+    "nameKo": "후쿠오카",
+    "nameEn": "Fukuoka",
+    "zone": "kyushu",
+    "area": "하카타·덴진",
+    "lat": 33.59,
+    "lon": 130.4,
+    "numbeoSlug": "Fukuoka",
+    "airport": "FUK",
+    "airbnbPlace": "Fukuoka--Japan",
+    "cityClass": "mid",
+    "beachLevel": 1,
+    "localListing": {
+      "site": "グッドマンスリー",
+      "url": "https://www.good-monthly.com/fukuoka/"
+    },
+    "numbeo": {
+      "date": "2026-12-10",
+      "n": 456,
+      "nNote": "입력 456건(9명)",
+      "rentCenter": 84025.36,
+      "rentOutside": 59837.5,
+      "gym": 6605.45,
+      "gymRange": [
+        3280,
+        12700
+      ],
+      "meal": 1200,
+      "chickenKrw": null
+    },
+    "airbnb": {
+      "n": 24,
+      "nNote": "첫 페이지 24건(2027-01-10~02-09, airbnb.co.kr)",
+      "low": 127.8,
+      "median": 190.7,
+      "high": 517.1,
+      "listings": [
+        {
+          "name": "쇼와 레트로 숙소 @사쿠라나미키·미나미후쿠오카",
+          "url": "https://www.airbnb.co.kr/rooms/13802457",
+          "price": 137.4,
+          "rating": 4.59,
+          "reviews": 180
+        },
+        {
+          "name": "愛河民泊",
+          "url": "https://www.airbnb.co.kr/rooms/1411369174085075973",
+          "price": 136.3,
+          "rating": 4.7,
+          "reviews": 73
+        }
+      ]
+    },
+    "lodging": {
+      "reviewedBudget": true,
+      "monthlyDirect": true,
+      "supplyHigh": true
+    },
+    "summary": "항공이 가장 싸고 공항이 도심에 붙은 중간 규모 도시. 로컬 먼슬리가 에어비앤비보다 크게 쌉니다.",
+    "pros": [
+      "인천↔후쿠오카 왕복 48만 원대(1월)",
+      "Numbeo 도심 원룸 월 8.4만 엔",
+      "먼슬리 지역 업체 중앙값 12.7만 엔으로 에어비앤비보다 약 47% 쌈"
+    ],
+    "cons": [
+      "에어비앤비 중앙값 약 191만 원",
+      "공립 체육관 요금 단위 미확인"
+    ],
+    "localRent": [],
+    "country": "JP"
+  },
+  {
+    "id": "sapporo",
+    "nameKo": "삿포로",
+    "nameEn": "Sapporo",
+    "zone": "hokkaido",
+    "area": "오도리·스스키노",
+    "lat": 43.06,
+    "lon": 141.35,
+    "numbeoSlug": "Sapporo",
+    "airport": "CTS",
+    "airbnbPlace": "Sapporo--Japan",
+    "cityClass": "mid",
+    "beachLevel": 0,
+    "localListing": {
+      "site": "グッドマンスリー",
+      "url": "https://www.good-monthly.com/hokkaido/"
+    },
+    "numbeo": {
+      "date": "2026-12-10",
+      "n": 217,
+      "nNote": "입력 217건(13명)",
+      "rentCenter": null,
+      "rentOutside": null,
+      "gym": null,
+      "gymRange": null,
+      "meal": 1000,
+      "chickenKrw": null
+    },
+    "airbnb": {
+      "n": 24,
+      "nNote": "첫 페이지 24건(2027-01-10~02-09, airbnb.co.kr)",
+      "low": 216,
+      "median": 396,
+      "high": 715.8,
+      "listings": [
+        {
+          "name": "오도리까지 지하철 5분, 냉난방",
+          "url": "https://www.airbnb.co.kr/rooms/1571709298403715262",
+          "price": 216,
+          "rating": 4.88,
+          "reviews": 64
+        },
+        {
+          "name": "스스키노 도보권 102호",
+          "url": "https://www.airbnb.co.kr/rooms/1532266836192634693",
+          "price": 223.1,
+          "rating": 4.96,
+          "reviews": 25
+        }
+      ]
+    },
+    "lodging": {
+      "reviewedBudget": true,
+      "monthlyDirect": true,
+      "supplyHigh": true
+    },
+    "summary": "겨울 성수기라 에어비앤비가 가장 비싸지만 로컬 먼슬리는 일본 최저 수준인 도시.",
+    "pros": [
+      "공립 트레이닝실 1회 430엔",
+      "먼슬리 지역 업체 중앙값 12.1만 엔으로 에어비앤비보다 약 73% 쌈"
+    ],
+    "cons": [
+      "1~2월 에어비앤비 중앙값 약 396만 원(일본 최고)",
+      "한겨울 수도 동결·난방비 주의",
+      "Numbeo 월세·헬스장 값이 읽히지 않음"
+    ],
+    "localRent": [],
+    "country": "JP"
+  },
+  {
+    "id": "naha",
+    "nameKo": "나하",
+    "nameEn": "Naha",
+    "zone": "okinawa",
+    "area": "국제거리·마키시",
+    "lat": 26.21,
+    "lon": 127.68,
+    "numbeoSlug": "Naha",
+    "airport": "OKA",
+    "airbnbPlace": "Naha--Okinawa--Japan",
+    "cityClass": "small",
+    "beachLevel": 1,
+    "localListing": {
+      "site": "ジモティー",
+      "url": "https://jmty.jp/okinawa/est-sho"
+    },
+    "numbeo": {
+      "date": "2026-12-10",
+      "n": null,
+      "nNote": "Numbeo 자료 없음",
+      "rentCenter": null,
+      "rentOutside": null,
+      "gym": null,
+      "gymRange": null,
+      "meal": null,
+      "chickenKrw": null
+    },
+    "airbnb": {
+      "n": 24,
+      "nNote": "첫 페이지 24건(2027-01-10~02-09, airbnb.co.kr)",
+      "low": 114.8,
+      "median": 216.2,
+      "high": 331.9,
+      "listings": [
+        {
+          "name": "마키시 공설시장 도보 5분 St3F",
+          "url": "https://www.airbnb.co.kr/rooms/848412389601402474",
+          "price": 155.8,
+          "rating": 4.87,
+          "reviews": 529
+        },
+        {
+          "name": "키닌 씨의 아파트 1",
+          "url": "https://www.airbnb.co.kr/rooms/1069339655246827009",
+          "price": 114.8,
+          "rating": 4.26,
+          "reviews": 46
+        }
+      ]
+    },
+    "lodging": {
+      "reviewedBudget": true,
+      "monthlyDirect": true,
+      "supplyHigh": false
+    },
+    "summary": "겨울에도 따뜻한 해안 도시. 생활비 통계가 부족합니다.",
+    "pros": [
+      "겨울 기온이 일본 5곳 중 가장 높음",
+      "인천↔나하 왕복 52만 원대(1월)",
+      "모노레일 290엔·버스 280엔으로 공항 이동"
+    ],
+    "cons": [
+      "Numbeo 자료 없음(식비·헬스장은 추정)",
+      "여름~가을 태풍 운휴",
+      "먼슬리 매물이 적음"
+    ],
+    "localRent": [],
+    "country": "JP"
   }
 ]

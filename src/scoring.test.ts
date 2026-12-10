@@ -73,11 +73,11 @@ describe("조건을 바꾸면 추천이 달라진다", () => {
     expect(cost(udon, "pt")?.datum.flag).toBe("imputed");
     expect(cost(udon, "pt")?.missing).toBeTruthy();
   });
-  it("해변 '꼭 필요'면 내륙 6곳이 제외되고 맨 아래로 간다", () => {
+  it("해변 '꼭 필요'면 내륙 9곳이 제외되고 맨 아래로 간다", () => {
     const rs = computeAll(prefs({ beach: "must", weights: { ...DEFAULT_PREFS.weights, beach: 5 } }));
     const excluded = rs.filter((r) => r.excluded).map((r) => r.region.id).sort();
-    expect(excluded).toEqual(["chiang-mai", "chiang-rai", "kuala-lumpur", "taipei", "udon-thani", "yogyakarta"]);
-    expect(rs.slice(-6).every((r) => r.excluded)).toBe(true);
+    expect(excluded).toEqual(["chiang-mai", "chiang-rai", "kuala-lumpur", "osaka", "sapporo", "taipei", "tokyo", "udon-thani", "yogyakarta"]);
+    expect(rs.slice(-9).every((r) => r.excluded)).toBe(true);
     expect(rs[0].region.id).toBe("da-nang");
   });
   it("저가 매물 기준 + 소도시 선호 + 300만원: 발리 창구 약 206만원, 치앙마이 221만원", () => {
@@ -129,7 +129,7 @@ describe("비자 규칙과 날짜 계산", () => {
 
 describe("나라 설정(data/countries.json)", () => {
   it("지역에 쓰인 나라는 모두 설정이 있고, 통화·이름을 설정에서 읽는다", () => {
-    expect(countryCodes).toEqual(["TH", "PH", "VN", "MY", "ID", "TW"]);
+    expect(countryCodes).toEqual(["TH", "PH", "VN", "MY", "ID", "TW", "JP"]);
     for (const r of regions) expect(countries[r.country]).toBeTruthy();
     expect([curOf("TH"), curKo("TH"), countryKo("TH")]).toEqual(["THB", "바트", "태국"]);
     expect([curOf("PH"), curKo("PH"), countryKo("PH")]).toEqual(["PHP", "페소", "필리핀"]);

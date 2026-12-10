@@ -169,8 +169,18 @@ function computeOne(r: Region, p: Prefs): Omit<RegionResult, "gaseongbi" | "fina
   costs.push({ key: "lodging", manwon: (monthly * nights) / 30, formula: `월 ${monthly}만원 × ${nights}박 ÷ 30`, datum: lodgeDatum });
   if (p.lodgingBasis === "budget" && listing.reviews === 0) warnings.push("저가 매물에 후기가 없습니다.");
 
+  // Numbeo 값이 없는 지역은 같은 나라 다른 지역의 중앙값으로 추정(표시: imputed)
+  const nbOrImputed = (field: "meal" | "gym") => {
+    const d = numbeoDatum(r, field);
+    if (typeof d.v === "number" && d.v > 0) return d;
+    const vals = regions.filter((x) => x.country === r.country && typeof x.numbeo[field] === "number" && x.numbeo[field] > 0).map((x) => x.numbeo[field]).sort((a, b) => a - b);
+    const v = vals.length ? vals[Math.floor((vals.length - 1) / 2)] : 0;
+    warnings.push(`${field === "meal" ? "식비" : "헬스장 월 회비"}는 이 지역 자료가 없어 같은 나라 다른 지역 값으로 추정했습니다.`);
+    return { ...d, v, flag: "imputed" as const, nNote: "같은 나라 확인값의 중앙값" };
+  };
+
   // 식비
-  const meal = numbeoDatum(r, "meal");
+  const meal = nbOrImputed("meal");
   costs.push({ key: "food", manwon: toManwon((meal.v as number) * 3 * nights, r.country), formula: `한 끼 ${meal.v}${cur} × 하루 3끼 × ${nights}일`, datum: meal });
 
   // 헬스장
@@ -181,7 +191,7 @@ function computeOne(r: Region, p: Prefs): Omit<RegionResult, "gaseongbi" | "fina
       const d = ptDatum(r);
       costs.push({ key: "gym", manwon: toManwon((g.pt.includedMonthly as number) * months, r.country), formula: `코칭 포함 회비 ${g.pt.includedMonthly?.toLocaleString()}${cur} × ${months}개월`, datum: { ...d, v: g.pt.includedMonthly ?? null, unit: cur + "/월" } });
     } else {
-      const d = numbeoDatum(r, "gym");
+      const d = nbOrImputed("gym");
       costs.push({ key: "gym", manwon: toManwon((d.v as number) * months, r.country), formula: `월 ${(d.v as number).toLocaleString()}${cur} × ${months}개월`, datum: d });
     }
   }

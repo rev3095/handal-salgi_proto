@@ -416,6 +416,71 @@
         "text": "Uber, 택시 호출(55688), MRT. 요금은 확인하지 못했습니다.",
         "price": null
       }
+    },
+    "JP": {
+      "nameKo": "일본",
+      "currency": "JPY",
+      "currencyKo": "엔",
+      "embassyCheck": "주한 일본대사관(입국·비자), 주일 대한민국 대사관·총영사관(현지 영사 조력)",
+      "visa": {
+        "freeDays": 90,
+        "freeLabel": "90일",
+        "status": "보도",
+        "text": "한국 여권은 단기 체재 1회 90일 이내 무비자이며 보수를 받는 활동은 할 수 없습니다(외무성 문구 인용 보도, 공식 페이지는 직접 열지 못함). 전자 도항 인증 JESTA는 2028년도 이후 시행 목표입니다.",
+        "src": "travelvoice-jesta",
+        "date": "2026-03-10",
+        "n": 1,
+        "nNote": "보도 1건"
+      },
+      "arrivalForm": {
+        "name": "Visit Japan Web (입국심사·세관 신고)",
+        "url": "https://services.digital.go.jp/visit-japan-web/",
+        "fee": 0,
+        "when": "출발 전 온라인 등록 후 QR 코드를 입국심사·세관에서 제시",
+        "src": "official-vjw",
+        "srcDate": "2026-12-10",
+        "note": "수수료 표기는 페이지에서 확인하지 못함"
+      },
+      "steps": [
+        {
+          "t": "출발 전 서류 확인",
+          "d": "여권과 귀국 항공권을 준비합니다."
+        },
+        {
+          "t": "Visit Japan Web 등록",
+          "d": "입국심사·세관 신고 정보를 미리 등록해 QR 코드를 받습니다."
+        },
+        {
+          "t": "입국심사",
+          "d": "여권과 QR 코드를 제시하고 단기 체재 90일 허가를 받습니다."
+        },
+        {
+          "t": "세관",
+          "d": "처방약은 1개월분 이내면 세관 확인만으로 반입할 수 있습니다."
+        }
+      ],
+      "cautions": [
+        {
+          "text": "출국세(国際観光旅客税)가 2026-07-01 출국분부터 1회 3,000엔(항공권에 포함).",
+          "src": "mlit-ryokakuzei"
+        },
+        {
+          "text": "의약품은 1개월분 이내만 개인 반입 가능, 그 이상은 별도 절차.",
+          "src": "mhlw-medicine-import"
+        },
+        {
+          "text": "2026-04부터 자전거 교통 위반에 반칙금(휴대전화 사용 12,000엔 등).",
+          "src": "yokohama-aokippu"
+        }
+      ],
+      "telecom": {
+        "text": "방일객용 eSIM·데이터 SIM. 거주자용 요금제(povo 등)는 재류카드가 필요해 단기 체류자는 쓸 수 없습니다. 비교는 '통신' 메뉴 참고.",
+        "price": null
+      },
+      "transport": {
+        "text": "교통 IC카드(Suica·SAPICA 등), 지하철 1일권, 택시 호출 GO. 공항 이동은 특급 대신 일반 열차가 싼 경우가 많습니다.",
+        "price": null
+      }
     }
   },
   "military": {

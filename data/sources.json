@@ -1719,6 +1719,26 @@
       "name": "Wongnai 후아힌 ฤกษ์กินหัวหิน 메뉴",
       "type": "listing",
       "url": "https://www.wongnai.com/delivery/businesses/3459484Pj/order"
+    },
+    "official-vjw": {
+      "name": "デジタル庁 Visit Japan Web 안내",
+      "type": "official",
+      "url": "https://services.digital.go.jp/visit-japan-web/"
+    },
+    "osaka-city-gym-fee": {
+      "name": "大阪市 스포츠센터 이용 요금표(PDF)",
+      "type": "official",
+      "url": "https://www.city.osaka.lg.jp/koho/cmsfiles/0000010/10452/10452.pdf"
+    },
+    "setagaya-gym-fee": {
+      "name": "世田谷区 체육시설 이용 요금(PDF, 2025-10-01)",
+      "type": "official",
+      "url": "https://www.city.setagaya.lg.jp/documents/3511/koureisyaryoukinn2.pdf"
+    },
+    "airbnb-jp-30n": {
+      "name": "Airbnb 30박 검색 airbnb.co.kr(2027-01-10~02-09, 1인, 집 전체, 원화)",
+      "type": "listing",
+      "url": "https://www.airbnb.co.kr/s/Tokyo--Japan/homes"
     }
   }
 }

@@ -1081,6 +1081,212 @@
       "notes": [
         "스쿼트랙·데드리프트 플랫폼이 있는 Fitness Corner Seturan은 시간제(1시간 Rp 20,000)만 확인했습니다."
       ]
+    },
+    "tokyo": {
+      "gyms": [
+        {
+          "name": "世田谷区 체육시설 트레이닝룸 (공립)",
+          "area": "세타가야구",
+          "dayPass": [
+            290,
+            590
+          ],
+          "monthly": null,
+          "equip": "어른 1시간 290엔·2시간 590엔(2025-10-01 요금표). 기구 정보 없음",
+          "heavy": false,
+          "src": "setagaya-gym-fee",
+          "date": "2025-10-01",
+          "n": 1,
+          "url": "https://www.city.setagaya.lg.jp/documents/3511/koureisyaryoukinn2.pdf"
+        },
+        {
+          "name": "chocoZAP (전국 체인)",
+          "area": "시내 여러 곳",
+          "dayPass": null,
+          "monthly": 3278,
+          "equip": "월 3,278엔(기사 기준). 머신 위주 무인 짐, 프리웨이트·스쿼트랙 근거 없음",
+          "heavy": false,
+          "src": "pricey-chocozap",
+          "date": "2026-12-10",
+          "n": 1,
+          "url": "https://www.pricey.jp/web/articles/4397"
+        }
+      ],
+      "pt": {
+        "status": "unknown",
+        "perSession": null,
+        "est": null,
+        "packs": "PT 요금 미조사",
+        "src": null,
+        "url": null,
+        "date": null,
+        "n": null
+      },
+      "notes": [
+        "구립 체육관 트레이닝룸은 시간제가 기본입니다. 월 회비 헬스장 가격은 Numbeo 값을 씁니다."
+      ]
+    },
+    "osaka": {
+      "gyms": [
+        {
+          "name": "大阪市 스포츠센터 트레이닝장 (공립)",
+          "area": "오사카시 각 구",
+          "dayPass": [
+            600,
+            600
+          ],
+          "monthly": null,
+          "equip": "개인 사용 1회 600엔(요금표 PDF, 발행일 미확인). 기구 정보 없음",
+          "heavy": false,
+          "src": "osaka-city-gym-fee",
+          "date": null,
+          "n": 1,
+          "url": "https://www.city.osaka.lg.jp/koho/cmsfiles/0000010/10452/10452.pdf"
+        },
+        {
+          "name": "chocoZAP (전국 체인)",
+          "area": "시내 여러 곳",
+          "dayPass": null,
+          "monthly": 3278,
+          "equip": "월 3,278엔(기사 기준). 머신 위주 무인 짐, 프리웨이트·스쿼트랙 근거 없음",
+          "heavy": false,
+          "src": "pricey-chocozap",
+          "date": "2026-12-10",
+          "n": 1,
+          "url": "https://www.pricey.jp/web/articles/4397"
+        }
+      ],
+      "pt": {
+        "status": "unknown",
+        "perSession": null,
+        "est": null,
+        "packs": "PT 요금 미조사",
+        "src": null,
+        "url": null,
+        "date": null,
+        "n": null
+      },
+      "notes": [
+        "공립 트레이닝장은 1회권이 기본입니다."
+      ]
+    },
+    "fukuoka": {
+      "gyms": [
+        {
+          "name": "福岡市総合体育館 트레이닝실 (공립)",
+          "area": "히가시구",
+          "dayPass": [
+            500,
+            500
+          ],
+          "monthly": null,
+          "equip": "일반 500엔(조례, 1회인지 2시간인지 단위 미확인). 기구 정보 없음",
+          "heavy": false,
+          "src": "fukuoka-gym-fee",
+          "date": "2018-12-01",
+          "n": 1,
+          "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00001378.html"
+        },
+        {
+          "name": "chocoZAP (전국 체인)",
+          "area": "시내 여러 곳",
+          "dayPass": null,
+          "monthly": 3278,
+          "equip": "월 3,278엔(기사 기준). 머신 위주 무인 짐, 프리웨이트·스쿼트랙 근거 없음",
+          "heavy": false,
+          "src": "pricey-chocozap",
+          "date": "2026-12-10",
+          "n": 1,
+          "url": "https://www.pricey.jp/web/articles/4397"
+        }
+      ],
+      "pt": {
+        "status": "unknown",
+        "perSession": null,
+        "est": null,
+        "packs": "PT 요금 미조사",
+        "src": null,
+        "url": null,
+        "date": null,
+        "n": null
+      },
+      "notes": [
+        "공립 체육관 요금은 조례 기준이며 단위 표기를 확인하지 못했습니다."
+      ]
+    },
+    "sapporo": {
+      "gyms": [
+        {
+          "name": "札幌市 체육시설 트레이닝실 (공립)",
+          "area": "중앙구 등",
+          "dayPass": [
+            430,
+            430
+          ],
+          "monthly": null,
+          "equip": "일반 당일권 430엔, 6회 회수권 2,150엔. 기구 정보 없음",
+          "heavy": false,
+          "src": "sapporo-sports-fee",
+          "date": "2026-12-10",
+          "n": 1,
+          "url": "https://www.city.sapporo.jp/sports/sisetsu/institution/ryokin/kojin.html"
+        },
+        {
+          "name": "chocoZAP (전국 체인)",
+          "area": "시내 여러 곳",
+          "dayPass": null,
+          "monthly": 3278,
+          "equip": "월 3,278엔(기사 기준). 머신 위주 무인 짐, 프리웨이트·스쿼트랙 근거 없음",
+          "heavy": false,
+          "src": "pricey-chocozap",
+          "date": "2026-12-10",
+          "n": 1,
+          "url": "https://www.pricey.jp/web/articles/4397"
+        }
+      ],
+      "pt": {
+        "status": "unknown",
+        "perSession": null,
+        "est": null,
+        "packs": "PT 요금 미조사",
+        "src": null,
+        "url": null,
+        "date": null,
+        "n": null
+      },
+      "notes": [
+        "Numbeo 헬스장 월 회비가 읽히지 않아 같은 나라 다른 도시 값으로 추정합니다."
+      ]
+    },
+    "naha": {
+      "gyms": [
+        {
+          "name": "chocoZAP (전국 체인)",
+          "area": "시내 여러 곳",
+          "dayPass": null,
+          "monthly": 3278,
+          "equip": "월 3,278엔(기사 기준). 머신 위주 무인 짐, 프리웨이트·스쿼트랙 근거 없음",
+          "heavy": false,
+          "src": "pricey-chocozap",
+          "date": "2026-12-10",
+          "n": 1,
+          "url": "https://www.pricey.jp/web/articles/4397"
+        }
+      ],
+      "pt": {
+        "status": "unknown",
+        "perSession": null,
+        "est": null,
+        "packs": "PT 요금 미조사",
+        "src": null,
+        "url": null,
+        "date": null,
+        "n": null
+      },
+      "notes": [
+        "那覇市民体育館 트레이닝실 요금은 확인하지 못했습니다(공식 PDF에 금액 없음).",
+        "Numbeo 자료가 없어 식비·헬스장은 같은 나라 다른 도시 값으로 추정합니다."
+      ]
     }
   },
   "howToFindPt": [
