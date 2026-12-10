@@ -113,3 +113,14 @@ textarea.ed-in { resize: vertical; }
   .ed-fld.row { flex-direction: column; }
   .ed-fld.row > .ed-lab { width: auto; }
 }
+
+/* 자동 갱신 파일: 읽기 전용 갱신 정보와 숫자 표 */
+.ed-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 8px 0 0; }
+.ed-meta div { display: flex; gap: 6px; }
+.ed-meta dt { color: #6b7384; font-size: 12px; }
+.ed-meta dd { margin: 0; font-size: 12px; font-family: ui-monospace, Consolas, monospace; }
+.ed-ro { color: #6b7384; font-size: 12px; background: #f6f7f9; }
+.ed-num-table td, .ed-num-table th { width: auto !important; }
+.ed-num-table .ed-in { min-width: 64px; }
+.ed-form h3 { margin: 18px 0 8px; font-size: 15px; }
+.ed-form h4 { margin: 12px 0 4px; font-size: 13px; color: #4a5263; }

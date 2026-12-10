@@ -8,6 +8,11 @@ import { RegionsForm } from "./forms/RegionsForm";
 import { SourcesForm } from "./forms/SourcesForm";
 import { CountriesForm } from "./forms/CountriesForm";
 import { TextForm } from "./forms/TextForm";
+import { EntryForm } from "./forms/EntryForm";
+import { FlightsForm } from "./forms/FlightsForm";
+import { GymsForm } from "./forms/GymsForm";
+import { ClimateForm, FxForm, SafetyForm } from "./forms/AutoForms";
+import { RefsCtx, type EdRefs } from "./forms/common";
 
 type Tab = "form" | "text" | "tree" | "raw";
 const FILE_INFO: Record<string, string> = {
@@ -22,7 +27,7 @@ const FILE_INFO: Record<string, string> = {
   "safety.json": "치안(자동 갱신)",
   "ui.json": "화면 문구",
 };
-const FORM_FILES = new Set(["regions.json", "countries.json", "sources.json"]);
+const FORM_FILES = new Set(["regions.json", "countries.json", "sources.json", "entry.json", "flights.json", "gyms.json", "fx.json", "climate.json", "safety.json"]);
 const defaultTab = (f: string): Tab => (FORM_FILES.has(f) ? "form" : f === "ui.json" ? "text" : "tree");
 
 interface Report { check?: CheckResult; lints: string[]; changes: string[]; saved?: string; error?: string }
@@ -35,6 +40,7 @@ export function App() {
   const [raw, setRaw] = useState<string | null>(null); // 원문 탭에서 고치는 중인 글
   const [tab, setTab] = useState<Tab>("tree");
   const [countries, setCountries] = useState<JObj | null>(null);
+  const [refs, setRefs] = useState<EdRefs>({ regionNames: {}, regionCountry: {}, sourceOpts: [] });
   const [report, setReport] = useState<Report | null>(null);
   const [busy, setBusy] = useState(false);
   const [force, setForce] = useState(false);
@@ -69,6 +75,18 @@ export function App() {
       setReport(null);
       setForce(false);
       history.replaceState(null, "", `#${f}`);
+      // 다른 파일을 참고하는 양식용: 지역 이름과 출처 id 목록(열 때마다 새로 읽음)
+      Promise.all([loadFile("regions.json"), loadFile("sources.json")]).then(([rt, st]) => {
+        const rs = JSON.parse(rt) as J;
+        const ss = JSON.parse(st) as J;
+        const list = Array.isArray(rs) ? rs.filter(isObj) : [];
+        const src = isObj(ss) && isObj(ss.sources) ? (ss.sources as JObj) : {};
+        setRefs({
+          regionNames: Object.fromEntries(list.map((r) => [String(r.id), String(r.nameKo ?? r.id)])),
+          regionCountry: Object.fromEntries(list.map((r) => [String(r.id), String(r.country ?? "")])),
+          sourceOpts: Object.entries(src).map(([k, v]) => ({ value: k, label: `${k} · ${isObj(v) ? String(v.name ?? "") : ""}` })),
+        });
+      }).catch(() => undefined);
       if (f === "regions.json") loadFile("countries.json").then((t) => setCountries(JSON.parse(t))).catch(() => setCountries(null));
     } catch (e) {
       setLoadErr(`${f} 를 열지 못했습니다: ${e instanceof Error ? e.message : e}. 원문이 깨졌다면 텍스트 편집기로 고치세요.`);
@@ -188,6 +206,14 @@ export function App() {
                 {tab === "form" && file === "regions.json" && <RegionsForm doc={doc} set={setFromForm} countries={countries} />}
                 {tab === "form" && file === "sources.json" && <SourcesForm doc={doc} set={setFromForm} />}
                 {tab === "form" && file === "countries.json" && <CountriesForm doc={doc} set={setFromForm} />}
+                <RefsCtx.Provider value={refs}>
+                  {tab === "form" && file === "entry.json" && <EntryForm doc={doc} set={setFromForm} />}
+                  {tab === "form" && file === "flights.json" && <FlightsForm doc={doc} set={setFromForm} />}
+                  {tab === "form" && file === "gyms.json" && <GymsForm doc={doc} set={setFromForm} />}
+                  {tab === "form" && file === "fx.json" && <FxForm doc={doc} set={setFromForm} />}
+                  {tab === "form" && file === "climate.json" && <ClimateForm doc={doc} set={setFromForm} />}
+                  {tab === "form" && file === "safety.json" && <SafetyForm doc={doc} set={setFromForm} />}
+                </RefsCtx.Provider>
                 {tab === "text" && <TextForm doc={doc} set={setFromForm} />}
                 {tab === "tree" && (isObj(doc) || Array.isArray(doc) ? <JsonTree value={doc} onChange={setFromForm} /> : <p>값이 비어 있습니다.</p>)}
               </div>
