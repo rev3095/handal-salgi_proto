@@ -1,0 +1,82 @@
+{
+  "note": "현지인이 페이스북 등에 공개로 올린 직거래 임대 글을 PH.rentals(필리핀 임대 매물 모음 사이트)에서 손으로 골라 옮긴 것입니다. 금액은 페소(PHP) 월세, 날짜는 게시일입니다. 조사일 2026-12-10. 대부분 장기 계약 전제이니 한두 달은 집주인과 흥정해야 합니다.",
+  "source": { "name": "PH.rentals", "url": "https://ph.rentals", "checked": "2026-12-10" },
+  "regions": {
+    "cebu-city": {
+      "searchUrl": "https://ph.rentals/search?q=cebu%20city",
+      "listings": [
+        { "name": "여성 전용 방", "area": "Labangon (CIT 걸어서)", "type": "room", "price": 5000, "terms": "선불 1개월 + 보증금 ₱5,000, 전기 개별 계량", "date": "2026-01-24", "url": "https://ph.rentals/properties/room-for-rent-in-labangon-697433eeeb785ba681095fd8" },
+        { "name": "Uniplace Tower 2 기숙사형 스튜디오", "area": "Urgello (SWU 걸어서)", "type": "studio", "price": 6500, "terms": "1인당 가격, 관리비 포함, 선불 1 + 보증금 1, 여성 선호", "date": "2025-09-30", "url": "https://ph.rentals/properties/dorm-type-unit-68db43f3c9c61599e8085f95" },
+        { "name": "스튜디오 (에어컨·주방)", "area": "Kalubihan, Talamban", "type": "studio", "price": 7000, "terms": "최소 1년, 선불 2 + 보증금 2", "date": "2025-09-04", "url": "https://ph.rentals/properties/studio-apartment-for-rent-68b9078c8a10e92842089d3a" },
+        { "name": "Lovely's Place 방 (개인 욕실)", "area": "Apas/Lahug (IT Park 근처)", "type": "room", "price": 7000, "terms": "선불 1 + 보증금 1, 신분증 사본", "date": "2025-08-14", "url": "https://ph.rentals/properties/room-for-rent-in-apas-689d5a9c8189fc044d08ad4e" },
+        { "name": "콘도 스튜디오", "area": "세부시", "type": "studio", "price": 25000, "terms": "관리비·Wi-Fi 포함", "date": "2025-08-06", "url": "https://ph.rentals/properties/condo-(studio-type)-6892c1cb4a3bb1d8ab069bec" },
+        { "name": "방", "area": "Bulacao (UCPT·ACT 근처)", "type": "room", "price": 3500, "terms": null, "date": "2025-08-06", "url": "https://ph.rentals/properties/room-for-rent-6892b922ccf2f3e438031a60" },
+        { "name": "하숙·bedspace", "area": "Parian (산토니뇨 성당 걸어서)", "type": "room", "price": 2700, "terms": null, "date": "2025-05-17", "url": "https://ph.rentals/properties/boarding-house-6828436606475dd45e071b08" },
+        { "name": "큰 방 (여성 전용, 가구 없음)", "area": "Bulacao Pardo", "type": "room", "price": 6500, "terms": "선불 1 + 보증금 1, 물·조명 전기 무료", "date": "2025-05-17", "url": "https://ph.rentals/properties/big-room-for-rent-6828431eb49e8e1a8a07fd66" },
+        { "name": "방", "area": "Banilad (UC Banilad 뒤)", "type": "room", "price": 3500, "terms": "물 1인 ₱150 별도, 전기 별도", "date": "2025-05-03", "url": "https://ph.rentals/properties/room-for-rent-6815b012799978137b0f40f6" },
+        { "name": "방 (Wi-Fi·물 무료, 공용 화장실)", "area": "Buhisan", "type": "room", "price": 3500, "terms": "전기 개별 계량", "date": "2025-04-05", "url": "https://ph.rentals/properties/room-for-rent-67f0cbf36b3ed325fd0e5e78" },
+        { "name": "JMA's 1BR·스튜디오", "area": "Cogon Pardo", "type": "1br", "price": 5500, "terms": "1BR ₱5,500~6,000, 에어컨 스튜디오 ₱7,000", "date": "2025-04-05", "url": "https://ph.rentals/properties/one,-two-bedroom,-studio-type-apartment-for-rent-67f0c67d4d4aaba1d8097549" }
+      ]
+    },
+    "dumaguete": {
+      "searchUrl": "https://ph.rentals/search?q=dumaguete",
+      "listings": [
+        { "name": "1BR 아파트", "area": "Martisan, Bacong (해변 몇 분)", "type": "1br", "price": 7000, "terms": "선불 1 + 보증금 1, 반려동물 가능", "date": "2025-08-27", "url": "https://ph.rentals/properties/apartment-for-rent---martisan-bacong-68ae668044257b2d1d02c3ad" },
+        { "name": "가구 완비 스튜디오 28㎡", "area": "두마게테", "type": "studio", "price": 14500, "terms": "새 가전·에어컨", "date": "2025-08-06", "url": "https://ph.rentals/properties/apartment-for-rent-6892be821092b7d7ae0025e0" },
+        { "name": "방 (Silliman 걸어서)", "area": "시내", "type": "room", "price": 6000, "terms": "1인 ₱6,000 / 2인 ₱8,000, 물·전기 무료", "date": "2025-05-08", "url": "https://ph.rentals/properties/rooms-for-rent-681c1c22631847233d0d2826" },
+        { "name": "새 방", "area": "Banilad (Robinsons 5분)", "type": "room", "price": 5000, "terms": "선불 1 + 보증금 1, 물·전기 개별 계량, Wi-Fi 무료", "date": "2025-05-03", "url": "https://ph.rentals/properties/room-for-rent-6815aee6407fd8a2df0618b6" },
+        { "name": "새 스튜디오 (반가구, 에어컨)", "area": "Purok Avocado, Balugo", "type": "studio", "price": 11000, "terms": null, "date": "2025-04-05", "url": "https://ph.rentals/properties/house-for-rent:-newly-built-studio-type-(semi-furnished)-67f0c6dd56d2e34bfa0e46d8" },
+        { "name": "방 (1인 ₱3,000 / 2인 ₱4,000)", "area": "Pulantubig (St. Paul 걸어서)", "type": "room", "price": 3000, "terms": "선불 1 + 보증금 1, 물·전기 무료", "date": "2024-11-12", "url": "https://ph.rentals/properties/room-for-rent-673319d46f00b790080b8e12" },
+        { "name": "bedspace (개인 화장실)", "area": "시내까지 한 번 타면 됨", "type": "room", "price": 2200, "terms": "물·전기·Wi-Fi 무료, 취사 가능", "date": "2024-07-05", "url": "https://ph.rentals/properties/bedspacer-6687551413ac0fcc67055238" },
+        { "name": "Marina Spatial 콘도 스튜디오", "area": "두마게테", "type": "studio", "price": 18000, "terms": "최소 6개월, Wi-Fi·관리비 포함, 전기·수도 별도", "date": "2024-07-01", "url": "https://ph.rentals/properties/condo-studio-type-for-rent-668213d09d14d218a6020d26" },
+        { "name": "방 (개인 화장실, 통금 없음)", "area": "Bagacay", "type": "room", "price": 4500, "terms": "선불 없음, 보증금만", "date": "2024-03-11", "url": "https://ph.rentals/properties/room-for-rent-65ee677d36e352302e03cc78" },
+        { "name": "Triple Ds 아파트", "area": "Calindagan (시 고등학교 맞은편)", "type": "1br", "price": 8000, "terms": "₱8,000~13,000", "date": "2024-01-27", "url": "https://ph.rentals/properties/triple-ds-apartment-65b4795a81e9462ac104449d" }
+      ]
+    },
+    "davao": {
+      "searchUrl": "https://ph.rentals/search?q=davao",
+      "listings": [
+        { "name": "방 (전기 개별 계량)", "area": "DMSF·Abreeza Mall 걸어서", "type": "room", "price": 2500, "terms": null, "date": "2026-01-28", "url": "https://ph.rentals/properties/room-for-rent-69796f40475a506fea09f398" },
+        { "name": "Mesatierra Garden Residences 스튜디오", "area": "Jacinto Ext.", "type": "studio", "price": 20000, "terms": null, "date": "2025-12-01", "url": "https://ph.rentals/properties/condo-for-rent-692cfd5ad155c378020dca3c" },
+        { "name": "새 방 (에어컨·개인 화장실)", "area": "Cabantian (NCCC 근처)", "type": "room", "price": 4000, "terms": "1~2인", "date": "2025-09-10", "url": "https://ph.rentals/properties/room-for-rent-68c0dd92e97a7e6f3003c8ac" },
+        { "name": "스튜디오 25㎡ (에어컨)", "area": "다바오시", "type": "studio", "price": 8000, "terms": "보증금 1 + 선불 1, 물·전기 개별 계량", "date": "2025-08-14", "url": "https://ph.rentals/properties/studio-apartment-for-rent-689d78ed6cca799c1606c78a" },
+        { "name": "7 Seventeen 1BR", "area": "Lower Cabantian, Buhangin", "type": "1br", "price": 5000, "terms": null, "date": "2025-08-14", "url": "https://ph.rentals/properties/1-bed-1-bath-apartment-689d589c7e3ea6452b07287e" },
+        { "name": "큰 방 (여성 전용)", "area": "Catalunan Pequeño", "type": "room", "price": 5000, "terms": "Wi-Fi·전기·물 포함, 장기만, 침수 없다고 함", "date": "2025-08-14", "url": "https://ph.rentals/properties/room-for-rent-689d55d025e4d3ba9801f7b8" },
+        { "name": "스튜디오 (에어컨·주방)", "area": "Matina Aplaya", "type": "studio", "price": 10000, "terms": "보증금 1 + 선불 1, 물 1인 ₱150", "date": "2025-07-05", "url": "https://ph.rentals/properties/rent-apartment-68689d1de74dedf14903df9e" },
+        { "name": "스튜디오 (600Mbps 인터넷 포함)", "area": "다바오시", "type": "studio", "price": 6800, "terms": "전기 개별 계량, 물은 나눠 냄", "date": "2025-07-05", "url": "https://ph.rentals/properties/apartment-68689ccf6ace41854b0caf0a" },
+        { "name": "스튜디오 (에어컨)", "area": "Dumanlas, Buhangin (SPMC 근처)", "type": "studio", "price": 7000, "terms": "최소 3개월", "date": "2025-06-27", "url": "https://ph.rentals/properties/room-for-rent-685dfc452105a9d55201d868" },
+        { "name": "하숙 방 (2~3인)", "area": "Upper Piedad, Toril", "type": "room", "price": 2500, "terms": "공용 화장실·주방, 전기 개별 계량", "date": "2025-04-05", "url": "https://ph.rentals/properties/boarding-house-67f0cceea530924bb60693c1" },
+        { "name": "새 스튜디오", "area": "Bago-Oshiro, Tugbok (UP Mindanao 근처)", "type": "studio", "price": 6000, "terms": "물 포함, 전기 개별 계량", "date": "2025-01-22", "url": "https://ph.rentals/properties/rooms-for-rent-67908307e7f9834a50061a78" }
+      ]
+    },
+    "iloilo": {
+      "searchUrl": "https://ph.rentals/search?q=iloilo",
+      "listings": [
+        { "name": "에어컨 방 (2인)", "area": "Sambag, Jaro", "type": "room", "price": 6500, "terms": null, "date": "2026-01-24", "url": "https://ph.rentals/properties/aircon-room-for-rent-697454e7b0a4406540077f6a" },
+        { "name": "스튜디오형 방 (2인)", "area": "Compania Norte, Molo", "type": "room", "price": 6500, "terms": "Wi-Fi, 개인 화장실, 전기 개별 계량, 침대", "date": "2026-01-24", "url": "https://ph.rentals/properties/room-for-rent-697453187689979ad50769d6" },
+        { "name": "TERRY's Place 새 방", "area": "Pavia (Robinsons 걸어서)", "type": "room", "price": 3750, "terms": "물 무료, 전기 개별 계량", "date": "2025-06-27", "url": "https://ph.rentals/properties/rooms-for-rent-near-robinsons-pavia-685dffc04495ffa284081e26" },
+        { "name": "에어컨 방 (개인 화장실)", "area": "Yulo Drive, Arevalo", "type": "room", "price": 5000, "terms": "물 무료, 전기 개별 계량", "date": "2025-01-11", "url": "https://ph.rentals/properties/room-for-rent-67820a5861ea6071910297c6" },
+        { "name": "스튜디오 20㎡ (가구 없음)", "area": "Ticud, La Paz", "type": "studio", "price": 5000, "terms": "최소 1년, 선불 1 + 보증금 1, 1BR은 ₱7,000", "date": "2024-11-19", "url": "https://ph.rentals/properties/apartment-for-rent-673c02507208aeb10e0a626c" },
+        { "name": "방 (2인, 화장실·주방 공용)", "area": "일로일로시", "type": "room", "price": 3500, "terms": "전기 ₱15/kWh, 펌프비 ₱200", "date": "2024-09-20", "url": "https://ph.rentals/properties/1-bed-1-bath-room-only-66ecdc5770507d9d450f484f" },
+        { "name": "스튜디오형 하숙", "area": "Anilao, Pavia", "type": "room", "price": 5000, "terms": "침대·개인 욕실, 2인용", "date": "2024-06-22", "url": "https://ph.rentals/properties/studio-type-room-for-rent-anilao-pavia-667633eca85463239b06c4cb" },
+        { "name": "에어컨 방 (개인 화장실)", "area": "Mandurriao (Megaworld 근처)", "type": "room", "price": 6000, "terms": "보증금 1개월", "date": "2024-05-06", "url": "https://ph.rentals/properties/ac-room-for-rent-66383a78e358f259150028c7" },
+        { "name": "방 (1~3인)", "area": "NHA, Mandurriao", "type": "room", "price": 4000, "terms": "물·인터넷 포함, 전기 개별 계량", "date": "2024-05-06", "url": "https://ph.rentals/properties/affordable-rooms-for-rent-6638359d8c4e3a98b30682be" }
+      ]
+    },
+    "bacolod": {
+      "searchUrl": "https://ph.rentals/search?q=bacolod",
+      "listings": [
+        { "name": "개인 방 (개인 화장실, 반가구)", "area": "Villamonte", "type": "room", "price": 6500, "terms": "공과금·Wi-Fi 별도, 장기", "date": "2026-01-28", "url": "https://ph.rentals/properties/room-for-rent-69796eea6674ac62fc0d3fdc" },
+        { "name": "Minguez Residences 스튜디오", "area": "Sum-ag", "type": "studio", "price": 7000, "terms": "최소 6개월~1년, 광랜 무제한, 전기·수도 개별 계량", "date": "2025-08-27", "url": "https://ph.rentals/properties/apartment-for-rent-68ae69d8a076fd2cfd0c4416" },
+        { "name": "새 2BR 집 (물 포함)", "area": "Cabug", "type": "house", "price": 5000, "terms": "선불 1 + 보증금 1, 장기만", "date": "2025-08-06", "url": "https://ph.rentals/properties/house-for-rent-6892c4d2ae7b452ef20dcb0a" },
+        { "name": "스튜디오 (가구 없음)", "area": "Mansilingan (Panaad 근처)", "type": "studio", "price": 6000, "terms": "선불 1 + 보증금 1, 최소 6개월", "date": "2025-03-03", "url": "https://ph.rentals/properties/studio-type-apartment-67c50ffe9ce0823caf0b9799" },
+        { "name": "1BR 집 (주방)", "area": "바콜로드", "type": "1br", "price": 5000, "terms": null, "date": "2025-03-03", "url": "https://ph.rentals/properties/house-for-rent-67c516459c6205f1ba0ab6d8" },
+        { "name": "2BR 집", "area": "Mandalagan", "type": "house", "price": 11000, "terms": null, "date": "2025-01-22", "url": "https://ph.rentals/properties/house-for-rent-679083ee7c5b2c47fd04b02e" },
+        { "name": "2BR 아파트 (에어컨, 경비)", "area": "Lacson Extension", "type": "house", "price": 16800, "terms": "최소 1년, 보증금 2 + 선불 1", "date": "2024-10-14", "url": "https://ph.rentals/properties/apartment-for-lease-at-lacson-extension-bc-670c88e30cf65d0dc404d1f8" },
+        { "name": "1BR 집", "area": "Regent Pearl, Alijis", "type": "1br", "price": 6000, "terms": "최소 1년, 선불 1 + 보증금 2 + 후일자 수표", "date": "2024-06-22", "url": "https://ph.rentals/properties/1-bed-1-bath-house-6676344b4452ffc01d0cc0cd" },
+        { "name": "스튜디오 22㎡", "area": "Regent Pearl, Alijis", "type": "studio", "price": 6500, "terms": "개인 화장실·간이주방", "date": "2024-06-08", "url": "https://ph.rentals/properties/1-rental-unit-available-6663bd012cd5b0354e0881c6" },
+        { "name": "스튜디오 (주방, 전기 개별 계량)", "area": "바콜로드", "type": "studio", "price": 6000, "terms": "선불 1 + 보증금 1", "date": "2024-06-08", "url": "https://ph.rentals/properties/apartment-for-rent-6663b974572997fb840d553d" }
+      ]
+    }
+  }
+}

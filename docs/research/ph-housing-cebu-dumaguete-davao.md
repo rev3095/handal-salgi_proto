@@ -265,3 +265,70 @@
 - DuckDuckGo(kl=ph-en): "kwarto abangan Dumaguete", "boarding house Dumaguete monthly rent Silliman", "room for rent Dumaguete monthly bedspace", "site:reddit.com dumaguete apartment rent monthly long term"(차단), "site:reddit.com Cebu boarding house bedspace IT Park rent"(차단), "site:reddit.com davao boarding house apartment rent recommend"(차단)
 - Bing(cc=PH): "site:reddit.com/r/dumaguete apartment rent" 등 3건(무관한 결과)
 - WebSearch: "Dumaguete room for rent monthly boarding house near Silliman price pesos", "reddit r/dumaguete apartment for rent where to find long term rental Facebook group", "reddit r/Cebu boarding house bedspace near IT Park how much rent where to find", "reddit r/davao apartment boarding house rent where to find Facebook group monthly", "Davao City anti-smoking ordinance liquor ban hours firecracker ban speed limit 30 kph ordinance", "Facebook group \"room for rent\" Dumaguete OR Cebu OR Davao boarding house bedspace members", "SunStar Cebu flood-prone barangays Cebu City list Mabolo Talamban Guadalupe", "Dumaguete boarding house rate per month Silliman students 2025 bedspace pesos", "Rent Control Act RA 9653 advance rent one month deposit two months limit lawphil", "Airbnb monthly stay Cebu IT Park studio price per month 30 nights", "Davao City Matina Bajada Lanang where to live apartment rent locals safe flood traffic MindaNews SunStar Davao"
+
+---
+
+## 2차: 최저가·가성비 (조사일 2026-12-10)
+
+> 1차에서 비어 있던 두마게테 1인용 시세는 위 2-2b 절에 채웠다(2026년 광고 7건, 중앙값 ₱8,000).
+> 이번 절의 새 매물 출처는 TPLBuy 도시별 목록이다: https://www.tplbuy.com/rentals/locations/cebu-city (139건), https://www.tplbuy.com/rentals/locations/davao-city (44건), https://www.tplbuy.com/rentals/locations/dumaguete (21건). 모두 열어 확인했다. 운영사는 외국인 대상 매체 "That Philippines Life"이지만 광고는 현지 집주인이 페이스북식으로 올린 글이라 [로컬 광고]로 분류한다. 연락처를 보려면 회원 가입이 필요하다.
+> 주의: 목록 카드와 상세 페이지의 가격이 어긋나는 광고가 있다. 그럴 때는 본문에 적힌 값을 쓰고 어긋남을 적었다.
+
+### A. 생활비 단가 (직접 열어 확인)
+| 항목 | 값 | 출처 | 확인 | 자료 날짜 |
+|---|---|---|---|---|
+| 전기, 세부(Visayan Electric 주택용) | ₱15.30/kWh | https://www.visayanelectric.com/post/visayan-electric-implements-erc-safeguards-to-cushion-october-rate-adjustment | 열어 확인 | 2026-10 |
+| 전기, 두마게테(NORECO II 주택용) | ₱16.2829/kWh | https://www.noreco2.com.ph/unbundled-rates | 열어 확인 | 현재값(날짜 미표시) |
+| 전기, 다바오(Davao Light) | ₱13.48/kWh (11/11~12/10 청구분) | https://www.davaolight.com/post/davao-light-november-2026-power-rates-advisory | 열어 확인 | 2026-11 |
+| 전통 지프니 기본요금(첫 4km) | ₱14, 이후 km당 ₱2 (모던 지프니 ₱17, km당 ₱2.40) | https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28 | 열어 확인 | 2026-09-28 시행 |
+| 두마게테 트라이시클 | 첫 2km ₱15, 이후 km당 ₱2 ("Pandemic Edition") | https://dumaguete.com/?p=1420 | 열어 확인 | 날짜 미표시(팬데믹 때 요금, 오래됨) |
+| 가장 싼 30일 데이터(Globe 직영 프로모) | GoUNLI350: 3GB + 통화·문자 무제한, ₱350/30일 | https://www.globe.com.ph/prepaid/gounli.html | 열어 확인 | 조사일 기준 |
+| 세부 길거리 한 끼 | pungko-pungko ₱50, tuslob buwa ₱50, ngohiong 개당 ₱15. 식당 없이 길거리 음식만 먹는 하루 ₱245, 식당 포함 하루 ₱500 | https://suroy.ph/cebu-food-budget-500-a-day/ | 열어 확인 | 2026-11-13 |
+| 다바오 carinderia 밥+반찬 1접시 | ₱50~80 (블로그). 2026-04 MindaNews: 기름값 때문에 반찬마다 최소 ₱10 올림, Bangkal의 tinola 한 그릇 ₱35→₱50 | https://livedavao.pages.dev/blog/cheap-food-davao-carinderia-guide , https://mindanews.com/top-stories/2026/04/carenderia-owners-food-stall-vendors-raise-prices-but-customers-understand/ | 검색 요약(MindaNews는 봇 확인 화면이라 못 엶) | 2026 초·2026-04 |
+| 두마게테 식비 | 미확인 | — | 못 찾음 | — |
+
+공설시장: 세부는 위 식비 페이지에 Pasil(Esmen Carinderia)이 나온다. 다바오 공설시장(Bankerohan·Agdao 등)과 두마게테 시장 가격은 이번 조사에서 직접 확인하지 못했다.
+
+### B. 최저가·가성비 매물 (실제 광고, 연락처 생략)
+| # | 도시 | 구분 | 이름·위치 | 월세 | 포함·별도 | 최소 기간·조건 | 연락 | 주소 | 확인 |
+|---|---|---|---|---|---|---|---|---|---|
+| P1 | 세부 | 최저가 | 4인실 bedspace, Sanciangko Residences(UV·USC 근처) | ₱4,000/인 | 에어컨·경비. 공과금 포함 여부 미확인 | **최소 6개월** | 전화(Dot Property) | https://www.dotproperty.com.ph/ads/apartment-for-rent-in-kamagayan-cebu_496523358641-722f-2772-42d1-841c3089 | 열어 확인 |
+| P2 | 세부 | 가성비(월 단위) | Mabolo 공용 방 "MONTHLY ALL-IN"(IT Park 근처) | 2인 ₱15,500 / 4인 ₱18,500 / 6인 ₱20,500 | all-in, 수건·침구 제공, 에어컨 방 있음 | **월 단위 가능**(1박 ₱1,000/2인부터) | 전화(Dot Property) | https://www.dotproperty.com.ph/ads/6-bedroom-apartment-for-rent-in-mabolo-cebu_8c8294755418-f8ff-4d42-7f0d-53d2f089 | 열어 확인 |
+| P3 | 세부 | 가성비 | Casa Mira Labangon 콘도 스튜디오, fully furnished | ₱17,000 (**관리비·인터넷 포함**) | 전기 별도로 보임 | 미확인 | 회원 가입 후 연락(TPLBuy) | https://www.tplbuy.com/rentals/cmx5r4tbw04wdw3nuq64c4sow | 열어 확인(상세 페이지 첫 가격 표시는 ₱18,000, 본문은 17,000 — 어긋남) |
+| P4 | 세부 | 가성비 | Symfoni Alto, Nichols Heights, Guadalupe 20㎡ 스튜디오, 새 건물·fully furnished, 수영장·헬스장 | ₱15,000 | 미확인 | 미확인 | TPLBuy | https://www.tplbuy.com/rentals/cmx5uafon050gw3nulfayvoeg | 열어 확인 |
+| P5 | 세부 | 참고 | La Guardia Ext., Apas(IT Park 근처) 스튜디오, semi-furnished, 온수 | ₱15,000 | 미확인 | **장기만("long term rental ONLY")** | TPLBuy | https://www.tplbuy.com/rentals/cmxfh3ai206a6w3nu6rf1ra62 | 열어 확인 |
+| P6 | 두마게테 | 최저가 | 선풍기 방·스튜디오, own CR, WiFi 무료, 경비 24시간 | ₱5,000 | 전기·수도 별도 | 미확인 | TPLBuy | https://www.tplbuy.com/rentals/cmtdtm8tf0382eu944kbwvjc9 | 열어 확인 |
+| P7 | 두마게테 | 가성비 | 스튜디오, 발코니, own toilet, 인버터 에어컨·냉장고·TV, 해변 도보 5분 | ₱8,500 | 전기·수도 계량기 따로, "Internet ready"(인터넷 별도) | 미확인 | TPLBuy | https://www.tplbuy.com/rentals/cmwbyv0b100oxw3nulxwc4kvp | 열어 확인 |
+| P8 | 두마게테 | 가성비 | Piapi 스튜디오, 화장실·싱크·미니 냉장고, WiFi 무료(선풍기) | ₱8,000 | 전기·수도 계량기 따로 | 미확인 | TPLBuy | https://www.tplbuy.com/rentals/cmwixhvwd01udw3nuu644av0e | 열어 확인 |
+| P9 | 다바오 | 최저가 | 방, Brgy. Communal(JMC·LPU·공항·Sta. Lucia Mall 근처), semi-furnished | ₱6,000 | 미확인 | 미확인 | TPLBuy | https://www.tplbuy.com/rentals/cmwydjuwx03i6w3nubrgygm1d | 열어 확인(게시 2026-11-28) |
+| P10 | 다바오 | 최저가 | 1인 방(unfurnished) | ₱6,500 (상세 페이지 첫 가격 표시 ₱10,000과 어긋남) | **전기 서브미터 ₱15/kWh, 수도 ₱55/㎥** | 보증금 2개월 | TPLBuy | https://www.tplbuy.com/rentals/cmwvni4sn0348w3nu28rb3trz | 열어 확인 |
+| P11 | 다바오 | 가성비 | 아파트, 침대·냉장고·자동 세탁기·온수 샤워, 개인 욕실 | ₱7,500 ~ ₱10,000 (같은 설명 광고 2건) | 미확인 | 미확인 | TPLBuy | https://www.tplbuy.com/rentals/cmwbwxylq00nnw3nuyaijwhwa , https://www.tplbuy.com/rentals/cmx8emshs054yw3nu8l1ellg9 | 열어 확인 |
+| P12 | 다바오 | 가성비 | Ma-a Road 스튜디오(Lots for Less 앞), own CR, **에어컨**, 소파베드·더블침대, 주차 | ₱15,000 | 전기·수도 계량기 따로 | 미확인 | TPLBuy | https://www.tplbuy.com/rentals/cmwvn2dqf0332w3nuic0d767e | 열어 확인 |
+| P13 | 다바오 | 가성비(월 단위) | Camella Northpoint(Bajada) 콘도 스튜디오 24㎡, fully furnished | ₱20,000/월 (1박 ₱1,500) | 미확인 | **일·주·월 단위 가능** | 전화(Dot Property) | https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-barangay-19-b-davao-del-sur_1602a8bc3179-32be-f122-bb8c-e7d32089 | 열어 확인 |
+
+- P10의 서브미터 전기 ₱15/kWh는 Davao Light 단가 ₱13.48보다 높다. 집주인이 전력회사 단가보다 비싸게 받는 예다.
+
+### C. 한 달 최저 생활비 시나리오 (1인, 페소)
+계산 가정(조사값이 아니라 가정): 지프니·트라이시클 하루 2회 × 30일 = 60회, 데이터는 GoUNLI350 하나. **전기는 쓰는 양에 따라 달라 합계에서 뺐다**(사용량 근거 없음). 보증금·선불은 합계에 넣지 않았다.
+
+| 도시 | 시나리오 | 주거 | 데이터 | 교통 | 식비 | **월 합계(전기 제외)** | 빠진 것 |
+|---|---|---|---|---|---|---|---|
+| 세부 | 최저가형 | P1 bedspace ₱4,000 | ₱350 | 지프니 ₱14×60 = ₱840 | 길거리 하루 ₱245×30 = ₱7,350 | **₱12,540** | bedspace는 최소 6개월이라 한두 달 체류엔 그대로 쓰기 어렵다 |
+| 세부 | 가성비형 | P2 Mabolo 월 단위 all-in ₱15,500(2인 요금으로 혼자) | ₱350 | ₱840 | 하루 ₱500×30 = ₱15,000 | **₱31,690** | all-in이라 공과금 포함. 1년 계약이 되면 P3 ₱17,000(관리비·인터넷 포함)이나 P4 ₱15,000도 가능 |
+| 두마게테 | 최저가형 | P6 선풍기 방 ₱5,000 | ₱350 | 트라이시클 ₱15×60 = ₱900(오래된 요금) | 미확인 | **₱6,250 + 식비·전기·수도** | 식비 근거 없음 |
+| 두마게테 | 가성비형 | P7 에어컨 스튜디오 ₱8,500 | ₱350 | ₱900 | 미확인 | **₱9,750 + 식비·전기·수도·인터넷** | 식비 근거 없음 |
+| 다바오 | 최저가형 | P9 방 ₱6,000 | ₱350 | 지프니 ₱14×60 = ₱840 | carinderia ₱50×3끼×30 = ₱4,500 | **₱11,690** | 식비는 검색 요약 값. 2026-04 가격 인상 보도가 있어 실제로는 더 들 수 있음 |
+| 다바오 | 가성비형 | P13 Camella Northpoint 월 단위 ₱20,000 | ₱350 | ₱840 | ₱80×3끼×30 = ₱7,200 | **₱28,390** | 1년 계약이 되면 P12 에어컨 스튜디오 ₱15,000 → ₱23,390 |
+
+- 지프니 기본요금 ₱14는 SunStar 세부 기사에 나온 LTFRB 인상분이다. 다바오도 같은 값으로 계산했다(다바오 현지 요금은 따로 확인하지 않음).
+- 같은 조건의 대형 업체(에어비앤비) 비교는 세부만 가능하다. IT Park 스튜디오 월 약 ₱34,700~37,400(1차, 검색 요약)과 비교하면, 가성비형 주거 P2(₱15,500)는 약 55~59% 싸다.
+
+### D. 2차 요약
+1. 한두 달 체류에서 가장 싸게 살 길은 **두마게테 own CR 방 ₱5,000~8,500**(2026년 광고)이다. 세부·다바오는 1인 방 최저가가 ₱4,000~6,500이지만, 세부 bedspace는 최소 6개월 조건이 붙는다.
+2. **월 단위 계약이 확인된 로컬 가성비 매물은 세부 Mabolo all-in(₱15,500)과 다바오 Camella Northpoint(₱20,000) 두 곳뿐**이다. 나머지는 1년 계약이거나 최소 기간이 적혀 있지 않아 직접 물어봐야 한다.
+3. 전기 단가는 다바오 ₱13.48 < 세부 ₱15.30 < 두마게테 ₱16.28(/kWh)이다. 서브미터를 쓰는 방은 집주인이 정한 단가(예: 다바오 ₱15/kWh)를 계약 전에 확인해야 한다.
+
+### E. 2차 검색어·연 페이지
+- WebSearch: "carinderia meal price rice and viand pesos 2026 Davao OR Dumaguete"
+- 직접 연 페이지: TPLBuy 도시별 목록 3개와 개별 광고 12건, Visayan Electric·NORECO II·Davao Light 요금 페이지, Globe GoUNLI, SunStar 요금 인상 기사, Suroy.ph 세부 식비, Dumaguete.com 트라이시클 요금
+- 못 연 곳: MindaNews(봇 확인 화면)

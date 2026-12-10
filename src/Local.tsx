@@ -12,7 +12,10 @@ interface LocalRegion {
   channels: ({ kind: string; name: string; url: string | null; lang?: string; how?: string } & Src)[];
   areas: ({ name: string; text: string; good: boolean } & Src)[];
   tips: ({ text: string } & Src)[];
+  budget?: { cheapest?: Plan; value?: Plan; picks?: Pick[] };
 }
+interface Plan { total: number | null; currency: string; items: ({ label: string; value: number | null } & Src)[]; note?: string }
+interface Pick { name: string; kind: string; monthly: number | null; url: string | null; how?: string; src?: string }
 const local = localJson as unknown as { regions: Record<string, LocalRegion>; countries: Record<string, { tips: ({ text: string } & Src)[]; costs: ({ label: string; value: number | null; unit: string; date?: string; check?: string } & Src)[] }> };
 export const localOf = (id: string) => local.regions[id];
 
@@ -43,6 +46,57 @@ function RentCard({ label, r, country }: { label: string; r?: Rent; country: Cou
   );
 }
 
+/** 한 달 총액: 최저가형 / 가성비형 */
+function PlanCard({ title, p, tone }: { title: string; p?: Plan; tone: string }) {
+  if (!p) return null;
+  const known = p.items.filter((x) => x.value != null);
+  const sum = p.total ?? known.reduce((a, x) => a + (x.value ?? 0), 0);
+  const missing = p.items.filter((x) => x.value == null).map((x) => x.label);
+  const krw = fx.krwPer[p.currency];
+  return (
+    <div className={`lc-plan ${tone}`}>
+      <span className="l">{title}</span>
+      <span className="v">{fmt(sum)}<small>{p.currency}/월{p.total == null && " (확인된 항목만)"}</small></span>
+      {krw && <span className="s">약 {fmt(Math.round((sum * krw) / 10000))}만원</span>}
+      <ul>
+        {p.items.map((x, i) => (
+          <li key={i}><span>{x.label}</span><b>{x.value == null ? "미확인" : fmt(x.value)}</b></li>
+        ))}
+      </ul>
+      {missing.length > 0 && <span className="s">빠진 항목: {missing.join(", ")}</span>}
+      {p.note && <details><summary>메모</summary><p className="hint">{p.note}</p></details>}
+    </div>
+  );
+}
+
+function Budget({ b }: { b: NonNullable<LocalRegion["budget"]> }) {
+  const picks = b.picks ?? [];
+  return (
+    <>
+      <h4>한 달 얼마면 되나 <small>현지 방식 기준</small></h4>
+      <div className="lc-plans">
+        <PlanCard title="최저가형" p={b.cheapest} tone="cheap" />
+        <PlanCard title="가성비형" p={b.value} tone="value" />
+      </div>
+      {picks.length > 0 && (
+        <>
+          <h4>추천 매물 <small>{picks.length}곳</small></h4>
+          <ul className="lc-ch">
+            {picks.map((x, i) => (
+              <li key={i}>
+                <span className={`lc-lang ${x.kind === "cheapest" ? "cheap" : ""}`}>{x.kind === "cheapest" ? "최저가" : "가성비"}{x.monthly != null && ` · 월 ${fmt(x.monthly)}`}</span>
+                {x.url ? <a href={x.url} target="_blank" rel="noreferrer noopener">{x.name} ↗</a> : <b>{x.name}</b>}
+                {x.how && <span className="how">{x.how}</span>}
+                <SrcLink id={x.src} />
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </>
+  );
+}
+
 /** 긴 문장에서 '약 57~60% 싸다' 같은 핵심만 뽑기(없으면 null) */
 const pct = (t: string) => t.match(/(약\s*)?\d+(\s*[~–-]\s*\d+)?\s*%\s*(싸|저렴|낮)/)?.[0] ?? null;
 
@@ -68,6 +122,8 @@ export function LocalPanel({ id, country }: { id: string; country: Country }) {
         )}
       </div>
       {l.vsBig && <details><summary>비교 근거 보기</summary><p className="hint">{l.vsBig.text}</p></details>}
+
+      {l.budget && <Budget b={l.budget} />}
 
       {terms.length > 0 && (
         <>

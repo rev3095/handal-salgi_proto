@@ -1,0 +1,34 @@
+{
+  "researchedAt": "2026-12-10",
+  "net": [
+    { "country": "공통", "kind": "big", "brand": "SKT", "name": "baro 3GB (최저)", "krw": 29000, "days": 30, "data": "3GB", "after": "소진 후 최대 400kbps", "src": "https://m.tworld.co.kr/product/roaming/fee", "check": "page" },
+    { "country": "공통", "kind": "big", "brand": "SKT", "name": "baro 64GB", "krw": 99000, "days": 30, "data": "64GB (프로모션)", "after": "소진 후 저속", "src": "https://m.tworld.co.kr/product/roaming/fee", "check": "page" },
+    { "country": "공통", "kind": "big", "brand": "SKT", "name": "OnePass Data VIP (하루 무제한)", "krw": 17600, "days": 1, "perDay": true, "data": "일 5GB", "after": "초과 시 400kbps", "src": "https://www.tworld.co.kr/web/product/callplan/NA00006744", "check": "page" },
+    { "country": "공통", "kind": "big", "brand": "LG U+", "name": "로밍패스 4GB (최저)", "krw": 29000, "days": 30, "data": "4GB", "after": "소진 후 400kbps", "src": "https://www.lguplus.com/plan/roaming/all-plans", "check": "page" },
+    { "country": "공통", "kind": "big", "brand": "LG U+", "name": "로밍패스 49GB", "krw": 79000, "days": 30, "data": "49GB", "after": "소진 후 400kbps", "src": "https://www.lguplus.com/plan/roaming/all-plans", "check": "page" },
+    { "country": "공통", "kind": "big", "brand": "LG U+", "name": "제로 프리미엄 (하루 무제한)", "krw": 13200, "days": 1, "perDay": true, "data": "일 4GB", "after": "초과 시 400kbps", "src": "https://www.lguplus.com/plan/roaming/term/LRZ0003094", "check": "summary" },
+    { "country": "공통", "kind": "big", "brand": "KT", "name": "함께 쓰는 로밍 12GB (최저 30일)", "krw": 44000, "days": 30, "data": "8GB+보너스 4GB", "after": "소진 후 저속", "src": "https://product.kt.com/benefit/membership/web/benefit_pkg.html", "check": "summary" },
+    { "country": "공통", "kind": "big", "brand": "KT", "name": "하루종일 로밍 프리미엄", "krw": 15000, "days": 1, "perDay": true, "data": "일 5GB", "after": "초과 시 속도제어", "src": "https://m.globalroaming.kt.com/product/data/dru_unlimit", "check": "page" },
+    { "country": "일본", "kind": "big", "brand": "봉이이심", "name": "30일 완전 무제한", "krw": 81800, "days": 30, "data": "속도·용량 제한 없음", "after": "-", "src": "https://bongee.ai/answers/esim/jp", "check": "page" },
+    { "country": "일본", "kind": "big", "brand": "봉이이심", "name": "30일 매일 2GB", "krw": 36400, "days": 30, "data": "매일 2GB", "after": "128kbps", "src": "https://bongee.ai/answers/esim/jp", "check": "page" },
+    { "country": "일본", "kind": "big", "brand": "봉이이심", "name": "30일 총 5GB (최저)", "krw": 9000, "days": 30, "data": "총 5GB", "after": "저속 무제한", "src": "https://bongee.ai/answers/esim/jp", "check": "page" },
+    { "country": "일본", "kind": "big", "brand": "말톡", "name": "15일 완전 무제한", "krw": 36930, "days": 15, "data": "무제한", "after": "-", "src": "https://bongee.ai/answers/esim/jp", "check": "page", "note": "판매가 US$28, 비교 사이트 표 기준" },
+    { "country": "일본", "kind": "big", "brand": "Holafly", "name": "15일 무제한", "krw": 66600, "days": 15, "data": "무제한", "after": "공정사용", "src": "https://bongee.ai/answers/esim/jp", "check": "page", "note": "US$50.50" },
+    { "country": "일본", "kind": "local", "brand": "IIJ (MobiMatter)", "name": "30일 20GB", "krw": 20000, "days": 30, "data": "20GB", "after": "-", "src": "https://www.mobimatter.com/", "check": "summary", "note": "US$13.99 ≈ 2만 원" },
+    { "country": "태국", "kind": "big", "brand": "봉이이심", "name": "30일 완전 무제한", "krw": 62600, "days": 30, "data": "속도·용량 제한 없음 (AIS망)", "after": "-", "src": "https://bongee.ai/answers/esim/th", "check": "page" },
+    { "country": "태국", "kind": "big", "brand": "봉이이심", "name": "30일 매일 2GB", "krw": 32000, "days": 30, "data": "매일 2GB", "after": "128kbps", "src": "https://bongee.ai/answers/esim/th", "check": "page" },
+    { "country": "태국", "kind": "big", "brand": "봉이이심", "name": "30일 총 5GB (최저)", "krw": 7100, "days": 30, "data": "총 5GB", "after": "저속 무제한", "src": "https://bongee.ai/answers/esim/th", "check": "page" },
+    { "country": "태국", "kind": "big", "brand": "도시락eSIM", "name": "15일 완전 무제한", "krw": 39840, "days": 15, "data": "무제한", "after": "-", "src": "https://bongee.ai/answers/esim/th", "check": "page" },
+    { "country": "태국", "kind": "local", "brand": "AIS / True", "name": "관광객 SIM 30일 무제한", "krw": 52800, "days": 30, "data": "무제한(공정사용)", "after": "-", "src": "https://thethaiger.com/guides/best-of/best-sim-card-thailand", "check": "summary", "note": "1,199바트 (1바트≈44원). 공항은 20~30% 비쌀 수 있음" },
+    { "country": "태국", "kind": "local", "brand": "AIS", "name": "현지 선불 30일 4Mbps 무제한", "krw": 28600, "days": 30, "data": "4Mbps 무제한", "after": "-", "src": "https://www.ais12pro.com/hub/net-ais-30-days#legacy", "check": "summary", "note": "650바트, 부가세 별도. 현지인 요금" }
+  ],
+  "transport": [
+    { "country": "일본", "city": "오사카", "big": "간사이공항→난바 라피트 1,520~1,670엔", "local": "난카이 공항급행 970엔", "src": "docs/research/jp-rules-life.md" },
+    { "country": "일본", "city": "도쿄", "big": "나리타→우에노 스카이라이너 2,580엔", "local": "게이세이 본선 1,050엔", "src": "docs/research/jp-rules-life.md" },
+    { "country": "일본", "city": "삿포로", "big": "신치토세→삿포로 JR 1,230엔", "local": "같음(JR 쾌속)", "src": "docs/research/jp-rules-life.md" },
+    { "country": "일본", "city": "나하", "big": "공항→시내 모노레일 290엔", "local": "버스 280엔", "src": "docs/research/jp-rules-life.md" },
+    { "country": "태국", "city": "치앙마이", "big": "Grab 공항→시내 150~250바트", "local": "빨간 썽태우 시내 30바트 / 공항 50~100바트", "src": "docs/research/th-transport-life.md" },
+    { "country": "태국", "city": "파타야", "big": "Grab (Bolt 없음)", "local": "썽태우 15~20바트 (2026-04-10~)", "src": "docs/research/th-transport-life.md" },
+    { "country": "태국", "city": "후아힌", "big": "Grab (Bolt 없음)", "local": "초록 썽태우 10~20바트", "src": "docs/research/th-transport-life.md" }
+  ]
+}

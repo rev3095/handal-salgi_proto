@@ -1,0 +1,100 @@
+{
+  "_note": "일본 한 달 인터넷 비용 비교(로컬 기준). 한국 로밍·알뜰폰 칸은 connectivity.json 것을 그대로 씀. fx.json에 엔화가 없어 같은 출처(er-api)에서 받은 환율을 여기 둠. check: page=페이지 열어 확인, summary=검색 요약만. 조사일 2026-12-10.",
+  "researchedAt": "2026-12-10",
+  "country": "JP",
+  "days": 30,
+  "fx": {
+    "cur": "JPY",
+    "krwPer": 8.19,
+    "src": "https://open.er-api.com/v6/latest/USD",
+    "date": "2026-12-10",
+    "note": "1달러 161.12엔, 1,319.26원으로 계산"
+  },
+  "groups": [
+    {
+      "id": "jp-local",
+      "kind": "local",
+      "title": "일본 현지 통신사(로컬)",
+      "sub": "일본 통신사 월정액은 보통 재류카드·일본 주소·일본 결제수단이 있어야 가입됩니다. 한 달 관광 체류라면 가입이 막힐 수 있으니 아래 '가입 조건'을 꼭 보세요.",
+      "plans": [
+        {
+          "brand": "Rakuten Mobile",
+          "name": "최강플랜 3GB까지",
+          "price": 1078,
+          "cur": "JPY",
+          "days": 30,
+          "data": "3GB",
+          "after": "3~20GB 2,178엔, 20GB 넘으면 3,278엔(무제한)",
+          "src": "https://network.mobile.rakuten.co.jp/fee/saikyo-plan/",
+          "check": "page",
+          "date": "2026-12-10",
+          "note": "쓴 만큼 자동으로 요금 단계가 바뀌는 월정액. 가입에 일본 내 본인확인 필요(관광객은 사실상 어려움)"
+        },
+        {
+          "brand": "Rakuten Mobile",
+          "name": "최강플랜 무제한(20GB 초과)",
+          "price": 3278,
+          "cur": "JPY",
+          "days": 30,
+          "data": "무제한",
+          "after": "혼잡 시 속도 제어 가능",
+          "src": "https://network.mobile.rakuten.co.jp/fee/saikyo-plan/",
+          "check": "page",
+          "date": "2026-12-10",
+          "note": "일본 현지 월 무제한 중 가장 쌈. 재류카드 등 본인확인 필요"
+        }
+      ]
+    },
+    {
+      "id": "global-esim",
+      "kind": "big",
+      "title": "해외 eSIM 브랜드",
+      "sub": "출국 전에 사서 QR로 설치. 관광객이 한 달 무제한을 쓰는 가장 현실적인 방법입니다. 데이터만 되고 일본 번호는 없습니다.",
+      "plans": [
+        {
+          "brand": "Ubigi",
+          "name": "일본 무제한 30일",
+          "price": 65,
+          "cur": "USD",
+          "days": 30,
+          "data": "무제한",
+          "after": "미확인",
+          "src": "https://cellulardata.ubigi.com/rates-and-coverage/japan-data-plans/japan-unlimited-30-days",
+          "check": "summary",
+          "date": "2026-12-10"
+        },
+        {
+          "brand": "Airalo",
+          "name": "일본 무제한 30일",
+          "price": 74,
+          "cur": "USD",
+          "days": 30,
+          "data": "무제한",
+          "after": "하루 3GB 후 1Mbps라는 자료 있음",
+          "src": "https://www.japan-wireless.com/esim/compare/japan-esim-comparison",
+          "check": "summary",
+          "date": "2026-06-01",
+          "note": "자료마다 57~74달러로 다름. 비교 글쓴이가 eSIM 판매사"
+        },
+        {
+          "brand": "Holafly",
+          "name": "일본 무제한 30일",
+          "price": 74.9,
+          "cur": "USD",
+          "days": 30,
+          "data": "무제한(공정사용)",
+          "after": "미확인",
+          "src": "https://www.japan-wireless.com/esim/compare/japan-esim-comparison",
+          "check": "summary",
+          "date": "2026-06-01"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    "일본은 현지 월정액(라쿠텐 최강플랜 무제한 3,278엔)이 가장 싸지만, 관광 무비자 체류자는 재류카드가 없어 가입이 막히는 경우가 많습니다.",
+    "그래서 관광객은 해외 eSIM(무제한 30일 65~75달러)이나 한국 로밍 기간형이 현실적인 선택입니다.",
+    "일본은 숙소·카페·편의점 무료 Wi-Fi가 많아 대용량 데이터가 꼭 필요하지 않을 수 있습니다.",
+    "관광객용 선불: povo(KDDI) 'Japan SIM' eSIM은 2026-03-25부터 5일·7일 무제한을 팝니다(가격 미확인, https://povo.jp/en/news/newsrelease/20260319_03/). SoftBank 'Prepaid SIM for Travel'은 여권만으로 사지만 판매처마다 값이 다릅니다(https://www.softbank.jp/en/mobile/special/prepaid-sim-for-travel/en/)."
+  ]
+}

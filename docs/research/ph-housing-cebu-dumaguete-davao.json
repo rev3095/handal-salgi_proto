@@ -1,102 +1,828 @@
 {
   "sources": {
-    "dotproperty-cebu": { "name": "Dot Property 세부 시티 임대 목록", "type": "listing", "url": "https://www.dotproperty.com.ph/condos-for-rent/cebu/cebu-city?sort=min_price" },
-    "dotproperty-cebu-apt": { "name": "Dot Property 세부 시티 아파트 임대 목록", "type": "listing", "url": "https://www.dotproperty.com.ph/apartments-for-rent/cebu/cebu-city?sort=min_price" },
-    "dotproperty-dumaguete": { "name": "Dot Property 두마게테 임대 목록", "type": "listing", "url": "https://www.dotproperty.com.ph/properties-for-rent/negros-oriental/dumaguete?sort=min_price" },
-    "dotproperty-davao": { "name": "Dot Property 다바오 콘도 임대 목록", "type": "listing", "url": "https://www.dotproperty.com.ph/condos-for-rent/davao-del-sur/davao-city?sort=min_price" },
-    "dotproperty-davao-apt": { "name": "Dot Property 다바오 아파트 임대 목록", "type": "listing", "url": "https://www.dotproperty.com.ph/apartments-for-rent/davao-del-sur/davao-city?sort=min_price" },
-    "dotproperty-cebu-bedspace": { "name": "Dot Property 세부 Sanciangko St. bedspace 매물", "type": "listing", "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-kamagayan-cebu_496523358641-722f-2772-42d1-841c3089" },
-    "dotproperty-cebu-mabolo-monthly": { "name": "Dot Property 세부 Mabolo 월 단위 all-in 방 매물", "type": "listing", "url": "https://www.dotproperty.com.ph/ads/6-bedroom-apartment-for-rent-in-mabolo-cebu_8c8294755418-f8ff-4d42-7f0d-53d2f089" },
-    "dotproperty-davao-northpoint-monthly": { "name": "Dot Property 다바오 Camella Northpoint 일·주·월 단위 콘도 매물", "type": "listing", "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-barangay-19-b-davao-del-sur_1602a8bc3179-32be-f122-bb8c-e7d32089" },
-    "airbnb-lahug-monthly": { "name": "Airbnb Lahug 월 단위 숙소", "type": "listing", "url": "https://www.airbnb.com/lahug-cebu-city-philippines/stays/monthly" },
-    "er-api-usd": { "name": "open.er-api 환율(USD→PHP)", "type": "stat", "url": "https://open.er-api.com/v6/latest/USD" },
-    "sunstar-cebu-flood-2026": { "name": "SunStar Cebu 2026-07 폭우 침수 기사", "type": "guide", "url": "https://www.sunstar.com.ph/cebu/heavy-rains-flood-11-cebu-city-areas-expose-drainage-woes" },
-    "davaocity-vru-2025": { "name": "다바오 시청 VRU 금연·주류 조례 안내", "type": "official", "url": "https://davaocity.gov.ph/peace-and-order/vru-reminds-public-anew-to-follow-anti-smoking-liquor-ban-ordinances/" },
-    "sunstar-davao-laws": { "name": "SunStar Davao 다바오 조례 정리", "type": "guide", "url": "https://www.sunstar.com.ph/davao/feature/davao-and-its-laws" },
-    "rappler-davao-firecracker": { "name": "Rappler 다바오 폭죽 금지 기사", "type": "guide", "url": "https://www.rappler.com/nation/mindanao/davao-city-firecracker-ban-violators-face-arrest-mayor-warns/" },
-    "livedavao-boarding": { "name": "LiveDavao 블로그 다바오 하숙·bedspace 글", "type": "unofficial", "url": "https://livedavao.pages.dev/blog/boarding-house-bedspace-davao" },
-    "livedavao-matina": { "name": "LiveDavao 블로그 Matina·Ecoland 글", "type": "unofficial", "url": "https://livedavao.pages.dev/blog/renting-in-matina-ecoland-davao" },
-    "ra9653-respicio": { "name": "Rent Control Act(RA 9653) 보증금·선불 상한 해설", "type": "guide", "url": "https://www.respicio.ph/commentaries/legal-limits-on-security-deposits-and-advance-rent-under-the-rent-control-act" },
-    "silliman-shrd": { "name": "실리만 대학교 기숙사(SHRD) 안내", "type": "official", "url": "https://su.edu.ph/services/dormitory-services/" },
-    "tplbuy-dumaguete": { "name": "TPLBuy Rentals 두마게테 방·스튜디오 광고", "type": "listing", "url": "https://www.tplbuy.com/rentals/cmtdtm8tf0382eu944kbwvjc9" },
-    "moveinthecity-dumaguete": { "name": "moveinthecity.ph 두마게테 방 광고(2022)", "type": "listing", "url": "https://moveinthecity.ph/tag/room-for-rent-dumaguete-city/" },
-    "fb-marketplace-dumaguete": { "name": "페이스북 Marketplace 두마게테 세부아노 방 광고", "type": "listing", "url": "https://www.facebook.com/marketplace/item/1187820360074558/" }
+    "dotproperty-cebu": {
+      "name": "Dot Property 세부 시티 임대 목록",
+      "type": "listing",
+      "url": "https://www.dotproperty.com.ph/condos-for-rent/cebu/cebu-city?sort=min_price"
+    },
+    "dotproperty-cebu-apt": {
+      "name": "Dot Property 세부 시티 아파트 임대 목록",
+      "type": "listing",
+      "url": "https://www.dotproperty.com.ph/apartments-for-rent/cebu/cebu-city?sort=min_price"
+    },
+    "dotproperty-dumaguete": {
+      "name": "Dot Property 두마게테 임대 목록",
+      "type": "listing",
+      "url": "https://www.dotproperty.com.ph/properties-for-rent/negros-oriental/dumaguete?sort=min_price"
+    },
+    "dotproperty-davao": {
+      "name": "Dot Property 다바오 콘도 임대 목록",
+      "type": "listing",
+      "url": "https://www.dotproperty.com.ph/condos-for-rent/davao-del-sur/davao-city?sort=min_price"
+    },
+    "dotproperty-davao-apt": {
+      "name": "Dot Property 다바오 아파트 임대 목록",
+      "type": "listing",
+      "url": "https://www.dotproperty.com.ph/apartments-for-rent/davao-del-sur/davao-city?sort=min_price"
+    },
+    "dotproperty-cebu-bedspace": {
+      "name": "Dot Property 세부 Sanciangko St. bedspace 매물",
+      "type": "listing",
+      "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-kamagayan-cebu_496523358641-722f-2772-42d1-841c3089"
+    },
+    "dotproperty-cebu-mabolo-monthly": {
+      "name": "Dot Property 세부 Mabolo 월 단위 all-in 방 매물",
+      "type": "listing",
+      "url": "https://www.dotproperty.com.ph/ads/6-bedroom-apartment-for-rent-in-mabolo-cebu_8c8294755418-f8ff-4d42-7f0d-53d2f089"
+    },
+    "dotproperty-davao-northpoint-monthly": {
+      "name": "Dot Property 다바오 Camella Northpoint 일·주·월 단위 콘도 매물",
+      "type": "listing",
+      "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-barangay-19-b-davao-del-sur_1602a8bc3179-32be-f122-bb8c-e7d32089"
+    },
+    "airbnb-lahug-monthly": {
+      "name": "Airbnb Lahug 월 단위 숙소",
+      "type": "listing",
+      "url": "https://www.airbnb.com/lahug-cebu-city-philippines/stays/monthly"
+    },
+    "er-api-usd": {
+      "name": "open.er-api 환율(USD→PHP)",
+      "type": "stat",
+      "url": "https://open.er-api.com/v6/latest/USD"
+    },
+    "sunstar-cebu-flood-2026": {
+      "name": "SunStar Cebu 2026-07 폭우 침수 기사",
+      "type": "guide",
+      "url": "https://www.sunstar.com.ph/cebu/heavy-rains-flood-11-cebu-city-areas-expose-drainage-woes"
+    },
+    "davaocity-vru-2025": {
+      "name": "다바오 시청 VRU 금연·주류 조례 안내",
+      "type": "official",
+      "url": "https://davaocity.gov.ph/peace-and-order/vru-reminds-public-anew-to-follow-anti-smoking-liquor-ban-ordinances/"
+    },
+    "sunstar-davao-laws": {
+      "name": "SunStar Davao 다바오 조례 정리",
+      "type": "guide",
+      "url": "https://www.sunstar.com.ph/davao/feature/davao-and-its-laws"
+    },
+    "rappler-davao-firecracker": {
+      "name": "Rappler 다바오 폭죽 금지 기사",
+      "type": "guide",
+      "url": "https://www.rappler.com/nation/mindanao/davao-city-firecracker-ban-violators-face-arrest-mayor-warns/"
+    },
+    "livedavao-boarding": {
+      "name": "LiveDavao 블로그 다바오 하숙·bedspace 글",
+      "type": "unofficial",
+      "url": "https://livedavao.pages.dev/blog/boarding-house-bedspace-davao"
+    },
+    "livedavao-matina": {
+      "name": "LiveDavao 블로그 Matina·Ecoland 글",
+      "type": "unofficial",
+      "url": "https://livedavao.pages.dev/blog/renting-in-matina-ecoland-davao"
+    },
+    "ra9653-respicio": {
+      "name": "Rent Control Act(RA 9653) 보증금·선불 상한 해설",
+      "type": "guide",
+      "url": "https://www.respicio.ph/commentaries/legal-limits-on-security-deposits-and-advance-rent-under-the-rent-control-act"
+    },
+    "silliman-shrd": {
+      "name": "실리만 대학교 기숙사(SHRD) 안내",
+      "type": "official",
+      "url": "https://su.edu.ph/services/dormitory-services/"
+    },
+    "tplbuy-dumaguete": {
+      "name": "TPLBuy Rentals 두마게테 방·스튜디오 광고",
+      "type": "listing",
+      "url": "https://www.tplbuy.com/rentals/cmtdtm8tf0382eu944kbwvjc9"
+    },
+    "moveinthecity-dumaguete": {
+      "name": "moveinthecity.ph 두마게테 방 광고(2022)",
+      "type": "listing",
+      "url": "https://moveinthecity.ph/tag/room-for-rent-dumaguete-city/"
+    },
+    "fb-marketplace-dumaguete": {
+      "name": "페이스북 Marketplace 두마게테 세부아노 방 광고",
+      "type": "listing",
+      "url": "https://www.facebook.com/marketplace/item/1187820360074558/"
+    },
+    "tplbuy-cebu": {
+      "name": "TPLBuy Rentals 세부 시티 목록",
+      "type": "listing",
+      "url": "https://www.tplbuy.com/rentals/locations/cebu-city"
+    },
+    "tplbuy-davao": {
+      "name": "TPLBuy Rentals 다바오 목록",
+      "type": "listing",
+      "url": "https://www.tplbuy.com/rentals/locations/davao-city"
+    },
+    "tplbuy-dumaguete-list": {
+      "name": "TPLBuy Rentals 두마게테 목록",
+      "type": "listing",
+      "url": "https://www.tplbuy.com/rentals/locations/dumaguete"
+    },
+    "visayan-electric-oct-2026": {
+      "name": "Visayan Electric 2026년 10월 요금 공지",
+      "type": "official",
+      "url": "https://www.visayanelectric.com/post/visayan-electric-implements-erc-safeguards-to-cushion-october-rate-adjustment"
+    },
+    "noreco2-rates": {
+      "name": "NORECO II 현재 요금표",
+      "type": "official",
+      "url": "https://www.noreco2.com.ph/unbundled-rates"
+    },
+    "davao-light-nov-2026": {
+      "name": "Davao Light 2026년 11월 요금 공지",
+      "type": "official",
+      "url": "https://www.davaolight.com/post/davao-light-november-2026-power-rates-advisory"
+    },
+    "sunstar-fare-sept28": {
+      "name": "SunStar 2026-09-28 대중교통 요금 인상",
+      "type": "guide",
+      "url": "https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28"
+    },
+    "dumaguete-com-trike": {
+      "name": "Dumaguete.com 트라이시클 요금",
+      "type": "guide",
+      "url": "https://dumaguete.com/?p=1420"
+    },
+    "globe-gounli": {
+      "name": "Globe GoUNLI 프로모",
+      "type": "official",
+      "url": "https://www.globe.com.ph/prepaid/gounli.html"
+    },
+    "suroy-food-cebu": {
+      "name": "Suroy.ph 세부 하루 ₱500 식비",
+      "type": "guide",
+      "url": "https://suroy.ph/cebu-food-budget-500-a-day/"
+    },
+    "livedavao-food": {
+      "name": "LiveDavao 블로그 carinderia 가격",
+      "type": "unofficial",
+      "url": "https://livedavao.pages.dev/blog/cheap-food-davao-carinderia-guide"
+    }
   },
   "regions": {
     "cebu-city": {
       "localRent": {
-        "studio": { "low": 9000, "median": 15000, "high": 30000, "n": 16, "currency": "PHP", "src": "dotproperty-cebu", "date": "2026-12-10", "check": "page", "note": "아파트 스튜디오 7건(₱9,000~15,000)과 콘도 스튜디오·소형 1BR 9건(₱11,000~30,000). Lahug·Camputhaw·Guadalupe·Mabolo·Talamban·IT Park·Capitol·Kasambagan. 가격 낮은 순 목록이라 싼 쪽에 치우침. IT Park·CBP 안쪽 furnished 콘도는 ₱30,000 이상" },
-        "room": { "low": 4000, "median": 4000, "high": 4000, "n": 1, "currency": "PHP", "src": "dotproperty-cebu-bedspace", "date": "2026-12-10", "check": "page", "note": "Sanciangko St.(UV·USC 대학가) 4인실 bedspace 1인 가격, 최소 6개월. 별도로 Mabolo 공용 방 월 단위 all-in 2인 ₱15,500" }
+        "studio": {
+          "low": 9000,
+          "median": 15000,
+          "high": 30000,
+          "n": 16,
+          "currency": "PHP",
+          "src": "dotproperty-cebu",
+          "date": "2026-12-10",
+          "check": "page",
+          "note": "아파트 스튜디오 7건(₱9,000~15,000)과 콘도 스튜디오·소형 1BR 9건(₱11,000~30,000). Lahug·Camputhaw·Guadalupe·Mabolo·Talamban·IT Park·Capitol·Kasambagan. 가격 낮은 순 목록이라 싼 쪽에 치우침. IT Park·CBP 안쪽 furnished 콘도는 ₱30,000 이상"
+        },
+        "room": {
+          "low": 4000,
+          "median": 4000,
+          "high": 4000,
+          "n": 1,
+          "currency": "PHP",
+          "src": "dotproperty-cebu-bedspace",
+          "date": "2026-12-10",
+          "check": "page",
+          "note": "Sanciangko St.(UV·USC 대학가) 4인실 bedspace 1인 가격, 최소 6개월. 별도로 Mabolo 공용 방 월 단위 all-in 2인 ₱15,500"
+        }
       },
-      "vsBig": { "text": "IT Park·Lahug 스튜디오의 Airbnb 월 가격 약 US$540~582(≈₱34,700~37,400, 검색 요약 값)보다 로컬 중앙값 ₱15,000이 약 57~60% 싸다. 다만 로컬은 대부분 1년 계약·공과금 별도다", "src": "airbnb-lahug-monthly", "check": "summary" },
-      "terms": { "deposit": "보증금 2개월 + 선불 1개월이 일반적(법정 상한도 이 수준). 일부는 선일자 수표(PDC)를 요구해 현지 은행 계좌 없는 외국인에게 어렵다", "minStay": "1년 계약이 기본이고 'No short stay' 매물도 있다. 6~11개월은 월 +₱2,000 예가 있고, 한 달 단위는 Mabolo 공용 방 등 소수만 가능", "utilities": "관리비 별도 예: Edades 월 ₱1,260. 관리비 포함 매물도 있음. 전기 단가는 미확인", "src": "dotproperty-cebu" },
+      "vsBig": {
+        "text": "IT Park·Lahug 스튜디오의 Airbnb 월 가격 약 US$540~582(≈₱34,700~37,400, 검색 요약 값)보다 로컬 중앙값 ₱15,000이 약 57~60% 싸다. 다만 로컬은 대부분 1년 계약·공과금 별도다",
+        "src": "airbnb-lahug-monthly",
+        "check": "summary"
+      },
+      "terms": {
+        "deposit": "보증금 2개월 + 선불 1개월이 일반적(법정 상한도 이 수준). 일부는 선일자 수표(PDC)를 요구해 현지 은행 계좌 없는 외국인에게 어렵다",
+        "minStay": "1년 계약이 기본이고 'No short stay' 매물도 있다. 6~11개월은 월 +₱2,000 예가 있고, 한 달 단위는 Mabolo 공용 방 등 소수만 가능",
+        "utilities": "관리비 별도 예: Edades 월 ₱1,260. 관리비 포함 매물도 있음. 전기 단가는 미확인",
+        "src": "dotproperty-cebu"
+      },
       "channels": [
-        { "kind": "local", "name": "Dot Property PH (세부 시티 콘도 2,485건·아파트 72건)", "url": "https://www.dotproperty.com.ph/condos-for-rent/cebu/cebu-city", "lang": "en", "how": "필리핀 중개인·집주인이 올리는 매물 사이트. 매물마다 필리핀 휴대폰 번호로 전화·문자 연락이라 현지 SIM이 있으면 편하다", "src": "dotproperty-cebu" },
-        { "kind": "local", "name": "Mabolo 월 단위 all-in 공용 방(IT Park 근처)", "url": "https://www.dotproperty.com.ph/ads/6-bedroom-apartment-for-rent-in-mabolo-cebu_8c8294755418-f8ff-4d42-7f0d-53d2f089", "lang": "en", "how": "2인 ₱15,500·4인 ₱18,500·6인 ₱20,500/월, 1박도 가능. 한두 달 체류자가 로컬 가격으로 쓸 수 있는 드문 예", "src": "dotproperty-cebu-mabolo-monthly" },
-        { "kind": "big", "name": "Airbnb 월 단위 숙소", "url": "https://www.airbnb.com/lahug-cebu-city-philippines/stays/monthly", "lang": "en", "how": "카드 결제, 서류 없이 한 달 예약 가능. 비교용", "src": "airbnb-lahug-monthly" }
+        {
+          "kind": "local",
+          "name": "Dot Property PH (세부 시티 콘도 2,485건·아파트 72건)",
+          "url": "https://www.dotproperty.com.ph/condos-for-rent/cebu/cebu-city",
+          "lang": "en",
+          "how": "필리핀 중개인·집주인이 올리는 매물 사이트. 매물마다 필리핀 휴대폰 번호로 전화·문자 연락이라 현지 SIM이 있으면 편하다",
+          "src": "dotproperty-cebu"
+        },
+        {
+          "kind": "local",
+          "name": "Mabolo 월 단위 all-in 공용 방(IT Park 근처)",
+          "url": "https://www.dotproperty.com.ph/ads/6-bedroom-apartment-for-rent-in-mabolo-cebu_8c8294755418-f8ff-4d42-7f0d-53d2f089",
+          "lang": "en",
+          "how": "2인 ₱15,500·4인 ₱18,500·6인 ₱20,500/월, 1박도 가능. 한두 달 체류자가 로컬 가격으로 쓸 수 있는 드문 예",
+          "src": "dotproperty-cebu-mabolo-monthly"
+        },
+        {
+          "kind": "big",
+          "name": "Airbnb 월 단위 숙소",
+          "url": "https://www.airbnb.com/lahug-cebu-city-philippines/stays/monthly",
+          "lang": "en",
+          "how": "카드 결제, 서류 없이 한 달 예약 가능. 비교용",
+          "src": "airbnb-lahug-monthly"
+        }
       ],
       "areas": [
-        { "name": "Guadalupe", "text": "2026년 7월 폭우 때 Guadalajara Creek이 쓰레기로 막혀 침수됐다. 1층은 피하는 편이 낫다", "good": false, "src": "sunstar-cebu-flood-2026" },
-        { "name": "Lahug", "text": "IT Park 근처라 스튜디오가 많지만(₱9,000~14,260) 2026년 7월 침수 지역에 들었다", "good": false, "src": "sunstar-cebu-flood-2026" },
-        { "name": "Capitol Site", "text": "2026년 7월 폭우 침수 지역에 포함됐다", "good": false, "src": "sunstar-cebu-flood-2026" },
-        { "name": "Mabolo", "text": "콘도 스튜디오 ₱15,000(관리비 포함 예 있음)에 IT Park·CBP와 가깝고, 월 단위 방도 있다", "good": true, "src": "dotproperty-cebu" }
+        {
+          "name": "Guadalupe",
+          "text": "2026년 7월 폭우 때 Guadalajara Creek이 쓰레기로 막혀 침수됐다. 1층은 피하는 편이 낫다",
+          "good": false,
+          "src": "sunstar-cebu-flood-2026"
+        },
+        {
+          "name": "Lahug",
+          "text": "IT Park 근처라 스튜디오가 많지만(₱9,000~14,260) 2026년 7월 침수 지역에 들었다",
+          "good": false,
+          "src": "sunstar-cebu-flood-2026"
+        },
+        {
+          "name": "Capitol Site",
+          "text": "2026년 7월 폭우 침수 지역에 포함됐다",
+          "good": false,
+          "src": "sunstar-cebu-flood-2026"
+        },
+        {
+          "name": "Mabolo",
+          "text": "콘도 스튜디오 ₱15,000(관리비 포함 예 있음)에 IT Park·CBP와 가깝고, 월 단위 방도 있다",
+          "good": true,
+          "src": "dotproperty-cebu"
+        }
       ],
       "tips": [
-        { "text": "사이트 가격 순 목록에서 'monthly', 'all-in', 'short stay'가 적힌 매물을 골라야 한두 달 계약이 된다", "src": "dotproperty-cebu" },
-        { "text": "2026년 7월 폭우 때 Kinasang-an·Calamba·Tisa·Tinago·Tejero·Basak Pardo·Mambaling·Capitol Site·Lahug와 Sanciangko St. 일부가 침수됐다", "src": "sunstar-cebu-flood-2026" }
-      ]
+        {
+          "text": "사이트 가격 순 목록에서 'monthly', 'all-in', 'short stay'가 적힌 매물을 골라야 한두 달 계약이 된다",
+          "src": "dotproperty-cebu"
+        },
+        {
+          "text": "2026년 7월 폭우 때 Kinasang-an·Calamba·Tisa·Tinago·Tejero·Basak Pardo·Mambaling·Capitol Site·Lahug와 Sanciangko St. 일부가 침수됐다",
+          "src": "sunstar-cebu-flood-2026"
+        }
+      ],
+      "budget": {
+        "cheapest": {
+          "total": 12540,
+          "currency": "PHP",
+          "items": [
+            {
+              "label": "bedspace 4인실(Sanciangko St.)",
+              "value": 4000,
+              "src": "dotproperty-cebu-bedspace"
+            },
+            {
+              "label": "데이터 GoUNLI350 30일",
+              "value": 350,
+              "src": "globe-gounli"
+            },
+            {
+              "label": "지프니 ₱14 × 60회(가정)",
+              "value": 840,
+              "src": "sunstar-fare-sept28"
+            },
+            {
+              "label": "길거리 음식 하루 ₱245 × 30",
+              "value": 7350,
+              "src": "suroy-food-cebu"
+            },
+            {
+              "label": "전기",
+              "value": null,
+              "src": "visayan-electric-oct-2026"
+            }
+          ],
+          "note": "전기 제외. bedspace는 최소 6개월이라 한두 달 체류에는 그대로 쓰기 어렵다. 전기 단가 ₱15.30/kWh"
+        },
+        "value": {
+          "total": 31690,
+          "currency": "PHP",
+          "items": [
+            {
+              "label": "Mabolo 월 단위 all-in 방(2인 요금)",
+              "value": 15500,
+              "src": "dotproperty-cebu-mabolo-monthly"
+            },
+            {
+              "label": "데이터 GoUNLI350",
+              "value": 350,
+              "src": "globe-gounli"
+            },
+            {
+              "label": "지프니 ₱14 × 60회(가정)",
+              "value": 840,
+              "src": "sunstar-fare-sept28"
+            },
+            {
+              "label": "식비 하루 ₱500 × 30",
+              "value": 15000,
+              "src": "suroy-food-cebu"
+            }
+          ],
+          "note": "all-in이라 공과금 포함. 1년 계약이 되면 Casa Mira Labangon ₱17,000(관리비·인터넷 포함)도 가능"
+        },
+        "picks": [
+          {
+            "name": "Sanciangko Residences 4인실 bedspace",
+            "kind": "cheapest",
+            "monthly": 4000,
+            "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-kamagayan-cebu_496523358641-722f-2772-42d1-841c3089",
+            "how": "전화 연락, 최소 6개월",
+            "src": "dotproperty-cebu-bedspace"
+          },
+          {
+            "name": "Mabolo 월 단위 all-in 방(IT Park 근처)",
+            "kind": "value",
+            "monthly": 15500,
+            "url": "https://www.dotproperty.com.ph/ads/6-bedroom-apartment-for-rent-in-mabolo-cebu_8c8294755418-f8ff-4d42-7f0d-53d2f089",
+            "how": "전화 연락, 월 단위 가능, 1박부터 가능",
+            "src": "dotproperty-cebu-mabolo-monthly"
+          },
+          {
+            "name": "Casa Mira Labangon 스튜디오(관리비·인터넷 포함)",
+            "kind": "value",
+            "monthly": 17000,
+            "url": "https://www.tplbuy.com/rentals/cmx5r4tbw04wdw3nuq64c4sow",
+            "how": "TPLBuy 회원 가입 후 연락, 최소 기간 미확인",
+            "src": "tplbuy-cebu"
+          },
+          {
+            "name": "Symfoni Alto Guadalupe 20㎡ 스튜디오(새 건물·가구 완비)",
+            "kind": "value",
+            "monthly": 15000,
+            "url": "https://www.tplbuy.com/rentals/cmx5uafon050gw3nulfayvoeg",
+            "how": "TPLBuy 회원 가입 후 연락, 최소 기간 미확인",
+            "src": "tplbuy-cebu"
+          }
+        ]
+      }
     },
     "dumaguete": {
       "localRent": {
-        "studio": { "low": 5000, "median": 8000, "high": 20000, "n": 7, "currency": "PHP", "src": "tplbuy-dumaguete", "date": "2026-11-15", "check": "page", "note": "2026년 8~12월 광고. own CR 방·스튜디오(Lower Camanjac 3건, Piapi, 해변 근처, Valencia 가구 완비 ₱20,000). 공과금은 대개 별도(계량기 따로). Valencia를 빼면 중앙값 ₱7,500" },
-        "room": { "low": 2500, "median": 3750, "high": 5500, "n": 3, "currency": "PHP", "src": "moveinthecity-dumaguete", "date": "2022-10-27", "check": "page", "note": "2022년 광고(오래됨). 선풍기 방: Real St.(Robinsons 근처) ₱2,500~3,500에 공과금 무료, St. Paul 근처 ₱3,750에 공과금·WiFi 무료, Bacong 경계 own CR ₱4,500~5,500" }
+        "studio": {
+          "low": 5000,
+          "median": 8000,
+          "high": 20000,
+          "n": 7,
+          "currency": "PHP",
+          "src": "tplbuy-dumaguete",
+          "date": "2026-11-15",
+          "check": "page",
+          "note": "2026년 8~12월 광고. own CR 방·스튜디오(Lower Camanjac 3건, Piapi, 해변 근처, Valencia 가구 완비 ₱20,000). 공과금은 대개 별도(계량기 따로). Valencia를 빼면 중앙값 ₱7,500"
+        },
+        "room": {
+          "low": 2500,
+          "median": 3750,
+          "high": 5500,
+          "n": 3,
+          "currency": "PHP",
+          "src": "moveinthecity-dumaguete",
+          "date": "2022-10-27",
+          "check": "page",
+          "note": "2022년 광고(오래됨). 선풍기 방: Real St.(Robinsons 근처) ₱2,500~3,500에 공과금 무료, St. Paul 근처 ₱3,750에 공과금·WiFi 무료, Bacong 경계 own CR ₱4,500~5,500"
+        }
       },
-      "vsBig": { "text": "Airbnb 가격을 확인하지 못해 비교하지 않는다", "src": "dotproperty-dumaguete", "check": "page" },
-      "terms": { "deposit": "1인용 방 광고는 '선불 1개월 + 보증금 1개월'이 보인다. 주택은 선불 1개월 + 보증금 2개월", "minStay": "방 광고에는 최소 기간을 적은 것이 없었다. 주택은 1년 계약 예가 있다", "utilities": "2026년 광고는 전기·수도 계량기를 따로 다는 곳이 많다(별도 부담). 2022년 싼 방은 전기·수도 무료 예가 있다", "src": "tplbuy-dumaguete" },
+      "vsBig": {
+        "text": "Airbnb 가격을 확인하지 못해 비교하지 않는다",
+        "src": "dotproperty-dumaguete",
+        "check": "page"
+      },
+      "terms": {
+        "deposit": "1인용 방 광고는 '선불 1개월 + 보증금 1개월'이 보인다. 주택은 선불 1개월 + 보증금 2개월",
+        "minStay": "방 광고에는 최소 기간을 적은 것이 없었다. 주택은 1년 계약 예가 있다",
+        "utilities": "2026년 광고는 전기·수도 계량기를 따로 다는 곳이 많다(별도 부담). 2022년 싼 방은 전기·수도 무료 예가 있다",
+        "src": "tplbuy-dumaguete"
+      },
       "channels": [
-        { "kind": "local", "name": "페이스북 그룹 'HOUSE AND ROOMS FOR RENT DUMAGUETE'", "url": null, "lang": "en", "how": "방 광고가 올라오는 그룹으로, 게시판에 옮겨진 광고에 이름이 남아 있다. 계정이 필요하고 회원 수는 미확인", "src": "moveinthecity-dumaguete" },
-        { "kind": "local", "name": "moveinthecity.ph 두마게테 방 광고", "url": "https://moveinthecity.ph/tag/room-for-rent-dumaguete-city/", "lang": "en", "how": "필리핀 무료 매물 게시판에 페이스북 광고를 옮겨 실은 것. 2022년 글이라 시세 감만 잡는 용도", "src": "moveinthecity-dumaguete" },
-        { "kind": "local", "name": "TPLBuy 두마게테 방·스튜디오 광고", "url": "https://www.tplbuy.com/rentals/cmtdtm8tf0382eu944kbwvjc9", "lang": "en", "how": "외국인 대상 매체가 운영하지만 현지 집주인 광고가 올라온다(2026년). 연락처를 보려면 회원 가입이 필요하다", "src": "tplbuy-dumaguete" },
-        { "kind": "local", "name": "Dot Property PH (두마게테 임대 16건, 방·스튜디오 0건)", "url": "https://www.dotproperty.com.ph/properties-for-rent/negros-oriental/dumaguete?sort=min_price", "lang": "en", "how": "온라인 매물이 거의 없다. 가장 싼 주거가 2BR 아파트 ₱18,000이고, 2BR 이상 9건 중앙값은 ₱28,000", "src": "dotproperty-dumaguete" },
-        { "kind": "local", "name": "페이스북 Marketplace 세부아노 방 광고(kwarto abangan)", "url": "https://www.facebook.com/marketplace/item/1187820360074558/", "lang": "ceb", "how": "'Barato Ra nga kwarto ... abang' 같은 세부아노 방 광고가 있다. 페이스북 계정이 필요해 가격은 미확인", "src": "fb-marketplace-dumaguete" },
-        { "kind": "local", "name": "실리만 대학교 기숙사(SHRD)", "url": "https://su.edu.ph/services/dormitory-services/", "lang": "en", "how": "학생용. 고정 하숙비 2개월 선납, 파손 보증금 ₱1,000. 외부인 단기 입주 가능 여부는 미확인", "src": "silliman-shrd" }
-      ]
+        {
+          "kind": "local",
+          "name": "페이스북 그룹 'HOUSE AND ROOMS FOR RENT DUMAGUETE'",
+          "url": null,
+          "lang": "en",
+          "how": "방 광고가 올라오는 그룹으로, 게시판에 옮겨진 광고에 이름이 남아 있다. 계정이 필요하고 회원 수는 미확인",
+          "src": "moveinthecity-dumaguete"
+        },
+        {
+          "kind": "local",
+          "name": "moveinthecity.ph 두마게테 방 광고",
+          "url": "https://moveinthecity.ph/tag/room-for-rent-dumaguete-city/",
+          "lang": "en",
+          "how": "필리핀 무료 매물 게시판에 페이스북 광고를 옮겨 실은 것. 2022년 글이라 시세 감만 잡는 용도",
+          "src": "moveinthecity-dumaguete"
+        },
+        {
+          "kind": "local",
+          "name": "TPLBuy 두마게테 방·스튜디오 광고",
+          "url": "https://www.tplbuy.com/rentals/cmtdtm8tf0382eu944kbwvjc9",
+          "lang": "en",
+          "how": "외국인 대상 매체가 운영하지만 현지 집주인 광고가 올라온다(2026년). 연락처를 보려면 회원 가입이 필요하다",
+          "src": "tplbuy-dumaguete"
+        },
+        {
+          "kind": "local",
+          "name": "Dot Property PH (두마게테 임대 16건, 방·스튜디오 0건)",
+          "url": "https://www.dotproperty.com.ph/properties-for-rent/negros-oriental/dumaguete?sort=min_price",
+          "lang": "en",
+          "how": "온라인 매물이 거의 없다. 가장 싼 주거가 2BR 아파트 ₱18,000이고, 2BR 이상 9건 중앙값은 ₱28,000",
+          "src": "dotproperty-dumaguete"
+        },
+        {
+          "kind": "local",
+          "name": "페이스북 Marketplace 세부아노 방 광고(kwarto abangan)",
+          "url": "https://www.facebook.com/marketplace/item/1187820360074558/",
+          "lang": "ceb",
+          "how": "'Barato Ra nga kwarto ... abang' 같은 세부아노 방 광고가 있다. 페이스북 계정이 필요해 가격은 미확인",
+          "src": "fb-marketplace-dumaguete"
+        },
+        {
+          "kind": "local",
+          "name": "실리만 대학교 기숙사(SHRD)",
+          "url": "https://su.edu.ph/services/dormitory-services/",
+          "lang": "en",
+          "how": "학생용. 고정 하숙비 2개월 선납, 파손 보증금 ₱1,000. 외부인 단기 입주 가능 여부는 미확인",
+          "src": "silliman-shrd"
+        }
+      ],
+      "budget": {
+        "cheapest": {
+          "total": null,
+          "currency": "PHP",
+          "items": [
+            {
+              "label": "선풍기 방·스튜디오 own CR, WiFi 포함",
+              "value": 5000,
+              "src": "tplbuy-dumaguete"
+            },
+            {
+              "label": "데이터 GoUNLI350",
+              "value": 350,
+              "src": "globe-gounli"
+            },
+            {
+              "label": "트라이시클 ₱15 × 60회(가정, 오래된 요금)",
+              "value": 900,
+              "src": "dumaguete-com-trike"
+            },
+            {
+              "label": "식비",
+              "value": null,
+              "src": ""
+            },
+            {
+              "label": "전기·수도",
+              "value": null,
+              "src": "noreco2-rates"
+            }
+          ],
+          "note": "식비 근거가 없어 합계를 내지 않는다. 확인된 항목만 더하면 ₱6,250. 전기 단가 ₱16.2829/kWh(세 도시 중 가장 비쌈)"
+        },
+        "value": {
+          "total": null,
+          "currency": "PHP",
+          "items": [
+            {
+              "label": "에어컨 스튜디오(발코니, own toilet)",
+              "value": 8500,
+              "src": "tplbuy-dumaguete"
+            },
+            {
+              "label": "데이터 GoUNLI350",
+              "value": 350,
+              "src": "globe-gounli"
+            },
+            {
+              "label": "트라이시클 ₱15 × 60회(가정)",
+              "value": 900,
+              "src": "dumaguete-com-trike"
+            },
+            {
+              "label": "식비",
+              "value": null,
+              "src": ""
+            },
+            {
+              "label": "전기·수도·인터넷",
+              "value": null,
+              "src": "noreco2-rates"
+            }
+          ],
+          "note": "확인된 항목만 더하면 ₱9,750. 최소 계약 기간은 광고에 없음"
+        },
+        "picks": [
+          {
+            "name": "선풍기 방·스튜디오(own CR, WiFi 무료, 경비)",
+            "kind": "cheapest",
+            "monthly": 5000,
+            "url": "https://www.tplbuy.com/rentals/cmtdtm8tf0382eu944kbwvjc9",
+            "how": "TPLBuy 회원 가입 후 연락, 전기·수도 별도",
+            "src": "tplbuy-dumaguete"
+          },
+          {
+            "name": "Lower Camanjac 방(own CR, 통금 없음)",
+            "kind": "cheapest",
+            "monthly": 6000,
+            "url": "https://www.tplbuy.com/rentals/cmu561rid021n12d3fi63yn3t",
+            "how": "선불 1개월 + 보증금 1개월, 계량기 따로",
+            "src": "tplbuy-dumaguete"
+          },
+          {
+            "name": "Piapi 스튜디오(WiFi 무료)",
+            "kind": "value",
+            "monthly": 8000,
+            "url": "https://www.tplbuy.com/rentals/cmwixhvwd01udw3nuu644av0e",
+            "how": "TPLBuy 회원 가입 후 연락, 계량기 따로",
+            "src": "tplbuy-dumaguete"
+          },
+          {
+            "name": "해변 근처 에어컨 스튜디오(발코니)",
+            "kind": "value",
+            "monthly": 8500,
+            "url": "https://www.tplbuy.com/rentals/cmwbyv0b100oxw3nulxwc4kvp",
+            "how": "TPLBuy 회원 가입 후 연락, 계량기 따로",
+            "src": "tplbuy-dumaguete"
+          }
+        ]
+      }
     },
     "davao": {
       "localRent": {
-        "studio": { "low": 15000, "median": 20000, "high": 25000, "n": 13, "currency": "PHP", "src": "dotproperty-davao", "date": "2026-12-10", "check": "page", "note": "콘도 스튜디오 중심, 1BR·2BR 일부와 아파트 2건 포함. Bajada(Camella Northpoint·JP Laurel)·다운타운(Vivaldi·Avida·Mesatierra)·Matina Enclaves·Sasa·Indangan·Ma-a. 가격 낮은 순 첫 페이지라 싼 쪽에 치우침" },
-        "room": { "low": 2500, "median": null, "high": 5500, "n": null, "currency": "PHP", "src": "livedavao-boarding", "date": "2026-12-10", "check": "summary", "note": "bedspace·boarding house 블로그 값(2026년 초). 같은 블로그의 다른 글은 UM Matina 근처 공용 방을 ₱1,500~2,500으로 적어 값이 어긋난다" }
+        "studio": {
+          "low": 15000,
+          "median": 20000,
+          "high": 25000,
+          "n": 13,
+          "currency": "PHP",
+          "src": "dotproperty-davao",
+          "date": "2026-12-10",
+          "check": "page",
+          "note": "콘도 스튜디오 중심, 1BR·2BR 일부와 아파트 2건 포함. Bajada(Camella Northpoint·JP Laurel)·다운타운(Vivaldi·Avida·Mesatierra)·Matina Enclaves·Sasa·Indangan·Ma-a. 가격 낮은 순 첫 페이지라 싼 쪽에 치우침"
+        },
+        "room": {
+          "low": 2500,
+          "median": null,
+          "high": 5500,
+          "n": null,
+          "currency": "PHP",
+          "src": "livedavao-boarding",
+          "date": "2026-12-10",
+          "check": "summary",
+          "note": "bedspace·boarding house 블로그 값(2026년 초). 같은 블로그의 다른 글은 UM Matina 근처 공용 방을 ₱1,500~2,500으로 적어 값이 어긋난다"
+        }
       },
-      "vsBig": { "text": "Airbnb 다바오 월 가격을 확인하지 못해 비교하지 않는다", "src": "dotproperty-davao", "check": "page" },
-      "terms": { "deposit": "공과금 별도 + 보증금 + 퇴실 청소비를 받는 매물 예가 있음", "minStay": "'long term' 매물이 대부분. Camella Northpoint 스튜디오는 일·주·월 단위 가능(₱20,000/월, 1박 ₱1,500)", "utilities": "공과금 별도 예가 있음. Matina Enclaves는 관리비 포함에 주차 월 ₱5,000 별도", "src": "dotproperty-davao" },
+      "vsBig": {
+        "text": "Airbnb 다바오 월 가격을 확인하지 못해 비교하지 않는다",
+        "src": "dotproperty-davao",
+        "check": "page"
+      },
+      "terms": {
+        "deposit": "공과금 별도 + 보증금 + 퇴실 청소비를 받는 매물 예가 있음",
+        "minStay": "'long term' 매물이 대부분. Camella Northpoint 스튜디오는 일·주·월 단위 가능(₱20,000/월, 1박 ₱1,500)",
+        "utilities": "공과금 별도 예가 있음. Matina Enclaves는 관리비 포함에 주차 월 ₱5,000 별도",
+        "src": "dotproperty-davao"
+      },
       "channels": [
-        { "kind": "local", "name": "Dot Property PH (다바오 콘도 63건·아파트 8건)", "url": "https://www.dotproperty.com.ph/condos-for-rent/davao-del-sur/davao-city", "lang": "en", "how": "DPS Realty, K Land 같은 다바오 현지 중개사 매물이 많다. 전화 연락", "src": "dotproperty-davao" },
-        { "kind": "local", "name": "Camella Northpoint 월 단위 콘도(Bajada)", "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-barangay-19-b-davao-del-sur_1602a8bc3179-32be-f122-bb8c-e7d32089", "lang": "en", "how": "fully furnished 스튜디오 24㎡, 일·주·월 단위 가능", "src": "dotproperty-davao-northpoint-monthly" },
-        { "kind": "local", "name": "페이스북 그룹 'UM Davao Boarding House and Apartment Rentals'", "url": null, "lang": "en", "how": "블로그가 꼽은 그룹 이름(미검증). 계정 필요", "src": "livedavao-boarding" },
-        { "kind": "local", "name": "페이스북 그룹 'Davao City Apartments/Rooms for Rent'", "url": null, "lang": "en", "how": "블로그가 꼽은 그룹 이름(미검증). 계정 필요", "src": "livedavao-boarding" },
-        { "kind": "local", "name": "페이스북 그룹 'Boarding House/Bedspace for Rent Davao City'", "url": null, "lang": "en", "how": "블로그가 꼽은 그룹 이름(미검증). 계정 필요", "src": "livedavao-boarding" }
+        {
+          "kind": "local",
+          "name": "Dot Property PH (다바오 콘도 63건·아파트 8건)",
+          "url": "https://www.dotproperty.com.ph/condos-for-rent/davao-del-sur/davao-city",
+          "lang": "en",
+          "how": "DPS Realty, K Land 같은 다바오 현지 중개사 매물이 많다. 전화 연락",
+          "src": "dotproperty-davao"
+        },
+        {
+          "kind": "local",
+          "name": "Camella Northpoint 월 단위 콘도(Bajada)",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-barangay-19-b-davao-del-sur_1602a8bc3179-32be-f122-bb8c-e7d32089",
+          "lang": "en",
+          "how": "fully furnished 스튜디오 24㎡, 일·주·월 단위 가능",
+          "src": "dotproperty-davao-northpoint-monthly"
+        },
+        {
+          "kind": "local",
+          "name": "페이스북 그룹 'UM Davao Boarding House and Apartment Rentals'",
+          "url": null,
+          "lang": "en",
+          "how": "블로그가 꼽은 그룹 이름(미검증). 계정 필요",
+          "src": "livedavao-boarding"
+        },
+        {
+          "kind": "local",
+          "name": "페이스북 그룹 'Davao City Apartments/Rooms for Rent'",
+          "url": null,
+          "lang": "en",
+          "how": "블로그가 꼽은 그룹 이름(미검증). 계정 필요",
+          "src": "livedavao-boarding"
+        },
+        {
+          "kind": "local",
+          "name": "페이스북 그룹 'Boarding House/Bedspace for Rent Davao City'",
+          "url": null,
+          "lang": "en",
+          "how": "블로그가 꼽은 그룹 이름(미검증). 계정 필요",
+          "src": "livedavao-boarding"
+        }
       ],
       "areas": [
-        { "name": "Bajada (Abreeza·Camella Northpoint)", "text": "furnished 콘도 스튜디오가 ₱17,500~20,000이고 월 단위 매물도 있다", "good": true, "src": "dotproperty-davao" },
-        { "name": "Matina 저지대 (Pangi·Aplaya)", "text": "침수 위험이 있고 강이 넘치면 JP Laurel 통근이 끊길 수 있다는 블로그 글(미검증)", "good": false, "src": "livedavao-matina" }
+        {
+          "name": "Bajada (Abreeza·Camella Northpoint)",
+          "text": "furnished 콘도 스튜디오가 ₱17,500~20,000이고 월 단위 매물도 있다",
+          "good": true,
+          "src": "dotproperty-davao"
+        },
+        {
+          "name": "Matina 저지대 (Pangi·Aplaya)",
+          "text": "침수 위험이 있고 강이 넘치면 JP Laurel 통근이 끊길 수 있다는 블로그 글(미검증)",
+          "good": false,
+          "src": "livedavao-matina"
+        }
       ],
       "tips": [
-        { "text": "새벽 1시~오전 8시에는 술 판매·음주가 금지되고, 공공장소 음주도 금지다", "src": "davaocity-vru-2025" },
-        { "text": "공공장소와 대중교통 안은 금연이다(약 24년째 시행)", "src": "davaocity-vru-2025" },
-        { "text": "폭죽은 연중 금지다: 제조·판매·소지·사용 모두(Ordinance 060-02)", "src": "rappler-davao-firecracker" },
-        { "text": "속도 제한(EO 39, 2013): 다운타운 30km/h, 주요 간선 40km/h, 외곽 60km/h", "src": "sunstar-davao-laws" },
-        { "text": "비디오케(노래방 기계)·스피커 소음은 Anti-Nuisance Ordinance로 규제된다", "src": "sunstar-davao-laws" }
-      ]
+        {
+          "text": "새벽 1시~오전 8시에는 술 판매·음주가 금지되고, 공공장소 음주도 금지다",
+          "src": "davaocity-vru-2025"
+        },
+        {
+          "text": "공공장소와 대중교통 안은 금연이다(약 24년째 시행)",
+          "src": "davaocity-vru-2025"
+        },
+        {
+          "text": "폭죽은 연중 금지다: 제조·판매·소지·사용 모두(Ordinance 060-02)",
+          "src": "rappler-davao-firecracker"
+        },
+        {
+          "text": "속도 제한(EO 39, 2013): 다운타운 30km/h, 주요 간선 40km/h, 외곽 60km/h",
+          "src": "sunstar-davao-laws"
+        },
+        {
+          "text": "비디오케(노래방 기계)·스피커 소음은 Anti-Nuisance Ordinance로 규제된다",
+          "src": "sunstar-davao-laws"
+        }
+      ],
+      "budget": {
+        "cheapest": {
+          "total": 11690,
+          "currency": "PHP",
+          "items": [
+            {
+              "label": "방, Brgy. Communal",
+              "value": 6000,
+              "src": "tplbuy-davao"
+            },
+            {
+              "label": "데이터 GoUNLI350",
+              "value": 350,
+              "src": "globe-gounli"
+            },
+            {
+              "label": "지프니 ₱14 × 60회(가정, 세부 기사 요금 적용)",
+              "value": 840,
+              "src": "sunstar-fare-sept28"
+            },
+            {
+              "label": "carinderia ₱50 × 3끼 × 30",
+              "value": 4500,
+              "src": "livedavao-food"
+            },
+            {
+              "label": "전기",
+              "value": null,
+              "src": "davao-light-nov-2026"
+            }
+          ],
+          "note": "전기 제외. 식비는 검색 요약 값이고, 2026-04 가격 인상 보도가 있다. 전기 단가 ₱13.48/kWh(세 도시 중 가장 쌈)"
+        },
+        "value": {
+          "total": 28390,
+          "currency": "PHP",
+          "items": [
+            {
+              "label": "Camella Northpoint 월 단위 콘도 스튜디오",
+              "value": 20000,
+              "src": "dotproperty-davao-northpoint-monthly"
+            },
+            {
+              "label": "데이터 GoUNLI350",
+              "value": 350,
+              "src": "globe-gounli"
+            },
+            {
+              "label": "지프니 ₱14 × 60회(가정)",
+              "value": 840,
+              "src": "sunstar-fare-sept28"
+            },
+            {
+              "label": "carinderia ₱80 × 3끼 × 30",
+              "value": 7200,
+              "src": "livedavao-food"
+            }
+          ],
+          "note": "전기 제외. 1년 계약이 되면 Ma-a Road 에어컨 스튜디오 ₱15,000으로 합계 ₱23,390"
+        },
+        "picks": [
+          {
+            "name": "Brgy. Communal 방(공항·Sta. Lucia Mall 근처)",
+            "kind": "cheapest",
+            "monthly": 6000,
+            "url": "https://www.tplbuy.com/rentals/cmwydjuwx03i6w3nubrgygm1d",
+            "how": "TPLBuy 회원 가입 후 연락, 최소 기간 미확인",
+            "src": "tplbuy-davao"
+          },
+          {
+            "name": "1인 방(서브미터 전기 ₱15/kWh, 수도 ₱55/㎥)",
+            "kind": "cheapest",
+            "monthly": 6500,
+            "url": "https://www.tplbuy.com/rentals/cmwvni4sn0348w3nu28rb3trz",
+            "how": "보증금 2개월. 상세 페이지 가격 표시(₱10,000)와 본문(6,500)이 어긋남",
+            "src": "tplbuy-davao"
+          },
+          {
+            "name": "개인 욕실 아파트(세탁기·냉장고·온수)",
+            "kind": "value",
+            "monthly": 7500,
+            "url": "https://www.tplbuy.com/rentals/cmwbwxylq00nnw3nuyaijwhwa",
+            "how": "같은 설명 광고가 ₱10,000으로도 있음, TPLBuy 회원 가입 후 연락",
+            "src": "tplbuy-davao"
+          },
+          {
+            "name": "Ma-a Road 에어컨 스튜디오(own CR)",
+            "kind": "value",
+            "monthly": 15000,
+            "url": "https://www.tplbuy.com/rentals/cmwvn2dqf0332w3nuic0d767e",
+            "how": "계량기 따로, 최소 기간 미확인",
+            "src": "tplbuy-davao"
+          },
+          {
+            "name": "Camella Northpoint 콘도 스튜디오(Bajada)",
+            "kind": "value",
+            "monthly": 20000,
+            "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-barangay-19-b-davao-del-sur_1602a8bc3179-32be-f122-bb8c-e7d32089",
+            "how": "전화 연락, 일·주·월 단위 가능",
+            "src": "dotproperty-davao-northpoint-monthly"
+          }
+        ]
+      }
     }
   },
   "country": {
     "PH": {
       "tips": [
-        { "text": "Rent Control Act(RA 9653)상 선불 최대 1개월, 보증금 최대 2개월이고 계약이 끝나면 남은 금액을 돌려받는다(2차 해설 기준)", "src": "ra9653-respicio" },
-        { "text": "현지 매물은 1년 계약이 기본이라, 한두 달이면 'monthly'·'all-in'·'short stay'를 적은 매물이나 웃돈을 감수해야 한다", "src": "dotproperty-cebu" }
+        {
+          "text": "Rent Control Act(RA 9653)상 선불 최대 1개월, 보증금 최대 2개월이고 계약이 끝나면 남은 금액을 돌려받는다(2차 해설 기준)",
+          "src": "ra9653-respicio"
+        },
+        {
+          "text": "현지 매물은 1년 계약이 기본이라, 한두 달이면 'monthly'·'all-in'·'short stay'를 적은 매물이나 웃돈을 감수해야 한다",
+          "src": "dotproperty-cebu"
+        }
       ],
       "costs": [
-        { "label": "USD→PHP 환율", "value": 64.18, "unit": "PHP/USD", "src": "er-api-usd", "date": "2026-12-09", "check": "page" }
+        {
+          "label": "USD→PHP 환율",
+          "value": 64.18,
+          "unit": "PHP/USD",
+          "src": "er-api-usd",
+          "date": "2026-12-09",
+          "check": "page"
+        },
+        {
+          "label": "전통 지프니 기본요금(첫 4km)",
+          "value": 14,
+          "unit": "PHP",
+          "src": "sunstar-fare-sept28",
+          "date": "2026-09-28",
+          "check": "page"
+        },
+        {
+          "label": "Globe GoUNLI350(3GB, 30일)",
+          "value": 350,
+          "unit": "PHP",
+          "src": "globe-gounli",
+          "date": "2026-12-10",
+          "check": "page"
+        },
+        {
+          "label": "전기 단가 세부(Visayan Electric)",
+          "value": 15.3,
+          "unit": "PHP/kWh",
+          "src": "visayan-electric-oct-2026",
+          "date": "2026-10-01",
+          "check": "page"
+        },
+        {
+          "label": "전기 단가 두마게테(NORECO II)",
+          "value": 16.2829,
+          "unit": "PHP/kWh",
+          "src": "noreco2-rates",
+          "date": "2026-12-10",
+          "check": "page"
+        },
+        {
+          "label": "전기 단가 다바오(Davao Light)",
+          "value": 13.48,
+          "unit": "PHP/kWh",
+          "src": "davao-light-nov-2026",
+          "date": "2026-11-11",
+          "check": "page"
+        }
       ]
     }
   }

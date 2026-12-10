@@ -320,3 +320,69 @@ Airbnb 매물 예: 일로일로 "아비다 타워 3-1026" ₱53,078, "SM 스타�
 - WebSearch: "room for rent Iloilo City monthly bedspace boarding house Jaro La Paz Mandurriao", "apartment for rent Bacolod City monthly Mandalagan Villamonte Alijis studio", "\"Iloilo City\" boarding house rent per month students bedspace rate Panay News OR \"Daily Guardian\"", "kwarto nga arkilahan Iloilo OR Bacolod \"arkilahan\"", "\"arkilahan\" kwarto OR balay Iloilo OR Bacolod upa bulan", "MORE Power Iloilo rate per kWh 2026", "Negros Power Bacolod rate per kWh 2026 brownout", "Iloilo City flood-prone barangays list Jaro La Paz flooding 2025", "Bacolod City flood-prone barangays list flooding 2025", "Metro Pacific Iloilo Water service interruption 2026 ...", "Bacolod City Water District water interruption 2026 low pressure barangays", "Iloilo City crime rate safest city 2025 police index crime Bacolod", "Bacolod reddit boarding house monthly cost \"nga\" shared room Lacson Mandalagan rent advice"
 - Brave(country=ph): "room for rent Iloilo City boarding house monthly", "site:reddit.com r/Iloilo apartment rent", "room for rent Bacolod City boarding house monthly", "Bacolod apartment for rent facebook group" (이후 "arkilahan nga kwarto Iloilo", "balay nga arkilahan Bacolod"는 봇 확인에 막힘)
 - 직접 연 페이지: Dot Property 일로일로·바콜로드 각 1~2쪽, OnePropertee Iloilo, Beds and Rooms La Paz 매물, PH.rentals Pavia 매물, 바콜로드 하숙 blogspot, Airbnb 일로일로·바콜로드 30박 검색
+
+---
+
+## 2차: 최저가·가성비 (조사일 2026-12-10)
+
+### 공통 단가 (두 도시 같이 적용)
+| 항목 | 값 | 출처 | 확인 |
+|---|---|---|---|
+| 지프니 최저요금 | 전통형 ₱14 / 현대형 ₱17 (첫 4km, 2026-03-19부터 전국 적용). 서부 비사야는 승객이 ₱10만 내는 경우도 있다는 보도 | https://mb.com.ph/2026/03/17/ltfrb-approves-balanced-fare-hikes-for-jeepneys-other-puvs , https://www.gmanetwork.com/regionaltv/news/113364/provisional-fare-hike-starts-march-19-2026/story | [요약]. 일로일로·바콜로드 지역 요금표는 미확인 |
+| 데이터 요금(현지 통신사 직영) | Globe GoSURF299: ₱299 / 2GB / 30일. GoUNLI350: ₱350 / 3GB + 통화·문자 무제한 / 30일 | https://www.globe.com.ph/blog/globe-hacks-best-1-month-30-day-budget-promos | [요약]. Smart 요금은 미확인 |
+| 쌀(식비 기준) | 일로일로시 쌀 1kg ₱47~53 (2026-03-18) | https://www.gmanetwork.com/regionaltv/news/113382/fuel-price-hike-forces-rice-vendors-in-iloilo-to-raise-prices/story | [요약] |
+| 식당 한 끼 | 일로일로·바콜로드 카린데리아(서민 밥집) 가격은 **미확인**. 마닐라 블로그는 밥+반찬 ₱50~70, 다바오 보도는 tinola 한 그릇 ₱35→50 | — | 미확인(다른 도시 자료라 쓰지 않음) |
+| 재래시장·할인 슈퍼 | 미확인 | — | — |
+
+### 월 시나리오 (식비·전기 제외. 모두 PHP)
+- 교통비 계산: 전통 지프니 ₱14 × 하루 왕복 2번 × 30일 = ₱840. 하루 왕복 1회는 내가 가정한 값이다.
+- 전기: 방마다 따로 계량하는 방식이라 사용량을 몰라 넣지 않았다. 참고로 집주인 재판매 단가는 ₱15/kWh다(1-2 #6).
+
+| 도시 | 유형 | 매물 | 월세 | +교통 | +데이터 | 기타 | **합계** |
+|---|---|---|---|---|---|---|---|
+| 일로일로 | 최저가 | 2인 방, 화장실·주방 공용 (PH.rentals #6) | 3,500 | 840 | 299 | 물 펌프비 200 | **4,839** |
+| 일로일로 | 가성비 | Yulo Drive, Arevalo 에어컨 방 + 개인 화장실, 물 무료 (PH.rentals #4) | 5,000 | 840 | 299 | — | **6,139** |
+| 바콜로드 | 최저가 | Cabug 새 2BR 집, 물 포함 (2-2 #8, 장기만) | 5,000 | 840 | 299 | — | **6,139** |
+| 바콜로드 | 가성비 | Sum-ag Minguez 스튜디오, 광랜 무제한 포함 (2-2 #2, 최소 6개월) | 7,000 | 840 | 299 | — | **8,139** |
+
+참고: 일로일로 포털 콘도 중앙값 ₱28,000, 에어비앤비 독채 ₱52,090. 가성비형은 에어비앤비의 약 12% 수준이다.
+
+### 추천 매물 (picks)
+| 이름 | 도시 | 유형 | 월세 | 연락·기간 | 주소 |
+|---|---|---|---|---|---|
+| 2인 방(공용 화장실) | 일로일로 | 최저가 | 3,500 | 원글 메신저(힐리가이논 글). 선불 1 + 보증금 1 | https://ph.rentals/properties/1-bed-1-bath-room-only-66ecdc5770507d9d450f484f |
+| TERRY's Place 새 방(Pavia) | 일로일로 | 최저가 | 3,750 | 원글 메신저. 물 무료, 동전 와이파이 | https://ph.rentals/properties/rooms-for-rent-near-robinsons-pavia-685dffc04495ffa284081e26 |
+| Arevalo 에어컨 방 + 개인 화장실 | 일로일로 | 가성비 | 5,000 | 원글 메신저. 물 무료 | https://ph.rentals/properties/room-for-rent-67820a5861ea6071910297c6 |
+| Molo 스튜디오형 방(Wi-Fi) | 일로일로 | 가성비 | 6,500 | 원글 메신저. 2인 기준 | https://ph.rentals/properties/room-for-rent-697453187689979ad50769d6 |
+| Cabug 새 2BR 집 | 바콜로드 | 최저가 | 5,000 | 선불 1 + 보증금 1, 장기만 | https://ph.rentals/properties/house-for-rent-6892c4d2ae7b452ef20dcb0a |
+| Mansilingan 스튜디오 | 바콜로드 | 최저가 | 6,000 | 선불 1 + 보증금 1, 최소 6개월 | https://ph.rentals/properties/studio-type-apartment-67c50ffe9ce0823caf0b9799 |
+| Minguez Residences 스튜디오(Sum-ag) | 바콜로드 | 가성비 | 7,000 | 최소 6개월~1년, 광랜 포함 | https://ph.rentals/properties/apartment-for-rent-68ae69d8a076fd2cfd0c4416 |
+| Villamonte 방 + 개인 화장실 | 바콜로드 | 가성비 | 6,500 | 장기 희망. 공과금·Wi-Fi 별도 | https://ph.rentals/properties/room-for-rent-69796eea6674ac62fc0d3fdc |
+
+한계: 바콜로드 직거래 매물은 대부분 최소 6개월 이상 계약이다. 한 달만 살려면 일로일로식 하숙 방(월 단위)이 현실적이고, 바콜로드는 집주인과 협상해야 한다. 식비·시장·전기 사용량은 이번에도 미확인이다.
+
+### 데이터 통신 비교: 현지 SIM vs eSIM vs 한국 통신사 로밍 (30일 기준, 사용자 추가 요청)
+환율은 앱의 `data/fx.json`(2026-11-11 기준)을 썼다: ₱1 = 21.3원, $1 = 1,341.69원. 아래 출처는 모두 [요약]이다.
+
+| 구분 | 상품 | 데이터 / 기간 | 가격 | 원화 | 출처 |
+|---|---|---|---|---|---|
+| **로컬(현지 통신사 직영)** | Globe GoSURF299 | 2GB / 30일 (+앱 하나 전용 10GB) | ₱299 | 약 6,400원 | https://www.globe.com.ph/blog/globe-hacks-best-1-month-30-day-budget-promos |
+| 로컬 | Globe GoUNLI350 | 3GB + 현지 통화·문자 무제한 / 30일 | ₱350 | 약 7,500원 | 같은 곳 |
+| 로컬 | Globe GoSURF999 | 10GB / 30일 (예전 페이지는 20GB라고 해서 **출처끼리 어긋남**) | ₱999 | 약 21,300원 | 같은 곳 |
+| 로컬 | Smart Magic Data | 유효기간 없는 데이터(30일 상품 아님). 2026년 가격은 미확인(2021년 ₱399 / 24GB) | 미확인 | — | https://www.rappler.com/brandrap/smart-communications-magic-sim-no-expiry-data |
+| 대형(글로벌 eSIM) | MobiMatter | 10GB / 30일 | $9.99 | 약 13,400원 | https://mobimatter.com/ko/esim-philippines |
+| 대형 | Saily | 3GB / 30일 | $7.99 | 약 10,700원 | https://saily.com/ko/esim-philippines/ |
+| 대형 | Roamless | 5GB / 30일 (2026-01-28 확인값) | $10.95 | 약 14,700원 | https://roamless.com/ko/blog/best-esim-for-the-philippines |
+| 대형 | Yesim | 무제한 / 30일 | $65.40 | 약 87,700원 | https://yesim.app/ko/country/philippines/30days-unlimited-esim-data-plan/ |
+| 대형 | Holafly | 무제한 / 30일 | $73.90 | 약 99,200원 | https://esim.holafly.com/ko/esim-philippines/ |
+| 한국 eSIM | **도시락eSIM** | 필리핀 30일 | **미확인** (검색에 공식 가격표가 안 나옴) | — | — |
+| 한국 통신사 로밍 | LG U+ 로밍패스 | 3GB / 30일 | 89,000원 | 89,000원 | https://tilnote.io/pages/6ac51d3b1bc5b55a94afda1f (블로그) |
+| 한국 통신사 로밍 | SKT baro | 4GB / 30일 39,000원 (다른 자료는 8GB 39,000원이라고 해서 **어긋남**) | 39,000원 | 39,000원 | 같은 블로그 |
+| **알뜰폰 로밍** | — | 업체마다 로밍 지원 여부가 다르고, 30일 요금은 **미확인**. 2023년 자료에는 "통신 3사보다 3배 가까이 비싼 경우도 있었다"고 나옴 | 미확인 | — | https://tilnote.io/pages/6ac51d561bc5b55a94afdad9 |
+
+정리:
+- 한 달 살기에는 **현지 Globe 선불 SIM이 가장 싸다**(₱299~999, 약 6,400~21,300원). 같은 2~3GB 기준으로 한국 통신사 로밍(39,000~89,000원)의 약 1/6~1/14 수준이다.
+- 바로 쓰기 편한 쪽은 글로벌 eSIM 정액형(10GB $9.99, 약 13,400원)이다. 무제한(약 88,000~99,000원)은 현지 SIM보다 4배 이상 비싸다.
+- 알뜰폰 로밍과 도시락eSIM은 이번 조사에서 가격을 확인하지 못했다. 가입한 알뜰폰 업체와 도시락eSIM 앱에서 필리핀 30일 상품을 직접 봐야 한다.
+- 필리핀 선불 SIM은 SIM 등록제(신분증)로 판다. 외국인 등록 절차는 이번 조사에서 확인하지 않았다.
+- 한국 번호(문자 인증용)를 살려 두려면 한국 유심은 그대로 두고 eSIM이나 현지 SIM을 추가하는 방식이 흔하다(관찰이며 출처 없음).

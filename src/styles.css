@@ -591,3 +591,40 @@ a.board-row:hover, a.board-row:focus-visible { background: rgba(255, 213, 107, .
 .local-country { margin-top: 1rem; }
 .local-costs { border-collapse: collapse; margin: .5rem 0; font-size: .88rem; }
 .local-costs td { padding: .2rem .6rem .2rem 0; border-bottom: 1px solid var(--board-line, #e4e7ee); }
+
+/* 통신 비교(#/net) */
+.net-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .6rem; }
+.net-tile { padding: .85rem; }
+.net-tile.local { border-color: #1f9d6b; border-width: 2px; }
+.net-big { font-size: 1.45rem; font-weight: 800; margin: .1rem 0; font-variant-numeric: tabular-nums; }
+.net-bars { list-style: none; padding: 0; margin: .4rem 0; display: grid; gap: .45rem; }
+.net-bars li { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto; gap: .5rem; align-items: center; font-size: .85rem; }
+.net-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.net-tag { display: inline-block; font-size: .7rem; font-weight: 700; padding: .05rem .4rem; border-radius: 999px; margin-right: .35rem; background: var(--line); color: var(--text); }
+.net-tag.local { background: #1f9d6b; color: #fff; }
+.net-track { height: 10px; background: var(--line); border-radius: 999px; overflow: hidden; }
+.net-fill { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+.net-fill.local { background: #1f9d6b; }
+.net-num { font-variant-numeric: tabular-nums; font-weight: 700; text-align: right; min-width: 5.5rem; }
+.hint.warn { color: #b26a00; }
+@media (max-width: 560px) {
+  .net-bars li { grid-template-columns: 1fr auto; }
+  .net-track { grid-column: 1 / -1; order: 3; }
+}
+
+/* 직거래 매물 (src/Direct.tsx) */
+.direct { margin-top: 1rem; }
+.direct-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .4rem 0; }
+.direct-filter button { border: 1px solid var(--line); background: transparent; color: inherit; border-radius: 999px; padding: .2rem .7rem; cursor: pointer; font: inherit; font-size: .9em; }
+.direct-filter button.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.direct-filter .hint { margin-left: auto; }
+.direct-list li > span { flex: 1 1 18rem; min-width: 0; }
+.direct-terms { display: block; opacity: .8; }
+
+/* 모바일 메뉴: 브랜드 아래 한 줄로 메뉴를 고르게 나눠 잘리지 않게 */
+@media (max-width: 640px) {
+  .top { flex-wrap: wrap; row-gap: .3rem; }
+  .top nav { width: 100%; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 2px; }
+  .top nav a { padding: .35rem .1rem; justify-content: center; text-align: center; min-width: 0; }
+  .nav-ko { font-size: .82rem; }
+}

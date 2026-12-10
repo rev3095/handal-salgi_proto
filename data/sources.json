@@ -1564,6 +1564,161 @@
       "name": "google.co.th 검색 결과 요약(원문 주소 미확인)",
       "type": "unofficial",
       "url": "https://www.google.co.th"
+    },
+    "jmty-share": {
+      "name": "ジモティー シェアハウス 카테고리",
+      "type": "listing",
+      "url": "https://jmty.jp/tokyo/est-sha"
+    },
+    "kakei-2025": {
+      "name": "総務省 家計調査 2025년(단신세대 식료, 요약값)",
+      "type": "stat",
+      "url": "https://www.stat.go.jp/data/kakei/2025np/index.html"
+    },
+    "gyomu-onigiri": {
+      "name": "業務スーパー おにぎり 105円 비교 기사",
+      "type": "unofficial",
+      "url": "https://ichioshi.smt.docomo.ne.jp/articles/limited/36440"
+    },
+    "trial-deli": {
+      "name": "トライアル 반찬 299円 기사",
+      "type": "unofficial",
+      "url": "https://yomuno.jp/posts/137350"
+    },
+    "netsuper-compare": {
+      "name": "ネットスーパー 비교(2026-05)",
+      "type": "guide",
+      "url": "https://www.pricey.jp/web/articles/3973"
+    },
+    "esim-iij-20gb": {
+      "name": "IIJ망 데이터 eSIM 30일 20GB $13.99 (USD→JPY 161.117 환산)",
+      "type": "listing",
+      "url": "https://mobimatter.com/ja/travel-esim/iij-japan-20-gb-esim"
+    },
+    "jp-rules-life": {
+      "name": "일본 규칙·생활 조사(교통 1일권 값)",
+      "type": "guide",
+      "url": null
+    },
+    "tplbuy-dumaguete": {
+      "name": "TPLBuy Rentals 두마게테 방·스튜디오 광고",
+      "type": "listing",
+      "url": "https://www.tplbuy.com/rentals/cmtdtm8tf0382eu944kbwvjc9"
+    },
+    "moveinthecity-dumaguete": {
+      "name": "moveinthecity.ph 두마게테 방 광고(2022)",
+      "type": "listing",
+      "url": "https://moveinthecity.ph/tag/room-for-rent-dumaguete-city/"
+    },
+    "tplbuy-cebu": {
+      "name": "TPLBuy Rentals 세부 시티 목록",
+      "type": "listing",
+      "url": "https://www.tplbuy.com/rentals/locations/cebu-city"
+    },
+    "tplbuy-davao": {
+      "name": "TPLBuy Rentals 다바오 목록",
+      "type": "listing",
+      "url": "https://www.tplbuy.com/rentals/locations/davao-city"
+    },
+    "tplbuy-dumaguete-list": {
+      "name": "TPLBuy Rentals 두마게테 목록",
+      "type": "listing",
+      "url": "https://www.tplbuy.com/rentals/locations/dumaguete"
+    },
+    "livedavao-food": {
+      "name": "LiveDavao 블로그 carinderia 가격",
+      "type": "unofficial",
+      "url": "https://livedavao.pages.dev/blog/cheap-food-davao-carinderia-guide"
+    },
+    "mb-ltfrb-fare-2026": {
+      "name": "Manila Bulletin: LTFRB 운임 인상 승인(2026-03)",
+      "type": "official",
+      "url": "https://mb.com.ph/2026/03/17/ltfrb-approves-balanced-fare-hikes-for-jeepneys-other-puvs"
+    },
+    "globe-30day-promos": {
+      "name": "Globe 30일 데이터 요금제 안내",
+      "type": "official",
+      "url": "https://www.globe.com.ph/blog/globe-hacks-best-1-month-30-day-budget-promos"
+    },
+    "gma-iloilo-rice": {
+      "name": "GMA Regional: 일로일로 쌀값",
+      "type": "stat",
+      "url": "https://www.gmanetwork.com/regionaltv/news/113382/fuel-price-hike-forces-rice-vendors-in-iloilo-to-raise-prices/story"
+    },
+    "mobimatter-ph": {
+      "name": "MobiMatter 필리핀 eSIM",
+      "type": "listing",
+      "url": "https://mobimatter.com/ko/esim-philippines"
+    },
+    "saily-ph": {
+      "name": "Saily 필리핀 eSIM",
+      "type": "listing",
+      "url": "https://saily.com/ko/esim-philippines/"
+    },
+    "roamless-ph": {
+      "name": "Roamless 필리핀 eSIM 안내",
+      "type": "guide",
+      "url": "https://roamless.com/ko/blog/best-esim-for-the-philippines"
+    },
+    "yesim-ph": {
+      "name": "Yesim 필리핀 30일 무제한",
+      "type": "listing",
+      "url": "https://yesim.app/ko/country/philippines/30days-unlimited-esim-data-plan/"
+    },
+    "holafly-ph": {
+      "name": "Holafly 필리핀 eSIM",
+      "type": "listing",
+      "url": "https://esim.holafly.com/ko/esim-philippines/"
+    },
+    "tilnote-roaming": {
+      "name": "블로그: 해외 로밍 가격 비교",
+      "type": "unofficial",
+      "url": "https://tilnote.io/pages/6ac51d3b1bc5b55a94afda1f"
+    },
+    "tilnote-mvno": {
+      "name": "블로그: 알뜰폰 로밍",
+      "type": "unofficial",
+      "url": "https://tilnote.io/pages/6ac51d561bc5b55a94afdad9"
+    },
+    "matichon-food-cm": {
+      "name": "Matichon: 치앙마이 식당 가격",
+      "type": "guide",
+      "url": "https://www.matichon.co.th/region/news_5752551"
+    },
+    "byklo-transport-cm": {
+      "name": "byklo 블로그: 치앙마이 교통비",
+      "type": "unofficial",
+      "url": "https://www.byklo.rent/th/blog/how-to-get-around-chiang-mai/"
+    },
+    "giraffy-sim": {
+      "name": "Giraffy 유심 요금 비교",
+      "type": "guide",
+      "url": "https://giraffy.com/th/th/mobile/mobile-sims"
+    },
+    "dtac-711-sim": {
+      "name": "dtac 세븐일레븐 선불 심카드 49바트",
+      "type": "official",
+      "url": "https://www.true.th/en/promotion/prepaid/sim-dtac-seven-eleven"
+    },
+    "chillpainai-greenbus": {
+      "name": "ชิลไปไหน 후아힌 녹색 썽태우 요금(태국관광청 자료)",
+      "type": "guide",
+      "url": "https://chillpainai.com/scoop/16065"
+    },
+    "posttoday-foodprice": {
+      "name": "포스트투데이 방콕 실롬 음식값 14년 조사",
+      "type": "stat",
+      "url": "https://www.posttoday.com/smart-sme/743305"
+    },
+    "wongnai-pattaya-khaokaeng": {
+      "name": "Wongnai 파타야 덮밥집 ข้าวแกง อิ่ม แกงใต้",
+      "type": "listing",
+      "url": "https://www.wongnai.com/restaurants/1745896YH"
+    },
+    "wongnai-huahin-kaprao": {
+      "name": "Wongnai 후아힌 ฤกษ์กินหัวหิน 메뉴",
+      "type": "listing",
+      "url": "https://www.wongnai.com/delivery/businesses/3459484Pj/order"
     }
   }
 }

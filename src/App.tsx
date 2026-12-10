@@ -9,6 +9,8 @@ import { Detail } from "./Detail";
 import { Method } from "./Method";
 import { Plan } from "./Plan";
 import { Regions } from "./Regions";
+import { Connect } from "./Connect";
+import { Compare } from "./Compare";
 
 const KEY = "handal-prefs-v1";
 
@@ -55,6 +57,8 @@ export default function App() {
     const r = regionById(id)!;
     page = <Detail key={id} region={r} result={results.find((x) => x.region.id === id)!} prefs={prefs} total={results.filter((x) => !x.excluded).length} />;
   } else if (route === "regions") page = <Regions results={results} />;
+  else if (route === "net") page = <Connect />;
+  else if (route === "compare") page = <Compare />;
   else if (route === "method") page = <Method prefs={prefs} />;
   else if (route === "plan") page = <Plan prefs={prefs} results={results} regionId={id && regionById(id) ? id : undefined} go={go} />;
   else page = <InputForm prefs={prefs} onChange={setPrefs} onSubmit={() => go("#/result")} />;
@@ -64,6 +68,8 @@ export default function App() {
     ["#/result", ui.nav.result, route === "result"],
     ["#/regions", ui.nav.regions, route === "regions" || route === "region"],
     ["#/plan", ui.nav.plan, route === "plan"],
+    ["#/net", { ko: "통신", en: "Connect" }, route === "net"],
+    ["#/compare", { ko: "일·태 비교", en: "Compare" }, route === "compare"],
     ["#/method", ui.nav.method, route === "method"],
   ];
 

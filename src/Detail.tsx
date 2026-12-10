@@ -10,6 +10,7 @@ import { CostTable, ScoreBreakdown, destCode } from "./Result";
 import { ui } from "./copy";
 import { MapView } from "./MapView";
 import { LocalPanel } from "./Local";
+import { DirectListings } from "./Direct";
 import { zoneKo } from "./data";
 import { Bar, Cite, ExtLink, LinkGroups, Section, ShortStayNote, Val, fmt, man } from "./ui";
 
@@ -46,6 +47,16 @@ function Checklist({ storageKey, groups }: { storageKey: string; groups: { title
           </ul>
         </div>
       ))}
+    </div>
+  );
+}
+
+/** 라벨 + 값 한 칸(숫자 카드) */
+function Tile({ l, children, wide, hi }: { l: string; children: React.ReactNode; wide?: boolean; hi?: boolean }) {
+  return (
+    <div className={`tile${wide ? " wide" : ""}${hi ? " hi" : ""}`}>
+      <span className="tile-l">{l}</span>
+      <div className="tile-v">{children}</div>
     </div>
   );
 }
@@ -103,7 +114,7 @@ export function Detail({ region: r, result, prefs, total }: Props) {
         </nav>
       </section>
 
-      <Section id="sec-sum" title="요약: 내 조건으로 계산한 비용과 점수" sub={`${prefs.checkin} ~ ${prefs.checkout} (${result.nights}박) · PT 주 ${prefs.ptPerWeek}회 · 예산 ${fmt(prefs.budget)}만원`}>
+      <Section id="sec-sum" title="내 조건 요약" sub={`${prefs.checkin} ~ ${prefs.checkout} · ${result.nights}박 · PT 주 ${prefs.ptPerWeek}회 · 예산 ${fmt(prefs.budget)}만원`}>
         <div className="stats">
           <div>
             <span className="stat-l">총비용</span>
@@ -152,69 +163,49 @@ export function Detail({ region: r, result, prefs, total }: Props) {
         <p className="hint">핀은 도시 중심 좌표입니다. 헬스장·숙소의 정확한 위치는 구글 지도에서 확인하세요.</p>
       </Section>
 
-      <Section id="sec-flight" title="항공" sub={`조사 조건: ${flights.origin} 출발, ${flights.out} 출국 ~ ${flights.back} 귀국 왕복`}>
-        <dl className="kv">
-          <dt>가장 싼 경로</dt>
-          <dd>
-            {f.cheapest.route}
-            <br />
-            <Val d={flightDatum(r)} />
-          </dd>
-          {f.alts.map((a) => (
-            <div key={a.route} className="kvrow">
-              <dt>대안</dt>
-              <dd>
-                {a.route}
-                <br />
-                <Val d={{ ...flightDatum(r), v: a.price }} />
-              </dd>
-            </div>
-          ))}
-          <dt>가는 길 유형</dt>
-          <dd>{ACCESS_LABEL[f.access]}</dd>
+      <Section id="sec-flight" title="항공권" sub={`${flights.origin} 출발 · ${flights.out} ~ ${flights.back} 왕복 기준`}>
+        <div className="tiles">
+          <Tile l="최저가 경로" hi>{f.cheapest.route}<Val d={flightDatum(r)} /></Tile>
+          {f.alts.map((a) => <Tile key={a.route} l="대안">{a.route}<Val d={{ ...flightDatum(r), v: a.price }} /></Tile>)}
+          <Tile l="가는 길">{ACCESS_LABEL[f.access]}</Tile>
           {f.ground && (
-            <>
-              <dt>공항에서 이동</dt>
-              <dd>
-                {f.ground.label}
-                <br />
-                <Val d={{ v: f.ground.oneWay ? f.ground.oneWay[0] : null, unit: cur, src: f.ground.src, date: null, n: null }}>
-                  {f.ground.oneWay ? `편도 ${f.ground.oneWay[0]}~${f.ground.oneWay[1]}${cur} (${won(f.ground.oneWay[0])}~)` : "미확인"}
-                </Val>
-                <p className="hint">{f.ground.note}</p>
-              </dd>
-            </>
+            <Tile l="공항 → 시내">
+              {f.ground.label}
+              <Val d={{ v: f.ground.oneWay ? f.ground.oneWay[0] : null, unit: cur, src: f.ground.src, date: null, n: null }}>
+                {f.ground.oneWay ? `편도 ${f.ground.oneWay[0]}~${f.ground.oneWay[1]}${cur} (${won(f.ground.oneWay[0])}~)` : "미확인"}
+              </Val>
+            </Tile>
           )}
-        </dl>
-        {!originHasData && <p className="warn">{prefs.origin} 출발 요금은 조사하지 않았습니다(미확인). 위 금액은 인천 출발 기준이며, 아래 링크는 {prefs.origin} 출발로 열립니다.</p>}
-        <ul className="notes">
-          {f.tips.map((t) => <li key={t}>{t}</li>)}
-          <li>{flights.note}</li>
-        </ul>
-        <h3>내 날짜로 검색 ({prefs.checkin} ~ {prefs.checkout})</h3>
-        <p className="hint">같은 날짜·노선으로 채운 검색 화면이 열립니다. 사이트마다 잡히는 항공사·여행사가 달라 2~3곳을 같이 보면 최저가를 놓칠 일이 줄어듭니다. 수하물 포함 여부는 결제 전에 확인하세요.</p>
+        </div>
+        {!originHasData && <p className="warn">{prefs.origin} 출발 요금은 미확인입니다. 금액은 인천 출발 기준이고, 아래 링크는 {prefs.origin} 출발로 열립니다.</p>}
+        <h3>내 날짜로 검색 <small>{prefs.checkin} ~ {prefs.checkout}</small></h3>
         <LinkGroups items={flightLinks(r, prefs.origin, prefs.checkin, prefs.checkout)} />
+        <details>
+          <summary>항공권 요령 {f.tips.length + 2}개</summary>
+          <ul className="notes">
+            {f.tips.map((t) => <li key={t}>{t}</li>)}
+            {f.ground?.note && <li>{f.ground.note}</li>}
+            <li>{flights.note}</li>
+            <li>사이트마다 잡히는 항공사가 달라 2~3곳을 같이 보세요. 수하물 포함 여부는 결제 전에 확인하세요.</li>
+          </ul>
+        </details>
       </Section>
 
       <Section id="sec-local" title="로컬로 구하기: 현지 월세·커뮤니티·요령" sub="대형 예약 사이트보다 싼 현지 방식">
         <LocalPanel id={r.id} country={r.country} />
+        <DirectListings id={r.id} />
       </Section>
 
-      <Section id="sec-home" title="한 달 살 집" sub={`에어비앤비 조사 조건: ${meta.researchWindow.checkin} ~ ${meta.researchWindow.checkout}, 집 전체, 성인 1명, 추천순 첫 페이지`}>
-        <dl className="kv">
-          <dt>에어비앤비 월 요금 중앙값</dt>
-          <dd><Val d={airbnbDatum(r, "median")} digits={1} /></dd>
-          <dt>첫 페이지 최저 / 최고</dt>
-          <dd>
-            <Val d={airbnbDatum(r, "low")} digits={1} /> <Val d={airbnbDatum(r, "high")} digits={1} />
-          </dd>
-          <dt>Numbeo 1베드 월세 (연 계약)</dt>
-          <dd>
+      <Section id="sec-home" title="대형 예약 사이트 시세" sub={`에어비앤비 ${meta.researchWindow.checkin} ~ ${meta.researchWindow.checkout} · 집 전체 · 성인 1명 · 추천순 첫 페이지`}>
+        <div className="tiles">
+          <Tile l="월 요금 중앙값" hi><Val d={airbnbDatum(r, "median")} digits={1} /></Tile>
+          <Tile l="첫 페이지 최저 / 최고"><Val d={airbnbDatum(r, "low")} digits={1} /><Val d={airbnbDatum(r, "high")} digits={1} /></Tile>
+          <Tile l="Numbeo 1베드 월세(연 계약)">
             <Val d={numbeoDatum(r, "rentCenter")}>중심 {fmt(r.numbeo.rentCenter)}{cur} ({man(toManwon(r.numbeo.rentCenter, r.country))})</Val>
             <Val d={numbeoDatum(r, "rentOutside")}>외곽 {fmt(r.numbeo.rentOutside)}{cur} ({man(toManwon(r.numbeo.rentOutside, r.country))})</Val>
-          </dd>
-        </dl>
-        <h3>저가 매물 (조회 당시 월 요금)</h3>
+          </Tile>
+        </div>
+        <h3>저가 매물 <small>조회 당시 월 요금</small></h3>
         <ul className="listing">
           {r.airbnb.listings.map((l) => (
             <li key={l.url}>
@@ -224,8 +215,8 @@ export function Detail({ region: r, result, prefs, total }: Props) {
           ))}
         </ul>
         {r.localRent.length > 0 && (
-          <>
-            <h3>현지 직접 계약 시세</h3>
+          <details>
+            <summary>현지 직접 계약 시세 {r.localRent.length}건</summary>
             <ul className="notes">
               {r.localRent.map((x) => (
                 <li key={x.text}>
@@ -233,15 +224,17 @@ export function Detail({ region: r, result, prefs, total }: Props) {
                 </li>
               ))}
             </ul>
-          </>
+          </details>
         )}
-        {r.localRent.length === 0 && <p className="hint">현지 직접 계약 시세: <span className="grade g-X">미확인</span></p>}
-        <ul className="notes">
-          <li>에어비앤비 수치는 추천순 첫 페이지 표본이라 시장 전체 평균이 아닙니다. 공과금 포함, 보증금 없음 조건입니다.</li>
-          <li>매물을 직접 보고 계약서에 서명하기 전에는 송금하지 마세요. 첫 3~5박만 예약하고 현지에서 방을 본 뒤 월 계약을 맺는 방법이 안전합니다.</li>
-        </ul>
+        <details>
+          <summary>계약 전 주의 2개</summary>
+          <ul className="notes">
+            <li>에어비앤비 수치는 추천순 첫 페이지 표본이라 시장 평균이 아닙니다. 공과금 포함, 보증금 없음 조건입니다.</li>
+            <li>방을 직접 보고 계약서에 서명하기 전에는 송금하지 마세요. 첫 3~5박만 예약하고 현지에서 방을 본 뒤 월 계약을 맺는 방법이 안전합니다.</li>
+          </ul>
+        </details>
         {countries[r.country].shortStay && <ShortStayNote rule={countries[r.country].shortStay!} nights={result.nights} />}
-        <h3>내 날짜로 검색 ({prefs.checkin} ~ {prefs.checkout})</h3>
+        <h3>내 날짜로 검색 <small>상한 {capManwon}만원</small></h3>
         <LinkGroups items={lodgingLinks(r, prefs.checkin, prefs.checkout, capManwon)} />
         <details>
           <summary>현지 월세로 직접 계약할 때 확인할 것</summary>
@@ -254,29 +247,27 @@ export function Detail({ region: r, result, prefs, total }: Props) {
             <li>계약서를 받고, 방을 직접 본 뒤에만 송금하기</li>
           </ul>
           <p className="hint">이 앱은 현지 매물 가격을 자동으로 가져오지 않습니다. 현지 포털에 공개 API가 없고, 자동 수집은 이용약관 위반이기 때문입니다.</p>
+          <p className="hint">가격 상한 {capManwon}만원은 예산의 45%를 숙소에 쓴다고 보고 월 단위로 환산한 값입니다.</p>
         </details>
-        <p className="hint">가격 상한 {capManwon}만원은 예산의 45%를 숙소에 쓴다고 보고 월 단위로 환산한 값입니다.</p>
       </Section>
 
       <Section id="sec-gym" title="헬스장·PT">
-        <dl className="kv">
-          <dt>평균 월 회비 (Numbeo)</dt>
-          <dd>
+        <div className="tiles">
+          <Tile l="평균 월 회비 (Numbeo)" hi>
             <Val d={numbeoDatum(r, "gym")}>{fmt(r.numbeo.gym)}{cur} ({won(r.numbeo.gym)}){r.numbeo.gymRange ? ` · 범위 ${fmt(r.numbeo.gymRange[0])}~${fmt(r.numbeo.gymRange[1])}` : ""}</Val>
-          </dd>
-          <dt>PT 회당</dt>
-          <dd>
+          </Tile>
+          <Tile l="PT 회당">
             <Val d={ptDatum(r)}>
               {g.pt.perSession && g.pt.status !== "included" ? `${fmt(g.pt.perSession[0])}~${fmt(g.pt.perSession[1])}${cur} (${won(g.pt.perSession[0])}~)` : g.pt.status === "included" ? "코칭 포함 회비" : "미확인"}
             </Val>
             <p className="hint">{g.pt.packs}{g.pt.flagNote ? ` · ${g.pt.flagNote}` : ""}</p>
-            {g.pt.est != null && g.pt.estNote && <p className="hint">비용 계산에 쓴 값: {g.pt.status === "included" ? "" : `${fmt(g.pt.est)}${cur} — `}{g.pt.estNote}</p>}
-            {g.pt.est == null && (() => { const im = imputedPtInfo(r.country); return im ? <p className="hint">PT를 받는 조건이면 {im.scope === "all" ? "다른 나라 확인값의 원화 중앙값" : "같은 나라 확인값의 중앙값"}({fmt(im.value)}{cur})을 추정치로 넣고 D등급으로 표시합니다.</p> : <p className="hint">확인된 PT 요금이 없어 총비용에 PT를 넣지 않습니다.</p>; })()}
-          </dd>
-        </dl>
+            {g.pt.est != null && g.pt.estNote && <p className="hint">계산에 쓴 값: {g.pt.status === "included" ? "" : `${fmt(g.pt.est)}${cur} — `}{g.pt.estNote}</p>}
+            {g.pt.est == null && (() => { const im = imputedPtInfo(r.country); return im ? <p className="hint">PT 조건이면 {im.scope === "all" ? "다른 나라 확인값의 원화 중앙값" : "같은 나라 확인값의 중앙값"}({fmt(im.value)}{cur})을 추정치(D등급)로 넣습니다.</p> : <p className="hint">확인된 PT 요금이 없어 총비용에 PT를 넣지 않습니다.</p>; })()}
+          </Tile>
+        </div>
         {g.gyms.length > 0 ? (
           <>
-            <h3>가격이 확인된 헬스장 {g.gyms.length}곳</h3>
+            <h3>가격 확인된 헬스장 <small>{g.gyms.length}곳</small></h3>
             {g.listNote && <p className="hint">{g.listNote}</p>}
             <ul className="gyms">
               {g.gyms.map((x) => (
@@ -302,7 +293,7 @@ export function Detail({ region: r, result, prefs, total }: Props) {
         ) : (
           <p>개별 헬스장 요금: <span className="grade g-X">미확인</span></p>
         )}
-        <ul className="notes">{g.notes.map((n) => <li key={n}>{n}</li>)}</ul>
+        {g.notes.length > 0 && <details><summary>헬스장 메모 {g.notes.length}개</summary><ul className="notes">{g.notes.map((n) => <li key={n}>{n}</li>)}</ul></details>}
         <div className="linkgrid">
           <ExtLink href={mapsSearchUrl(`gym in ${r.nameEn}`)} hint="구글 지도 검색">{r.nameKo} 헬스장 지도</ExtLink>
           <ExtLink href={mapsSearchUrl(`${countries[r.country].gymSearchLocal} ${r.nameEn}`)} hint="현지어 검색어">현지어로 검색</ExtLink>
@@ -314,71 +305,63 @@ export function Detail({ region: r, result, prefs, total }: Props) {
         </details>
       </Section>
 
-      <Section id="sec-life" title="생활: 식비·기후·치안·통신·교통">
-        <dl className="kv">
-          <dt>저렴한 식당 한 끼</dt>
-          <dd><Val d={numbeoDatum(r, "meal")}>{r.numbeo.meal}{cur} ({won(r.numbeo.meal)})</Val></dd>
-          <dt>닭가슴살 1kg</dt>
-          <dd><Val d={chickenDatum(r)} /></dd>
-          <dt>환율</dt>
-          <dd><Val d={fxDatum(curOf(r.country))}>1{cur} = {fx.krwPer[curOf(r.country)]}원</Val></dd>
-          <dt>체류 기간 기후</dt>
-          <dd>
+      <Section id="sec-life" title="생활비·기후·치안">
+        <div className="tiles">
+          <Tile l="저렴한 식당 한 끼"><Val d={numbeoDatum(r, "meal")}>{r.numbeo.meal}{cur} ({won(r.numbeo.meal)})</Val></Tile>
+          <Tile l="닭가슴살 1kg"><Val d={chickenDatum(r)} /></Tile>
+          <Tile l="환율"><Val d={fxDatum(curOf(r.country))}>1{cur} = {fx.krwPer[curOf(r.country)]}원</Val></Tile>
+          <Tile l="체류 기간 기후">
             {sc ? (
               <>
-                <Val d={climateDatum(sc.tmax, "°C")}>최고 {sc.tmax}°C · 최저 {sc.tmin}°C · 강수 {sc.precipMm}mm/월</Val>
-                <Val d={climateDatum(sc.pm25, "㎍/㎥", true)}>초미세먼지(PM2.5) {sc.pm25 ?? "미확인"}㎍/㎥</Val>
-                <p className="hint">재분석 자료라 지점 관측값과 다를 수 있고, 약한 비가 실제보다 자주 잡힙니다.</p>
+                <Val d={climateDatum(sc.tmax, "°C")}>최고 {sc.tmax}° · 최저 {sc.tmin}° · 비 {sc.precipMm}mm</Val>
+                <Val d={climateDatum(sc.pm25, "㎍/㎥", true)}>PM2.5 {sc.pm25 ?? "미확인"}㎍/㎥</Val>
               </>
             ) : <span className="grade g-X">미확인</span>}
-          </dd>
-          <dt>치안 지수 (0~100, 높을수록 안전)</dt>
-          <dd>
+          </Tile>
+          <Tile l="치안 지수 (높을수록 안전)">
             <Val d={safetyDatum(r)} digits={1} />
-            {s && <p className="hint">낮에 혼자 걷기 {s.safeDay} · 밤에 혼자 걷기 {s.safeNight} (이용자 설문 기반)</p>}
-          </dd>
-          <dt>외교부 여행경보</dt>
-          <dd>
-            <span className="grade g-X">미확인</span> 이번 조사에서 확인하지 못했습니다.{" "}
-            <a href="https://www.0404.go.kr/" target="_blank" rel="noreferrer noopener">해외안전여행에서 확인 ↗</a>
-          </dd>
-          <dt>통신</dt>
-          <dd>{c.telecom.text} <span className="grade g-X">요금 미확인</span></dd>
-          <dt>현지 교통</dt>
-          <dd>{c.transport.text} <span className="grade g-X">요금 미확인</span></dd>
-        </dl>
+            {s && <p className="hint">낮 혼자 걷기 {s.safeDay} · 밤 {s.safeNight}</p>}
+          </Tile>
+          <Tile l="외교부 여행경보">
+            <span className="grade g-X">미확인</span>{" "}
+            <a href="https://www.0404.go.kr/" target="_blank" rel="noreferrer noopener">해외안전여행 ↗</a>
+          </Tile>
+          <Tile l="통신" wide>{c.telecom.text} <a href="#/net">요금 비교 →</a></Tile>
+          <Tile l="현지 교통" wide>{c.transport.text}</Tile>
+        </div>
+        <p className="hint">기후는 재분석 자료라 지점 관측값과 다를 수 있습니다. 치안 지수는 이용자 설문 기반입니다.</p>
       </Section>
 
-      <Section id="sec-entry" title={`비자·입국 절차 (${c.nameKo})`}>
-        <dl className="kv">
-          <dt>무비자 체류</dt>
-          <dd>
-            <b>{c.visa.freeLabel ?? (c.visa.freeDays ? `${c.visa.freeDays}일` : "미확정")}</b>
-            <p>{c.visa.text}</p>
+      <Section id="sec-entry" title={`비자·입국 (${c.nameKo})`}>
+        <div className="tiles">
+          <Tile l="무비자 체류" hi>
+            <b className="tile-big">{c.visa.freeLabel ?? (c.visa.freeDays ? `${c.visa.freeDays}일` : "미확정")}</b>
             <Cite d={factDatum(c.visa.src, c.visa.date, { flag: c.visa.flag, n: c.visa.n ?? null, nNote: c.visa.nNote, note: c.visa.flagNote })} />
-          </dd>
-          <dt>내 일정 ({stayDays}일)</dt>
-          <dd>
+          </Tile>
+          <Tile l={`내 일정 (${stayDays}일)`}>
             {visa.text}
             {visa.feeLocal > 0 && <> · {fmt(visa.feeLocal)}{cur} ({won(visa.feeLocal)})</>}
             {(r.entryFees ?? []).map((x) => <p key={x.name} className="hint">+ {x.name} {fmt(x.fee)}{cur} ({won(x.fee)}) <Cite d={factDatum(x.src, x.date ?? null, { n: 1, url: x.url })} compact /></p>)}
-            {visa.tier.avoidTip && <p className="warn">{visa.tier.avoidTip}</p>}
-          </dd>
-          <dt>사전 입국 신고</dt>
-          <dd>
-            <ExtLink href={c.arrivalForm.url} hint={`무료 · ${c.arrivalForm.when}`}>{c.arrivalForm.name} 공식 사이트</ExtLink>
-            <p className="hint">{c.arrivalForm.note}</p>
+          </Tile>
+          <Tile l="사전 입국 신고">
+            <a href={c.arrivalForm.url} target="_blank" rel="noreferrer noopener">{c.arrivalForm.name} ↗</a>
+            <p className="hint">무료 · {c.arrivalForm.when}</p>
             <Cite d={factDatum(c.arrivalForm.src, c.arrivalForm.srcDate ?? null, { n: 1 })} />
-          </dd>
-          <dt>확인할 곳</dt>
-          <dd>{c.embassyCheck}</dd>
-        </dl>
+          </Tile>
+        </div>
+        {visa.tier.avoidTip && <p className="warn">{visa.tier.avoidTip}</p>}
+        <details>
+          <summary>비자 설명·확인할 곳</summary>
+          <p className="notes">{c.visa.text}</p>
+          <p className="notes">{c.arrivalForm.note}</p>
+          <p className="notes">{c.embassyCheck}</p>
+        </details>
         <h3>입국 순서</h3>
         <ol className="steps">
           {c.steps.map((x: { t: string; d: string }) => <li key={x.t}><b>{x.t}</b> {x.d}</li>)}
         </ol>
         <h3>주의</h3>
-        <ul className="notes">
+        <ul className="notes caution">
           {c.cautions.map((x: { text: string; src: string }) => <li key={x.text}>{x.text} <Cite d={factDatum(x.src, null)} compact /></li>)}
         </ul>
         <details>

@@ -1,0 +1,242 @@
+{
+  "_note": "필리핀 한 달 인터넷 비용 비교. 한국 통신사·알뜰폰 로밍은 connectivity.json의 kr-roaming·kr-mvno를 그대로 쓴다(세 통신사 기간형은 나라 구분 없이 같은 값). check: page=페이지 열어 확인, summary=검색 결과 요약에서만 봄. 조사일 2026-12-10.",
+  "researchedAt": "2026-12-10",
+  "country": "PH",
+  "days": 30,
+  "groups": [
+    {
+      "id": "kr-esim",
+      "kind": "big",
+      "title": "한국 eSIM 브랜드(도시락eSIM)",
+      "sub": "한국 앱에서 사서 출국 전에 설치. 필리핀 30일 상품 가격은 공개 검색으로 확인하지 못했습니다.",
+      "plans": [
+        {
+          "brand": "도시락eSIM",
+          "name": "필리핀 30일",
+          "price": 0,
+          "cur": "KRW",
+          "days": 30,
+          "data": "미확인",
+          "after": "미확인",
+          "src": "",
+          "check": "summary",
+          "date": "2026-12-10",
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "id": "global-esim",
+      "kind": "big",
+      "title": "해외 eSIM 브랜드",
+      "sub": "출국 전에 앱이나 웹에서 사서 QR로 설치. 필리핀 Smart나 Globe 망을 빌려 씁니다. 보통 데이터만 되고 필리핀 번호는 없습니다.",
+      "plans": [
+        {
+          "brand": "Nomad",
+          "name": "필리핀 50GB 30일",
+          "price": 41,
+          "cur": "USD",
+          "days": 30,
+          "data": "50GB",
+          "after": "미확인",
+          "src": "https://travelsimasia.com/blogs/philippines-guides/philippines-esim-prices-2026",
+          "check": "page",
+          "date": "2026-12-03",
+          "note": "비교 글 기준 50GB 최저가. 글쓴이가 eSIM 판매사(Travelsim Asia)"
+        },
+        {
+          "brand": "Ubigi",
+          "name": "필리핀 무제한 30일",
+          "price": 59,
+          "cur": "USD",
+          "days": 30,
+          "data": "무제한(공정사용)",
+          "after": "미확인",
+          "src": "https://cellulardata.ubigi.com/rates-and-coverage/philippines-data-plans/philippines-unlimited-30-days/",
+          "check": "summary",
+          "date": "2026-12-10",
+          "note": "페이지에는 59.00 €로 표시되어 통화가 어긋남"
+        },
+        {
+          "brand": "Airalo",
+          "name": "필리핀 무제한 30일",
+          "price": 71,
+          "cur": "USD",
+          "days": 30,
+          "data": "무제한",
+          "after": "미확인",
+          "src": "https://travelsimasia.com/blogs/philippines-guides/philippines-esim-prices-2026",
+          "check": "summary",
+          "date": "2026-12-03",
+          "note": "Smart 망만"
+        },
+        {
+          "brand": "Holafly",
+          "name": "필리핀 무제한 30일",
+          "price": 73.9,
+          "cur": "USD",
+          "days": 30,
+          "data": "무제한(공정사용)",
+          "after": "미확인",
+          "src": "https://travelsimasia.com/blogs/philippines-guides/philippines-esim-prices-2026",
+          "check": "summary",
+          "date": "2026-12-03",
+          "note": "Globe 망만"
+        },
+        {
+          "brand": "MobiMatter",
+          "name": "필리핀 10GB 30일",
+          "price": 9.99,
+          "cur": "USD",
+          "days": 30,
+          "data": "10GB",
+          "after": "미확인",
+          "src": "https://mobimatter.com/ko/esim-philippines",
+          "check": "summary",
+          "date": "2026-12-10"
+        },
+        {
+          "brand": "Saily",
+          "name": "필리핀 3GB 30일",
+          "price": 7.99,
+          "cur": "USD",
+          "days": 30,
+          "data": "3GB",
+          "after": "미확인",
+          "src": "https://saily.com/ko/esim-philippines/",
+          "check": "summary",
+          "date": "2026-12-10"
+        },
+        {
+          "brand": "Roamless",
+          "name": "필리핀 5GB 30일",
+          "price": 10.95,
+          "cur": "USD",
+          "days": 30,
+          "data": "5GB",
+          "after": "미확인",
+          "src": "https://roamless.com/ko/blog/best-esim-for-the-philippines",
+          "check": "summary",
+          "date": "2026-12-10",
+          "note": "2026-01-28 확인값"
+        },
+        {
+          "brand": "Yesim",
+          "name": "필리핀 무제한 30일",
+          "price": 65.4,
+          "cur": "USD",
+          "days": 30,
+          "data": "무제한",
+          "after": "미확인",
+          "src": "https://yesim.app/ko/country/philippines/30days-unlimited-esim-data-plan/",
+          "check": "summary",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "ph-local",
+      "kind": "local",
+      "title": "필리핀 현지 통신사(로컬)",
+      "sub": "공항(Mactan-Cebu 2터미널 등)·편의점·통신사 매장에서 SIM을 사고 여권으로 등록합니다. 필리핀 번호가 생겨 Grab·GCash·배달 인증에 유리합니다.",
+      "plans": [
+        {
+          "brand": "Globe",
+          "name": "GoSURF999",
+          "price": 999,
+          "cur": "PHP",
+          "days": 30,
+          "data": "10GB",
+          "after": "미확인",
+          "src": "https://www.globe.com.ph/blog/globe-hacks-best-1-month-30-day-budget-promos",
+          "check": "summary",
+          "date": "2026-12-10",
+          "note": "예전 페이지는 20GB로 적혀 있어 출처끼리 어긋남"
+        },
+        {
+          "brand": "Globe",
+          "name": "GoUNLI350",
+          "price": 350,
+          "cur": "PHP",
+          "days": 30,
+          "data": "3GB + 현지 통화·문자 무제한",
+          "after": "미확인",
+          "src": "https://www.globe.com.ph/blog/globe-hacks-best-1-month-30-day-budget-promos",
+          "check": "summary",
+          "date": "2026-12-10"
+        },
+        {
+          "brand": "Globe",
+          "name": "GoSURF299",
+          "price": 299,
+          "cur": "PHP",
+          "days": 30,
+          "data": "2GB",
+          "after": "미확인",
+          "src": "https://www.globe.com.ph/blog/globe-hacks-best-1-month-30-day-budget-promos",
+          "check": "summary",
+          "date": "2026-12-10",
+          "note": "현지 선불 SIM에 충전. 앱 하나 전용 10GB 추가"
+        },
+        {
+          "brand": "Smart",
+          "name": "Magic Data 50GB",
+          "price": 649,
+          "cur": "PHP",
+          "days": 30,
+          "data": "50GB(기한 없음)",
+          "after": "다 쓸 때까지 유효",
+          "src": "https://blog.smart.com.ph/?p=8102",
+          "check": "page",
+          "date": "2025-09-12",
+          "note": "기한이 없는 데이터라 30일 기준으로 놓음. 3GB 149·8GB 249·16GB 349·26GB 549·65GB 729페소. SIM 구입비 별도"
+        },
+        {
+          "brand": "Smart",
+          "name": "Magic Data 16GB",
+          "price": 349,
+          "cur": "PHP",
+          "days": 30,
+          "data": "16GB(기한 없음)",
+          "after": "다 쓸 때까지 유효",
+          "src": "https://blog.smart.com.ph/?p=8102",
+          "check": "page",
+          "date": "2025-09-12",
+          "note": "숙소 Wi-Fi가 있으면 이 정도로 충분"
+        },
+        {
+          "brand": "Globe",
+          "name": "Traveler eSIM 30일",
+          "price": 1750,
+          "cur": "PHP",
+          "days": 30,
+          "data": "80GB + 통화·문자 무제한",
+          "after": "30일 뒤 자동 해지",
+          "src": "https://www.globe.com.ph/help/international/prepaid-traveler-esim",
+          "check": "summary",
+          "date": "2026-12-10",
+          "note": "Globe 공식 페이지는 자동 접근이 막혀 열지 못함"
+        },
+        {
+          "brand": "Smart",
+          "name": "Traveler SIM 30일",
+          "price": 999,
+          "cur": "PHP",
+          "days": 30,
+          "data": "12GB",
+          "after": "미확인",
+          "src": "https://saily.com/en/blog/philippines-airport-sim-card/",
+          "check": "summary",
+          "date": "2026-12-10",
+          "note": "여행 사이트 표의 값, 날짜 미표시. 관광객 SIM은 30일 뒤 꺼짐(비자 연장 승인 시 예외)"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    "한 달 이상이면 관광객 SIM보다 일반 선불 SIM + Smart Magic Data처럼 기한 없는 데이터가 쌉니다. 관광객 SIM은 30일이 지나면 꺼집니다.",
+    "필리핀 SIM은 실물·eSIM 모두 개통 전에 등록해야 하고, 외국인은 여권이 필요합니다. 통신사 공식 앱·페이지에서만 등록하세요.",
+    "Smart와 Globe 중 어느 쪽이 잘 터지는지는 동네마다 다릅니다. 방을 보러 갈 때 휴대폰 신호를 같이 확인하세요.",
+    "두마게테·바콜로드처럼 정전이 잦은 곳에서는 숙소 Wi-Fi가 끊기므로 휴대폰 데이터를 넉넉히 두는 편이 안전합니다."
+  ]
+}

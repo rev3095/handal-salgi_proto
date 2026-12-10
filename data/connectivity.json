@@ -1,0 +1,388 @@
+{
+  "_note": "태국 한 달 인터넷 비용 비교. 금액은 원문 통화, 원화 환산은 앱이 fx.json으로 계산. check: page=페이지 열어 확인, summary=검색 결과 요약에서만 봄. 조사일 2026-12-10.",
+  "researchedAt": "2026-12-10",
+  "country": "TH",
+  "days": 30,
+  "groups": [
+    {
+      "id": "kr-roaming",
+      "kind": "big",
+      "title": "한국 통신사 로밍",
+      "sub": "한국 번호 그대로, 출국 전에 신청. 세 곳 모두 '완전 무제한'은 없고, 제공량을 다 쓰면 속도를 낮춰 계속 쓰는 방식입니다.",
+      "plans": [
+        {
+          "brand": "SKT",
+          "name": "baro 3GB",
+          "price": 29000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "3GB",
+          "after": "소진 후 최대 400kbps",
+          "src": "https://m.tworld.co.kr/product/roaming/info/first-promotion",
+          "check": "summary",
+          "date": "2026-12-10",
+          "note": "SKT 첫 로밍 고객은 70% 할인(8,700원)"
+        },
+        {
+          "brand": "SKT",
+          "name": "baro 8GB",
+          "price": 39000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "8GB",
+          "after": "소진 후 최대 1Mbps",
+          "src": "https://m.tworld.co.kr/product/roaming/info/first-promotion",
+          "check": "summary",
+          "date": "2026-12-10",
+          "note": "뉴스토마토(2026-04)는 SKT 39,000원을 6GB로 보도해 이 값과 어긋남. 2026-12-31까지 데이터 추가 프로모션"
+        },
+        {
+          "brand": "SKT",
+          "name": "baro 16GB",
+          "price": 59000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "16GB",
+          "after": "소진 후 최대 1Mbps",
+          "src": "https://m.tworld.co.kr/product/roaming/info/first-promotion",
+          "check": "summary",
+          "date": "2026-12-10"
+        },
+        {
+          "brand": "KT",
+          "name": "함께쓰는 로밍 5GB",
+          "price": 33000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "5GB",
+          "after": "소진 후 속도 미확인",
+          "src": "https://www.mt.co.kr/en/tech/2026/09/01/2026090109032744836",
+          "check": "page",
+          "date": "2026-09-01",
+          "note": "2026-09 개편으로 4GB→5GB. 기간이 15일인지 30일인지는 상품마다 다름(30일로 늘린 상품 일부)"
+        },
+        {
+          "brand": "KT",
+          "name": "함께쓰는 로밍 10GB",
+          "price": 44000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "10GB",
+          "after": "소진 후 속도 미확인",
+          "src": "https://www.mt.co.kr/en/tech/2026/09/01/2026090109032744836",
+          "check": "page",
+          "date": "2026-09-01"
+        },
+        {
+          "brand": "KT",
+          "name": "함께쓰는 로밍 20GB",
+          "price": 66000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "20GB",
+          "after": "소진 후 속도 미확인",
+          "src": "https://www.mt.co.kr/en/tech/2026/09/01/2026090109032744836",
+          "check": "page",
+          "date": "2026-09-01"
+        },
+        {
+          "brand": "KT",
+          "name": "함께쓰는 로밍 40GB",
+          "price": 77000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "40GB",
+          "after": "소진 후 속도 미확인",
+          "src": "https://www.mt.co.kr/en/tech/2026/09/01/2026090109032744836",
+          "check": "page",
+          "date": "2026-09-01",
+          "note": "2026-09 신설"
+        },
+        {
+          "brand": "LG U+",
+          "name": "로밍패스 4GB",
+          "price": 29000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "4GB",
+          "after": "소진 후 최대 400kbps(2024 공지)",
+          "src": "https://newstomato.com/ReadNews.aspx?no=1296527",
+          "check": "page",
+          "date": "2026-04-02",
+          "note": "2026-05-01 개편 값(기사)"
+        },
+        {
+          "brand": "LG U+",
+          "name": "로밍패스 13GB",
+          "price": 44000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "13GB",
+          "after": "소진 후 최대 400kbps(2024 공지)",
+          "src": "https://newstomato.com/ReadNews.aspx?no=1296527",
+          "check": "page",
+          "date": "2026-04-02"
+        },
+        {
+          "brand": "LG U+",
+          "name": "로밍패스 25GB",
+          "price": 59000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "25GB",
+          "after": "소진 후 최대 400kbps(2024 공지)",
+          "src": "https://newstomato.com/ReadNews.aspx?no=1296527",
+          "check": "page",
+          "date": "2026-04-02"
+        },
+        {
+          "brand": "LG U+",
+          "name": "로밍패스 49GB",
+          "price": 79000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "49GB",
+          "after": "소진 후 최대 400kbps(2024 공지)",
+          "src": "https://newstomato.com/ReadNews.aspx?no=1296527",
+          "check": "page",
+          "date": "2026-04-02"
+        }
+      ]
+    },
+    {
+      "id": "kr-mvno",
+      "kind": "big",
+      "title": "한국 알뜰폰 로밍",
+      "sub": "알뜰폰도 망을 빌린 통신사(SKT·KT·LG U+) 로밍 상품을 그대로 쓰는 경우가 많습니다. 아래는 알뜰폰 회사 자기 홈페이지에서 확인한 값입니다. '하루 무제한'형은 30일 내내 쓰면 30배가 됩니다.",
+      "plans": [
+        {
+          "brand": "KT스카이라이프 모바일",
+          "name": "Y함께쓰는 로밍 21GB",
+          "price": 39600,
+          "cur": "KRW",
+          "days": 30,
+          "data": "21GB",
+          "after": "미확인",
+          "src": "https://www.skylife.co.kr/contents/mvno-phone-roaming-sim-esim-travel",
+          "check": "page",
+          "date": "2026-12-10",
+          "note": "만 34세 이하 전용. 6GB 19,800원, 11GB 26,400원도 있음. 최대 4명 공유"
+        },
+        {
+          "brand": "KT스카이라이프 모바일",
+          "name": "함께쓰는 로밍 20GB",
+          "price": 66000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "20GB",
+          "after": "미확인",
+          "src": "https://www.skylife.co.kr/contents/mvno-phone-roaming-sim-esim-travel",
+          "check": "page",
+          "date": "2026-12-10",
+          "note": "5GB 33,000원, 10GB 44,000원"
+        },
+        {
+          "brand": "KT M모바일",
+          "name": "함께 쓰는 로밍 8GB",
+          "price": 44000,
+          "cur": "KRW",
+          "days": 30,
+          "data": "8GB",
+          "after": "미확인",
+          "src": "https://ktmyr.com/fe/mypage/ppl/pplOptsvcLoamingList.do",
+          "check": "page",
+          "date": "2026-12-10",
+          "note": "122개국, 1~5인. 12GB 66,000원/30일, 4GB 33,000원/15일"
+        },
+        {
+          "brand": "KT M모바일",
+          "name": "하루종일 로밍 베이직",
+          "price": 11000,
+          "cur": "KRW",
+          "days": 1,
+          "perDay": true,
+          "data": "매일 500MB",
+          "after": "이후 메신저 가능 속도로 계속",
+          "src": "https://ktmyr.com/fe/mypage/ppl/pplOptsvcLoamingList.do",
+          "check": "page",
+          "date": "2026-12-10",
+          "note": "플러스는 13,000원/일, 매일 1GB 후 인터넷 가능 속도"
+        },
+        {
+          "brand": "코드모바일",
+          "name": "데이터로밍 하루 상한",
+          "price": 11000,
+          "cur": "KRW",
+          "days": 1,
+          "perDay": true,
+          "data": "약 20MB 후 저속",
+          "after": "200Kbps 이하로 계속",
+          "src": "https://www.egmobile.co.kr/charge/roaming",
+          "check": "page",
+          "date": "2026-12-10",
+          "note": "별도 신청 없이 181개국 자동 적용되는 '요금 상한'이라 사실상 쓸 만한 무제한이 아님"
+        }
+      ]
+    },
+    {
+      "id": "kr-esim",
+      "kind": "big",
+      "title": "한국 eSIM 브랜드(도시락eSIM·말톡)",
+      "sub": "한국 사이트에서 원화로 사서 QR로 설치. 태국 True·dtac 망을 씁니다. 데이터 전용이고 한국 번호는 그대로 둘 수 있습니다(듀얼 SIM).",
+      "plans": [
+        { "brand": "도시락eSIM", "name": "태국 무제한 30일", "price": 90600, "cur": "KRW", "days": 30, "data": "무제한", "after": "판매처 표기 '무제한'", "src": "https://dosirakesim.com/Product/List?cId=THA", "check": "page", "date": "2026-12-10" },
+        { "brand": "도시락eSIM", "name": "로컬 태국 무제한 30일 TRUE", "price": 81200, "cur": "KRW", "days": 30, "data": "무제한(True 로컬망)", "after": "판매처 표기 '무제한'", "src": "https://dosirakesim.com/Product/List?cId=THA", "check": "page", "date": "2026-12-10", "note": "정가 101,500원, 20% 이벤트가" },
+        { "brand": "도시락eSIM", "name": "태국 5GB 30일", "price": 8400, "cur": "KRW", "days": 30, "data": "5GB", "after": "미확인", "src": "https://dosirakesim.com/Product/List?cId=THA", "check": "page", "date": "2026-12-10", "note": "3GB 5,400원 · 10GB 18,700원 · 20GB 36,400원(30일)" },
+        { "brand": "말톡", "name": "태국 매일 1GB 30일", "price": 23200, "cur": "KRW", "days": 30, "data": "매일 1GB(총 30GB)", "after": "미확인", "src": "https://store.maaltalk.com/goods/goods_view.php?goodsNo=1000000251", "check": "page", "date": "2026-12-10", "note": "기본가 1,500원 + 30일 옵션 21,700원. 매일 2GB는 36,200원, 매일 3GB는 52,100원. 무제한 로컬망 상품은 7·10일만 있음" }
+      ]
+    },
+    {
+      "id": "kr-mvno",
+      "kind": "big",
+      "title": "알뜰폰(MVNO) 로밍",
+      "sub": "알뜰폰은 사업자마다 로밍 지원이 달라 아예 안 되는 곳도 있습니다. 30일 태국 요금을 공개한 자료는 찾지 못했습니다. 알뜰폰 사용자는 위의 eSIM을 쓰는 편이 보통 쌉니다.",
+      "plans": [
+        { "brand": "알뜰폰", "name": "30일 요금 공개 자료 없음", "price": 0, "cur": "KRW", "days": 30, "data": "사업자별 상이", "after": "—", "src": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%95%8C%EB%9C%B0%ED%8F%B0_%ED%95%B4%EC%99%B8%EB%A1%9C%EB%B0%8D_%EB%90%98%EB%82%98%EC%9A%94_%EC%B6%9C%EA%B5%AD_%EC%A0%84_'1%EB%B6%84'%EB%A7%8C_%ED%88%AC%EC%9E%90%ED%95%98%EC%84%B8%EC%9A%94.-28011", "check": "summary", "date": "2026-12-10", "note": "2023년 자료로는 통신 3사보다 최대 3배 가까이 비싼 경우도 있었음", "unknown": true }
+      ]
+    },
+    {
+      "id": "global-esim",
+      "kind": "big",
+      "title": "해외 eSIM 브랜드",
+      "sub": "출국 전에 앱이나 웹에서 사서 QR로 설치. 태국 통신사 망을 빌려 씁니다. 보통 데이터만 되고 태국 번호는 없습니다.",
+      "plans": [
+        {
+          "brand": "Simbye",
+          "name": "태국 무제한 30일",
+          "price": 27,
+          "cur": "USD",
+          "days": 30,
+          "data": "무제한",
+          "after": "속도 제한 없음(판매처 설명)",
+          "src": "https://simbye.com/ko/blogs/blog/best-esim-for-thailand-2026-plans-prices-bangkok-airport-guide",
+          "check": "summary",
+          "date": "2026-05-01",
+          "note": "dtac 5G 망, 판매처 자체 블로그의 '약 $27'"
+        },
+        {
+          "brand": "Ubigi",
+          "name": "태국 무제한 30일",
+          "price": 57.9,
+          "cur": "USD",
+          "days": 30,
+          "data": "무제한",
+          "after": "미확인",
+          "src": "https://cellulardata.ubigi.com/ko/rates-and-coverage/thailand-esim-data-plans/",
+          "check": "summary",
+          "date": "2026-12-10"
+        },
+        {
+          "brand": "Ubigi",
+          "name": "태국 25GB 30일",
+          "price": 24.9,
+          "cur": "USD",
+          "days": 30,
+          "data": "25GB",
+          "after": "미확인",
+          "src": "https://cellulardata.ubigi.com/ko/rates-and-coverage/thailand-esim-data-plans/",
+          "check": "summary",
+          "date": "2026-12-10"
+        },
+        {
+          "brand": "트립스토어",
+          "name": "동남아 3개국 일일형",
+          "price": 1200,
+          "cur": "KRW",
+          "days": 1,
+          "data": "일일형",
+          "after": "미확인",
+          "src": "https://www.tripstore.kr/esim/thailand",
+          "check": "page",
+          "date": "2026-12-10",
+          "note": "1일 1,200원부터, 5일 3,400원부터. 30일 가격은 페이지에 없음",
+          "perDay": true
+        }
+      ]
+    },
+    {
+      "id": "th-local",
+      "kind": "local",
+      "title": "태국 현지 통신사(로컬)",
+      "sub": "태국에 도착해 공항·7-Eleven·통신사 매장에서 삽니다. 여권 등록이 필요하고 태국 번호가 생깁니다(Grab·배달·은행 인증에 유리).",
+      "plans": [
+        {
+          "brand": "True · dtac",
+          "name": "관광객 SIM 30일",
+          "price": 1199,
+          "cur": "THB",
+          "days": 30,
+          "data": "무제한(5G/4G)",
+          "after": "공정사용 정책",
+          "src": "https://www.true.th/prepaid/sim/tourist",
+          "check": "page",
+          "date": "2026-12-10",
+          "note": "True 공식 페이지에 8일 449·15일 699·30일 1,199바트 상품 표시. 최대 60일, 만료 뒤 연장 불가"
+        },
+        {
+          "brand": "AIS",
+          "name": "관광객 SIM 30일",
+          "price": 1199,
+          "cur": "THB",
+          "days": 30,
+          "data": "무제한(5G/4G)",
+          "after": "공정사용 정책",
+          "src": "https://thethaiger.com/guides/best-of/best-sim-card-thailand",
+          "check": "summary",
+          "date": "2026-03-10",
+          "note": "같은 글의 AIS 30일 50GB 899바트와 상품이 다름. AIS 공식 페이지는 열리지 않음"
+        },
+        {
+          "brand": "AIS",
+          "name": "관광객 SIM 60일",
+          "price": 1599,
+          "cur": "THB",
+          "days": 60,
+          "data": "무제한(5G/4G)",
+          "after": "공정사용 정책",
+          "src": "https://thethaiger.com/guides/best-of/best-sim-card-thailand",
+          "check": "summary",
+          "date": "2026-12-10",
+          "note": "두 달 체류면 가장 단순한 선택"
+        },
+        {
+          "brand": "AIS",
+          "name": "일반 선불 + 30일 무제한 4Mbps",
+          "price": 696,
+          "cur": "THB",
+          "days": 30,
+          "data": "무제한 4Mbps",
+          "after": "속도 고정(4Mbps)",
+          "src": "https://notebookspec.com/web/766557-ais-internet-unlimited-promotions",
+          "check": "summary",
+          "date": "2024-01-01",
+          "note": "650바트 + VAT 7%. 2024년 자료라 현재 가격은 미확인. SIM 구입비 별도"
+        },
+        {
+          "brand": "월세방 Wi-Fi",
+          "name": "아파트·หอพัก 인터넷",
+          "price": 0,
+          "cur": "THB",
+          "days": 30,
+          "data": "건물 Wi-Fi",
+          "after": "건물마다 다름",
+          "src": "https://www.renthub.in.th/",
+          "check": "page",
+          "date": "2026-12-10",
+          "note": "RentHub 로컬 매물 13건 중 11건이 인터넷 무료(อินเทอร์เน็ต: ฟรี)"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    "한국에서 '하루 무제한' 로밍(11,000~13,000원/일)을 30일 쓰면 33만~39만 원입니다. 한 달이면 30일 기간형이나 태국 SIM이 훨씬 쌉니다.",
+    "한국 번호로 인증 문자를 받아야 하면: 로밍을 켜 두거나, 듀얼 SIM 폰에 한국 SIM + 태국 eSIM/SIM을 함께 쓰세요.",
+    "SKT·KT·LG U+ 로밍은 '소진 후 저속 무제한'입니다. 영상 통화·업무용이면 제공량을 넉넉히 잡거나 현지 SIM이 낫습니다.",
+    "관광객 SIM은 최대 60일입니다. 60일을 넘기면 여권으로 일반 선불 SIM을 등록하세요.",
+    "로컬 월세방은 대부분 Wi-Fi가 월세에 들어 있어서, 휴대폰 데이터는 작은 용량으로도 충분할 수 있습니다."
+  ]
+}

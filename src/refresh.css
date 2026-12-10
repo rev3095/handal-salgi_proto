@@ -167,3 +167,41 @@ a.src-mini:hover { text-decoration: underline; }
   .top nav a { flex: none; }
   .brand { flex: none; }
 }
+
+/* 숫자 칸(상세 화면 공통) */
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .65rem; margin: .25rem 0 1rem; }
+.tile { border: 1px solid var(--line); border-radius: 14px; padding: .9rem 1rem; display: flex; flex-direction: column; gap: .3rem; min-width: 0; }
+.tile.wide { grid-column: 1 / -1; }
+.tile.hi { background: var(--sky-soft); border-color: transparent; }
+.tile-l { font-size: .76rem; color: var(--muted); font-weight: 500; }
+.tile-v { font-size: .92rem; line-height: 1.55; display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; }
+.tile-v .val { margin: 0; }
+.tile-v .val-num { font-size: 1.15rem; letter-spacing: -.02em; }
+.tile.hi .val-num, .tile-big { font-size: 1.45rem; font-weight: 700; letter-spacing: -.03em; }
+.tile-v .hint { margin: 0; }
+.notes.caution li { margin: .5rem 0; }
+.listing li { padding: .7rem 0; }
+.steps li { margin: .6rem 0; }
+
+/* 메뉴가 7개로 늘어 모바일은 균등 칸 대신 한 줄 가로 스크롤 */
+@media (max-width: 720px) {
+  .top { flex-wrap: nowrap; }
+  .top nav { display: flex; width: auto; }
+  .top nav a { padding: .4rem .6rem; }
+}
+
+/* 한 달 총액 카드 */
+.lc-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: .75rem; margin-bottom: .5rem; }
+.lc-plan { border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: .2rem; }
+.lc-plan.cheap { background: #eefaf3; border-color: #cdeedb; }
+.lc-plan.value { background: var(--sky-soft); border-color: transparent; }
+.lc-plan .l { font-size: .8rem; font-weight: 700; color: var(--text2); }
+.lc-plan .v { font-size: 1.6rem; font-weight: 700; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.lc-plan .v small { font-size: .8rem; font-weight: 500; color: var(--text2); margin-left: .25rem; }
+.lc-plan .s { font-size: .78rem; color: var(--muted); }
+.lc-plan ul { list-style: none; padding: 0; margin: .5rem 0 .2rem; border-top: 1px solid color-mix(in srgb, var(--text) 10%, transparent); }
+.lc-plan li { display: flex; justify-content: space-between; gap: .8rem; font-size: .82rem; margin: 0; padding: .35rem 0; }
+.lc-plan li b { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lc-plan details { margin-top: .3rem; }
+.lc-lang.cheap { background: #e8f7ee; color: #137a46; }
+@media (prefers-color-scheme: dark) { .lc-plan.cheap { background: #12271b; border-color: #1f4a31; } .lc-lang.cheap { background: #12271b; color: #7fdca6; } }

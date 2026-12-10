@@ -1,88 +1,676 @@
 {
   "sources": {
-    "renthub-pattaya": { "name": "RentHub 파타야 월세 아파트·หอพัก", "type": "listing", "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/พัทยา" },
-    "renthub-prachuap": { "name": "RentHub 프라추압(후아힌) 월세 아파트", "type": "listing", "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/ประจวบคีรีขันธ์" },
-    "dotproperty-jomtien": { "name": "Dot Property TH 좀티엔 콘도 임대", "type": "listing", "url": "https://www.dotproperty.co.th/condos-for-rent/chonburi/pattaya/jomtien" },
-    "dotproperty-huahin": { "name": "Dot Property TH 후아힌 콘도 임대", "type": "listing", "url": "https://www.dotproperty.co.th/condos-for-rent/prachuap-khiri-khan/hua-hin" },
-    "airbnb-jomtien": { "name": "Airbnb 좀티엔 30박 검색", "type": "listing", "url": "https://www.airbnb.com/s/Jomtien-Beach--Pattaya--Thailand/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=THB" },
-    "airbnb-huahin": { "name": "Airbnb 후아힌 30박 검색", "type": "listing", "url": "https://www.airbnb.com/s/Hua-Hin--Thailand/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=THB" },
-    "pantip-deposit": { "name": "Pantip 월세 보증금 관행 글", "type": "unofficial", "url": "https://pantip.com/topic/42596538" },
-    "pantip-huahin-6mo": { "name": "Pantip 후아힌 월세 숙소 글", "type": "unofficial", "url": "https://pantip.com/topic/33804639" },
-    "legardy-ocpb-2568": { "name": "Legardy 스커보(สคบ.) 2568 임대 고시 해설", "type": "guide", "url": "https://legardy.com/blogs/residential-lease-ocpb-2568-3-units-deposit-utility-law" },
-    "thairath-ocpb": { "name": "타이랏 스커보 전기요금 웃돈 금지 보도", "type": "official", "url": "https://www.thairath.co.th/news/politic/2946926" },
-    "posttoday-tariff": { "name": "포스트투데이 가정용 전기 누진 요금", "type": "official", "url": "https://www.posttoday.com/smart-city/746898" },
-    "pptv-tariff-2027": { "name": "PPTV 2027년 1~4월 전기요금", "type": "official", "url": "https://www.pptvhd36.com/wealth/economic/288051" },
-    "legardy-tm30": { "name": "Legardy TM30 신고 의무 문답", "type": "guide", "url": "https://legardy.com/free-qna/7454" },
-    "naewna-flood-0723": { "name": "내우나 파타야 침수 보도(2026-07-23)", "type": "unofficial", "url": "https://www.naewna.com/local/979019" },
-    "amarin-flood-0923": { "name": "아마린 파타야 침수 보도(2026-09-23)", "type": "unofficial", "url": "https://www.amarintv.com/news/social/558376" },
-    "amarin-drainage": { "name": "아마린 파타야 배수 사업 보도", "type": "unofficial", "url": "https://www.amarintv.com/news/social/562111" },
-    "amarin-jomtien-water": { "name": "아마린 좀티엔 해수 오염 보도", "type": "unofficial", "url": "https://www.amarintv.com/news/social/537192" },
-    "pattayamail-noise": { "name": "Pattaya Mail 좀티엔 소음 중재 보도", "type": "unofficial", "url": "https://www.pattayamail.com/news/pattaya-mediates-jomtien-nightlife-noise-complaints-as-operators-pledge-improvements-534691" },
-    "nation-huahin-flood": { "name": "The Nation 후아힌 침수 보도(2017)", "type": "unofficial", "url": "https://www.nationthailand.com/news/30332160" },
-    "fb-pattaya-room": { "name": "페이스북 ห้องเช่าพัทยาราคาถูก", "type": "unofficial", "url": "https://www.facebook.com/PattayaRoomForRent/" },
-    "fb-huahin-group": { "name": "페이스북 그룹 ห้องเช่า บ้านเช่า Pool Villas Huahin", "type": "unofficial", "url": "https://www.facebook.com/groups/994340334060552/" }
+    "renthub-pattaya": {
+      "name": "RentHub 파타야 월세 아파트·หอพัก",
+      "type": "listing",
+      "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/พัทยา"
+    },
+    "renthub-prachuap": {
+      "name": "RentHub 프라추압(후아힌) 월세 아파트",
+      "type": "listing",
+      "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/ประจวบคีรีขันธ์"
+    },
+    "dotproperty-jomtien": {
+      "name": "Dot Property TH 좀티엔 콘도 임대",
+      "type": "listing",
+      "url": "https://www.dotproperty.co.th/condos-for-rent/chonburi/pattaya/jomtien"
+    },
+    "dotproperty-huahin": {
+      "name": "Dot Property TH 후아힌 콘도 임대",
+      "type": "listing",
+      "url": "https://www.dotproperty.co.th/condos-for-rent/prachuap-khiri-khan/hua-hin"
+    },
+    "airbnb-jomtien": {
+      "name": "Airbnb 좀티엔 30박 검색",
+      "type": "listing",
+      "url": "https://www.airbnb.com/s/Jomtien-Beach--Pattaya--Thailand/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=THB"
+    },
+    "airbnb-huahin": {
+      "name": "Airbnb 후아힌 30박 검색",
+      "type": "listing",
+      "url": "https://www.airbnb.com/s/Hua-Hin--Thailand/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=THB"
+    },
+    "pantip-deposit": {
+      "name": "Pantip 월세 보증금 관행 글",
+      "type": "unofficial",
+      "url": "https://pantip.com/topic/42596538"
+    },
+    "pantip-huahin-6mo": {
+      "name": "Pantip 후아힌 월세 숙소 글",
+      "type": "unofficial",
+      "url": "https://pantip.com/topic/33804639"
+    },
+    "legardy-ocpb-2568": {
+      "name": "Legardy 스커보(สคบ.) 2568 임대 고시 해설",
+      "type": "guide",
+      "url": "https://legardy.com/blogs/residential-lease-ocpb-2568-3-units-deposit-utility-law"
+    },
+    "thairath-ocpb": {
+      "name": "타이랏 스커보 전기요금 웃돈 금지 보도",
+      "type": "official",
+      "url": "https://www.thairath.co.th/news/politic/2946926"
+    },
+    "posttoday-tariff": {
+      "name": "포스트투데이 가정용 전기 누진 요금",
+      "type": "official",
+      "url": "https://www.posttoday.com/smart-city/746898"
+    },
+    "pptv-tariff-2027": {
+      "name": "PPTV 2027년 1~4월 전기요금",
+      "type": "official",
+      "url": "https://www.pptvhd36.com/wealth/economic/288051"
+    },
+    "legardy-tm30": {
+      "name": "Legardy TM30 신고 의무 문답",
+      "type": "guide",
+      "url": "https://legardy.com/free-qna/7454"
+    },
+    "naewna-flood-0723": {
+      "name": "내우나 파타야 침수 보도(2026-07-23)",
+      "type": "unofficial",
+      "url": "https://www.naewna.com/local/979019"
+    },
+    "amarin-flood-0923": {
+      "name": "아마린 파타야 침수 보도(2026-09-23)",
+      "type": "unofficial",
+      "url": "https://www.amarintv.com/news/social/558376"
+    },
+    "amarin-drainage": {
+      "name": "아마린 파타야 배수 사업 보도",
+      "type": "unofficial",
+      "url": "https://www.amarintv.com/news/social/562111"
+    },
+    "amarin-jomtien-water": {
+      "name": "아마린 좀티엔 해수 오염 보도",
+      "type": "unofficial",
+      "url": "https://www.amarintv.com/news/social/537192"
+    },
+    "pattayamail-noise": {
+      "name": "Pattaya Mail 좀티엔 소음 중재 보도",
+      "type": "unofficial",
+      "url": "https://www.pattayamail.com/news/pattaya-mediates-jomtien-nightlife-noise-complaints-as-operators-pledge-improvements-534691"
+    },
+    "nation-huahin-flood": {
+      "name": "The Nation 후아힌 침수 보도(2017)",
+      "type": "unofficial",
+      "url": "https://www.nationthailand.com/news/30332160"
+    },
+    "fb-pattaya-room": {
+      "name": "페이스북 ห้องเช่าพัทยาราคาถูก",
+      "type": "unofficial",
+      "url": "https://www.facebook.com/PattayaRoomForRent/"
+    },
+    "fb-huahin-group": {
+      "name": "페이스북 그룹 ห้องเช่า บ้านเช่า Pool Villas Huahin",
+      "type": "unofficial",
+      "url": "https://www.facebook.com/groups/994340334060552/"
+    },
+    "pattayamail-songthaew": {
+      "name": "Pattaya Mail 썽태우 요금 인상 보도",
+      "type": "unofficial",
+      "url": "https://www.pattayamail.com/news/cost-burden-forces-pattaya-songthaew-fare-adjustment-to-15-20-baht-543326"
+    },
+    "dtac-711-sim": {
+      "name": "dtac 세븐일레븐 선불 심카드 49바트",
+      "type": "official",
+      "url": "https://www.true.th/en/promotion/prepaid/sim-dtac-seven-eleven"
+    },
+    "chillpainai-greenbus": {
+      "name": "ชิลไปไหน 후아힌 녹색 썽태우 요금(태국관광청 자료)",
+      "type": "guide",
+      "url": "https://chillpainai.com/scoop/16065"
+    },
+    "posttoday-foodprice": {
+      "name": "포스트투데이 방콕 실롬 음식값 14년 조사",
+      "type": "stat",
+      "url": "https://www.posttoday.com/smart-sme/743305"
+    },
+    "wongnai-pattaya-khaokaeng": {
+      "name": "Wongnai 파타야 덮밥집 ข้าวแกง อิ่ม แกงใต้",
+      "type": "listing",
+      "url": "https://www.wongnai.com/restaurants/1745896YH"
+    },
+    "wongnai-huahin-kaprao": {
+      "name": "Wongnai 후아힌 ฤกษ์กินหัวหิน 메뉴",
+      "type": "listing",
+      "url": "https://www.wongnai.com/delivery/businesses/3459484Pj/order"
+    }
   },
   "regions": {
     "pattaya-jomtien": {
       "localRent": {
-        "studio": { "low": 2500, "median": 7250, "high": 25000, "n": 14, "currency": "THB", "src": "renthub-pattaya", "date": "2026-12-10", "check": "page", "note": "좀티엔·텝쁘라싯·프라탐낙 월세 아파트(에어컨·가구), 월세 범위 하단 기준. 1개월 계약가는 6건 중앙값 10,750. 콘도(Dot Property, 장기 계약)는 스튜디오 중앙값 13,000·1베드 18,000" }
+        "studio": {
+          "low": 2500,
+          "median": 7250,
+          "high": 25000,
+          "n": 14,
+          "currency": "THB",
+          "src": "renthub-pattaya",
+          "date": "2026-12-10",
+          "check": "page",
+          "note": "좀티엔·텝쁘라싯·프라탐낙 월세 아파트(에어컨·가구), 월세 범위 하단 기준. 1개월 계약가는 6건 중앙값 10,750. 콘도(Dot Property, 장기 계약)는 스튜디오 중앙값 13,000·1베드 18,000"
+        }
       },
-      "vsBig": { "text": "로컬 월세 아파트 1개월 계약가(중앙값 10,750바트)는 Airbnb 1월 30박(집 전체, 1베드 이하, 중앙값 38,678바트)보다 약 72%, 6월(23,955바트)보다 약 55% 싸다.", "src": "airbnb-jomtien", "check": "page" },
-      "terms": { "deposit": "월세 아파트는 보증금 1개월 또는 5,000~8,000바트 정액에 선불 1개월. 콘도는 보증금 2개월+선불 1개월. 법정 상한은 합계 3개월(3호실 이상 사업자)", "minStay": "월세 아파트 6곳이 1개월 계약 가능(장기보다 10~58% 비쌈). 콘도는 대부분 6개월~1년", "utilities": "건물 전기 5~9바트/หน่วย(중앙값 7.5), 수도 25~40바트/หน่วย 또는 월 정액 200~400, 인터넷 대부분 포함", "src": "renthub-pattaya" },
+      "vsBig": {
+        "text": "로컬 월세 아파트 1개월 계약가(중앙값 10,750바트)는 Airbnb 1월 30박(집 전체, 1베드 이하, 중앙값 38,678바트)보다 약 72%, 6월(23,955바트)보다 약 55% 싸다.",
+        "src": "airbnb-jomtien",
+        "check": "page"
+      },
+      "terms": {
+        "deposit": "월세 아파트는 보증금 1개월 또는 5,000~8,000바트 정액에 선불 1개월. 콘도는 보증금 2개월+선불 1개월. 법정 상한은 합계 3개월(3호실 이상 사업자)",
+        "minStay": "월세 아파트 6곳이 1개월 계약 가능(장기보다 10~58% 비쌈). 콘도는 대부분 6개월~1년",
+        "utilities": "건물 전기 5~9바트/หน่วย(중앙값 7.5), 수도 25~40바트/หน่วย 또는 월 정액 200~400, 인터넷 대부분 포함",
+        "src": "renthub-pattaya"
+      },
       "channels": [
-        { "kind": "local", "name": "RentHub.in.th 월세 아파트", "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/พัทยา", "lang": "th", "how": "월세 230건. 매물마다 1·3·6개월 계약 가격이 따로 있다. 전화·LINE으로 연락하며 영어판도 있다", "src": "renthub-pattaya" },
-        { "kind": "local", "name": "Dot Property TH 좀티엔 콘도", "url": "https://www.dotproperty.co.th/condos-for-rent/chonburi/pattaya/jomtien", "lang": "th", "how": "6,082건. 중개사 매물이 많고 6개월~1년 계약 위주", "src": "dotproperty-jomtien" },
-        { "kind": "local", "name": "페이스북 ห้องเช่าพัทยาราคาถูก", "url": "https://www.facebook.com/PattayaRoomForRent/", "lang": "th", "how": "싼 월세 방 소개 페이지. 로그인한 뒤 메신저로 연락", "src": "fb-pattaya-room" },
-        { "kind": "local", "name": "Pantip 질문 글", "url": "https://pantip.com", "lang": "th", "how": "ห้องเช่ารายเดือน 질문 글에 현지인 댓글로 시세·주의점이 오간다", "src": "pantip-deposit" },
-        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.com", "lang": "en", "how": "30박 월간 할인. 계약·보증금 없음, 공과금 포함", "src": "airbnb-jomtien" }
+        {
+          "kind": "local",
+          "name": "RentHub.in.th 월세 아파트",
+          "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/พัทยา",
+          "lang": "th",
+          "how": "월세 230건. 매물마다 1·3·6개월 계약 가격이 따로 있다. 전화·LINE으로 연락하며 영어판도 있다",
+          "src": "renthub-pattaya"
+        },
+        {
+          "kind": "local",
+          "name": "Dot Property TH 좀티엔 콘도",
+          "url": "https://www.dotproperty.co.th/condos-for-rent/chonburi/pattaya/jomtien",
+          "lang": "th",
+          "how": "6,082건. 중개사 매물이 많고 6개월~1년 계약 위주",
+          "src": "dotproperty-jomtien"
+        },
+        {
+          "kind": "local",
+          "name": "페이스북 ห้องเช่าพัทยาราคาถูก",
+          "url": "https://www.facebook.com/PattayaRoomForRent/",
+          "lang": "th",
+          "how": "싼 월세 방 소개 페이지. 로그인한 뒤 메신저로 연락",
+          "src": "fb-pattaya-room"
+        },
+        {
+          "kind": "local",
+          "name": "Pantip 질문 글",
+          "url": "https://pantip.com",
+          "lang": "th",
+          "how": "ห้องเช่ารายเดือน 질문 글에 현지인 댓글로 시세·주의점이 오간다",
+          "src": "pantip-deposit"
+        },
+        {
+          "kind": "big",
+          "name": "Airbnb",
+          "url": "https://www.airbnb.com",
+          "lang": "en",
+          "how": "30박 월간 할인. 계약·보증금 없음, 공과금 포함",
+          "src": "airbnb-jomtien"
+        }
       ],
       "areas": [
-        { "name": "텝쁘라싯 도로·왓분(분깐짜나)·차이야픽", "text": "해변 안쪽에 3,400~9,500바트 월세 아파트가 몰려 있다", "good": true, "src": "renthub-pattaya" },
-        { "name": "프라탐낙 언덕", "text": "콘도 1베드 12,000~20,000바트. 매물 설명은 조용하다고 소개한다", "good": true, "src": "dotproperty-jomtien" },
-        { "name": "철길 도로·카오탈로·파타야 3번 도로", "text": "2026년 7·9월 폭우 때 최대 약 1m 침수. 싼 방이 많지만 우기에는 피하는 게 좋다", "good": false, "src": "amarin-flood-0923" },
-        { "name": "좀티엔 해변 도로", "text": "2026-02 콘도 주민들의 유흥업소 소음 민원으로 시장 중재. 같은 달 오수 방류로 바닷물이 검게 변했다가 시가 정상화를 발표", "good": false, "src": "pattayamail-noise" }
+        {
+          "name": "텝쁘라싯 도로·왓분(분깐짜나)·차이야픽",
+          "text": "해변 안쪽에 3,400~9,500바트 월세 아파트가 몰려 있다",
+          "good": true,
+          "src": "renthub-pattaya"
+        },
+        {
+          "name": "프라탐낙 언덕",
+          "text": "콘도 1베드 12,000~20,000바트. 매물 설명은 조용하다고 소개한다",
+          "good": true,
+          "src": "dotproperty-jomtien"
+        },
+        {
+          "name": "철길 도로·카오탈로·파타야 3번 도로",
+          "text": "2026년 7·9월 폭우 때 최대 약 1m 침수. 싼 방이 많지만 우기에는 피하는 게 좋다",
+          "good": false,
+          "src": "amarin-flood-0923"
+        },
+        {
+          "name": "좀티엔 해변 도로",
+          "text": "2026-02 콘도 주민들의 유흥업소 소음 민원으로 시장 중재. 같은 달 오수 방류로 바닷물이 검게 변했다가 시가 정상화를 발표",
+          "good": false,
+          "src": "pattayamail-noise"
+        }
       ],
       "tips": [
-        { "text": "계약 전에 'ค่าไฟคิดตามจริงไหม'(전기 실비로 받나)를 물어본다. 건물 단가는 공식 평균의 약 2배다", "src": "thairath-ocpb" },
-        { "text": "방을 보지 않고 예약금을 보내지 말고 직접 가서 본다", "src": "pantip-deposit" },
-        { "text": "시 배수 시설은 시간당 70㎜까지 감당한다. 우기에는 저지대 1층을 피한다", "src": "amarin-drainage" }
-      ]
+        {
+          "text": "계약 전에 'ค่าไฟคิดตามจริงไหม'(전기 실비로 받나)를 물어본다. 건물 단가는 공식 평균의 약 2배다",
+          "src": "thairath-ocpb"
+        },
+        {
+          "text": "방을 보지 않고 예약금을 보내지 말고 직접 가서 본다",
+          "src": "pantip-deposit"
+        },
+        {
+          "text": "시 배수 시설은 시간당 70㎜까지 감당한다. 우기에는 저지대 1층을 피한다",
+          "src": "amarin-drainage"
+        }
+      ],
+      "budget": {
+        "cheapest": {
+          "total": 7471,
+          "currency": "THB",
+          "items": [
+            {
+              "label": "선풍기 방(ติ๋ม อพาร์ทเม้นต์)",
+              "value": 2600,
+              "src": "renthub-pattaya"
+            },
+            {
+              "label": "전기 100หน่วย×7(가정)",
+              "value": 700,
+              "src": "renthub-pattaya"
+            },
+            {
+              "label": "수도 3หน่วย×25(가정)",
+              "value": 75,
+              "src": "renthub-pattaya"
+            },
+            {
+              "label": "데이터 dtac 49바트×4",
+              "value": 196,
+              "src": "dtac-711-sim"
+            },
+            {
+              "label": "썽태우 60회×15",
+              "value": 900,
+              "src": "pattayamail-songthaew"
+            },
+            {
+              "label": "식비 하루 2끼×50(파타야 매장 덮밥)",
+              "value": 3000,
+              "src": "wongnai-pattaya-khaokaeng"
+            }
+          ],
+          "note": "식비는 현지 가게 1곳 실측 가격, 하루 2끼. 보증금 제외"
+        },
+        "value": {
+          "total": 12846,
+          "currency": "THB",
+          "items": [
+            {
+              "label": "에어컨 스튜디오 1개월 계약(เพชรรุ่งเรืองพัทยา)",
+              "value": 6500,
+              "src": "renthub-pattaya"
+            },
+            {
+              "label": "전기 250หน่วย×5(가정)",
+              "value": 1250,
+              "src": "renthub-pattaya"
+            },
+            {
+              "label": "수도 최소",
+              "value": 100,
+              "src": "renthub-pattaya"
+            },
+            {
+              "label": "인터넷",
+              "value": 200,
+              "src": "renthub-pattaya"
+            },
+            {
+              "label": "관리비",
+              "value": 700,
+              "src": "renthub-pattaya"
+            },
+            {
+              "label": "데이터",
+              "value": 196,
+              "src": "dtac-711-sim"
+            },
+            {
+              "label": "썽태우",
+              "value": 900,
+              "src": "pattayamail-songthaew"
+            },
+            {
+              "label": "식비 하루 2끼×50(파타야 매장 덮밥)",
+              "value": 3000,
+              "src": "wongnai-pattaya-khaokaeng"
+            }
+          ],
+          "note": "식비는 현지 가게 1곳 실측 가격, 하루 2끼. 보증금 제외"
+        },
+        "picks": [
+          {
+            "name": "ติ๋ม อพาร์ทเม้นต์ (นาเกลือ)",
+            "kind": "cheapest",
+            "monthly": 2600,
+            "url": "https://www.renthub.in.th/ติ๋ม-อพาร์ทเม้นต์",
+            "how": "선풍기 방. RentHub에 적힌 전화·LINE으로 연락. 장기 기준",
+            "src": "renthub-pattaya"
+          },
+          {
+            "name": "สุวรรณีเพลส (ซ.สุขุมวิท 69)",
+            "kind": "cheapest",
+            "monthly": 2800,
+            "url": "https://www.renthub.in.th/สุวรรณีเพลส",
+            "how": "에어컨. 보증금 1개월, 선불 없음",
+            "src": "renthub-pattaya"
+          },
+          {
+            "name": "พบสุข อพาร์ทเม้นท์ (พัทยาใต้)",
+            "kind": "cheapest",
+            "monthly": 3100,
+            "url": "https://www.renthub.in.th/พบสุข-อพาร์ทเม้นท์",
+            "how": "선풍기. 보증금 5,000 + 선불 1개월, 전기 5바트",
+            "src": "renthub-pattaya"
+          },
+          {
+            "name": "เพชรรุ่งเรืองพัทยา (ถ.เทพประสิทธิ์)",
+            "kind": "value",
+            "monthly": 6500,
+            "url": "https://www.renthub.in.th/เพชรรุ่งเรืองพัทยา",
+            "how": "1개월 계약 가능. 전기 5바트, 관리비 700",
+            "src": "renthub-pattaya"
+          },
+          {
+            "name": "ตะวัน เรสซิเดนท์ (จอมเทียนสาย 1)",
+            "kind": "value",
+            "monthly": 9500,
+            "url": "https://www.renthub.in.th/ตะวัน-เรสซิเดนท์",
+            "how": "1개월 계약 9,500(6개월이면 7,500). WhatsApp 있음",
+            "src": "renthub-pattaya"
+          }
+        ]
+      }
     },
     "hua-hin": {
       "localRent": {
-        "studio": { "low": 2500, "median": 6650, "high": 12000, "n": 16, "currency": "THB", "src": "renthub-prachuap", "date": "2026-12-10", "check": "page", "note": "후아힌 시내·농깨 월세 아파트, 월세 범위 하단 기준. 콘도(Dot Property)는 1베드 중앙값 20,000" }
+        "studio": {
+          "low": 2500,
+          "median": 6650,
+          "high": 12000,
+          "n": 16,
+          "currency": "THB",
+          "src": "renthub-prachuap",
+          "date": "2026-12-10",
+          "check": "page",
+          "note": "후아힌 시내·농깨 월세 아파트, 월세 범위 하단 기준. 콘도(Dot Property)는 1베드 중앙값 20,000"
+        }
       },
-      "vsBig": { "text": "로컬 1개월 계약가(12,000바트, 표본 2건)는 Airbnb 1월 30박(집 전체, 1베드 이하, 중앙값 31,812바트)보다 약 62% 싸다. 표본이 적어 근거가 약하다.", "src": "airbnb-huahin", "check": "page" },
-      "terms": { "deposit": "보증금 1개월 또는 2,000~10,000바트 정액, 선불 1개월이 대부분", "minStay": "1개월 계약을 명시한 곳은 2곳뿐. 현지 글에 따르면 집주인 다수가 6개월 이상을 원한다(2015년 글)", "utilities": "건물 전기 6~10바트/หน่วย(중앙값 8), 수도는 월 정액 100~300 또는 단위제", "src": "renthub-prachuap" },
+      "vsBig": {
+        "text": "로컬 1개월 계약가(12,000바트, 표본 2건)는 Airbnb 1월 30박(집 전체, 1베드 이하, 중앙값 31,812바트)보다 약 62% 싸다. 표본이 적어 근거가 약하다.",
+        "src": "airbnb-huahin",
+        "check": "page"
+      },
+      "terms": {
+        "deposit": "보증금 1개월 또는 2,000~10,000바트 정액, 선불 1개월이 대부분",
+        "minStay": "1개월 계약을 명시한 곳은 2곳뿐. 현지 글에 따르면 집주인 다수가 6개월 이상을 원한다(2015년 글)",
+        "utilities": "건물 전기 6~10바트/หน่วย(중앙값 8), 수도는 월 정액 100~300 또는 단위제",
+        "src": "renthub-prachuap"
+      },
       "channels": [
-        { "kind": "local", "name": "RentHub.in.th 프라추압", "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/ประจวบคีรีขันธ์", "lang": "th", "how": "월세 113건(후아힌 군 91건). 전화·LINE으로 연락", "src": "renthub-prachuap" },
-        { "kind": "local", "name": "Dot Property TH 후아힌 콘도", "url": "https://www.dotproperty.co.th/condos-for-rent/prachuap-khiri-khan/hua-hin", "lang": "th", "how": "1,636건. 장기 계약 위주", "src": "dotproperty-huahin" },
-        { "kind": "local", "name": "페이스북 그룹 ห้องเช่า บ้านเช่า Pool Villas Huahin", "url": "https://www.facebook.com/groups/994340334060552/", "lang": "th", "how": "방·집 임대 글 모음. 로그인 필요", "src": "fb-huahin-group" },
-        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.com", "lang": "en", "how": "30박 월간 할인", "src": "airbnb-huahin" }
+        {
+          "kind": "local",
+          "name": "RentHub.in.th 프라추압",
+          "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/ประจวบคีรีขันธ์",
+          "lang": "th",
+          "how": "월세 113건(후아힌 군 91건). 전화·LINE으로 연락",
+          "src": "renthub-prachuap"
+        },
+        {
+          "kind": "local",
+          "name": "Dot Property TH 후아힌 콘도",
+          "url": "https://www.dotproperty.co.th/condos-for-rent/prachuap-khiri-khan/hua-hin",
+          "lang": "th",
+          "how": "1,636건. 장기 계약 위주",
+          "src": "dotproperty-huahin"
+        },
+        {
+          "kind": "local",
+          "name": "페이스북 그룹 ห้องเช่า บ้านเช่า Pool Villas Huahin",
+          "url": "https://www.facebook.com/groups/994340334060552/",
+          "lang": "th",
+          "how": "방·집 임대 글 모음. 로그인 필요",
+          "src": "fb-huahin-group"
+        },
+        {
+          "kind": "big",
+          "name": "Airbnb",
+          "url": "https://www.airbnb.com",
+          "lang": "en",
+          "how": "30박 월간 할인",
+          "src": "airbnb-huahin"
+        }
       ],
       "areas": [
-        { "name": "후아힌 94골목(บ่อนไก่)", "text": "신축 월세 아파트가 몰려 있다(6,800~15,000바트)", "good": true, "src": "renthub-prachuap" },
-        { "name": "후아힌 88골목·철도 서쪽 마을", "text": "가장 싼 방(2,500~5,500바트)이 모여 있다", "good": true, "src": "renthub-prachuap" },
-        { "name": "후아힌 102·112골목, 마켓빌리지 앞 펫까셈 도로", "text": "상습 침수 지역. 102골목 주택단지가 50~80㎝ 잠겼다(2017년 보도)", "good": false, "src": "nation-huahin-flood" }
+        {
+          "name": "후아힌 94골목(บ่อนไก่)",
+          "text": "신축 월세 아파트가 몰려 있다(6,800~15,000바트)",
+          "good": true,
+          "src": "renthub-prachuap"
+        },
+        {
+          "name": "후아힌 88골목·철도 서쪽 마을",
+          "text": "가장 싼 방(2,500~5,500바트)이 모여 있다",
+          "good": true,
+          "src": "renthub-prachuap"
+        },
+        {
+          "name": "후아힌 102·112골목, 마켓빌리지 앞 펫까셈 도로",
+          "text": "상습 침수 지역. 102골목 주택단지가 50~80㎝ 잠겼다(2017년 보도)",
+          "good": false,
+          "src": "nation-huahin-flood"
+        }
       ],
       "tips": [
-        { "text": "입주 때 보통 3개월분(선불 1 + 보증금 2, 또는 선불 1·보증금 1·예약금 1)을 낸다", "src": "pantip-deposit" }
-      ]
+        {
+          "text": "입주 때 보통 3개월분(선불 1 + 보증금 2, 또는 선불 1·보증금 1·예약금 1)을 낸다",
+          "src": "pantip-deposit"
+        }
+      ],
+      "budget": {
+        "cheapest": {
+          "total": 8696,
+          "currency": "THB",
+          "items": [
+            {
+              "label": "방(เดอะ สเปซ หัวหิน)",
+              "value": 3000,
+              "src": "renthub-prachuap"
+            },
+            {
+              "label": "전기 100หน่วย×8(가정)",
+              "value": 800,
+              "src": "renthub-prachuap"
+            },
+            {
+              "label": "수도 정액",
+              "value": 200,
+              "src": "renthub-prachuap"
+            },
+            {
+              "label": "데이터",
+              "value": 196,
+              "src": "dtac-711-sim"
+            },
+            {
+              "label": "녹색 썽태우 60회×15",
+              "value": 900,
+              "src": "chillpainai-greenbus"
+            },
+            {
+              "label": "식비 하루 2끼×60(후아힌 까파오)",
+              "value": 3600,
+              "src": "wongnai-huahin-kaprao"
+            }
+          ],
+          "note": "식비는 현지 가게 1곳 실측 가격, 하루 2끼. 보증금 제외"
+        },
+        "value": {
+          "total": 18646,
+          "currency": "THB",
+          "items": [
+            {
+              "label": "스튜디오 1개월 계약(Blue Horizon)",
+              "value": 12000,
+              "src": "renthub-prachuap"
+            },
+            {
+              "label": "전기 250หน่วย×7(가정)",
+              "value": 1750,
+              "src": "renthub-prachuap"
+            },
+            {
+              "label": "수도 정액",
+              "value": 200,
+              "src": "renthub-prachuap"
+            },
+            {
+              "label": "데이터",
+              "value": 196,
+              "src": "dtac-711-sim"
+            },
+            {
+              "label": "녹색 썽태우 60회×15",
+              "value": 900,
+              "src": "chillpainai-greenbus"
+            },
+            {
+              "label": "식비 하루 2끼×60(후아힌 까파오)",
+              "value": 3600,
+              "src": "wongnai-huahin-kaprao"
+            }
+          ],
+          "note": "식비는 현지 가게 1곳 실측 가격, 하루 2끼. 보증금 제외"
+        },
+        "picks": [
+          {
+            "name": "เลิศกิจแมนชั่น (ซ.หัวหิน 6)",
+            "kind": "cheapest",
+            "monthly": 2500,
+            "url": "https://www.renthub.in.th/เลิศกิจแมนชั่น-หัวหิน",
+            "how": "에어컨·가구. 조건은 전화 문의",
+            "src": "renthub-prachuap"
+          },
+          {
+            "name": "เดอะ สเปซ หัวหิน",
+            "kind": "cheapest",
+            "monthly": 3000,
+            "url": "https://www.renthub.in.th/เดอะ-สเปซ-หัวหิน",
+            "how": "보증금 1개월 + 선불 1개월",
+            "src": "renthub-prachuap"
+          },
+          {
+            "name": "Blue Horizon (농깨)",
+            "kind": "value",
+            "monthly": 12000,
+            "url": "https://www.renthub.in.th/blue-horizon",
+            "how": "1개월 계약 가능. 보증금 2개월",
+            "src": "renthub-prachuap"
+          },
+          {
+            "name": "ยูอาร์ เดอะ ไพรเวท (ซ.94)",
+            "kind": "value",
+            "monthly": 12000,
+            "url": "https://www.renthub.in.th/ยูอาร์-เดอะ-ไพรเวท-หัวหิน--3c8e050a",
+            "how": "1개월 계약 가능. 1베드 30㎡",
+            "src": "renthub-prachuap"
+          }
+        ]
+      }
     }
   },
   "country": {
     "TH": {
       "tips": [
-        { "text": "스커보(สคบ.) 2568 고시(2025-09-04 시행): 3호실 이상 임대 사업자는 전기·수도 요금에 이윤을 붙일 수 없고, 보증금과 선불 합계 3개월 이하, 퇴거 후 7일 안에 보증금을 돌려줘야 한다", "src": "legardy-ocpb-2568" },
-        { "text": "1~2채만 빌려주는 개인 콘도 주인에게는 이 고시가 적용되지 않는다(민법만 적용)", "src": "legardy-ocpb-2568" },
-        { "text": "외국인 입주 24시간 안에 집주인이 이민국에 TM30을 신고한다. 여권·비자 면 사본을 준다", "src": "legardy-tm30" },
-        { "text": "'태국 여성만' 받는 방처럼 외국인을 받지 않는 월세 방도 있다", "src": "renthub-pattaya" }
+        {
+          "text": "스커보(สคบ.) 2568 고시(2025-09-04 시행): 3호실 이상 임대 사업자는 전기·수도 요금에 이윤을 붙일 수 없고, 보증금과 선불 합계 3개월 이하, 퇴거 후 7일 안에 보증금을 돌려줘야 한다",
+          "src": "legardy-ocpb-2568"
+        },
+        {
+          "text": "1~2채만 빌려주는 개인 콘도 주인에게는 이 고시가 적용되지 않는다(민법만 적용)",
+          "src": "legardy-ocpb-2568"
+        },
+        {
+          "text": "외국인 입주 24시간 안에 집주인이 이민국에 TM30을 신고한다. 여권·비자 면 사본을 준다",
+          "src": "legardy-tm30"
+        },
+        {
+          "text": "'태국 여성만' 받는 방처럼 외국인을 받지 않는 월세 방도 있다",
+          "src": "renthub-pattaya"
+        }
       ],
       "costs": [
-        { "label": "가정용 전기 평균 단가(2027년 1~4월)", "value": 3.86, "unit": "THB/kWh", "src": "pptv-tariff-2027", "date": "2026-11-30", "check": "page" },
-        { "label": "가정용 전기 처음 200หน่วย 상한", "value": 3, "unit": "THB/kWh", "src": "posttoday-tariff", "date": "2026-08-13", "check": "page" },
-        { "label": "좀티엔 월세 아파트 전기 단가 중앙값", "value": 7.5, "unit": "THB/kWh", "src": "renthub-pattaya", "date": "2026-12-10", "check": "page" },
-        { "label": "후아힌 월세 아파트 전기 단가 중앙값", "value": 8, "unit": "THB/kWh", "src": "renthub-prachuap", "date": "2026-12-10", "check": "page" }
+        {
+          "label": "가정용 전기 평균 단가(2027년 1~4월)",
+          "value": 3.86,
+          "unit": "THB/kWh",
+          "src": "pptv-tariff-2027",
+          "date": "2026-11-30",
+          "check": "page"
+        },
+        {
+          "label": "가정용 전기 처음 200หน่วย 상한",
+          "value": 3,
+          "unit": "THB/kWh",
+          "src": "posttoday-tariff",
+          "date": "2026-08-13",
+          "check": "page"
+        },
+        {
+          "label": "좀티엔 월세 아파트 전기 단가 중앙값",
+          "value": 7.5,
+          "unit": "THB/kWh",
+          "src": "renthub-pattaya",
+          "date": "2026-12-10",
+          "check": "page"
+        },
+        {
+          "label": "후아힌 월세 아파트 전기 단가 중앙값",
+          "value": 8,
+          "unit": "THB/kWh",
+          "src": "renthub-prachuap",
+          "date": "2026-12-10",
+          "check": "page"
+        },
+        {
+          "label": "dtac 선불 데이터 3GB·7일",
+          "value": 49,
+          "unit": "THB/7일",
+          "src": "dtac-711-sim",
+          "date": "2026-12-10",
+          "check": "page"
+        },
+        {
+          "label": "파타야 썽태우 요금(하한)",
+          "value": 15,
+          "unit": "THB/회",
+          "src": "pattayamail-songthaew",
+          "date": "2026-04-11",
+          "check": "page"
+        },
+        {
+          "label": "방콕 도심 덮밥·주문 요리 평균",
+          "value": 65,
+          "unit": "THB/접시",
+          "src": "posttoday-foodprice",
+          "date": "2026-06-03",
+          "check": "page"
+        },
+        {
+          "label": "후아힌 녹색 썽태우 기본",
+          "value": 15,
+          "unit": "THB/회",
+          "src": "chillpainai-greenbus",
+          "date": "2026-12-10",
+          "check": "page"
+        },
+        {
+          "label": "파타야 덮밥(반찬 1개, 매장)",
+          "value": 50,
+          "unit": "THB/접시",
+          "src": "wongnai-pattaya-khaokaeng",
+          "date": "2026-12-10",
+          "check": "page"
+        },
+        {
+          "label": "후아힌 팟까파오",
+          "value": 60,
+          "unit": "THB/접시",
+          "src": "wongnai-huahin-kaprao",
+          "date": "2026-12-10",
+          "check": "page"
+        }
       ]
     }
   }
