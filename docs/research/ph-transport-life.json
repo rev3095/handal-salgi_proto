@@ -1,0 +1,152 @@
+{
+  "sources": {
+    "suroy-getting-around-cebu": { "name": "Suroy.ph 세부 교통 안내", "type": "guide", "url": "https://suroy.ph/getting-around-cebu/" },
+    "suroy-trike-fares": { "name": "Suroy.ph 트라이시클·habal-habal 요금", "type": "guide", "url": "https://suroy.ph/tricycle-habal-habal-fares-philippines/" },
+    "suroy-rental-cebu": { "name": "Suroy.ph 세부 차량·오토바이 대여와 면허", "type": "guide", "url": "https://suroy.ph/car-motorbike-rental-cebu/" },
+    "suroy-food-cebu": { "name": "Suroy.ph 세부 하루 ₱500 식비", "type": "guide", "url": "https://suroy.ph/cebu-food-budget-500-a-day/" },
+    "suroy-dgt-gateway": { "name": "Suroy.ph 두마게테–남부 세부 연결", "type": "guide", "url": "https://suroy.ph/dumaguete-gateway-south-cebu/" },
+    "suroy-sea-loop": { "name": "Suroy.ph 비사야 바닷길(세부·보홀·시키호르·두마게테)", "type": "guide", "url": "https://suroy.ph/visayas-sea-loop-cebu-bohol-siquijor-dumaguete/" },
+    "suroy-iloilo-bacolod-ferry": { "name": "Suroy.ph 일로일로–바콜로드 배편", "type": "guide", "url": "https://suroy.ph/iloilo-to-bacolod-ferry-schedule-fare-roro/" },
+    "suroy-iloilo-airport": { "name": "Suroy.ph 일로일로 공항 안내", "type": "guide", "url": "https://suroy.ph/iloilo-international-airport-guide/" },
+    "suroy-cebu-power": { "name": "Suroy.ph 세부 12월 전력 전망", "type": "guide", "url": "https://suroy.ph/cebu-power-supply-december-2026-brownout-outlook/" },
+    "suroy-tipping": { "name": "Suroy.ph 필리핀 팁 문화", "type": "guide", "url": "https://suroy.ph/tipping-in-the-philippines/" },
+    "suroy-cash": { "name": "Suroy.ph 현금·카드·GCash", "type": "guide", "url": "https://suroy.ph/cash-cards-gcash-philippines-travel/" },
+    "suroy-sim": { "name": "Suroy.ph SIM·eSIM 안내", "type": "guide", "url": "https://suroy.ph/philippine-sim-esim-guide/" },
+    "suroy-haggle": { "name": "Suroy.ph 세부아노 흥정 표현", "type": "guide", "url": "https://suroy.ph/haggling-in-bisaya-cebu-market-phrases/" },
+    "sunstar-fare-sept28": { "name": "SunStar 세부 9월 28일 대중교통 요금 인상", "type": "official", "url": "https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28" },
+    "sunstar-cbrt-free": { "name": "SunStar 세부 BRT 무료 운행", "type": "official", "url": "https://www.sunstar.com.ph/cebu/cbrt-offers-free-rides-for-1-year-as-initial-operations-begin-march-13" },
+    "sunstar-davao-bus-delay": { "name": "SunStar 다바오 버스 사업 연기", "type": "official", "url": "https://www.sunstar.com.ph/davao/davao-bus-project-rollout-pushed-to-2027-amid-land-delays" },
+    "sunstar-dibs-tracker": { "name": "SunStar 다바오 임시 버스 위치 조회", "type": "official", "url": "https://www.sunstar.com.ph/davao/dc-bus-tracker-app-goes-live" },
+    "gma-dibs-permit": { "name": "GMA 다바오 무료 버스 허가 연장", "type": "official", "url": "https://www.gmanetwork.com/news/topstories/regions/1011209/ltfrb-extends-permits-for-10-davao-free-ride-buses-until-2027/story/" },
+    "gma-dgt-trike": { "name": "GMA 두마게테 트라이시클 요금 인상 요구", "type": "official", "url": "https://www.gmanetwork.com/regionaltv/news/113282/p5-increase-in-tricycle-fare-in-dumaguete-city-sought/story" },
+    "sunstar-davao-trike": { "name": "SunStar 다바오 트라이시클 기본요금 인상 요구", "type": "official", "url": "https://www.sunstar.com.ph/davao/davao-city-trike-group-seeks-p20-minimum-fare" },
+    "tribune-maxim-fares": { "name": "Daily Tribune Maxim 차량 요금", "type": "official", "url": "https://tribune.net.ph/2026/09/04/maxim-sets-new-car-fares-in-four-cities" },
+    "dg-iloilo-airport-taxi": { "name": "Daily Guardian 일로일로 공항 택시 고정요금 논란", "type": "official", "url": "https://dailyguardian.com.ph/fair-fare-ilonggos-divided-on-unmetered-taxi-fares-to-iloilo-airport" },
+    "dg-iloilo-airport-p50": { "name": "Daily Guardian 일로일로 공항 ₱50 추가금 논란", "type": "official", "url": "https://www.dailyguardian.com.ph/blog/fare-flap-p50-add-on-on-taxis-ride-hailing-cars-at-iloilo-airport-under-scrutiny" },
+    "sunstar-davao-cab": { "name": "SunStar 다바오 공항 택시 바가지 경고", "type": "official", "url": "https://www.sunstar.com.ph/davao/davao-city-mayor-duterte-warns-drivers-over-cab-fare-abuses" },
+    "pamasahe-bcd-dgt": { "name": "Pamasahe 바콜로드–두마게테 Ceres 운임", "type": "guide", "url": "https://pamasahe.com/routes/bacolod-dumaguete-mabinay-ceres-liner-bus-schedule-fares" },
+    "jaba-bacolod": { "name": "JABA Transport 바콜로드 오토바이 대여 요금표", "type": "listing", "url": "https://sites.google.com/jabatransport.com/bacolodcarrental/motorcycles-rate" },
+    "v12-dgt": { "name": "V12 Rent a Bike 두마게테 이용 후기", "type": "unofficial", "url": "https://wanderlog.com/place/details/10217027/v12-rent-a-bike" },
+    "dumaguete-com-trike": { "name": "Dumaguete.com 트라이시클 요금", "type": "guide", "url": "https://dumaguete.com/?p=1420" },
+    "sunstar-veco-aug": { "name": "SunStar Visayan Electric 8월 요금", "type": "official", "url": "https://www.sunstar.com.ph/cebu/visayan-electric-residential-rate-climbs-for-fifth-straight-month" },
+    "tribune-iloilo-negros-power": { "name": "Daily Tribune 일로일로·네그로스 11월 전기요금", "type": "official", "url": "https://tribune.net.ph/2026/12/03/iloilo-central-negros-households-get-november-bill-relief" },
+    "davao-vru": { "name": "다바오시 VRU 흡연·주류 조례 안내", "type": "official", "url": "https://davaocity.gov.ph/peace-and-order/vru-reminds-public-anew-to-follow-anti-smoking-liquor-ban-ordinances/" },
+    "sunstar-davao-liquor": { "name": "SunStar 다바오 흡연·주류 조례 단속", "type": "official", "url": "https://www.sunstar.com.ph/davao/nearly-4000-anti-smoking-liquor-code-violations-cited-in-h1-2026" },
+    "sunstar-davao-light": { "name": "SunStar Davao Light 10~11월 요금", "type": "official", "url": "https://www.sunstar.com.ph/davao/davao-light-power-rate-rises-to-p1333kwh-for-oct-nov-2026" },
+    "sunstar-cebu-flood": { "name": "SunStar 세부 시내 11곳 침수", "type": "official", "url": "https://www.sunstar.com.ph/cebu/heavy-rains-flood-11-cebu-city-areas-expose-drainage-woes" },
+    "sunstar-psa-sept": { "name": "SunStar PSA 9월 초 식품 가격", "type": "stat", "url": "https://www.sunstar.com.ph/cebu/psa-sept-1-5-food-prices-mixed" },
+    "sunstar-cebu-rice": { "name": "SunStar 세부 쌀값", "type": "official", "url": "https://www.sunstar.com.ph/cebu/fuel-costs-low-stock-drive-rice-price-row" },
+    "sunstar-iloilo-market": { "name": "SunStar 일로일로 새 중앙·터미널 시장 개장", "type": "official", "url": "https://www.sunstar.com.ph/iloilo/iloilo-city-opens-new-central-and-terminal-markets" },
+    "sunstar-davao-markets": { "name": "SunStar 다바오 공설시장 운영", "type": "official", "url": "https://www.sunstar.com.ph/davao/cee-reports-surge-in-market-operations-revenue" },
+    "grab-fare-check": { "name": "Grab 필리핀 요금 조회(서비스 지역)", "type": "official", "url": "https://www.grab.com/ph/fare-check/" },
+    "angkas-coverage": { "name": "Angkas 서비스 지역", "type": "official", "url": "https://angkas.freshdesk.com/support/solutions/articles/72000640455-coverage-areas" }
+  },
+  "regions": {
+    "cebu-city": {
+      "channels": [
+        { "kind": "local", "name": "지프니(전통·모던)", "url": null, "lang": "ceb", "how": "첫 4km 전통 ₱14·모던 ₱17, 동전 현금만. 노선 코드(예: 01K)를 읽고 탄다. 외국인 이용 가능", "src": "suroy-getting-around-cebu" },
+        { "kind": "local", "name": "MyBus 공항 노선", "url": null, "lang": "en", "how": "공항→SM City Cebu, 공항→IT Park 2개 노선. ₱50(9/28 인상 전 값). 저녁 막차 주의", "src": "suroy-getting-around-cebu" },
+        { "kind": "local", "name": "Cebu BRT(CBRT)", "url": null, "lang": "en", "how": "2026-03-13 Il Corso–IT Park 부분 개통. 개통 때 무료라고 발표됐으나 지금 무료인지는 정류장에서 확인", "src": "sunstar-cbrt-free" },
+        { "kind": "local", "name": "Angkas(오토바이 택시 앱)", "url": "https://angkas.com", "lang": "en", "how": "필리핀 토종 오토바이 호출 앱, 세부 운영. 해외 번호 가입 가능 여부는 미확인", "src": "angkas-coverage" },
+        { "kind": "local", "name": "흰색 미터 택시", "url": null, "lang": "en", "how": "기본 ₱50 또는 잠정 ₱65, km당 ₱13.50. 미터를 켜 달라고 하고 고정 요금 제안은 거절", "src": "suroy-getting-around-cebu" },
+        { "kind": "local", "name": "Suroy.ph", "url": "https://suroy.ph", "lang": "en", "how": "세부 현지 매체. 교통 요금·배편·식비·전력 소식을 날짜와 함께 정리. 로그인 없이 읽기", "src": "suroy-getting-around-cebu" },
+        { "kind": "local", "name": "SunStar SuperBalita Cebu", "url": "https://www.sunstar.com.ph/superbalita-cebu", "lang": "ceb", "how": "세부아노 지역 뉴스. 요금·물가 소식", "src": "sunstar-fare-sept28" },
+        { "kind": "big", "name": "Grab", "url": "https://www.grab.com/ph/", "lang": "en", "how": "비교용. 승용 기본 ₱65 + 거리, 비·출퇴근 할증", "src": "suroy-getting-around-cebu" }
+      ],
+      "areas": [
+        { "name": "Tisa, Mambaling, Basak Pardo, Kinasang-an, Lahug 등", "text": "2026-07-22 남서 계절풍 비로 침수된 11곳에 포함. 방 구할 때 침수 이력 확인", "good": false, "src": "sunstar-cebu-flood" }
+      ],
+      "tips": [
+        { "text": "무료 지프니 Libreng Sakay: 01K 노선(V. Urgello St.–Parkmall) 매일 06~09시, 17~20시", "src": "suroy-getting-around-cebu" },
+        { "text": "길거리 한 끼: pungko-pungko ₱50, tuslob buwa ₱50, ngohiong 개당 ₱15. 하루 식비 ₱245~500으로 가능", "src": "suroy-food-cebu" },
+        { "text": "시장에서는 'Tagpila ni?'(얼마예요), 'Pila ang kilo?'(킬로에 얼마)로 묻고 조금만 깎는다", "src": "suroy-haggle" },
+        { "text": "로컬 오토바이 대여 Honda Beat 주 ₱2,800·월 ₱8,500(헬멧·기본 보험 포함). 여권 대신 현금 보증금이 되는지 서명 전에 확인", "src": "suroy-rental-cebu" },
+        { "text": "Mandaue habal-habal은 2026-03 합의로 최저 ₱25(짧은 거리 ₱20). 다른 곳은 타기 전에 값을 정한다", "src": "suroy-trike-fares" },
+        { "text": "12월 세부 전력 예비력이 빠듯하다. 보조배터리·충전식 선풍기를 준비", "src": "suroy-cebu-power" }
+      ]
+    },
+    "dumaguete": {
+      "channels": [
+        { "kind": "local", "name": "트라이시클", "url": null, "lang": "ceb", "how": "시의 주 대중교통. 기본요금 ₱15(2026-03). 현금만, 전세는 타기 전에 값을 정함", "src": "gma-dgt-trike" },
+        { "kind": "local", "name": "V12 Rent a Bike", "url": null, "lang": "en", "how": "동네 오토바이 대여. 후기 기준 125cc 하루 ₱350~500, 보증금 없이 신분증 맡김", "src": "v12-dgt" },
+        { "kind": "local", "name": "Maayo Shipping(Sibulan–Liloan RoRo)", "url": null, "lang": "en", "how": "세부로 가는 배. 25분, ₱130(2026-09). 11/3부터 하루 13회, 요금 인상 발표", "src": "suroy-dgt-gateway" },
+        { "kind": "local", "name": "Dumaguete.com", "url": "https://dumaguete.com", "lang": "en", "how": "두마게테 생활 정보(트라이시클 요금 등). 일부 내용이 오래됨", "src": "dumaguete-com-trike" },
+        { "kind": "big", "name": "Maxim", "url": null, "lang": "en", "how": "비교용. 2026-07 말 트라이시클 호출·배달 시작(검색 요약). Grab 차량 호출은 두마게테에 없음", "src": "grab-fare-check" }
+      ],
+      "tips": [
+        { "text": "트라이시클 요금은 유가에 연동되는 조례 구조. 2021년 기준 첫 2km ₱15, 이후 km당 ₱2. 2026년 ₱5 인상 요구의 결과는 미확인", "src": "dumaguete-com-trike" },
+        { "text": "세부행은 Ceres 버스 + Sibulan–Liloan 배로 문에서 문까지 약 7시간, 또는 Cokaliong 야간 페리 약 6시간 ₱480", "src": "suroy-sea-loop" },
+        { "text": "시키호르행 OceanJet 40~45분 ₱350~420, Montenegro RoRo(Larena) 약 1시간 ₱234", "src": "suroy-sea-loop" },
+        { "text": "바콜로드행 Ceres Liner(Mabinay 경유) 약 6시간 ₱410~510", "src": "pamasahe-bcd-dgt" }
+      ]
+    },
+    "davao": {
+      "channels": [
+        { "kind": "local", "name": "Davao Interim Bus Service(DIBS)", "url": null, "lang": "en", "how": "시가 운영하는 무료 버스 10대. Toril·Mintal·Bangkal·Buhangin·Panacan 축. 허가 2027-12-31까지", "src": "gma-dibs-permit" },
+        { "kind": "local", "name": "DC Bus Tracker", "url": null, "lang": "en", "how": "DIBS 버스 위치를 보는 시의 웹 포털(운행 시간에만 작동). 주소는 기사에 없음", "src": "sunstar-dibs-tracker" },
+        { "kind": "local", "name": "트라이시클", "url": null, "lang": "ceb", "how": "기본요금 ₱10(2020-05 이후 동결). 기사들이 ₱20 요구 중, 결과 미확인", "src": "sunstar-davao-trike" },
+        { "kind": "local", "name": "Davao City 시청 신고 창구", "url": "https://davaocity.gov.ph", "lang": "en", "how": "택시 바가지·조례 위반 신고", "src": "sunstar-davao-cab" },
+        { "kind": "big", "name": "Maxim", "url": null, "lang": "en", "how": "비교용. 차량 4인승 ₱45부터, 6인승 ₱55부터", "src": "tribune-maxim-fares" }
+      ],
+      "tips": [
+        { "text": "주류 판매 01~08시 금지, 공공장소 음주 24시간 금지, 업소 내 제공 01~14시 금지. 공공장소 흡연·전자담배 금지. 외국인도 예외 없음", "src": "sunstar-davao-liquor" },
+        { "text": "공항 택시가 미터 없이 흥정(kontrata)한 사례가 있어 시장이 경고한 적이 있다(2024). 미터 확인", "src": "sunstar-davao-cab" },
+        { "text": "Davao Bus Project 본 사업은 2027년 4분기 부분 운행 목표로 연기", "src": "sunstar-davao-bus-delay" },
+        { "text": "공설시장: Bankerohan, Agdao, Calinan, Mintal, Toril", "src": "sunstar-davao-markets" }
+      ]
+    },
+    "iloilo": {
+      "channels": [
+        { "kind": "local", "name": "SM City Iloilo–공항 합승 밴", "url": null, "lang": "hil", "how": "1인 약 ₱100(검색 요약), 만석이 돼야 출발. 현금", "src": "dg-iloilo-airport-taxi" },
+        { "kind": "local", "name": "OceanJet 고속선(일로일로–바콜로드)", "url": "https://www.oceanjet.net", "lang": "en", "how": "하루 4회, Tourist ₱550·Business ₱800, 약 1시간 30분. 터미널 이용료 별도 현금", "src": "suroy-iloilo-bacolod-ferry" },
+        { "kind": "local", "name": "Daily Guardian", "url": "https://www.dailyguardian.com.ph", "lang": "en", "how": "일로일로·바콜로드 지역 매체. 요금 논란·전기요금 소식", "src": "dg-iloilo-airport-p50" },
+        { "kind": "big", "name": "Grab", "url": "https://www.grab.com/ph/", "lang": "en", "how": "비교용. 공항→시내 약 19km, 40~50분, ₱500~700(9월 인상 전)", "src": "suroy-iloilo-airport" }
+      ],
+      "tips": [
+        { "text": "공항 택시는 미터 대신 고정 ₱600을 부르는 관행이 있고, '미터 + ₱50' 추가금 불만도 나왔다. 타기 전에 요금 확인", "src": "dg-iloilo-airport-p50" },
+        { "text": "Central Market과 Terminal Market이 재개발돼 2025-10-30 새로 열렸다", "src": "sunstar-iloilo-market" },
+        { "text": "바콜로드행 차량은 Dumangas 항 RoRo: FastCat ₱335, Montenegro ₱229", "src": "suroy-iloilo-bacolod-ferry" }
+      ]
+    },
+    "bacolod": {
+      "channels": [
+        { "kind": "local", "name": "JABA Transport", "url": "https://sites.google.com/jabatransport.com/bacolodcarrental/motorcycles-rate", "lang": "en", "how": "동네 대여점. Honda Click 일 ₱600·주 ₱3,900·월 ₱14,400, NMAX·Aerox 월 ₱21,600", "src": "jaba-bacolod" },
+        { "kind": "local", "name": "Ceres Liner(바콜로드–두마게테)", "url": null, "lang": "en", "how": "Mabinay 경유 약 6시간 ₱410~510. 창구 현금 구매", "src": "pamasahe-bcd-dgt" },
+        { "kind": "local", "name": "OceanJet 고속선(바콜로드 BREDCO–일로일로)", "url": "https://www.oceanjet.net", "lang": "en", "how": "Tourist ₱550·Business ₱800, 약 1시간 30분", "src": "suroy-iloilo-bacolod-ferry" }
+      ],
+      "tips": [
+        { "text": "Negros Power 가정용 전기 kWh당 ₱15.2401(11월, 네그로스 최저)", "src": "tribune-iloilo-negros-power" }
+      ]
+    }
+  },
+  "country": {
+    "PH": {
+      "tips": [
+        { "text": "외국 면허는 입국일부터 90일까지만 유효. 이후 LTO 면허 필요. 자동차 면허로는 스쿠터를 몰 수 없다", "src": "suroy-rental-cebu" },
+        { "text": "헬멧은 운전자·동승자 모두 PS 마크 또는 ICC 스티커 필수. 벌금 ₱1,500→₱3,000→₱5,000→₱10,000+면허 압수. 대여 헬멧 스티커를 확인", "src": "suroy-rental-cebu" },
+        { "text": "학생·경로·장애인은 대중교통 20% 할인", "src": "sunstar-fare-sept28" },
+        { "text": "계산서에 service charge 10%가 있으면 그게 팁(법으로 전액 직원 몫). 그 밖의 팁은 선택", "src": "suroy-tipping" },
+        { "text": "트라이시클·지프니·carinderia·시장은 현금. 카드는 호텔·몰·큰 식당. GCash 관광객 계정은 미국 번호만", "src": "suroy-cash" },
+        { "text": "SIM·eSIM은 개통 전 등록 의무, 외국인은 여권. 통신사 공식 페이지에서만 등록", "src": "suroy-sim" },
+        { "text": "배 운임은 2026년 유가 따라 계속 바뀜. 날짜 지난 값은 바닥값으로 보고 창구에서 확인", "src": "suroy-iloilo-bacolod-ferry" }
+      ],
+      "costs": [
+        { "label": "전통 지프니 기본요금(첫 4km)", "value": 14, "unit": "PHP", "src": "sunstar-fare-sept28", "date": "2026-09-28", "check": "page" },
+        { "label": "전통 지프니 추가 1km", "value": 2.0, "unit": "PHP/km", "src": "sunstar-fare-sept28", "date": "2026-09-28", "check": "page" },
+        { "label": "모던 지프니 기본요금(첫 4km)", "value": 17, "unit": "PHP", "src": "sunstar-fare-sept28", "date": "2026-09-28", "check": "page" },
+        { "label": "모던 지프니 추가 1km", "value": 2.4, "unit": "PHP/km", "src": "sunstar-fare-sept28", "date": "2026-09-28", "check": "page" },
+        { "label": "세부 택시 km당", "value": 13.5, "unit": "PHP/km", "src": "suroy-getting-around-cebu", "date": "2026-12-06", "check": "page" },
+        { "label": "세부 Ceres 에어컨 버스 km당", "value": 2.45, "unit": "PHP/km", "src": "suroy-getting-around-cebu", "date": "2026-09-28", "check": "page" },
+        { "label": "두마게테 트라이시클 기본요금", "value": 15, "unit": "PHP", "src": "gma-dgt-trike", "date": "2026-03-12", "check": "page" },
+        { "label": "다바오 트라이시클 기본요금", "value": 10, "unit": "PHP", "src": "sunstar-davao-trike", "date": "2026-03-25", "check": "page" },
+        { "label": "전기 단가 세부(Visayan Electric)", "value": 14.96, "unit": "PHP/kWh", "src": "sunstar-veco-aug", "date": "2026-08-20", "check": "page" },
+        { "label": "전기 단가 다바오(Davao Light)", "value": 13.33, "unit": "PHP/kWh", "src": "sunstar-davao-light", "date": "2026-11-10", "check": "summary" },
+        { "label": "전기 단가 일로일로(MORE Power)", "value": 15.6819, "unit": "PHP/kWh", "src": "tribune-iloilo-negros-power", "date": "2026-12-03", "check": "page" },
+        { "label": "전기 단가 바콜로드(Negros Power)", "value": 15.2401, "unit": "PHP/kWh", "src": "tribune-iloilo-negros-power", "date": "2026-12-03", "check": "page" },
+        { "label": "일반미 전국 평균 소매가", "value": 49.96, "unit": "PHP/kg", "src": "sunstar-psa-sept", "date": "2026-09-18", "check": "page" },
+        { "label": "달걀 전국 평균", "value": 9.26, "unit": "PHP/개", "src": "sunstar-psa-sept", "date": "2026-09-18", "check": "page" },
+        { "label": "다바오 흡연·주류 조례 위반 벌금", "value": 3000, "unit": "PHP", "src": "davao-vru", "date": "2026-08-13", "check": "summary" }
+      ]
+    }
+  }
+}

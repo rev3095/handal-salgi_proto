@@ -579,3 +579,15 @@ a.board-row:hover, a.board-row:focus-visible { background: rgba(255, 213, 107, .
 .staynote.warn-box { background: var(--warn-bg); color: var(--warn); }
 .staynote p { margin: .15rem 0; }
 .checks-plain { font-size: .88rem; margin-top: .4rem; }
+
+/* 로컬로 구하기 */
+.local h4 { margin: 1rem 0 .4rem; font-size: .95rem; }
+.local-vs { background: var(--sky-soft); border-radius: 10px; padding: .6rem .8rem; }
+.local-ch li, .local-areas li { margin: .3rem 0; }
+.local .tag { display: inline-block; margin-left: .4rem; font-size: .72rem; padding: 0 .4rem; border-radius: 6px; background: var(--sand); }
+.local-areas li.good b { color: #157347; }
+.local-areas li.bad b { color: #b54708; }
+.src-mini { font-size: .75rem; color: var(--board-dim, #6b7384); margin-left: .3rem; }
+.local-country { margin-top: 1rem; }
+.local-costs { border-collapse: collapse; margin: .5rem 0; font-size: .88rem; }
+.local-costs td { padding: .2rem .6rem .2rem 0; border-bottom: 1px solid var(--board-line, #e4e7ee); }

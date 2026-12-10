@@ -9,6 +9,7 @@ import { flightLinks, lodgingLinks, mapsSearchUrl } from "./links";
 import { CostTable, ScoreBreakdown, destCode } from "./Result";
 import { ui } from "./copy";
 import { MapView } from "./MapView";
+import { LocalPanel } from "./Local";
 import { zoneKo } from "./data";
 import { Bar, Cite, ExtLink, LinkGroups, Section, ShortStayNote, Val, fmt, man } from "./ui";
 
@@ -193,6 +194,10 @@ export function Detail({ region: r, result, prefs, total }: Props) {
         <h3>내 날짜로 검색 ({prefs.checkin} ~ {prefs.checkout})</h3>
         <p className="hint">같은 날짜·노선으로 채운 검색 화면이 열립니다. 사이트마다 잡히는 항공사·여행사가 달라 2~3곳을 같이 보면 최저가를 놓칠 일이 줄어듭니다. 수하물 포함 여부는 결제 전에 확인하세요.</p>
         <LinkGroups items={flightLinks(r, prefs.origin, prefs.checkin, prefs.checkout)} />
+      </Section>
+
+      <Section id="sec-local" title="로컬로 구하기: 현지 월세·커뮤니티·요령" sub="대형 예약 사이트보다 싼 현지 방식">
+        <LocalPanel id={r.id} country={r.country} />
       </Section>
 
       <Section id="sec-home" title="한 달 살 집" sub={`에어비앤비 조사 조건: ${meta.researchWindow.checkin} ~ ${meta.researchWindow.checkout}, 집 전체, 성인 1명, 추천순 첫 페이지`}>

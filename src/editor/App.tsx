@@ -26,6 +26,7 @@ const FILE_INFO: Record<string, string> = {
   "climate.json": "기후(자동 갱신)",
   "safety.json": "치안(자동 갱신)",
   "ui.json": "화면 문구",
+  "local.json": "로컬 정보(현지 월세·커뮤니티·요령)",
 };
 const FORM_FILES = new Set(["regions.json", "countries.json", "sources.json", "entry.json", "flights.json", "gyms.json", "fx.json", "climate.json", "safety.json"]);
 const defaultTab = (f: string): Tab => (FORM_FILES.has(f) ? "form" : f === "ui.json" ? "text" : "tree");

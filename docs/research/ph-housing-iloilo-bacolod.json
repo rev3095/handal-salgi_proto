@@ -1,0 +1,95 @@
+{
+  "sources": {
+    "phrentals-iloilo": { "name": "PH.rentals 일로일로 검색(공개 페이스북 매물 글 모음)", "type": "listing", "url": "https://ph.rentals/search?q=iloilo" },
+    "phrentals-bacolod": { "name": "PH.rentals 바콜로드 검색(공개 페이스북 매물 글 모음)", "type": "listing", "url": "https://ph.rentals/search?q=bacolod" },
+    "phrentals-pavia-bh": { "name": "PH.rentals Pavia 하숙 매물", "type": "listing", "url": "https://ph.rentals/room/rooms-for-rent-boarding-house-new-building-pavia-61e77b8d3f525d1e444d4ed8" },
+    "bedsandrooms-iloilo": { "name": "Beds and Rooms 일로일로 La Paz 매물", "type": "listing", "url": "https://bedsandrooms.ph/p/for-rent/UMSJR1KT/Iloilo-City-Capital/Room-for-Rent-In-La-Paz-Iloilo" },
+    "dotproperty-iloilo": { "name": "Dot Property 일로일로 임대", "type": "listing", "url": "https://www.dotproperty.com.ph/properties-for-rent/iloilo/iloilo-city" },
+    "dotproperty-bacolod": { "name": "Dot Property 바콜로드 임대", "type": "listing", "url": "https://www.dotproperty.com.ph/properties-for-rent/negros-occidental/bacolod" },
+    "onepropertee-iloilo": { "name": "OnePropertee 일로일로 임대", "type": "listing", "url": "https://onepropertee.com/properties-for-rent-iloilo" },
+    "airbnb-iloilo-30n": { "name": "에어비앤비 일로일로 30박 검색(2027-01)", "type": "listing", "url": "https://www.airbnb.com/s/Iloilo-City--Philippines/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=PHP" },
+    "airbnb-bacolod-30n": { "name": "에어비앤비 바콜로드 30박 검색(2027-01)", "type": "listing", "url": "https://www.airbnb.com/s/Bacolod--Negros-Occidental--Philippines/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=PHP" },
+    "fb-iloilo-rent-group": { "name": "페이스북 그룹 Iloilo House/Apartment/Room For Rent", "type": "unofficial", "url": "https://facebook.com/groups/221404645294053" },
+    "fb-iloilo-bh-group": { "name": "페이스북 그룹 ILOILO BOARDING HOUSE, APARTMENT, HOUSE FOR ...", "type": "unofficial", "url": "https://facebook.com/groups/180777329142070" },
+    "fb-bacolod-rent-group": { "name": "페이스북 그룹 Bacolod Apartment/House/Condo For Rent", "type": "unofficial", "url": "https://facebook.com/groups/2541740152731432" },
+    "fb-markagent247": { "name": "페이스북 페이지 House For Rent Bacolod City Negros Occidental", "type": "unofficial", "url": "https://facebook.com/markagent247" },
+    "reddit-iloilo-bh": { "name": "r/Iloilo 'Iloilo boarding houses'", "type": "unofficial", "url": "https://www.reddit.com/r/Iloilo/comments/1cq77vg/iloilo_boarding_houses/" },
+    "mb-iloilo-power-may": { "name": "Manila Bulletin: 일로일로 5월 전기요금", "type": "stat", "url": "https://mb.com.ph/2026/05/19/iloilo-city-electricity-rate-drops-in-may" },
+    "tribune-nov-power": { "name": "Daily Tribune: 일로일로·네그로스 11월 전기요금", "type": "stat", "url": "https://tribune.net.ph/2026/12/03/iloilo-central-negros-households-get-november-bill-relief" },
+    "dg-negros-power-june": { "name": "Daily Guardian: 2026년 6월 네그로스 전기요금", "type": "stat", "url": "https://www.dailyguardian.com.ph/blog/what-is-driving-the-june-2026-power-rate-hike-in-negros" },
+    "sunstar-iloilo-flood": { "name": "SunStar: 일로일로시 89개 바랑가이 침수", "type": "official", "url": "https://www.sunstar.com.ph/iloilo/89-barangays-in-iloilo-city-flooded" },
+    "dg-iloilo-flood-risk": { "name": "Daily Guardian: 일로일로 침수 고위험 바랑가이", "type": "official", "url": "https://dailyguardian.com.ph/?p=351357" },
+    "mb-bacolod-flood": { "name": "Manila Bulletin: 바콜로드 홍수 후 준설 지시", "type": "official", "url": "https://mb.com.ph/2025/07/13/gasataya-orders-intensified-dredging-after-bacolod-flood" },
+    "watchmen-bacolod-water": { "name": "Watchmen Daily Journal: 바콜로드 40% 급수 차질", "type": "official", "url": "https://watchmendailyjournal.com/2026/05/23/40-of-water-consumers-face-disruptions/" },
+    "mb-bacolod-crime": { "name": "Manila Bulletin: 바콜로드 2025년 범죄 1,414건", "type": "stat", "url": "https://mb.com.ph/2026/01/09/bacolod-logs-1414-crimes-in-2025-up-12" },
+    "tribune-iloilo-crime": { "name": "Daily Tribune: 일로일로 2025년 주요 범죄 감소", "type": "stat", "url": "https://tribune.net.ph/2026/03/28/iloilo-records-drop-in-major-crimes-in-2025" },
+    "rmn-bacolod-bh-inspection": { "name": "RMN Bacolod(힐리가이논): 하숙·기숙사 점검", "type": "official", "url": "https://rmn.ph/boarding-houses-kag-dormitories-sa-bacolod-igapaidalum-sa-inspection/" }
+  },
+  "regions": {
+    "iloilo": {
+      "localRent": {
+        "studio": { "low": 9000, "median": 28000, "high": 35000, "n": 14, "currency": "PHP", "src": "dotproperty-iloilo", "date": "2026-12-10", "check": "page", "note": "현지 포털(Dot Property·OnePropertee) 콘도 스튜디오·1BR, Atria·Iloilo Business Park(Mandurriao) 위주, 대개 장기 계약에 공과금 별도" },
+        "room": { "low": 3500, "median": 5000, "high": 6500, "n": 10, "currency": "PHP", "src": "phrentals-iloilo", "date": "2026-01-24", "check": "page", "note": "페이스북 직거래 방·스튜디오(Jaro·Molo·La Paz·Mandurriao·Arevalo·Pavia), 개인 화장실·에어컨 방 다수, 2인 기준 가격 많음. 게시일 2024-01~2026-01" }
+      },
+      "vsBig": { "text": "같은 1인 한 달 기준 에어비앤비 독채 중앙값 ₱52,090 대비 현지 포털 콘도(₱28,000)는 46%, 직거래 방(₱5,000)은 90% 싸다(방은 독채와 조건이 다름)", "src": "airbnb-iloilo-30n", "check": "page" },
+      "terms": { "deposit": "선불 1개월 + 보증금 1개월이 일반적(외국인용 안내 중에는 보증금 2개월이라는 곳도 있음)", "minStay": "직거래 스튜디오는 최소 1년인 경우가 있음. 방은 월 단위가 많고, 기숙사는 하루 ₱200부터 단기 숙박 가능", "utilities": "방마다 전기 계량기(submeter)를 따로 달아 사용량만큼 냄(집주인 재판매 ₱15/kWh 예). MORE Power 가정용 ₱15.6819/kWh(2026-11)", "src": "phrentals-iloilo" },
+      "channels": [
+        { "kind": "local", "name": "페이스북 그룹 Iloilo House/Apartment/Room For Rent", "url": "https://facebook.com/groups/221404645294053", "lang": "en", "how": "현지인 매물 글이 오가는 그룹. 로그인 필요, 메신저로 집주인에게 직접 연락", "src": "fb-iloilo-rent-group" },
+        { "kind": "local", "name": "페이스북 그룹 ILOILO BOARDING HOUSE, APARTMENT, HOUSE FOR ...", "url": "https://facebook.com/groups/180777329142070", "lang": "en", "how": "하숙·아파트 매물 그룹. 로그인 필요", "src": "fb-iloilo-bh-group" },
+        { "kind": "local", "name": "PH.rentals", "url": "https://ph.rentals/search?q=iloilo", "lang": "en", "how": "공개 페이스북 매물 글을 모아 보여 줌. 로그인 없이 열람, 원글로 가서 연락", "src": "phrentals-iloilo" },
+        { "kind": "local", "name": "Beds and Rooms", "url": "https://bedsandrooms.ph/p/for-rent/UMSJR1KT/Iloilo-City-Capital/Room-for-Rent-In-La-Paz-Iloilo", "lang": "en", "how": "bedspace·방·기숙사 전문 사이트, 사이트에서 문의", "src": "bedsandrooms-iloilo" },
+        { "kind": "local", "name": "r/Iloilo", "url": "https://www.reddit.com/r/Iloilo/comments/1cq77vg/iloilo_boarding_houses/", "lang": "hil", "how": "하숙 동네 추천을 물을 수 있는 지역 게시판(영어·힐리가이논 혼용)", "src": "reddit-iloilo-bh" },
+        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.com/s/Iloilo-City--Philippines/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=PHP", "lang": "en", "how": "비교용. 독채 30박 ₱27,445~57,758", "src": "airbnb-iloilo-30n" }
+      ],
+      "areas": [
+        { "name": "La Paz", "text": "학교 근처라 하숙이 싸고 현지인 추천도 많지만, 2025-07 침수 바랑가이가 가장 많았음(Baldoza·Ingore·Ticud 상습)", "good": false, "src": "sunstar-iloilo-flood" },
+        { "name": "Jaro", "text": "2025-07 14~17개 바랑가이 침수, Calubihan은 37~40인치까지 잠김", "good": false, "src": "dg-iloilo-flood-risk" },
+        { "name": "Mandurriao(Atria·Iloilo Business Park)", "text": "콘도와 SM·Megaworld가 모여 있어 생활이 편하지만 월세는 가장 비쌈", "good": true, "src": "dotproperty-iloilo" },
+        { "name": "Pavia(시 경계 밖)", "text": "Robinsons·GT Mall 근처 새 하숙이 월 ₱3,500~5,000으로 쌈", "good": true, "src": "phrentals-iloilo" }
+      ],
+      "tips": [
+        { "text": "현지 하숙 글은 'own CR(개인 화장실)', 'submeter(방별 계량기)', 'good for 2(2인 가격)'로 조건을 표시하니 이 세 가지부터 확인", "src": "phrentals-iloilo" },
+        { "text": "현지인은 하숙(BH)을 La Paz 쪽에서 찾으라고 권함", "src": "reddit-iloilo-bh" },
+        { "text": "일로일로주 지표범죄는 2025년 852→703건(−17.5%)으로 줄었음", "src": "tribune-iloilo-crime" }
+      ]
+    },
+    "bacolod": {
+      "localRent": {
+        "studio": { "low": 10000, "median": 25000, "high": 25000, "n": 7, "currency": "PHP", "src": "dotproperty-bacolod", "date": "2026-12-10", "check": "page", "note": "현지 포털 콘도 스튜디오·1BR(Bata Mesavirre·Mandalagan·Capitol Central Amaia Steps), 가구 있음" },
+        "room": { "low": 5000, "median": 6000, "high": 7000, "n": 8, "currency": "PHP", "src": "phrentals-bacolod", "date": "2026-01-28", "check": "page", "note": "페이스북 직거래 방·스튜디오·작은 집(Villamonte·Sum-ag·Mansilingan·Alijis·Cabug), 대부분 가구 없음. 게시일 2024-06~2026-01" }
+      },
+      "vsBig": { "text": "같은 1인 한 달 기준 에어비앤비 독채 중앙값 ₱39,511 대비 현지 포털 콘도(₱25,000)는 37%, 직거래 스튜디오·방(₱6,000)은 85% 싸다(직거래는 가구 없고 장기 계약 전제)", "src": "airbnb-bacolod-30n", "check": "page" },
+      "terms": { "deposit": "선불 1개월 + 보증금 1개월이 기본. 일부 집은 보증금 2개월 + 후일자 수표(PDC) 11장 또는 보증금 3개월", "minStay": "직거래는 최소 6개월~1년('for long term only')이 흔해 한두 달은 흥정이 필요함", "utilities": "공과금은 대개 별도이고 방별 계량기(submeter)로 냄. 물 포함인 집도 있음. Negros Power 가정용 ₱15.2401/kWh(2026-11)", "src": "phrentals-bacolod" },
+      "channels": [
+        { "kind": "local", "name": "페이스북 그룹 Bacolod Apartment/House/Condo For Rent", "url": "https://facebook.com/groups/2541740152731432", "lang": "en", "how": "현지 임대 그룹. 로그인 필요, 메신저로 직접 연락", "src": "fb-bacolod-rent-group" },
+        { "kind": "local", "name": "페이스북 페이지 House For Rent Bacolod City Negros Occidental", "url": "https://facebook.com/markagent247", "lang": "en", "how": "bedspace·방·스튜디오·주택 매물을 올리는 페이지(좋아요 9,776개)", "src": "fb-markagent247" },
+        { "kind": "local", "name": "PH.rentals", "url": "https://ph.rentals/search?q=bacolod", "lang": "en", "how": "공개 페이스북 매물 글 모음. 로그인 없이 열람, 원글로 가서 연락", "src": "phrentals-bacolod" },
+        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.com/s/Bacolod--Negros-Occidental--Philippines/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=PHP", "lang": "en", "how": "비교용. 독채 30박 ₱31,216~75,868", "src": "airbnb-bacolod-30n" }
+      ],
+      "areas": [
+        { "name": "Bata·Mandalagan·Villamonte", "text": "콘도가 몰린 북부지만 2025년 침수 감시 지역이었고, Mandalagan은 3~4피트까지 잠긴 적 있음", "good": false, "src": "mb-bacolod-flood" },
+        { "name": "Villamonte·Taculing", "text": "2026-05 급수 차질이 가장 심했던 구역", "good": false, "src": "watchmen-bacolod-water" },
+        { "name": "Alijis(Regent Pearl)", "text": "Panaad 근처 주택단지로, 스튜디오 ₱6,000~6,500. 지프니 한 번이면 시내", "good": true, "src": "phrentals-bacolod" }
+      ],
+      "tips": [
+        { "text": "2026년 4~5월 건기에 소비자 약 40%가 저수압·간헐 급수를 겪었으니 물탱크가 있는 집을 고를 것", "src": "watchmen-bacolod-water" },
+        { "text": "바콜로드 범죄는 2025년 1,265→1,414건으로 11.8% 늘었음", "src": "mb-bacolod-crime" },
+        { "text": "시가 하숙·기숙사를 점검하니 시장 허가증(mayor's permit)이 붙어 있는 곳을 고를 것", "src": "rmn-bacolod-bh-inspection" }
+      ]
+    }
+  },
+  "country": {
+    "PH": {
+      "tips": [
+        { "text": "방 구하기 핵심 용어: BH(boarding house, 하숙), bedspacer(침대 한 칸 세입자), transient(하루·주 단위 숙박), own CR(개인 화장실), submeter(방별 계량기), PDC(후일자 수표)", "src": "phrentals-iloilo" }
+      ],
+      "costs": [
+        { "label": "전기 단가(일로일로 MORE Power, 가정용)", "value": 15.6819, "unit": "PHP/kWh", "src": "tribune-nov-power", "date": "2026-11-30", "check": "summary" },
+        { "label": "전기 단가(일로일로 MORE Power, 가정용)", "value": 11.871, "unit": "PHP/kWh", "src": "mb-iloilo-power-may", "date": "2026-05-19", "check": "summary" },
+        { "label": "전기 단가(바콜로드 Negros Power, 가정용)", "value": 15.2401, "unit": "PHP/kWh", "src": "tribune-nov-power", "date": "2026-11-30", "check": "summary" },
+        { "label": "전기 단가(바콜로드 Negros Power, 가정용)", "value": 13.8417, "unit": "PHP/kWh", "src": "dg-negros-power-june", "date": "2026-06-01", "check": "summary" },
+        { "label": "하숙 전기 재판매 단가(일로일로 직거래 예)", "value": 15, "unit": "PHP/kWh", "src": "phrentals-iloilo", "date": "2024-09-20", "check": "page" }
+      ]
+    }
+  }
+}

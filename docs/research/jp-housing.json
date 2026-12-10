@@ -1,0 +1,107 @@
+{
+  "sources": {
+    "goodmonthly": { "name": "グッドマンスリー(일본 먼슬리 맨션 포털)", "type": "listing", "url": "https://www.good-monthly.com/" },
+    "goodmonthly-faq": { "name": "グッドマンスリー 자주 묻는 질문", "type": "guide", "url": "https://www.good-monthly.com/faq/" },
+    "jmty": { "name": "ジモティー(지역 게시판) 단기임대·셰어하우스", "type": "listing", "url": "https://jmty.jp/" },
+    "airbnb-jp": { "name": "Airbnb 30박 검색(2027-01-10~02-09, 1인, 집 전체)", "type": "listing", "url": "https://www.airbnb.jp/s/Japan/homes" },
+    "suumo-soba": { "name": "SUUMO 家賃相場(일반 임대 시세)", "type": "stat", "url": "https://suumo.jp/chintai/soba/" },
+    "livemax-faq": { "name": "リブマックス 먼슬리 FAQ·계약 흐름·취소 규정", "type": "official", "url": "https://www.weekly-monthly.net/faq/" },
+    "leopalace": { "name": "レオパレス21 マンスリー 계약 안내", "type": "official", "url": "https://www.leopalace21.com/guide" },
+    "oakhouse": { "name": "オークハウス 셰어하우스 지역 평균 월세", "type": "listing", "url": "https://www.oakhouse.jp/area/tokyo/sharehouse" },
+    "hitsuji": { "name": "ひつじ不動産(셰어하우스 포털)", "type": "listing", "url": "https://www.hituji.jp/" }
+  },
+  "regions": {
+    "fukuoka": {
+      "localRent": {
+        "studio": { "low": 93300, "median": 126900, "high": 171000, "n": 46, "currency": "JPY", "src": "goodmonthly", "date": "2026-12-10", "check": "page", "note": "먼슬리 맨션 1R·1K·1DK 30일 총액(임대료+광열비+청소비), 博多·中央·南区 지역·중소 업체" },
+        "room": { "low": 70000, "median": 70000, "high": 70000, "n": 1, "currency": "JPY", "src": "hitsuji", "date": "2026-12-10", "check": "page", "note": "셰어하우스 개인실 Discovery Hakata South(博多区) 월세 55,000+共益費 15,000. 오크하우스 福岡市 평균 70,410" }
+      },
+      "vsBig": { "text": "같은 30박 Airbnb 중앙값 240,063엔 대비 로컬 먼슬리(126,900엔)가 약 47% 싸다.", "src": "airbnb-jp", "check": "page" },
+      "terms": { "deposit": "먼슬리는 敷金·礼金 없이 선불 일괄 결제가 일반적, 보증인 요구는 업체마다 다름", "minStay": "대부분 30일 이상, 1일 단위 계약", "utilities": "광열비 하루 880엔 안팎 별도 + 청소비 1회 9,900~16,500엔이 흔함", "src": "goodmonthly" },
+      "channels": [
+        { "kind": "local", "name": "グッドマンスリー 博多区·中央区 목록", "url": "https://www.good-monthly.com/fukuoka/", "lang": "ja", "how": "博多区 966건·中央区 692건. 문의 양식·전화(일본어), 카드 가능·외국인 대응 필터 있음", "src": "goodmonthly" },
+        { "kind": "local", "name": "ジモティー 福岡 短期賃貸", "url": "https://jmty.jp/fukuoka/est-sho", "lang": "ja", "how": "390건. 개인·소규모 업체 직거래, 문의는 가입 후 일본어 메시지", "src": "jmty" },
+        { "kind": "local", "name": "マンスリーラボ(대濠公園·呉服町 등 지역 업체)", "url": "https://jmty.jp/fukuoka/est-sho/article-1tkysp", "lang": "ja", "how": "일액 3,250~3,700엔+광열비 880엔/일, 30일 약 161,600엔", "src": "jmty" },
+        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.jp/", "lang": "en", "how": "30박 중앙값 240,063엔(비교용)", "src": "airbnb-jp" }
+      ],
+      "tips": [ { "text": "일반 임대 1K 월세는 博多区 5.6만·中央区 5.5만·南区 4.5만엔(SUUMO), 먼슬리는 그 약 2.3배", "src": "suumo-soba" } ]
+    },
+    "osaka": {
+      "localRent": {
+        "studio": { "low": 82450, "median": 123000, "high": 249800, "n": 65, "currency": "JPY", "src": "goodmonthly", "date": "2026-12-10", "check": "page", "note": "먼슬리 1R·1K·1DK 30일 총액, 北区(梅田)·中央区·浪速区·天王寺区·淀川区(新大阪) 지역·중소 업체" }
+      },
+      "vsBig": { "text": "같은 30박 Airbnb 중앙값 139,114엔 대비 로컬 먼슬리(123,000엔)가 약 12% 싸다.", "src": "airbnb-jp", "check": "page" },
+      "terms": { "deposit": "敷金·礼金 없음, 선불", "minStay": "대부분 30일 이상", "utilities": "광열비·청소비 별도인 물건이 많음", "src": "goodmonthly" },
+      "channels": [
+        { "kind": "local", "name": "グッドマンスリー 大阪市", "url": "https://www.good-monthly.com/osaka/", "lang": "ja", "how": "中央区 828·北区 697·浪速区 398·淀川区 388건", "src": "goodmonthly" },
+        { "kind": "local", "name": "ジモティー 大阪 短期賃貸", "url": "https://jmty.jp/osaka/est-sho", "lang": "ja", "how": "1,620건, 셰어하우스 1,053건. 가입 후 일본어 문의", "src": "jmty" },
+        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.jp/", "lang": "en", "how": "30박 중앙값 139,114엔(비교용)", "src": "airbnb-jp" }
+      ],
+      "areas": [
+        { "name": "天王寺区", "text": "먼슬리 30일 중앙값 114,000엔으로 조사 구 중 가장 쌈", "good": true, "src": "goodmonthly" },
+        { "name": "北区(梅田)", "text": "먼슬리 30일 중앙값 148,000엔으로 비쌈", "good": false, "src": "goodmonthly" }
+      ],
+      "tips": [ { "text": "일반 임대 1K 월세 中央区 6.9만·北区 6.6만·平野区 4.3만엔(SUUMO)", "src": "suumo-soba" } ]
+    },
+    "sapporo": {
+      "localRent": {
+        "studio": { "low": 84700, "median": 121300, "high": 145750, "n": 20, "currency": "JPY", "src": "goodmonthly", "date": "2026-12-10", "check": "page", "note": "먼슬리 1R·1K·1DK 30일 총액, 中央区·北区 지역 업체(アイーナホーム, POROKARI 등)" }
+      },
+      "vsBig": { "text": "1~2월 같은 30박 Airbnb 중앙값 450,095엔 대비 로컬 먼슬리(121,300엔)가 약 73% 싸다.", "src": "airbnb-jp", "check": "page" },
+      "terms": { "deposit": "敷金·礼金 없음, 선불", "minStay": "대부분 30일 이상", "utilities": "광열비 하루 1,100엔 + 청소비 22,000~25,300엔이 흔함", "src": "goodmonthly" },
+      "channels": [
+        { "kind": "local", "name": "グッドマンスリー 札幌市", "url": "https://www.good-monthly.com/hokkaido/", "lang": "ja", "how": "中央区 397·北区 141건", "src": "goodmonthly" },
+        { "kind": "local", "name": "ジモティー 北海道 短期賃貸", "url": "https://jmty.jp/hokkaido/est-sho", "lang": "ja", "how": "509건, 셰어하우스 319건", "src": "jmty" },
+        { "kind": "local", "name": "Simple Share 180° すすきの", "url": "https://hokkaido.hituji.jp/comret/info/hokkaido/sapporo/simple-share-180-susukino", "lang": "ja", "how": "외국인 입주 서류가 여권만 — 관광 체류자도 가능성 있음(요금 미확인)", "src": "hitsuji" },
+        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.jp/", "lang": "en", "how": "겨울 30박 중앙값 450,095엔(비교용)", "src": "airbnb-jp" }
+      ],
+      "tips": [ { "text": "겨울엔 Airbnb가 먼슬리의 약 3.7배 — 겨울 삿포로는 먼슬리로", "src": "airbnb-jp" } ]
+    },
+    "naha": {
+      "localRent": {
+        "studio": { "low": 90000, "median": 166800, "high": 203000, "n": 6, "currency": "JPY", "src": "goodmonthly", "date": "2026-12-10", "check": "page", "note": "グッドマンスリー 지역 업체 5건(121,500~203,000) + ジモティー 牧志 원룸 90,000(광열비 포함). 표본 적음" },
+        "room": { "low": 48000, "median": 69000, "high": 70000, "n": 3, "currency": "JPY", "src": "jmty", "date": "2026-12-10", "check": "page", "note": "美栄橋 여성 셰어 49,000+수수료 20,000, 浦添 도미토리 48,000, 宜野湾 셰어 70,000(ひつじ)" }
+      },
+      "vsBig": { "text": "같은 30박 Airbnb 중앙값 244,448엔 대비 로컬 먼슬리(166,800엔)가 약 32%, ジモティー 원룸(90,000엔)이면 약 63% 싸다.", "src": "airbnb-jp", "check": "page" },
+      "terms": { "deposit": "ジモティー 직거래 글은 敷金·保証金·연대보증인 없음이 흔함", "minStay": "1개월 단위", "utilities": "광열비 포함 글이 많음", "src": "jmty" },
+      "channels": [
+        { "kind": "local", "name": "ジモティー 沖縄 短期賃貸·シェアハウス", "url": "https://jmty.jp/okinawa/est-sho", "lang": "ja", "how": "단기 372건·셰어 202건. 「外国人の方歓迎」 글도 있음, 가입 후 일본어 문의", "src": "jmty" },
+        { "kind": "local", "name": "グッドマンスリー 那覇市", "url": "https://www.good-monthly.com/okinawa/", "lang": "ja", "how": "246건(대부분 전국 체인)", "src": "goodmonthly" },
+        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.jp/", "lang": "en", "how": "30박 중앙값 244,448엔(비교용)", "src": "airbnb-jp" }
+      ],
+      "tips": [ { "text": "일반 임대 1K 월세 那覇市 5.8만·浦添市 5.4만엔(SUUMO)", "src": "suumo-soba" } ]
+    },
+    "tokyo": {
+      "localRent": {
+        "studio": { "low": 68650, "median": 160990, "high": 339800, "n": 19, "currency": "JPY", "src": "goodmonthly", "date": "2026-12-10", "check": "page", "note": "먼슬리 30일 총액 지역·중소 업체(足立·葛飾·板橋·練馬·新宿·渋谷·台東·港区). 전국 체인 102건 중앙값은 295,500" },
+        "room": { "low": 46121, "median": 69273, "high": 96371, "n": 22, "currency": "JPY", "src": "oakhouse", "date": "2026-12-10", "check": "page", "note": "오크하우스 23구별 셰어하우스 평균 월세(葛飾区 최저~新宿区 최고)" }
+      },
+      "vsBig": { "text": "같은 30박 Airbnb 중앙값 158,068엔과 로컬 먼슬리(160,990엔)는 거의 같고, ジモティー 직거래(125,000~146,500엔)는 약 7~21% 싸다.", "src": "airbnb-jp", "check": "page" },
+      "terms": { "deposit": "敷金·礼金 없음, 선불", "minStay": "대부분 30일 이상", "utilities": "광열비 포함 또는 하루 880엔 안팎", "src": "goodmonthly" },
+      "channels": [
+        { "kind": "local", "name": "ジモティー 東京 短期賃貸", "url": "https://jmty.jp/tokyo/est-sho", "lang": "ja", "how": "2,939건, 셰어 5,091건. 예: 大田区 久が原 1R 1개월 146,500엔", "src": "jmty" },
+        { "kind": "local", "name": "グッドマンスリー 東京", "url": "https://www.good-monthly.com/tokyo/", "lang": "ja", "how": "新宿区 1,190·港区 1,021건 등", "src": "goodmonthly" },
+        { "kind": "local", "name": "オークハウス", "url": "https://www.oakhouse.jp/area/tokyo/sharehouse", "lang": "ja", "how": "단기 FIXプラン 있음, 관광 체류 가능 여부 미확인", "src": "oakhouse" },
+        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.jp/", "lang": "en", "how": "30박 중앙값 158,068엔(비교용)", "src": "airbnb-jp" }
+      ],
+      "areas": [
+        { "name": "足立区·葛飾区·江戸川区", "text": "일반 임대 1K 7.5~7.7만엔으로 23구 최저권", "good": true, "src": "suumo-soba" },
+        { "name": "港区·千代田区", "text": "1K 12.1만엔으로 최고가", "good": false, "src": "suumo-soba" }
+      ],
+      "tips": [ { "text": "리브맥스 같은 전국 체인은 지역 업체보다 크게 비쌈(체인 중앙값 295,500엔)", "src": "goodmonthly" } ]
+    }
+  },
+  "country": {
+    "JP": {
+      "tips": [
+        { "text": "한두 달 체류는 먼슬리 맨션(30일 이상, 1일 단위, 가구·광열비 포함)이 기본. 일반 임대는 장기 계약이라 부적합", "src": "goodmonthly-faq" },
+        { "text": "먼슬리 총액 = 일수×(임대료+광열비) + 청소비 1회", "src": "goodmonthly-faq" },
+        { "text": "리브맥스는 사진 신분증만 요구, 한국어 전화 상담, 계좌이체·카드·편의점 결제, 定期借家 계약", "src": "livemax-faq" },
+        { "text": "리브맥스 취소료: 60일 전 25,000엔, 30일 전 월세 30%, 7일 전 80%, 6일 전~당일 1개월분", "src": "livemax-faq" },
+        { "text": "레오파레스21 マンスリー는 30일~1년, 일괄 선불, 중개수수료·광열비 없음", "src": "leopalace" },
+        { "text": "셰어하우스는 대부분 재류카드를 요구해 관광 체류자는 어려움, 여권만 받는 곳을 골라야 함", "src": "hitsuji" },
+        { "text": "관광 체류자 계약 가능을 명시한 업체 문구는 확인 못 함 — 업체에 직접 문의 필요", "src": "goodmonthly-faq" }
+      ]
+    }
+  }
+}

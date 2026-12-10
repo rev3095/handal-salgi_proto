@@ -1,0 +1,102 @@
+{
+  "sources": {
+    "renthub": { "name": "RentHub (태국 원룸·อพาร์ทเม้นท์ 목록)", "type": "listing", "url": "https://www.renthub.in.th" },
+    "livinginsider-cm": { "name": "Livinginsider 치앙마이 콘도 임대", "type": "listing", "url": "https://www.livinginsider.com/zone/chiang-mai-condo-rent" },
+    "livinginsider-cr": { "name": "Livinginsider 치앙라이 임대", "type": "listing", "url": "https://www.livinginsider.com/zone/chiang-rai-property-rent" },
+    "livinginsider-ud": { "name": "Livinginsider 우돈타니 임대", "type": "listing", "url": "https://www.livinginsider.com/zone/udon-thani-property-rent" },
+    "airbnb-cm": { "name": "Airbnb 치앙마이 30박 검색", "type": "listing", "url": "https://www.airbnb.com/s/Santitham--Chiang-Mai--Thailand/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=THB" },
+    "airbnb-cr": { "name": "Airbnb 치앙라이 30박 검색", "type": "listing", "url": "https://www.airbnb.co.kr/s/Mueang-Chiang-Rai--Chiang-Rai--Thailand/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=THB" },
+    "airbnb-ud": { "name": "Airbnb 우돈타니 30박 검색", "type": "listing", "url": "https://www.airbnb.co.kr/s/Mueang-Udon-Thani--Udon-Thani--Thailand/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=THB" },
+    "pantip-40657745": { "name": "Pantip: 치앙마이 한 달 방 구하기", "type": "unofficial", "url": "https://pantip.com/topic/40657745" },
+    "pantip-32358150": { "name": "Pantip: 치앙마이 싼 방 구역 (2014)", "type": "unofficial", "url": "https://pantip.com/topic/32358150" },
+    "legardy-ocpb2568": { "name": "Legardy: สคบ. 2568 임대 규정 해설", "type": "guide", "url": "https://legardy.com/blogs/residential-lease-ocpb-2568-3-units-deposit-utility-law" },
+    "prachachat-ocpb": { "name": "Prachachat: 임대 규정 기사", "type": "guide", "url": "https://www.prachachat.net/property/news-1958687" },
+    "thgov-tm30": { "name": "태국 정부 포털: TM30 신고", "type": "official", "url": "https://thailand.go.th/event-detail/001_01_060" },
+    "posttoday-tariff": { "name": "PostToday: 2026 전기요금 구조", "type": "guide", "url": "https://www.posttoday.com/smart-city/746898" },
+    "thaipbs-flood-cm": { "name": "Thai PBS: 2024 핑강 범람", "type": "guide", "url": "https://www.thaipbs.or.th/news/content/344630" },
+    "thansettakij-flood-cr": { "name": "Thansettakij: 2024 치앙라이 홍수 누적", "type": "guide", "url": "https://www.thansettakij.com/news/general-news/608714" },
+    "thansettakij-pm25": { "name": "Thansettakij: 2026-03 북부 PM2.5", "type": "stat", "url": "https://www.thansettakij.com/general-news/655272" },
+    "thairath-pm25": { "name": "Thairath: 2026-04 창푸악 PM2.5", "type": "stat", "url": "https://www.thairath.co.th/news/local/north/2924162" },
+    "fb-groups-search": { "name": "google.co.th 페이스북 그룹 검색", "type": "unofficial", "url": null }
+  },
+  "regions": {
+    "chiang-mai": {
+      "localRent": {
+        "studio": { "low": 6000, "median": 13000, "high": 25000, "n": 17, "currency": "THB", "src": "livinginsider-cm", "date": "2026-12-10", "check": "page", "note": "콘도 스튜디오·1침실(넝허이·창푸악·센트럴페스티벌·핑강변), 계약기간 대부분 미표시" },
+        "room": { "low": 2000, "median": 4000, "high": 9000, "n": 17, "currency": "THB", "src": "renthub", "date": "2026-12-10", "check": "page", "note": "อพาร์ทเม้นท์ 원룸 1년 계약가(산티탐·창푸악·님만·수텝). 1개월 계약가 중앙값 7,000(n=10)" }
+      },
+      "vsBig": { "text": "Airbnb 1침실 30박 중앙값 28,449บาท(n=17) 대비 로컬 원룸 1개월 계약(7,000)은 약 75%, 로컬 콘도(13,000)는 약 54% 싸다(로컬은 전기·수도 별도).", "src": "airbnb-cm", "check": "page" },
+      "terms": { "deposit": "보증금 1개월(또는 고정액 2,000–15,000) + 선불 1개월이 보통", "minStay": "기본가는 1년 계약 기준. 1·3·6개월 단기가는 일부 건물만(님만 반경 65곳 중 14곳), 1개월가는 1년가와 같거나 최대 2배", "utilities": "전기 중앙값 8บาท/หน่วย(4.5–10), 수도 30บาท/หน่วย 또는 100–300/인, 인터넷 대부분 무료", "src": "renthub" },
+      "channels": [
+        { "kind": "local", "name": "RentHub.in.th", "url": "https://www.renthub.in.th", "lang": "th", "how": "원룸 건물 882곳. 전화·LINE 공개, 영어 화면 있음, 결제는 현장 현금·이체", "src": "renthub" },
+        { "kind": "local", "name": "Livinginsider", "url": "https://www.livinginsider.com/zone/chiang-mai-condo-rent", "lang": "th", "how": "콘도·집. 'เช่าระยะสั้น' 필터로 단기 매물 찾기, 중개인 글 다수", "src": "livinginsider-cm" },
+        { "kind": "local", "name": "태국어 페이스북 방 구하기 그룹", "url": null, "lang": "th", "how": "상위 그룹 팔로워 24만 명대. 계정 필요, 연락은 전화·LINE (주소 미확인)", "src": "fb-groups-search" },
+        { "kind": "local", "name": "Pantip 게시판", "url": "https://pantip.com", "lang": "th", "how": "로그인 없이 읽기 가능, 구역별 방 추천 글", "src": "pantip-40657745" },
+        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.com", "lang": "en", "how": "카드 결제·영어, 1침실 30박 중앙값 28,449บาท", "src": "airbnb-cm" }
+      ],
+      "areas": [
+        { "name": "산티탐·창푸악", "text": "원룸 밀집(RentHub 42·57곳), 대학·님만 가까움. 단 3~4월 창푸악 측정소 PM2.5 101~134㎍/㎥", "good": true, "src": "renthub" },
+        { "name": "님만해민", "text": "원룸 242곳으로 선택지 많지만 단기가가 높은 편(1개월 7,000~15,500)", "good": true, "src": "renthub" },
+        { "name": "핑강변 저지대(나이트바자 일대)", "text": "2024-09 핑강 4.93m 범람으로 침수, 우기(9~10월) 주의", "good": false, "src": "thaipbs-flood-cm" }
+      ],
+      "tips": [
+        { "text": "콘도 1개월 계약은 어렵다 → 게스트하우스·일세 방에 20일~1개월을 통째로 흥정", "src": "pantip-40657745" },
+        { "text": "썽태우 노선 동네에 3,000บาท 이하 방이 많고, 치앙마이대 뒤는 학생 수요로 비싼 편(2014년 글)", "src": "pantip-32358150" },
+        { "text": "넝허이 국가주택청 콘도(คอนโดการเคหะ) 24㎡ 6,000บาท처럼 외국인 사이트에 안 나오는 싼 콘도가 있음", "src": "livinginsider-cm" }
+      ]
+    },
+    "chiang-rai": {
+      "localRent": {
+        "studio": { "low": 6500, "median": 7500, "high": 12000, "n": 5, "currency": "THB", "src": "livinginsider-cr", "date": "2026-12-10", "check": "page", "note": "콘도 1침실(D Condo Hyde·Escent Ville·Q House, 센트럴 근처)" },
+        "room": { "low": 2100, "median": 3500, "high": 4200, "n": 15, "currency": "THB", "src": "renthub", "date": "2026-12-10", "check": "page", "note": "อพาร์ทเม้นท์ 원룸 1년 계약가(시내·반두·산콩). 1개월 계약 중앙값 4,500(n=5)" }
+      },
+      "vsBig": { "text": "Airbnb 1침실 30박 중앙값 22,931บาท(n=9) 대비 로컬 원룸 1개월 계약(4,500)은 약 80%, 로컬 콘도(7,500)는 약 67% 싸다.", "src": "airbnb-cr", "check": "page" },
+      "terms": { "deposit": "고정액 800–8,000(3,000 흔함) 또는 1개월 + 선불 1개월", "minStay": "기본 1년 계약, 일부 건물(เมฆแมนชั่น·Shamrock 등)은 1개월 가격 공개", "utilities": "전기 중앙값 7บาท/หน่วย(5–9), 수도 100บาท/인·월이 흔함", "src": "renthub" },
+      "channels": [
+        { "kind": "local", "name": "RentHub.in.th", "url": "https://www.renthub.in.th", "lang": "th", "how": "원룸 건물 135곳, 전화·LINE 연락", "src": "renthub" },
+        { "kind": "local", "name": "Livinginsider", "url": "https://www.livinginsider.com/zone/chiang-rai-property-rent", "lang": "th", "how": "임대 공지 19건뿐, 콘도·집. '1개월부터 임대' 글 있음", "src": "livinginsider-cr" },
+        { "kind": "local", "name": "태국어 페이스북 방 구하기 그룹", "url": null, "lang": "th", "how": "상위 그룹 팔로워 약 10만(주소 미확인)", "src": "fb-groups-search" },
+        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.com", "lang": "en", "how": "1침실 30박 중앙값 22,931บาท", "src": "airbnb-cr" }
+      ],
+      "areas": [
+        { "name": "시내(รอบเวียง)·반두·산콩", "text": "RentHub 매물이 몰린 주거 구역", "good": true, "src": "renthub" },
+        { "name": "꼭강변 저지대", "text": "2024-09~10 홍수로 시내 52개 커뮤니티·56,587가구 피해", "good": false, "src": "thansettakij-flood-cr" }
+      ],
+      "tips": [
+        { "text": "콘도 공급이 적어 원룸(อพาร์ทเม้นท์)이 주력. 1개월 3,000~4,500บาท대 원룸 있음", "src": "renthub" }
+      ]
+    },
+    "udon-thani": {
+      "localRent": {
+        "studio": { "low": 7000, "median": 10000, "high": 12000, "n": 6, "currency": "THB", "src": "livinginsider-ud", "date": "2026-12-10", "check": "page", "note": "콘도 1침실(Lumpini UD-Phosri·The Base Height·Aspire, 센트럴플라자 1km 안)" },
+        "room": { "low": 2200, "median": 3800, "high": 6900, "n": 15, "currency": "THB", "src": "renthub", "date": "2026-12-10", "check": "page", "note": "อพาร์ทเม้นท์ 원룸 1년 계약가(막캥·반르암·반짠)" }
+      },
+      "vsBig": { "text": "Airbnb 1침실 30박 중앙값 21,210บาท(n=9) 대비 로컬 콘도(10,000)는 약 53% 싸다(콘도 계약기간 미확인, 원룸 1개월 표본 부족).", "src": "airbnb-ud", "check": "page" },
+      "terms": { "deposit": "고정액 1,000–5,000 또는 1개월 + 선불 1개월", "minStay": "기본 1년 계약, 단기가 공개 건물은 소수", "utilities": "전기 중앙값 8บาท/หน่วย(6–12), 수도 24.5บาท/หน่วย", "src": "renthub" },
+      "channels": [
+        { "kind": "local", "name": "RentHub.in.th", "url": "https://www.renthub.in.th", "lang": "th", "how": "원룸 건물 206곳", "src": "renthub" },
+        { "kind": "local", "name": "Livinginsider", "url": "https://www.livinginsider.com/zone/udon-thani-property-rent", "lang": "th", "how": "콘도·집, 게시자 대부분 같은 중개인", "src": "livinginsider-ud" },
+        { "kind": "local", "name": "우돈108(อุดร108) 페이스북·LINE 그룹", "url": null, "lang": "th", "how": "우돈 지역 포털 계열 그룹, 무료 공지(주소 미확인)", "src": "fb-groups-search" },
+        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.com", "lang": "en", "how": "1침실 30박 중앙값 21,210บาท", "src": "airbnb-ud" }
+      ],
+      "areas": [
+        { "name": "막캥(시내 중심)·센트럴플라자 주변", "text": "원룸·콘도 매물이 몰린 구역", "good": true, "src": "renthub" }
+      ],
+      "tips": []
+    }
+  },
+  "country": {
+    "TH": {
+      "tips": [
+        { "text": "สคบ. 2568 규정(2025-09-04 시행): 3실 이상 임대업자는 전기·수도 이윤 금지, 보증금+선불 3개월 초과 금지, 7일(점검 시 14일) 안에 보증금 반환. 기숙사·호텔 제외", "src": "legardy-ocpb2568" },
+        { "text": "매물 대부분이 아직 전기 7~10บาท/หน่วย를 적고 있으니 계약 전 '전력청 요금대로인지' 물어볼 것", "src": "prachachat-ocpb" },
+        { "text": "TM30: 집주인·건물 운영자가 외국인 입주 24시간 안에 이민국에 신고할 의무. 해 주는지 계약 때 확인", "src": "thgov-tm30" },
+        { "text": "북부(치앙마이·치앙라이)는 3월~4월 중순 PM2.5가 기준(37.5)의 3~4배", "src": "thansettakij-pm25" }
+      ],
+      "costs": [
+        { "label": "가정용 전기 평균 단가(공식)", "value": 3.86, "unit": "THB/kWh", "src": "posttoday-tariff", "date": "2026-08-13", "check": "page" },
+        { "label": "치앙마이 창푸악 PM2.5 일평균(2026-04-02)", "value": 133.7, "unit": "µg/m³", "src": "thairath-pm25", "date": "2026-04-02", "check": "page" }
+      ]
+    }
+  }
+}

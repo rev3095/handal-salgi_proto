@@ -1,0 +1,164 @@
+{
+  "sources": {
+    "fukuoka-city-shukuhakuzei-qa": { "name": "福岡市 숙박세 Q&A", "type": "official", "url": "https://www.city.fukuoka.lg.jp/zaisei/zeisei/life/syukuqa.html" },
+    "fukuoka-city-shukuhakuzei-tebiki": { "name": "福岡市 숙박세 안내 PDF", "type": "official", "url": "https://www.city.fukuoka.lg.jp/zaisei/zeisei/life/documents/02_syukuhakuzeitebiki.pdf" },
+    "osaka-pref-shukuhakuzei": { "name": "大阪府 숙박세 개정 안내", "type": "official", "url": "https://www.pref.osaka.lg.jp/o050040/zei/alacarte/shukuhakuzei-kaisei.html" },
+    "sapporo-city-shukuhakuzei": { "name": "札幌市 숙박세", "type": "official", "url": "https://www.city.sapporo.jp/citytax/shukuhakuzei/index.html" },
+    "tokyo-tax-shukuhakuzei": { "name": "東京都主税局 숙박세 FAQ", "type": "official", "url": "https://www.tax.metro.tokyo.lg.jp/shitsumon/tozei/hotel/general_01.html" },
+    "honichi-shukuhakuzei-2026": { "name": "訪日ラボ 숙박세 도입 자치체 정리(2026)", "type": "guide", "url": "https://honichi.com/news/2026/06/01/accommodation-tax2026/" },
+    "mlit-ryokakuzei": { "name": "観光庁 国際観光旅客税 자료", "type": "official", "url": "https://www.mlit.go.jp/kankocho/content/001996464.pdf" },
+    "travelvoice-jesta": { "name": "トラベルボイス JESTA 각의 결정 보도", "type": "guide", "url": "https://www.travelvoice.jp/20260310-159396" },
+    "mlit-minpaku-overview": { "name": "観光庁 民泊制度ポータル 개요", "type": "official", "url": "https://www.mlit.go.jp/kankocho/minpaku/overview/minpaku/index.html" },
+    "osaka-city-tokku-minpaku": { "name": "大阪市 特区民泊 신규 접수 종료 보도자료", "type": "official", "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000666129.html" },
+    "mhlw-ryokangyo-qa": { "name": "厚生労働省 旅館業法 Q&A", "type": "official", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000111008.html" },
+    "selectra-kakei-2025": { "name": "가계조사 2025 단신 세대 광열비 정리 기사", "type": "guide", "url": "https://selectra.jp/energy/guides/consumption/heikin-gasdai/hitorigurashi" },
+    "financial-field-kakei-region": { "name": "가계조사 2025 지방별 광열비 기사", "type": "guide", "url": "https://financial-field.com/household/entry-497638/2" },
+    "stat-chiikisa-2025": { "name": "総務省統計局 消費者物価地域差指数 2025", "type": "stat", "url": "https://www.stat.go.jp/data/kouri/kouzou/pdf/g_2025.pdf" },
+    "sapporo-touyu-202611": { "name": "札幌市 석유제품 소매가격 조사(2026-11)", "type": "official", "url": "https://www.city.sapporo.jp/shohi/01-shohi/05-information/documents/20261111_sekiyuseihinnkourikakakutyousakekka.pdf" },
+    "ieagent-monthly": { "name": "イエプラ 먼슬리 맨션 광열비 기사", "type": "guide", "url": "https://ieagent.jp/blog/chie/monthlymansion-237217" },
+    "povo-identification": { "name": "povo 본인 확인 안내", "type": "official", "url": "https://povo.jp/procedure/identification/" },
+    "jpbank-intl-atm": { "name": "ゆうちょ銀行 해외 카드 ATM 안내", "type": "official", "url": "https://www.jp-bank.japanpost.jp/en/ias/en_ias_index.html" },
+    "paypay-pr-20260629": { "name": "PayPay 2026-06-29 보도자료", "type": "official", "url": "https://about.paypay.ne.jp/en/pr/20260629/01/" },
+    "impress-cashless-2025": { "name": "Impress 캐시리스 비율 2025 보도", "type": "guide", "url": "https://www.watch.impress.co.jp/docs/news/2099068.html" },
+    "ktai-welcome-suica-mobile": { "name": "ケータイWatch Welcome Suica Mobile 보도", "type": "guide", "url": "https://k-tai.watch.impress.co.jp/docs/news/1663810.html" },
+    "sapporo-sapica": { "name": "札幌市交通局 SAPICA 안내", "type": "official", "url": "https://www.city.sapporo.jp/st/josyaken/card.html" },
+    "sapporo-subway-fare": { "name": "札幌市交通局 승차 요금", "type": "official", "url": "https://www.city.sapporo.jp/st/josyaken/ryokin/ryoukin.html" },
+    "impress-sapporo-touch": { "name": "Impress 札幌 지하철 터치 결제 상한 보도", "type": "guide", "url": "https://www.watch.impress.co.jp/docs/news/2094533.html" },
+    "jrhokkaido-airport": { "name": "JR北海道 快速エアポート", "type": "official", "url": "https://www.jrhokkaido.co.jp/airport/" },
+    "osakametro-enjoy-eco": { "name": "Osaka Metro エンジョイエコカード", "type": "official", "url": "https://subway.osakametro.co.jp/guide/page/enjoy-eco.php" },
+    "impress-rapit-2026": { "name": "トラベルWatch 南海 특급 요금 개정 보도", "type": "guide", "url": "https://travel.watch.impress.co.jp/docs/news/2080395.html" },
+    "ekitan-namba-kix": { "name": "駅探 なんば→関西空港 운임", "type": "guide", "url": "https://ekitan.com/transit/fare/sf-5727/st-5130" },
+    "aviationwire-keisei": { "name": "Aviation Wire 京成 운임 개정 신청 보도", "type": "guide", "url": "https://www.aviationwire.jp/?p=354063" },
+    "tokyometro-1day-2026": { "name": "東京メトロ 1일권 가격 변경 안내", "type": "official", "url": "https://www.tokyometro.jp/news/2026/223061.html" },
+    "funliday-okinawa": { "name": "Funliday 오키나와 교통 정리(2026)", "type": "guide", "url": "https://www.funliday.com/posts/?p=134057" },
+    "kenbiya-naha-lrt": { "name": "健美家 那覇 LRT·교통 기사", "type": "guide", "url": "https://www.kenbiya.com/ar/ns/region/kyusyu/8068.html" },
+    "fun-japan-fukuoka-1day": { "name": "FUN! JAPAN 福岡 지하철 1일권 기사", "type": "guide", "url": "https://fun-japan.jp/jp/articles/13679" },
+    "suginami-hello-cycling": { "name": "杉並区 공유 자전거(HELLO CYCLING) 요금", "type": "official", "url": "https://www.city.suginami.tokyo.jp/guide/machi/share_cycle/1086910.html" },
+    "docomo-bikeshare-tokyo": { "name": "ドコモ・バイクシェア 東京", "type": "official", "url": "https://docomo-cycle.jp/tokyo/" },
+    "sapporo-gomi-bag": { "name": "札幌市 지정 쓰레기봉투", "type": "official", "url": "https://www.city.sapporo.jp/seiso/yuryoka/shiteifukuro_shurui.html" },
+    "fukuoka-gomi": { "name": "福岡市 가정 쓰레기 배출 방법", "type": "official", "url": "https://www.city.fukuoka.lg.jp/kankyo/jigyokeigomi/life/katei-bunbetsu/kateigomi-dasikata.html" },
+    "oricon-tokyo-sento": { "name": "東京 목욕탕 요금 600엔 보도", "type": "guide", "url": "https://www.excite.co.jp/news/article/Oricon_2469174/" },
+    "pricey-chocozap": { "name": "chocoZAP 요금 기사", "type": "guide", "url": "https://www.pricey.jp/web/articles/4397" },
+    "sapporo-sports-fee": { "name": "札幌市 체육시설 개인 이용 요금", "type": "official", "url": "https://www.city.sapporo.jp/sports/sisetsu/institution/ryokin/kojin.html" },
+    "fukuoka-gym-fee": { "name": "福岡市総合体育館 이용 요금 조례", "type": "official", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00001378.html" },
+    "aumo-osaka-coworking": { "name": "aumo 大阪 코워킹 정리", "type": "guide", "url": "https://aumo.jp/articles/2263571" },
+    "atsoho-fukuoka-coworking": { "name": "atSOHO 福岡 코워킹 정리", "type": "guide", "url": "https://atsoho.com/blog/coworking-space-fukuoka-osusume" },
+    "mlit-safety-tools": { "name": "観光庁 방일객용 재해 도구(Safety tips·Visitor Hotline)", "type": "official", "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/jizoku_kankochi/anzenkakuho/inbound/tool.html" },
+    "mhlw-foreign-patient-list": { "name": "厚生労働省 외국인 환자 수용 의료기관 목록", "type": "official", "url": "https://www.mhlw.go.jp/stf/newpage_05774.html" },
+    "mhlw-medicine-import": { "name": "厚生労働省 의약품 개인 수입", "type": "official", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1.html" },
+    "sapporo-water-freeze": { "name": "札幌市水道局 동결 FAQ", "type": "official", "url": "https://www.city.sapporo.jp/suido/riyosya/faq/toketu_01.html" },
+    "ryukyushimpo-typhoon": { "name": "琉球新報 태풍 운휴 보도", "type": "guide", "url": "https://ryukyushimpo.jp/news/entry-5439335.html" },
+    "yokohama-aokippu": { "name": "横浜市 자전거 青切符 반칙금", "type": "official", "url": "https://www.city.yokohama.lg.jp/koyoko/2026/0930/0930-02/index.html" },
+    "tokubai-hangaku": { "name": "トクバイ 반액 스티커 시간 기사", "type": "guide", "url": "https://tokubai.co.jp/news/articles/1263" },
+    "jmty-fukuoka-bic": { "name": "ジモティー 福岡県 자전거", "type": "listing", "url": "https://jmty.jp/fukuoka/sale-bic" },
+    "jmty-osaka-bic": { "name": "ジモティー 大阪府 자전거", "type": "listing", "url": "https://jmty.jp/osaka/sale-bic" },
+    "jmty-hokkaido-bic": { "name": "ジモティー 北海道 자전거", "type": "listing", "url": "https://jmty.jp/hokkaido/sale-bic" },
+    "jmty-okinawa-bic": { "name": "ジモティー 沖縄県 자전거", "type": "listing", "url": "https://jmty.jp/okinawa/sale-bic" },
+    "jmty-tokyo-bic": { "name": "ジモティー 東京都 자전거", "type": "listing", "url": "https://jmty.jp/tokyo/sale-bic" }
+  },
+  "regions": {
+    "fukuoka": {
+      "terms": { "utilities": "가계조사 2025 九州・沖縄 1인 가구 광열·수도비 월 12,988엔(검색 요약). 먼슬리 맨션 정액은 보통 1일 약 800엔(월 약 24,000엔).", "src": "financial-field-kakei-region" },
+      "channels": [
+        { "kind": "local", "name": "ジモティー 福岡県 자전거 게시판(23,474건)", "url": "https://jmty.jp/fukuoka/sale-bic", "lang": "ja", "how": "중고 자전거를 1,000엔대부터 구해 떠날 때 다시 올린다. 열람은 자유, 거래는 회원 가입과 일본어 메시지가 필요.", "src": "jmty-fukuoka-bic" }
+      ],
+      "tips": [
+        { "text": "숙박세는 1박 2만엔 미만 200엔(시 150+현 50). 호텔·민박 30박이면 6,000엔이지만, 1개월 이상 임대차 먼슬리 맨션은 여관업이 아니면 과세 대상이 아니다.", "src": "fukuoka-city-shukuhakuzei-qa" },
+        { "text": "쓰레기는 시 지정 봉투에만 버린다(燃えるごみ 45L 1장 45엔, 30L 30엔). 다른 봉투로 내면 경고 스티커가 붙고 수거하지 않는다.", "src": "fukuoka-gomi" },
+        { "text": "지하철 1일권은 640엔(2026 기사, 시 PDF의 620엔은 옛 값으로 보임). 공항에서 博多까지 지하철 2역.", "src": "fun-japan-fukuoka-1day" },
+        { "text": "시 총합체육관 트레이닝실은 일반 500엔으로 chocoZAP(월 3,278엔)보다 주 1회 이하일 때 싸다.", "src": "fukuoka-gym-fee" },
+        { "text": "코워킹은 도쿄보다 싸다는 평: 今宿 SALT 월 24,200엔·1일 2,200엔.", "src": "atsoho-fukuoka-coworking" }
+      ]
+    },
+    "osaka": {
+      "terms": { "utilities": "가계조사 2025 近畿 1인 가구 광열·수도비 월 12,492엔(검색 요약).", "src": "financial-field-kakei-region" },
+      "channels": [
+        { "kind": "local", "name": "ジモティー 大阪府 자전거 게시판(76,701건)", "url": "https://jmty.jp/osaka/sale-bic", "lang": "ja", "how": "중고 자전거 700엔대 게시도 있음. 거래는 회원 가입·일본어 필요.", "src": "jmty-osaka-bic" }
+      ],
+      "tips": [
+        { "text": "大阪府 숙박세는 1박 5,000~15,000엔 200엔(2025-09 개정). 호텔·민박 30박이면 6,000엔, 1개월 이상 임대차 먼슬리는 비과세가 원칙.", "src": "osaka-pref-shukuhakuzei" },
+        { "text": "大阪市 特区民泊은 2026-05-29에 신규 접수가 끝났다. 30일 미만 숙소는 신고 번호·허가 표시를 확인할 것.", "src": "osaka-city-tokku-minpaku" },
+        { "text": "関空↔なんば는 ラピート 대신 南海 空港急行(970엔)을 타면 편도 550~700엔을 아낀다.", "src": "ekitan-namba-kix" },
+        { "text": "Osaka Metro 1일권 エンジョイエコカード는 평일 820엔, 토·일·공휴일 620엔(시티버스 포함).", "src": "osakametro-enjoy-eco" },
+        { "text": "코워킹 드롭인은 大阪クロススクエア 1일 1,000엔, 월 13,000엔부터.", "src": "aumo-osaka-coworking" }
+      ]
+    },
+    "sapporo": {
+      "terms": { "utilities": "가계조사 2025 北海道・東北 1인 가구 광열·수도비 월 17,526엔(검색 요약)으로 5개 도시 중 가장 높다. 배달 등유 1L 163.12엔(2026-11).", "src": "financial-field-kakei-region" },
+      "channels": [
+        { "kind": "local", "name": "ジモティー 北海道 자전거 게시판(34,069건)", "url": "https://jmty.jp/hokkaido/sale-bic", "lang": "ja", "how": "봄~가을 체류 때 중고 자전거를 구한다. 거래는 회원 가입·일본어 필요.", "src": "jmty-hokkaido-bic" }
+      ],
+      "tips": [
+        { "text": "2026-04부터 숙박세가 생겼다: 1박 2만엔 미만 300엔(시 200+도 100). 호텔 30박이면 9,000엔.", "src": "sapporo-city-shukuhakuzei" },
+        { "text": "겨울에는 영하 4도 이하·외출 전에 수도 물빼기(水抜き)를 한다. 동결 수리비는 거주자 부담.", "src": "sapporo-water-freeze" },
+        { "text": "지하철은 1구 210엔~6구 380엔. 신용카드 터치 결제는 하루 평일 830엔, 주말 520엔에서 자동으로 상한이 걸린다.", "src": "impress-sapporo-touch" },
+        { "text": "新千歳空港↔札幌는 JR 快速エアポート 1,230엔.", "src": "jrhokkaido-airport" },
+        { "text": "쓰레기는 시 지정 봉투(유료)에 버린다. 5L·10L·20L·40L 네 종류.", "src": "sapporo-gomi-bag" },
+        { "text": "시 체육시설 트레이닝실 일반 430엔(요금표에서 단위 일부 미확인).", "src": "sapporo-sports-fee" }
+      ]
+    },
+    "naha": {
+      "terms": { "utilities": "가계조사 2025 九州・沖縄 1인 가구 광열·수도비 월 12,988엔(검색 요약, 나하만의 값 없음).", "src": "financial-field-kakei-region" },
+      "channels": [
+        { "kind": "local", "name": "ジモティー 沖縄県 자전거 게시판(14,616건)", "url": "https://jmty.jp/okinawa/sale-bic", "lang": "ja", "how": "중고 자전거 300엔대 게시도 있음. 거래는 회원 가입·일본어 필요.", "src": "jmty-okinawa-bic" }
+      ],
+      "areas": [
+        { "name": "ゆいレール 역 주변", "text": "모노레일은 정체 영향 없이 정시성이 높아 차 없이 살 수 있는 사실상 유일한 축이다.", "good": true, "src": "kenbiya-naha-lrt" },
+        { "name": "모노레일에서 먼 지역(본섬 중북부 등)", "text": "철도가 남북 한 줄뿐이라 버스·차 전제이고 만성 정체가 있다.", "good": false, "src": "kenbiya-naha-lrt" }
+      ],
+      "tips": [
+        { "text": "沖縄는 2027-02-01부터 숙박세(요금의 2%, 상한 2,000엔) 예정. 그전까지는 없다.", "src": "honichi-shukuhakuzei-2026" },
+        { "text": "공항→県庁前은 ゆいレール 290엔(약 12분) 또는 시내 버스 균일 280엔.", "src": "funliday-okinawa" },
+        { "text": "태풍 때 ゆいレール와 본섬 노선버스 4사가 전면 운휴한 사례가 있다(2026-06 台風7号). 접근 전에 장을 봐 둔다.", "src": "ryukyushimpo-typhoon" },
+        { "text": "식료품 물가는 전국 1위(지수 106.6)라 식비를 넉넉히 잡는다. 대신 주거 물가는 낮다(91.1).", "src": "stat-chiikisa-2025" }
+      ]
+    },
+    "tokyo": {
+      "terms": { "utilities": "가계조사 2025 関東 1인 가구 광열·수도비 월 12,158엔(검색 요약). 먼슬리 정액 사례(吉祥寺 1K)는 월 18,000엔.", "src": "financial-field-kakei-region" },
+      "channels": [
+        { "kind": "local", "name": "ジモティー 東京都 자전거 게시판(107,947건)", "url": "https://jmty.jp/tokyo/sale-bic", "lang": "ja", "how": "0엔 게시도 있어 단기 체류용 자전거를 싸게 구한다. 거래는 회원 가입·일본어 필요.", "src": "jmty-tokyo-bic" },
+        { "kind": "local", "name": "HELLO CYCLING", "url": null, "lang": "ja", "how": "30분 160엔, 12시간 상한 2,500엔. 매일 쓰면 한 달 약 4,800엔이라 한 달 이상이면 중고 구입이 싸다.", "src": "suginami-hello-cycling" }
+      ],
+      "tips": [
+        { "text": "東京都 숙박세는 현재 1박 1만엔 미만 비과세, 호텔·여관만 대상. 2027년도부터 13,000엔 이상 3%로 바뀌고 민박도 과세될 예정.", "src": "tokyo-tax-shukuhakuzei" },
+        { "text": "成田↔上野는 スカイライナー(2,580엔) 대신 京成本線 일반 열차(1,050엔)로 1,530엔을 아낀다.", "src": "aviationwire-keisei" },
+        { "text": "메트로만 탄다면 東京メトロ24時間券 700엔이 가장 싸다. 都営까지 함께면 共通1日乗車券 1,100엔(관광객용 Tokyo Subway Ticket 24h는 1,000엔).", "src": "tokyometro-1day-2026" },
+        { "text": "목욕탕(銭湯) 어른 요금은 2026-08-01부터 600엔.", "src": "oricon-tokyo-sento" },
+        { "text": "물가 지수는 종합 104.2로 전국 1위지만 대부분 집값(住居 129.8) 때문이고 식료품은 102.9 수준.", "src": "stat-chiikisa-2025" }
+      ]
+    }
+  },
+  "country": {
+    "JP": {
+      "tips": [
+        { "text": "한국 여권 단기 체재는 1회 90일 이내, 보수를 받는 활동은 불가(외무성 문구, 공식 페이지는 직접 열지 못함).", "src": "travelvoice-jesta" },
+        { "text": "전자 도항 인증 JESTA는 2026-03 법안 각의 결정 단계. 시행은 2028년도~2029년 3월 목표, 수수료 미정.", "src": "travelvoice-jesta" },
+        { "text": "출국세가 2026-07-01 출국분부터 1회 3,000엔으로 올랐다(항공권에 포함).", "src": "mlit-ryokakuzei" },
+        { "text": "1개월 이상 임대차인 먼슬리 맨션은 여관업이 아니어서 숙박세 대상이 아닌 게 원칙. 위클리 등은 영업 실태에 따라 과세될 수 있다.", "src": "fukuoka-city-shukuhakuzei-qa" },
+        { "text": "민박 신고 물건은 연 180일 상한. 30일 미만 숙소는 신고 번호나 여관업 허가 표시를 확인한다.", "src": "mlit-minpaku-overview" },
+        { "text": "povo 등 일본 거주자용 요금제는 재류카드가 없으면 계약할 수 없다. 단기 체재자는 방일객용 데이터 SIM·eSIM을 쓴다.", "src": "povo-identification" },
+        { "text": "PayPay 가맹점에서 카카오페이·네이버페이로 결제할 수 있다(Alipay+ 연동).", "src": "paypay-pr-20260629" },
+        { "text": "처방약은 1개월분 이내면 세관 확인만으로 들여올 수 있다. 외국인 진료 가능 병원은 후생노동성 목록·JNTO 사이트에서 찾는다.", "src": "mhlw-medicine-import" },
+        { "text": "재해 앱 Safety tips(観光庁 감수, 한국어 지원)를 깔고, 급할 때 Japan Visitor Hotline 050-3816-2787.", "src": "mlit-safety-tools" },
+        { "text": "2026-04부터 자전거 위반에 반칙금(휴대전화 12,000엔, 신호 무시 6,000엔). 반액 스티커는 반찬은 저녁, 도시락·빵은 다음 날 아침이 많다.", "src": "yokohama-aokippu" }
+      ],
+      "costs": [
+        { "label": "출국세(国際観光旅客税) 1회", "value": 3000, "unit": "JPY", "src": "mlit-ryokakuzei", "date": "2026-07-01", "check": "summary" },
+        { "label": "1인 가구 광열·수도비 월평균(전국, 2025)", "value": 13333, "unit": "JPY/월", "src": "selectra-kakei-2025", "date": "2025-12-31", "check": "summary" },
+        { "label": "1인 가구 전기료 월평균(전국, 2025)", "value": 7337, "unit": "JPY/월", "src": "selectra-kakei-2025", "date": "2025-12-31", "check": "summary" },
+        { "label": "먼슬리 맨션 광열비 정액(일반 수준)", "value": 800, "unit": "JPY/일", "src": "ieagent-monthly", "date": "2026-12-10", "check": "summary" },
+        { "label": "札幌 배달 등유", "value": 163.12, "unit": "JPY/L", "src": "sapporo-touyu-202611", "date": "2026-11-10", "check": "summary" },
+        { "label": "ゆうちょ ATM 해외 카드 수수료", "value": 220, "unit": "JPY/회", "src": "jpbank-intl-atm", "date": "2026-12-10", "check": "page" },
+        { "label": "ゆうちょ ATM 해외 카드 1회 인출 한도", "value": 50000, "unit": "JPY", "src": "jpbank-intl-atm", "date": "2026-12-10", "check": "page" },
+        { "label": "캐시리스 결제 비율(2025)", "value": 58.0, "unit": "%", "src": "impress-cashless-2025", "date": "2026-03-31", "check": "summary" },
+        { "label": "chocoZAP 월 회비", "value": 3278, "unit": "JPY/월", "src": "pricey-chocozap", "date": "2026-12-10", "check": "summary" },
+        { "label": "SAPICA 발매가(보증금 500 포함)", "value": 2000, "unit": "JPY", "src": "sapporo-sapica", "date": "2026-12-10", "check": "page" },
+        { "label": "Suica·PASMO 무기명 카드 보증금", "value": 500, "unit": "JPY", "src": "ktai-welcome-suica-mobile", "date": "2025-03-01", "check": "summary" },
+        { "label": "大阪府 숙박세(1박 5,000~15,000엔)", "value": 200, "unit": "JPY/박", "src": "osaka-pref-shukuhakuzei", "date": "2025-09-01", "check": "page" },
+        { "label": "札幌 숙박세(시+도, 1박 2만엔 미만)", "value": 300, "unit": "JPY/박", "src": "sapporo-city-shukuhakuzei", "date": "2026-04-01", "check": "page" },
+        { "label": "東京 銭湯 어른 요금", "value": 600, "unit": "JPY/회", "src": "oricon-tokyo-sento", "date": "2026-08-01", "check": "summary" },
+        { "label": "HELLO CYCLING 30분", "value": 160, "unit": "JPY/30분", "src": "suginami-hello-cycling", "date": "2025-04-01", "check": "summary" }
+      ]
+    }
+  }
+}

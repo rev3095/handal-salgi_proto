@@ -1,0 +1,113 @@
+{
+  "sources": {
+    "cm108-ev-bus": { "name": "CM108 치앙마이 전기버스 기사", "type": "unofficial", "url": "https://www.cm108.com/w/?p=109567" },
+    "cm108-burn-ban": { "name": "CM108 치앙마이 소각 금지 기사", "type": "unofficial", "url": "https://www.cm108.com/w/?p=109573" },
+    "prachachat-rtc": { "name": "Prachachat RTC 운행 중단 기사", "type": "unofficial", "url": "https://www.prachachat.net/economic/local-economy/news-2016101" },
+    "grab-cnx-airport": { "name": "Grab 블로그 치앙마이 공항 가는 법", "type": "guide", "url": "https://www.grab.com/th/blog/driver/%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%9B%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%9A%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88/" },
+    "pattayamail-songthaew": { "name": "Pattaya Mail 썽태우 요금 인상 기사", "type": "unofficial", "url": "https://www.pattayamail.com/?p=543326" },
+    "rrc-airport-bus": { "name": "RRC 공항버스 공식 사이트", "type": "official", "url": "https://www.airportpattayabus.com/" },
+    "grab-where": { "name": "Grab 서비스 지역 공식 목록", "type": "official", "url": "https://www.grab.com/th/en/where-we-are/" },
+    "bolt-cities": { "name": "Bolt 도시 목록 공식", "type": "official", "url": "https://bolt.eu/th-th/cities/" },
+    "maxim-huahin": { "name": "Maxim 후아힌 페이지", "type": "official", "url": "https://taximaxim.com/th/14206-hua+hin/order-a-taxi-online/" },
+    "nst-visa": { "name": "New Straits Times 태국 무비자 30일 기사", "type": "unofficial", "url": "https://www.nst.com.my/amp/world/region/2026/09/1525294/thailand-scraps-60-day-visa-free-entry-reinstates-30-day-scheme" },
+    "thgov-visa": { "name": "태국 정부 포털 비자 제도 안내", "type": "official", "url": "https://thailand.go.th/event-detail/thai-cabinet-approves-updated-visa-measures-pending-royal-gazette-publication" },
+    "thestandard-alcohol": { "name": "The Standard 주류 판매 시간 고시 기사", "type": "unofficial", "url": "https://thestandard.co/?p=1212440" },
+    "thaipbs-pm25": { "name": "Thai PBS 북부 미세먼지 기사", "type": "unofficial", "url": "https://www.thaipbs.or.th/news/content/504857" },
+    "mfu-hospital": { "name": "매파루앙대 의료센터 병원 외국인 요금 공지", "type": "official", "url": "https://hospital.mch.mfu.ac.th/mch-news/detail/518.html" },
+    "gth-summary": { "name": "google.co.th 검색 결과 요약(원문 주소 미확인)", "type": "unofficial", "url": "https://www.google.co.th" }
+  },
+  "regions": {
+    "chiang-mai": {
+      "channels": [
+        { "kind": "local", "name": "อบจ.เชียงใหม่ 전기버스(EV Bus)", "url": null, "lang": "th", "how": "30바트 균일, 2026-12-11 18·20번 개통, 정류장에서 현금 승차", "src": "cm108-ev-bus" },
+        { "kind": "local", "name": "빨간 썽태우(รถแดง)", "url": null, "lang": "th", "how": "손 들어 세우고 행선지 말한 뒤 현금 지불, 시내 1인 약 30바트(요약)", "src": "gth-summary" },
+        { "kind": "local", "name": "เชียงใหม่ CM108", "url": "https://www.cm108.com", "lang": "th", "how": "교통·미세먼지·행정 공지를 보는 지역 뉴스, 번역기로 읽기 가능", "src": "cm108-ev-bus" },
+        { "kind": "local", "name": "สำนักงานขนส่งจังหวัดเชียงใหม่ 페이스북", "url": null, "lang": "th", "how": "썽태우 공식 요금 공지가 올라오는 교통국 페이지", "src": "gth-summary" },
+        { "kind": "big", "name": "Grab", "url": "https://www.grab.com/th/en/where-we-are/", "lang": "en", "how": "공항 공식 픽업 구역 있음, 시내↔공항 150~250바트", "src": "grab-cnx-airport" },
+        { "kind": "big", "name": "Bolt", "url": "https://bolt.eu/th-th/cities/", "lang": "en", "how": "공식 도시 목록에 치앙마이 있음", "src": "bolt-cities" }
+      ],
+      "tips": [
+        { "text": "공항↔시내는 Grab 150~250바트 대신 버스 30~50바트, 썽태우 1인 50~100바트가 싸다", "src": "grab-cnx-airport" },
+        { "text": "RTC 시내버스는 2026-06 운행을 멈췄으니 도청 전기버스(30바트)를 쓴다", "src": "prachachat-rtc" },
+        { "text": "3월 말~4월 미세먼지가 심하다(2026-04-21 IQAir 세계 4위), 2027-03-15~04-20은 야외 소각 전면 금지 기간", "src": "thaipbs-pm25" },
+        { "text": "오토바이 월 대여는 Click 3,500~4,500, PCX 5,500바트, 보증금 2,000바트 수준(페이스북 대여점 글, 요약)", "src": "gth-summary" }
+      ]
+    },
+    "pattaya-jomtien": {
+      "channels": [
+        { "kind": "local", "name": "바트버스·썽태우(รถสองแถว)", "url": null, "lang": "th", "how": "노선 도는 차를 타고 내릴 때 15~20바트 현금, 세워 둔 차에 물으면 전세 값이 된다", "src": "pattayamail-songthaew" },
+        { "kind": "local", "name": "RRC 공항버스(수완나품→파타야·좀티엔)", "url": "https://www.airportpattayabus.com/", "lang": "th", "how": "공항 1층 창구 현금 구매, 사이트 태국어·영어", "src": "rrc-airport-bus" },
+        { "kind": "local", "name": "ข่าวพัทยา Pattayanews 페이스북", "url": null, "lang": "th", "how": "요금 인상·사건 소식", "src": "gth-summary" },
+        { "kind": "big", "name": "Grab", "url": "https://www.grab.com/th/en/where-we-are/", "lang": "en", "how": "촌부리/파타야 서비스 지역", "src": "grab-where" }
+      ],
+      "tips": [
+        { "text": "썽태우 요금이 2026-04-10부터 10바트에서 15~20바트로 올랐다(30년 만)", "src": "pattayamail-songthaew" },
+        { "text": "수완나품→파타야 공항버스 135바트, 좀티엔 158바트부터, 약 2시간", "src": "rrc-airport-bus" },
+        { "text": "Bolt 공식 도시 목록에는 파타야가 없다", "src": "bolt-cities" }
+      ]
+    },
+    "hua-hin": {
+      "channels": [
+        { "kind": "local", "name": "초록 썽태우(รถสองแถวเขียว)", "url": null, "lang": "th", "how": "거리별 10~20바트 현금, 약 30분 간격(요약)", "src": "gth-summary" },
+        { "kind": "local", "name": "RRC 공항버스(수완나품→후아힌)", "url": "https://www.airportpattayabus.com/", "lang": "th", "how": "381바트부터, 약 4시간", "src": "rrc-airport-bus" },
+        { "kind": "local", "name": "รถเช่าหัวหินราคาถูก 페이스북 그룹", "url": null, "lang": "th", "how": "오토바이 월 대여 3,000바트부터 글(요약)", "src": "gth-summary" },
+        { "kind": "big", "name": "Grab", "url": "https://www.grab.com/th/en/where-we-are/", "lang": "en", "how": "Prachuap Khiri Khan(Hua Hin) 서비스 지역", "src": "grab-where" },
+        { "kind": "big", "name": "Maxim", "url": "https://taximaxim.com/th/14206-hua+hin/order-a-taxi-online/", "lang": "th", "how": "후아힌 서비스 페이지 있음", "src": "maxim-huahin" }
+      ],
+      "tips": [
+        { "text": "방콕 모칫 밴 정류장→후아힌 밴 180~200바트(요약), 공항버스 381바트보다 싸다", "src": "gth-summary" },
+        { "text": "Bolt 공식 도시 목록에는 후아힌이 없다", "src": "bolt-cities" }
+      ]
+    },
+    "chiang-rai": {
+      "channels": [
+        { "kind": "big", "name": "Grab", "url": "https://www.grab.com/th/en/where-we-are/", "lang": "en", "how": "Chiangrai/Mae Sai 서비스 지역", "src": "grab-where" },
+        { "kind": "big", "name": "Bolt", "url": "https://bolt.eu/th-th/cities/", "lang": "en", "how": "공식 도시 목록에 있음", "src": "bolt-cities" }
+      ],
+      "tips": [
+        { "text": "매파루앙대 의료센터 병원은 외국인 서비스료 500바트(2025-10-01부터)", "src": "mfu-hospital" },
+        { "text": "4월 미세먼지가 북부에서 가장 심한 편(2026-04-17 일평균 193.2µg/m³, 요약)", "src": "gth-summary" }
+      ]
+    },
+    "udon-thani": {
+      "channels": [
+        { "kind": "local", "name": "우돈타니→비엔티안 국제버스(บขส.)", "url": null, "lang": "th", "how": "80바트, 하루 10회(요약), 터미널 창구 현금", "src": "gth-summary" },
+        { "kind": "local", "name": "รวมร้านอาหารอร่อย อุดรธานี 페이스북 그룹", "url": null, "lang": "th", "how": "덮밥 35~45바트 가게 소개 글", "src": "gth-summary" },
+        { "kind": "big", "name": "Grab", "url": "https://www.grab.com/th/en/where-we-are/", "lang": "en", "how": "서비스 지역", "src": "grab-where" },
+        { "kind": "big", "name": "Bolt", "url": "https://bolt.eu/th-th/cities/", "lang": "en", "how": "공식 도시 목록에 있음", "src": "bolt-cities" }
+      ],
+      "tips": [
+        { "text": "시내버스·썽태우 현재 요금은 확인되지 않았다(오래된 자료만 있음)", "src": "gth-summary" }
+      ]
+    }
+  },
+  "country": {
+    "TH": {
+      "tips": [
+        { "text": "무비자 체류가 2026-09-15부터 60일에서 30일로 줄었다. 한국은 양자 협정 90일 대상이라는 보도가 있으나 공식 확인 필요", "src": "nst-visa" },
+        { "text": "양자 협정에 따른 90·30·14일 면제는 새 제도와 별개로 계속 적용된다", "src": "thgov-visa" },
+        { "text": "주류 판매는 11:00~24:00(2026-05-29 시행), 오후 2~5시 금지 폐지", "src": "thestandard-alcohol" },
+        { "text": "헬멧 미착용 벌금 2,000바트 이하, 2025-06-01부터 단속 강화(요약)", "src": "gth-summary" },
+        { "text": "대마 꽃은 태국 의사 처방전이 있어야 허가 판매점에서 살 수 있다(요약)", "src": "gth-summary" },
+        { "text": "전자담배는 불법, 반입 시 벌금·징역 가능(요약)", "src": "gth-summary" },
+        { "text": "2026년 유가 변동으로 시외버스 요금이 여러 번 조정됐다(요약)", "src": "gth-summary" }
+      ],
+      "costs": [
+        { "label": "치앙마이 전기버스 요금", "value": 30, "unit": "THB/회", "src": "cm108-ev-bus", "date": "2026-12-08", "check": "page" },
+        { "label": "치앙마이 공항↔시내 Grab(최저)", "value": 150, "unit": "THB", "src": "grab-cnx-airport", "date": "2026-09-01", "check": "page" },
+        { "label": "치앙마이 공항↔시내 택시 정액(최저)", "value": 150, "unit": "THB", "src": "grab-cnx-airport", "date": "2026-09-01", "check": "page" },
+        { "label": "파타야 썽태우 요금(최저)", "value": 15, "unit": "THB/회", "src": "pattayamail-songthaew", "date": "2026-04-11", "check": "page" },
+        { "label": "파타야 썽태우 요금(최고)", "value": 20, "unit": "THB/회", "src": "pattayamail-songthaew", "date": "2026-04-11", "check": "page" },
+        { "label": "수완나품→파타야 공항버스", "value": 135, "unit": "THB", "src": "rrc-airport-bus", "date": "2026-09-15", "check": "page" },
+        { "label": "수완나품→좀티엔 공항버스", "value": 158, "unit": "THB", "src": "rrc-airport-bus", "date": "2026-09-15", "check": "page" },
+        { "label": "수완나품→후아힌 공항버스", "value": 381, "unit": "THB", "src": "rrc-airport-bus", "date": "2026-09-15", "check": "page" },
+        { "label": "방콕→후아힌 밴", "value": 180, "unit": "THB", "src": "gth-summary", "date": "2026-05-03", "check": "summary" },
+        { "label": "우돈타니→비엔티안 국제버스", "value": 80, "unit": "THB", "src": "gth-summary", "date": "2026-12-10", "check": "summary" },
+        { "label": "치앙마이 타이 마사지 1시간", "value": 250, "unit": "THB", "src": "gth-summary", "date": "2026-12-10", "check": "summary" },
+        { "label": "치앙마이 오토바이(Click 160) 월 대여", "value": 4500, "unit": "THB/월", "src": "gth-summary", "date": "2026-12-10", "check": "summary" },
+        { "label": "치앙라이 매파루앙대 병원 외국인 서비스료", "value": 500, "unit": "THB", "src": "mfu-hospital", "date": "2025-09-30", "check": "page" },
+        { "label": "헬멧 미착용 벌금 상한", "value": 2000, "unit": "THB", "src": "gth-summary", "date": "2025-06-01", "check": "summary" }
+      ]
+    }
+  }
+}
