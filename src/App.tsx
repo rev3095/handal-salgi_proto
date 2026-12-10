@@ -11,6 +11,7 @@ import { Plan } from "./Plan";
 import { Regions } from "./Regions";
 import { Connect } from "./Connect";
 import { Compare } from "./Compare";
+import { Fx } from "./Fx";
 
 const KEY = "handal-prefs-v1";
 
@@ -59,6 +60,7 @@ export default function App() {
   } else if (route === "regions") page = <Regions results={results} />;
   else if (route === "net") page = <Connect />;
   else if (route === "compare") page = <Compare />;
+  else if (route === "fx") page = <Fx />;
   else if (route === "method") page = <Method prefs={prefs} />;
   else if (route === "plan") page = <Plan prefs={prefs} results={results} regionId={id && regionById(id) ? id : undefined} go={go} />;
   else page = <InputForm prefs={prefs} onChange={setPrefs} onSubmit={() => go("#/result")} />;
@@ -70,6 +72,7 @@ export default function App() {
     ["#/plan", ui.nav.plan, route === "plan"],
     ["#/net", { ko: "통신", en: "Connect" }, route === "net"],
     ["#/compare", { ko: "일·태 비교", en: "Compare" }, route === "compare"],
+    ["#/fx", { ko: "환율", en: "FX" }, route === "fx"],
     ["#/method", ui.nav.method, route === "method"],
   ];
 

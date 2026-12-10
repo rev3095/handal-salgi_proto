@@ -12,7 +12,8 @@
     "data:fetch": "node scripts/fetch-data.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
-    "verify": "npm run check && npm test && npm run build"
+    "verify": "npm run check && npm test && npm run build",
+    "fx:world": "node scripts/fetch-fx-world.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
