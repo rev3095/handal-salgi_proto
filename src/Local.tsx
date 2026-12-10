@@ -21,25 +21,30 @@ const LANG: Record<string, string> = { th: "태국어", tl: "타갈로그어", c
 function SrcLink({ id }: { id?: string }) {
   const s = id ? (meta.sources as Record<string, { name: string; url: string | null }>)[id] : undefined;
   if (!s) return null;
-  return s.url ? <a className="src-mini" href={s.url} target="_blank" rel="noreferrer noopener">출처: {s.name}</a> : <span className="src-mini">출처: {s.name}</span>;
+  return s.url ? <a className="src-mini" href={s.url} target="_blank" rel="noreferrer noopener">{s.name}</a> : <span className="src-mini">{s.name}</span>;
 }
 
-function RentRow({ label, r, country }: { label: string; r?: Rent; country: Country }) {
+/** 월세 숫자 카드 */
+function RentCard({ label, r, country }: { label: string; r?: Rent; country: Country }) {
   if (!r || r.median == null) return null;
   const krw = fx.krwPer[r.currency ?? curOf(country)];
   return (
-    <>
-      <dt>{label}</dt>
-      <dd>
-        중앙값 <b>{fmt(r.median)} {r.currency}</b>{krw ? ` (약 ${fmt(Math.round((r.median * krw) / 10000))}만원)` : ""}
-        {r.low != null && r.high != null && ` · 범위 ${fmt(r.low)}~${fmt(r.high)}`}
+    <div className="lc-stat">
+      <span className="l">{label}</span>
+      <span className="v">{fmt(r.median)}<small>{r.currency}/월</small></span>
+      <span className="s">
+        {krw ? `약 ${fmt(Math.round((r.median * krw) / 10000))}만원` : ""}
+        {r.low != null && r.high != null && r.low !== r.high && ` · ${fmt(r.low)}~${fmt(r.high)}`}
         {r.n != null && ` · 매물 ${r.n}건`}
-        {r.check === "summary" && " · 검색 요약 기준"}
-        {r.note && <small className="hint"> — {r.note}</small>} <SrcLink id={r.src} /> {r.date && <small className="hint">({r.date})</small>}
-      </dd>
-    </>
+        {r.check === "summary" && " · 검색 요약"}
+      </span>
+      <SrcLink id={r.src} />
+    </div>
   );
 }
+
+/** 긴 문장에서 '약 57~60% 싸다' 같은 핵심만 뽑기(없으면 null) */
+const pct = (t: string) => t.match(/(약\s*)?\d+(\s*[~–-]\s*\d+)?\s*%\s*(싸|저렴|낮)/)?.[0] ?? null;
 
 /** 지역 상세의 '로컬로 구하기' 섹션 내용 */
 export function LocalPanel({ id, country }: { id: string; country: Country }) {
@@ -47,45 +52,65 @@ export function LocalPanel({ id, country }: { id: string; country: Country }) {
   if (!l) return <p className="hint">이 지역의 현지 조사 자료는 아직 없습니다.</p>;
   const ch = l.channels.filter((c) => c.kind !== "big");
   const big = l.channels.filter((c) => c.kind === "big");
+  const save = l.vsBig ? pct(l.vsBig.text) : null;
+  const terms = [["보증금·선불", l.terms?.deposit], ["최소 계약", l.terms?.minStay], ["별도 비용", l.terms?.utilities]].filter(([, v]) => v) as [string, string][];
   return (
     <div className="local">
-      {l.vsBig && <p className="local-vs"><b>대형 업체 대비:</b> {l.vsBig.text} <SrcLink id={l.vsBig.src} /></p>}
-      <dl className="kv">
-        <RentRow label="로컬 월세 (스튜디오·원룸)" r={l.localRent?.studio} country={country} />
-        <RentRow label="로컬 월세 (하숙·방 한 칸)" r={l.localRent?.room} country={country} />
-        {l.terms?.deposit && <><dt>보증금·선불</dt><dd>{l.terms.deposit}</dd></>}
-        {l.terms?.minStay && <><dt>최소 계약</dt><dd>{l.terms.minStay}</dd></>}
-        {l.terms?.utilities && <><dt>별도 비용</dt><dd>{l.terms.utilities} <SrcLink id={l.terms.src} /></dd></>}
-      </dl>
+      <div className="lc-stats">
+        <RentCard label="스튜디오·원룸" r={l.localRent?.studio} country={country} />
+        <RentCard label="하숙·방 한 칸" r={l.localRent?.room} country={country} />
+        {save && (
+          <div className="lc-stat save">
+            <span className="l">대형 예약 사이트 대비</span>
+            <span className="v">{save.replace(/(싸|저렴|낮)$/, "")} 저렴</span>
+            <SrcLink id={l.vsBig?.src} />
+          </div>
+        )}
+      </div>
+      {l.vsBig && <details><summary>비교 근거 보기</summary><p className="hint">{l.vsBig.text}</p></details>}
+
+      {terms.length > 0 && (
+        <>
+          <h4>계약 관행</h4>
+          <dl className="lc-terms">{terms.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+        </>
+      )}
+
       {ch.length > 0 && (
         <>
-          <h4>현지인이 쓰는 곳</h4>
-          <ul className="local-ch">
+          <h4>현지인이 쓰는 곳 <small>{ch.length}곳</small></h4>
+          <ul className="lc-ch">
             {ch.map((c, i) => (
               <li key={i}>
-                {c.url ? <a href={c.url} target="_blank" rel="noreferrer noopener">{c.name}</a> : <b>{c.name}</b>}
-                {c.lang && <span className="tag">{LANG[c.lang] ?? c.lang}</span>}
-                {c.how && <span> — {c.how}</span>}
+                {c.lang && <span className="lc-lang">{LANG[c.lang] ?? c.lang}</span>}
+                {c.url ? <a href={c.url} target="_blank" rel="noreferrer noopener">{c.name} ↗</a> : <b>{c.name}</b>}
+                {c.how && <span className="how">{c.how}</span>}
               </li>
+            ))}
+          </ul>
+          {big.length > 0 && <p className="hint">비교용 대형 업체: {big.map((c) => c.name).join(", ")}</p>}
+        </>
+      )}
+
+      {l.areas.length > 0 && (
+        <>
+          <h4>동네</h4>
+          <ul className="lc-areas">
+            {l.areas.map((a, i) => (
+              <li key={i}><span className={`lc-badge ${a.good ? "good" : "bad"}`}>{a.good ? "추천" : "주의"}</span><span><b>{a.name}</b> · {a.text}</span></li>
             ))}
           </ul>
         </>
       )}
-      {big.length > 0 && <p className="hint">대형 업체(비교용): {big.map((c) => c.name).join(", ")}</p>}
-      {l.areas.length > 0 && (
-        <>
-          <h4>동네</h4>
-          <ul className="local-areas">{l.areas.map((a, i) => <li key={i} className={a.good ? "good" : "bad"}><b>{a.good ? "추천" : "주의"} · {a.name}</b> {a.text}</li>)}</ul>
-        </>
-      )}
+
       {l.tips.length > 0 && (
-        <>
-          <h4>현지 요령</h4>
-          <ul>{l.tips.map((t, i) => <li key={i}>{t.text} <SrcLink id={t.src} /></li>)}</ul>
-        </>
+        <details open>
+          <summary>현지 요령 {l.tips.length}개</summary>
+          <ul className="lc-tips">{l.tips.map((t, i) => <li key={i}>{t.text} <SrcLink id={t.src} /></li>)}</ul>
+        </details>
       )}
       <CountryLocal country={country} />
-      <p className="hint">현지 조사(2026-12)에서 페이지를 열어 확인한 값 위주입니다. 매물·요금은 수시로 바뀌니 계약 전에 직접 확인하세요.</p>
+      <p className="hint">2026년 12월 현지어 조사 기준. 매물·요금은 자주 바뀌니 계약 전에 직접 확인하세요.</p>
     </div>
   );
 }
@@ -101,7 +126,7 @@ function CountryLocal({ country }: { country: Country }) {
           {c.costs.map((x, i) => <tr key={i}><td>{x.label}</td><td>{x.value == null ? "미확인" : `${fmt(x.value, 2)} ${x.unit}`}{x.check === "summary" ? " (검색 요약)" : ""}</td><td><SrcLink id={x.src} /></td></tr>)}
         </tbody></table>
       )}
-      <ul>{c.tips.map((t, i) => <li key={i}>{t.text} <SrcLink id={t.src} /></li>)}</ul>
+      <ul className="lc-tips">{c.tips.map((t, i) => <li key={i}>{t.text} <SrcLink id={t.src} /></li>)}</ul>
     </details>
   );
 }
