@@ -2,15 +2,18 @@
 # GitHub Pages 배포(아래 deploy 작업)는 꺼 두었습니다. 켜려면 (1) 저장소 Settings → Pages → Source 를 "GitHub Actions" 로 바꾸고
 # (2) Settings → Secrets and variables → Actions → Variables 에 PAGES_ENABLED=true 를 추가하세요.
 # 비공개 저장소의 Pages 는 GitHub 유료 요금제(Pro 이상)가 필요합니다.
+# 매주 월요일 09:00(한국 시간)에는 세계 환율(data/fx-world.json)을 새로 받아, 바뀌었으면 커밋·푸시한 뒤 같은 실행에서 배포합니다.
 name: CI
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * 1"
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -28,6 +31,16 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: 세계 환율 갱신 (매주 예약 실행·수동 실행 때만)
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        run: |
+          npm run fx:world
+          if git diff --quiet -- data/fx-world.json; then echo "환율 변화 없음"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/fx-world.json
+          git commit -m "환율 자동 갱신 $(date -u +%Y-%m-%d)"
+          git push
       - run: npm run verify
       # Cloudflare Pages 자동 배포 (https://handal-salgi.pages.dev)
       # 필요한 것: Secret CLOUDFLARE_API_TOKEN (권한: Account · Cloudflare Pages · Edit), Variable CLOUDFLARE_ACCOUNT_ID
@@ -42,7 +55,7 @@ jobs:
             echo "::notice::CLOUDFLARE_API_TOKEN 또는 CLOUDFLARE_ACCOUNT_ID 가 없어 Cloudflare 배포를 건너뜁니다."
             exit 0
           fi
-          npx -y wrangler@4 pages deploy dist --project-name handal-salgi --branch main --commit-hash "$GITHUB_SHA" --commit-message "$(git log -1 --pretty=%s)"
+          npx -y wrangler@4 pages deploy dist --project-name handal-salgi --branch main --commit-hash "$(git rev-parse HEAD)" --commit-message "$(git log -1 --pretty=%s)"
       - if: vars.PAGES_ENABLED == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
