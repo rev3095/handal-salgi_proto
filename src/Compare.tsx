@@ -3,7 +3,7 @@ import cmpJson from "../data/compare-net-transport.json";
 import { Section, fmt } from "./ui";
 import { LocalPanel } from "./Local";
 
-// 일본은 앱의 추천 지역에 아직 없어서, 현지 조사(숙소·한 달 총액)를 여기서 보여 준다.
+// 일본 5개 도시 현지 조사(숙소·한 달 총액)를 비교 화면에서도 바로 볼 수 있게 한다. 전체 정보는 지역 상세.
 const JP_CITIES = [["tokyo", "도쿄"], ["osaka", "오사카"], ["fukuoka", "후쿠오카"], ["sapporo", "삿포로"], ["naha", "나하(오키나와)"]] as const;
 
 interface NetPlan {
@@ -115,6 +115,7 @@ export function Compare() {
               <button key={id} type="button" className={jp === id ? "on" : ""} onClick={() => setJp(id)}>{ko}</button>
             ))}
           </div>
+          <p className="linkrow"><a className="btn sm" href={`#/region/${jp}`}>{JP_CITIES.find(([id]) => id === jp)?.[1]} 상세·항공·비자 보기 →</a></p>
           <LocalPanel key={jp} id={jp} country="JP" />
         </Section>
       )}

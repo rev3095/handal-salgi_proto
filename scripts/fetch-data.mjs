@@ -156,7 +156,7 @@ async function fx() {
     fetchedAt: today,
     rateDate: new Date(j.time_last_update_unix * 1000).toISOString().slice(0, 10),
     usd: { KRW: krw, ...Object.fromEntries(currencies.map((c) => [c, j.rates[c]])) },
-    krwPer: { ...Object.fromEntries(currencies.map((c) => [c, round(krw / j.rates[c], 2)])), KRW: 1 },
+    krwPer: { ...Object.fromEntries(currencies.map((c) => [c, Number((krw / j.rates[c]).toPrecision(4))])), KRW: 1 },
   };
   const missing = currencies.filter((c) => !(j.rates[c] > 0));
   if (missing.length) throw new Error(`환율 응답에 없는 통화: ${missing.join(", ")}`);

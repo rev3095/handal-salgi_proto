@@ -2,7 +2,11 @@
 // 시드 데이터(data/*.json)를 갱신하면 금액이 달라져 일부가 깨질 수 있습니다.
 // 그때는 바뀐 이유를 확인한 뒤 기대값을 고치세요.
 import { describe, expect, it } from "vitest";
-import { countries, countryCodes, curKo, curOf, countryKo, regions, toManwon, type VisaTier } from "./data";
+import { countries, countryCodes, curKo, curOf, countryKo, fx, regions, toManwon, type VisaTier } from "./data";
+// 환율은 매주 자동 갱신되므로 금액 기대값은 고정 숫자 대신 fx.json 값으로 계산한다
+const PHP = fx.krwPer.PHP, THB = fx.krwPer.THB;
+/** 2026-11 환율 기준 금액(만원)에서 ±12% 안인지 */
+const near = (v: number, base: number) => { expect(v).toBeGreaterThan(base * 0.88); expect(v).toBeLessThan(base * 1.12); };
 import { DEFAULT_PREFS, FACTORS, climateScore, computeAll, imputedPt, imputedPtInfo, nightsBetween, stayClimate, visaInfo, visaTier, type Prefs } from "./scoring";
 
 const prefs = (over: Partial<Prefs> = {}): Prefs => ({ ...DEFAULT_PREFS, ...over, weights: { ...DEFAULT_PREFS.weights, ...(over.weights ?? {}) } });
@@ -18,8 +22,8 @@ describe("기본 조건 (58박, 400만원, 인천, PT 없음)", () => {
   });
   it("1순위는 다낭(약 252만원), 치앙마이는 그대로 345만원", () => {
     expect(rs[0].region.id).toBe("da-nang");
-    expect(Math.round(rs[0].total)).toBe(252);
-    expect(Math.round(byId(rs, "chiang-mai").total)).toBe(345);
+    near(rs[0].total, 252);
+    near(byId(rs, "chiang-mai").total, 345);
   });
   it("총비용은 항목 합과 같다", () => {
     for (const r of rs) expect(r.total).toBeCloseTo(r.costs.reduce((s, c) => s + c.manwon, 0), 6);
@@ -40,7 +44,7 @@ describe("기본 조건 (58박, 400만원, 인천, PT 없음)", () => {
     }
   });
   it("필리핀은 59일 체류에 1차 연장 3,030페소가 붙고 태국은 비자 비용이 없다", () => {
-    expect(cost(byId(rs, "cebu-city"), "visa")?.manwon).toBeCloseTo((3030 * 21.3) / 10000, 6);
+    expect(cost(byId(rs, "cebu-city"), "visa")?.manwon).toBeCloseTo((3030 * PHP) / 10000, 6);
     expect(cost(byId(rs, "chiang-mai"), "visa")).toBeUndefined();
   });
 });
@@ -49,16 +53,16 @@ describe("조건을 바꾸면 추천이 달라진다", () => {
   it("PT 주 3회면 다낭(PT는 추정치 포함)이 1순위, 세부는 367만원, 치앙마이는 예산 초과 감점", () => {
     const rs = computeAll(prefs({ ptPerWeek: 3 }));
     expect(rs[0].region.id).toBe("da-nang");
-    expect(Math.round(rs[0].total)).toBe(342);
-    expect(Math.round(byId(rs, "cebu-city").total)).toBe(367);
+    near(rs[0].total, 342);
+    near(byId(rs, "cebu-city").total, 367);
     const cm = byId(rs, "chiang-mai");
     expect(cm.overBudget).toBeGreaterThan(0);
-    expect(cm.penalty).toBeCloseTo(17.7, 1);
+    expect(cm.penalty).toBeGreaterThan(17.7 * 0.7); expect(cm.penalty).toBeLessThan(17.7 * 1.3);
   });
   it("세부는 PT를 코칭 포함 회비로 계산한다(PT 0원, 헬스장 2,200페소 × 2개월)", () => {
     const cebu = byId(computeAll(prefs({ ptPerWeek: 3 })), "cebu-city");
     expect(cost(cebu, "pt")?.manwon).toBe(0);
-    expect(cost(cebu, "gym")?.manwon).toBeCloseTo((2200 * 2 * 21.3) / 10000, 6);
+    expect(cost(cebu, "gym")?.manwon).toBeCloseTo((2200 * 2 * PHP) / 10000, 6);
   });
   it("PT 요금 미확인 지역은 같은 나라 중앙값을 추정치로 넣고 표시한다", () => {
     expect(imputedPt("TH")).toBe(900);
@@ -83,8 +87,9 @@ describe("조건을 바꾸면 추천이 달라진다", () => {
   it("저가 매물 기준 + 소도시 선호 + 300만원: 발리 창구 약 206만원, 치앙마이 221만원", () => {
     const rs = computeAll(prefs({ budget: 300, city: "small", lodgingBasis: "budget", weights: { ...DEFAULT_PREFS.weights, city: 3 } }));
     expect(rs[0].region.id).toBe("bali-canggu");
-    expect(Math.round(rs[0].total)).toBe(206);
-    expect(Math.round(byId(rs, "chiang-mai").total)).toBe(221);
+    // 환율 변동을 감안해 ±12% 범위로 확인 (2026-11 환율 기준 206만원, 221만원)
+    expect(rs[0].total).toBeGreaterThan(206 * 0.88); expect(rs[0].total).toBeLessThan(206 * 1.12);
+    const cm = byId(rs, "chiang-mai").total; expect(cm).toBeGreaterThan(221 * 0.88); expect(cm).toBeLessThan(221 * 1.12);
   });
   it("인천이 아닌 공항은 항공 요금이 빠지고 경고가 붙는다", () => {
     const cm = byId(computeAll(prefs({ origin: "PUS" })), "chiang-mai");
@@ -133,8 +138,8 @@ describe("나라 설정(data/countries.json)", () => {
     for (const r of regions) expect(countries[r.country]).toBeTruthy();
     expect([curOf("TH"), curKo("TH"), countryKo("TH")]).toEqual(["THB", "바트", "태국"]);
     expect([curOf("PH"), curKo("PH"), countryKo("PH")]).toEqual(["PHP", "페소", "필리핀"]);
-    expect(toManwon(10000, "TH")).toBeCloseTo(40, 6);
-    expect(toManwon(10000, "PH")).toBeCloseTo(21.3, 6);
+    expect(toManwon(10000, "TH")).toBeCloseTo(THB, 6);
+    expect(toManwon(10000, "PH")).toBeCloseTo(PHP, 6);
   });
   it("모든 지역은 자기 나라에 정의된 권역에 속하고 좌표가 있다", () => {
     for (const r of regions) {
