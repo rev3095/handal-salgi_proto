@@ -20,10 +20,10 @@ describe("기본 조건 (58박, 400만원, 인천, PT 없음)", () => {
     expect(rs).toHaveLength(regions.length);
     expect(rs.map((r) => r.rank)).toEqual(regions.map((_, i) => i + 1));
   });
-  it("1순위는 다낭(약 252만원), 치앙마이는 그대로 345만원", () => {
-    expect(rs[0].region.id).toBe("da-nang");
-    near(rs[0].total, 252);
-    near(byId(rs, "chiang-mai").total, 345);
+  it("1순위는 치앙마이(약 345만원, 태국 90일 무비자 확정 후), 다낭은 약 252만원", () => {
+    expect(rs[0].region.id).toBe("chiang-mai");
+    near(rs[0].total, 345);
+    near(byId(rs, "da-nang").total, 252);
   });
   it("총비용은 항목 합과 같다", () => {
     for (const r of rs) expect(r.total).toBeCloseTo(r.costs.reduce((s, c) => s + c.manwon, 0), 6);
@@ -128,7 +128,8 @@ describe("비자 규칙과 날짜 계산", () => {
     expect(visaInfo("PH", 60)).toMatchObject({ score: 30, feeLocal: 3030 + 3030 + 3600 });
   });
   it("태국: 31일 이상은 미확정으로 표시하고 비용은 0", () => {
-    expect(visaInfo("TH", 59)).toMatchObject({ score: 60, feeLocal: 0, uncertain: true });
+    expect(visaInfo("TH", 59)).toMatchObject({ score: 100, feeLocal: 0, uncertain: false }); // 한·태 협정 90일(대사관 공지 2026-09-09)
+    expect(visaInfo("TH", 91)).toMatchObject({ score: 60, uncertain: true });
   });
 });
 

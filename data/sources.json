@@ -1739,6 +1739,11 @@
       "name": "Airbnb 30박 검색 airbnb.co.kr(2027-01-10~02-09, 1인, 집 전체, 원화)",
       "type": "listing",
       "url": "https://www.airbnb.co.kr/s/Tokyo--Japan/homes"
+    },
+    "mofa-th-visa-2026": {
+      "name": "주태국 대한민국 대사관 공지: 태국 비자면제 제도 개편 관련 공지(2026-09-09)",
+      "type": "official",
+      "url": "https://overseas.mofa.go.kr/th-ko/brd/m_25795/view.do?seq=1347415"
     }
   }
 }

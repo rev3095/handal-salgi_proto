@@ -6,16 +6,11 @@
       "currencyKo": "바트",
       "embassyCheck": "주한 태국대사관",
       "visa": {
-        "freeDays": null,
-        "freeDaysCandidates": [
-          90,
-          30
-        ],
-        "status": "미확인",
-        "text": "한국 여권 무비자 체류 일수는 90일(한·태 사증면제협정)이라는 자료와 30일(2026년 9월 제도 개편)이라는 자료가 엇갈립니다. 공식 페이지에서 확인하지 못했습니다.",
-        "src": "unofficial-tdacinfo",
-        "date": null,
-        "flag": "conflict",
+        "freeDays": 90,
+        "status": "확인",
+        "text": "한국 여권은 1981년 한·태 사증면제협정에 따라 1회 입국 시 90일 무비자 체류(취업 목적 제외). 2026-09-15 태국 제도 개편(일반 30일)의 영향을 받지 않고, 육로 연 2회 제한도 적용되지 않습니다. 다만 육로로 자주 드나들면 입국 목적 증빙을 준비하세요.",
+        "src": "mofa-th-visa-2026",
+        "date": "2026-09-09",
         "extension": {
           "fee": 1900,
           "currency": "THB",
@@ -23,9 +18,9 @@
           "src": "search-summary",
           "date": null
         },
-        "n": 2,
-        "nNote": "안내 자료 2건",
-        "freeLabel": "미확정 (90일 또는 30일)"
+        "n": 1,
+        "nNote": "공식 공지 1건",
+        "freeLabel": "90일"
       },
       "arrivalForm": {
         "name": "TDAC (태국 디지털 입국카드)",
