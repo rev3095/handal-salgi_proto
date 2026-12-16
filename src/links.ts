@@ -1,3 +1,4 @@
+import localLinksJson from "../data/local.json";
 // 외부 예약·검색 사이트로 가는 딥링크. 결제는 전부 외부에서 일어납니다.
 import { airbnbSearchUrl, countries, flights, type Region } from "./data";
 
@@ -88,14 +89,21 @@ export function gymLinks(r: Region, officialGyms: { name: string; url: string }[
 }
 
 export function lodgingLinks(r: Region, checkin: string, checkout: string, monthlyCapManwon?: number | null): LinkItem[] {
-  const book = "한 달 예약 사이트 (날짜 적용)";
-  const local = "현지 월세 (직접 계약)";
+  // 현지 사이트·커뮤니티를 먼저, 해외 예약 사이트는 비교용으로 맨 뒤에
+  const local = "현지 월세 (직접 계약, 싼 순서로 먼저 보기)";
+  const book = "참고: 해외 예약 사이트 (보통 더 비쌈)";
+  const ch = ((localLinksJson as unknown as { regions: Record<string, { channels?: { kind: string; name: string; url: string; how?: string }[] }> }).regions[r.id]?.channels ?? [])
+    .filter((c) => c.kind !== "big" && !!c.url)
+    .slice(0, 5)
+    .map((c) => ({ label: c.name, url: c.url, hint: c.how ?? "현지 사이트", group: local }));
+  const own = { label: `${r.localListing.site} 임대 목록`, url: r.localListing.url, hint: "지역만 적용 · 계약 조건은 아래 확인 목록 참고", group: local };
   return [
+    ...(ch.length ? ch : [own]),
+    ...(ch.some((c) => c.url === own.url) || !ch.length ? [] : [own]),
     { label: "에어비앤비 (집 전체, 날짜 적용)", url: airbnbUrl(r, checkin, checkout, null), hint: `${checkin} ~ ${checkout} · 성인 1명`, group: book },
     ...(monthlyCapManwon
       ? [{ label: `에어비앤비 (월 ${monthlyCapManwon}만원 이하)`, url: airbnbUrl(r, checkin, checkout, monthlyCapManwon), hint: "가격 상한 적용", group: book }]
       : []),
     { label: "부킹닷컴 (아파트·호텔)", url: bookingUrl(r.nameEn, checkin, checkout), hint: "필터에서 '아파트'를 고르면 주방 있는 숙소만", group: book },
-    { label: `${r.localListing.site} 임대 목록`, url: r.localListing.url, hint: "지역만 적용 · 계약 조건은 아래 확인 목록 참고", group: local },
   ];
 }

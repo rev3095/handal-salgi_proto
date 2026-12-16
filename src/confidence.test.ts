@@ -76,9 +76,12 @@ describe("외부 링크", () => {
     expect(flightLinks(region("cebu-city"), "ICN", "2026-12-01", "2027-01-28")).toHaveLength(4);
     expect(flightLinks(region("pattaya-jomtien"), "ICN", "2026-12-01", "2027-01-28")[0].url).toContain("to%20BKK");
   });
-  it("숙소 링크: 태국은 FazWaz, 필리핀은 Dot Property", () => {
-    expect(lodgingLinks(region("chiang-mai"), "2026-12-01", "2027-01-28", 90).slice(-1)[0].url).toContain("fazwaz.com");
-    expect(lodgingLinks(region("davao"), "2026-12-01", "2027-01-28", 90).slice(-1)[0].url).toContain("dotproperty.com.ph");
+  it("숙소 링크: 현지 사이트가 먼저, 해외 예약 사이트는 맨 뒤", () => {
+    for (const id of ["chiang-mai", "davao", "tokyo"]) {
+      const ls = lodgingLinks(region(id), "2026-12-01", "2027-01-28", 90);
+      expect(ls[0].url).not.toMatch(/airbnb|booking\.com/);
+      expect(ls.slice(-1)[0].url).toContain("booking.com");
+    }
   });
   it("지도 검색어는 인코딩된다", () => {
     expect(mapsSearchUrl("gym in Cebu City")).toBe("https://www.google.com/maps/search/?api=1&query=gym%20in%20Cebu%20City");
