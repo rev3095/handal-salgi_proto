@@ -1,5 +1,6 @@
 // 정적 JSON 시드 데이터를 읽어 타입을 붙이고, 화면에서 쓰는 '출처 달린 값(Datum)'으로 바꿉니다.
 import regionsJson from "../data/regions.json";
+import exchangeJson from "../docs/research/exchange-2026.json";
 import sourcesJson from "../data/sources.json";
 import fxJson from "../data/fx.json";
 import flightsJson from "../data/flights.json";
@@ -144,7 +145,21 @@ export const curKo = (c: Country) => countries[c].currencyKo;
 export const countryKo = (c: Country) => countries[c].nameKo;
 export const zoneKo = (r: Region) => countries[r.country].zones[r.zone] ?? r.zone;
 /** 현지 통화 금액 → 만원 */
-export const toManwon = (amount: number, country: Country) => (amount * fx.krwPer[curOf(country)]) / 10000;
+/** 현지에서 실제로 환전할 때의 원화 환산(가장 유리한 경로의 기준환율 대비 차이 반영). docs/research/exchange-2026.json */
+type ExRoute = { id: string; label: string; rate: number | null; vsMidPct: number | null; fixedFee?: string | number | null; where?: string; src?: string; date?: string; check?: string; note?: string };
+export const exchange = exchangeJson as unknown as { date: string | null; countries: Record<string, { midKrwPer1000?: number; best?: string; routes: ExRoute[]; regionsWhere?: Record<string, string> }> };
+export const bestRoute = (country: string): ExRoute | undefined => {
+  const c = exchange.countries[country];
+  if (!c) return undefined;
+  return c.routes.find((r) => r.id === c.best && r.vsMidPct != null) ?? c.routes.filter((r) => r.vsMidPct != null).sort((a, b) => b.vsMidPct! - a.vsMidPct!)[0];
+};
+/** 현지 통화 1단위를 실제로 얻는 데 드는 원화. 덜 받는 만큼(vsMidPct<0) 비싸진다 */
+export const krwPerEff = (country: string): number => {
+  const mid = fx.krwPer[curOf(country as Country)];
+  const b = bestRoute(country);
+  return b && b.vsMidPct != null ? mid / (1 + b.vsMidPct / 100) : mid;
+};
+export const toManwon = (amount: number, country: Country) => (amount * krwPerEff(country)) / 10000;
 
 // ---- Datum 생성기 ----
 const numbeoUrl = (r: Region) => `https://www.numbeo.com/cost-of-living/in/${r.numbeoSlug}?displayCurrency=${curOf(r.country)}`;

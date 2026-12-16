@@ -15,6 +15,8 @@ export interface Pin {
   /** 팝업의 버튼들 */
   actions?: { label: string; href: string; external?: boolean }[];
   tone?: "top" | "normal" | "dim";
+  /** 가격처럼 긴 글자를 넣는 알약 모양 핀 */
+  wide?: boolean;
 }
 
 interface Props { pins: Pin[]; height?: number; singleZoom?: number; ariaLabel: string }
@@ -83,7 +85,9 @@ export function MapView({ pins, height = 380, singleZoom = 11, ariaLabel }: Prop
     // 1순위 핀이 다른 핀에 가리지 않도록 마지막에 그린다
     const ordered = [...pins].sort((a, b) => Number(a.tone === "top") - Number(b.tone === "top"));
     for (const p of ordered) {
-      const icon = L.divIcon({ className: "", html: `<span class="pin pin-${p.tone ?? "normal"}">${esc(p.label)}</span>`, iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -14] });
+      const icon = p.wide
+        ? L.divIcon({ className: "", html: `<span class="pin-price pin-${p.tone ?? "normal"}">${esc(p.label)}</span>`, iconSize: [84, 30], iconAnchor: [42, 15], popupAnchor: [0, -14] })
+        : L.divIcon({ className: "", html: `<span class="pin pin-${p.tone ?? "normal"}">${esc(p.label)}</span>`, iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -14] });
       const mk = L.marker([p.lat, p.lon], { icon, title: p.title, alt: p.title, keyboard: true, zIndexOffset: p.tone === "top" ? 1000 : 0 });
       mk.bindPopup(() => popupNode(p), { maxWidth: 240 });
       mk.addTo(g);

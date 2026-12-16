@@ -3,7 +3,8 @@
 import { useState } from "react";
 import localJson from "../data/local.json";
 import directJson from "../data/direct.json";
-import { regions, countries, countryKo, fx } from "./data";
+import { regions, countries, countryKo, fx, krwPerEff, bestRoute, exchange } from "./data";
+import { MapView, type Pin } from "./MapView";
 import { fmt } from "./ui";
 import { mapsSearchUrl } from "./links";
 
@@ -14,8 +15,11 @@ type LocalListing = { name: string; area?: string; type: string; monthly: number
 const local = localJson as unknown as { regions: Record<string, { channels: Channel[]; localRent?: { studio?: Rent; room?: Rent }; listings?: LocalListing[] }> };
 const direct = directJson as unknown as { regions: Record<string, { searchUrl: string; listings: Listing[] }> };
 
+const curCountry = Object.fromEntries(Object.entries(countries as Record<string, { currency: string }>).map(([k, c]) => [c.currency, k]));
+/** 환전 후 실제 원화(현지 환전 시세 반영, 없으면 기준환율) */
+const krwOf = (cur: string) => (curCountry[cur] ? krwPerEff(curCountry[cur]) : fx.krwPer[cur]);
 const won = (v: number | null | undefined, cur: string) => {
-  const k = fx.krwPer[cur];
+  const k = krwOf(cur);
   return v != null && k ? `약 ${fmt(Math.round((v * k) / 10000))}만원` : "";
 };
 const TYPE_KO: Record<string, string> = { room: "방", studio: "스튜디오", "1br": "1BR", house: "집", condo: "콘도", share: "셰어" };
@@ -37,14 +41,14 @@ export function Browse({ go }: { go: (h: string) => void }) {
   const [kind, setKind] = useState<"all" | "room" | "studio">("all");
   const [maxWon, setMaxWon] = useState<number>(0); // 만원, 0 = 제한 없음
   const [open, setOpen] = useState<Record<string, boolean>>({});
-  const toWon = (p: number, cur: string) => (fx.krwPer[cur] ? (p * fx.krwPer[cur]) / 10000 : Infinity);
+  const toWon = (p: number, cur: string) => (krwOf(cur) ? (p * krwOf(cur)) / 10000 : Infinity);
   const list = regions
     .filter((r) => c === "all" || r.country === c)
     .map((r) => {
       const l = local.regions[r.id];
       const cur = (countries as Record<string, { currency: string }>)[r.country]?.currency ?? "";
       const base = l?.localRent?.room?.median ?? l?.localRent?.studio?.median ?? null;
-      const cheapKrw = base != null && fx.krwPer[cur] ? base * fx.krwPer[cur] : Infinity;
+      const cheapKrw = base != null && krwOf(cur) ? base * krwOf(cur) : Infinity;
       return { r, l, cur, cheapKrw };
     })
     .sort((a, b) => a.cheapKrw - b.cheapKrw);
@@ -71,6 +75,37 @@ export function Browse({ go }: { go: (h: string) => void }) {
         <p className="hint">원화는 이번 주 환율 기준 환산값입니다. <a href="#/input">조건 넣고 추천받기 →</a></p>
       </section>
 
+      <section className="card bw-map">
+        <MapView
+          height={460}
+          ariaLabel="지역별 현지 월세 지도"
+          pins={list.map(({ r, l, cur }, i): Pin => {
+            const room = l?.localRent?.room, studio = l?.localRent?.studio;
+            const base = room?.median ?? studio?.median ?? null;
+            const v = base != null && krwOf(cur) ? Math.round((base * krwOf(cur)) / 10000) : null;
+            const b = bestRoute(r.country);
+            const where = exchange.countries[r.country]?.regionsWhere?.[r.id];
+            return {
+              id: r.id, lat: r.lat, lon: r.lon, wide: true,
+              label: v != null ? `${v}만원` : "미확인",
+              tone: i === 0 && v != null ? "top" : v == null ? "dim" : "normal",
+              title: `${r.nameKo} · ${countryKo(r.country)}`,
+              lines: [
+                room?.median != null ? `방 한 칸 ${won(room.median, cur)} (${fmt(room.median)} ${cur})` : "방 한 칸 미확인",
+                studio?.median != null ? `스튜디오 ${won(studio.median, cur)} (${fmt(studio.median)} ${cur})` : "스튜디오 미확인",
+                b ? `환전: ${b.label} 기준(기준환율 대비 ${b.vsMidPct}%)` : "환전: 기준환율 기준(현지 환전 시세 조사 중)",
+                ...(where ? [`환전할 곳: ${where}`] : []),
+              ],
+              actions: [
+                { label: "지역 자세히", href: `#/region/${r.id}` },
+                ...(where ? [{ label: "환전소 지도", href: mapsSearchUrl(`${where.split(/[·,]/)[0]} ${r.nameEn}`), external: true }] : []),
+              ],
+            };
+          })}
+        />
+        <p className="hint">핀의 금액은 방 한 칸(없으면 스튜디오) 월세 중앙값을 <b>환전 후 원화</b>로 바꾼 값입니다. 나라를 누르면 그 나라만 보입니다. 핀을 누르면 상세가 나옵니다.</p>
+      </section>
+
       <div className="bw-grid">
         {list.map(({ r, l, cur }) => {
           const d = direct.regions[r.id];
@@ -85,7 +120,7 @@ export function Browse({ go }: { go: (h: string) => void }) {
           const top = open[r.id] ? fit : fit.slice(0, 5);
           const ch = (l?.channels ?? []).filter((x) => x.kind !== "big").slice(0, 4);
           return (
-            <article key={r.id} className="card bw-card">
+            <article key={r.id} id={`bw-${r.id}`} className="card bw-card">
               <header>
                 <h2>{r.nameKo} <small>{countryKo(r.country)} · {r.area}</small></h2>
               </header>
