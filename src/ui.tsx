@@ -15,6 +15,13 @@ export function GradeBadge({ d }: { d: Datum }) {
 }
 
 /** 수치 옆에 붙는 출처 표시: 등급 · 출처 링크 · 날짜 · 표본. 누르면 점수 내역이 펼쳐집니다. */
+/** 조사일로부터 지난 개월 수(날짜 형식이 아니면 null) */
+export const monthsAgo = (date?: string | null, now = new Date()): number | null => {
+  const m = date?.match(/^(\d{4})-(\d{2})/);
+  if (!m) return null;
+  return (now.getFullYear() - Number(m[1])) * 12 + (now.getMonth() + 1 - Number(m[2]));
+};
+
 export function Cite({ d, compact }: { d: Datum; compact?: boolean }) {
   const [open, setOpen] = useState(false);
   const c = confidence(d);
@@ -42,6 +49,7 @@ export function Cite({ d, compact }: { d: Datum; compact?: boolean }) {
         )}
         {" · "}
         {dateTxt}
+        {(() => { const m = monthsAgo(d.date); return m != null && m >= 6 ? <em className="stale"> · {m >= 12 ? `${Math.floor(m / 12)}년` : `${m}개월`} 지난 값</em> : null; })()}
         {!compact && d.nNote ? ` · ${d.nNote}` : ""}
       </span>
       {open && (

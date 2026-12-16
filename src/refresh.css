@@ -379,3 +379,4 @@ footer { font-size: .76rem; line-height: 1.7; }
 .basis-cmp > div:first-child { background: #eaf7ef; }
 .basis-cmp b { font-size: 1.35rem; font-weight: 800; letter-spacing: -.03em; }
 .basis-cmp .hint { grid-column: 1 / -1; margin: 0; }
+.cite .stale { font-style: normal; color: #b54708; font-weight: 600; }
