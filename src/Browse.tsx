@@ -9,14 +9,15 @@ import { fmt } from "./ui";
 type Rent = { low?: number | null; median: number | null; high?: number | null; n?: number | null; currency: string; date?: string; check?: string };
 type Channel = { kind: string; name: string; url: string; lang?: string; how?: string };
 type Listing = { name: string; area: string; type: string; price: number; currency?: string; date: string; url: string };
-const local = localJson as unknown as { regions: Record<string, { channels: Channel[]; localRent?: { studio?: Rent; room?: Rent } }> };
+type LocalListing = { name: string; area?: string; type: string; monthly: number | null; currency: string; url: string | null; terms?: string; date?: string; check?: string };
+const local = localJson as unknown as { regions: Record<string, { channels: Channel[]; localRent?: { studio?: Rent; room?: Rent }; listings?: LocalListing[] }> };
 const direct = directJson as unknown as { regions: Record<string, { searchUrl: string; listings: Listing[] }> };
 
 const won = (v: number | null | undefined, cur: string) => {
   const k = fx.krwPer[cur];
   return v != null && k ? `약 ${fmt(Math.round((v * k) / 10000))}만원` : "";
 };
-const TYPE_KO: Record<string, string> = { room: "방", studio: "스튜디오", "1br": "1BR", house: "집" };
+const TYPE_KO: Record<string, string> = { room: "방", studio: "스튜디오", "1br": "1BR", house: "집", condo: "콘도", share: "셰어" };
 
 function RentLine({ label, r }: { label: string; r?: Rent }) {
   if (!r || r.median == null) return <div className="bw-rent"><span className="l">{label}</span><span className="v muted">미확인</span></div>;
@@ -58,7 +59,11 @@ export function Browse({ go }: { go: (h: string) => void }) {
       <div className="bw-grid">
         {list.map(({ r, l, cur }) => {
           const d = direct.regions[r.id];
-          const top = d ? [...d.listings].sort((a, b) => a.price - b.price).slice(0, 3) : [];
+          // 직거래 글(direct.json) + 현지 사이트·커뮤니티 매물(local.json listings), 주소가 같으면 한 번만
+          const all: Listing[] = [...(d?.listings ?? []), ...(l?.listings ?? []).filter((x) => x.monthly != null && x.url).map((x) => ({ name: x.name, area: x.area ?? "", type: x.type, price: x.monthly as number, currency: x.currency, date: x.date ?? "", url: x.url as string }))];
+          const seen = new Set<string>();
+          const uniq = all.filter((x) => !seen.has(x.url) && !!seen.add(x.url));
+          const top = [...uniq].sort((a, b) => a.price - b.price).slice(0, 5);
           const ch = (l?.channels ?? []).filter((x) => x.kind !== "big").slice(0, 4);
           return (
             <article key={r.id} className="card bw-card">

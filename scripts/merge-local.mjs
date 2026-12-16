@@ -12,7 +12,7 @@ for (const f of fs.readdirSync(R).filter((x) => x.endsWith(".json"))) {
   for (const [id, s] of Object.entries(j.sources ?? {})) if (!src.sources[id]) { src.sources[id] = s; added++; }
   for (const [id, r] of Object.entries(j.regions ?? {})) {
     const cur = (local.regions[id] ??= { channels: [], areas: [], tips: [] });
-    for (const k of ["localRent", "vsBig", "terms", "budget", "mealCheap", "gyms"]) if (r[k] && Object.keys(r[k]).length) cur[k] = r[k];
+    for (const k of ["localRent", "vsBig", "terms", "budget", "mealCheap", "gyms", "listings"]) if (r[k] && Object.keys(r[k]).length) cur[k] = r[k];
     for (const k of ["channels", "areas", "tips"]) if (Array.isArray(r[k])) cur[k] = mergeList(cur[k], r[k]);
   }
   for (const [cc, c] of Object.entries(j.country ?? {})) {
