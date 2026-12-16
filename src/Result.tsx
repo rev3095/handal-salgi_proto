@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { countryKo, flights, type Region } from "./data";
 import { ui } from "./copy";
-import { COST_KEYS, COST_LABEL, FACTORS, reasons, type Prefs, type RegionResult, type CostKey } from "./scoring";
+import { COST_KEYS, COST_LABEL, FACTORS, computeAll, reasons, type Prefs, type RegionResult, type CostKey } from "./scoring";
 import { Bar, Cite, ExtLink, Section, fmt, man } from "./ui";
 import { flightLinks, lodgingLinks } from "./links";
 import { ResultsMap } from "./Regions";
@@ -232,6 +232,10 @@ export function Result({ prefs, results, go }: Props) {
   const alts = pool.slice(1, 4);
   const cheapest = [...pool].sort((a, b) => a.total - b.total)[0];
   const excluded = results.filter((r) => r.excluded);
+  // 같은 지역을 다른 숙소 기준(현지 월세 ↔ 에어비앤비 중앙값)으로 계산한 총액
+  const altBasis = prefs.lodgingBasis === "local" ? "median" : "local";
+  const alt = computeAll({ ...prefs, lodgingBasis: altBasis }).find((r) => r.region.id === top.region.id);
+  const diff = alt ? alt.total - top.total : 0;
 
   return (
     <div className="stack">
@@ -260,6 +264,13 @@ export function Result({ prefs, results, go }: Props) {
             <span className="stat-s">가성비 {prefs.alpha}% + 가심비 {100 - prefs.alpha}%</span>
           </div>
         </div>
+        {alt && Math.abs(diff) >= 1 && (
+          <div className="basis-cmp">
+            <div><span className="tile-l">{prefs.lodgingBasis === "local" ? "현지 월세로 구하면" : "지금 기준"}</span><b>{man(prefs.lodgingBasis === "local" ? top.total : top.total)}</b></div>
+            <div><span className="tile-l">{altBasis === "median" ? "에어비앤비로 구하면" : "현지 월세로 구하면"}</span><b>{man(alt.total)}</b></div>
+            <p className="hint">{diff > 0 ? `에어비앤비보다 ${man(diff)} 아낍니다.` : `현지 월세로 바꾸면 ${man(-diff)} 아낄 수 있습니다.`} 숙소만 다르고 나머지 비용은 같습니다.</p>
+          </div>
+        )}
         <Bar value={top.gaseongbi} cls="f-val" label="가성비" />
         <Bar value={top.gasimbi} cls="f-sat" label="가심비" />
         <div className="proscons">
