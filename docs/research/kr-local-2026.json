@@ -1,0 +1,33 @@
+{
+  "_note": "국내 한달살기 비교. 방값은 삼삼엠투(국내 단기임대 플랫폼) 지도 화면이 쓰는 공개 목록을 지역 범위로 받아, 방 1개 매물의 (주 임대료+주 관리비)×4주를 계산한 값. 청소비(보통 4~6만원)와 보증금(퇴실 후 반환)은 뺐다. 식비는 참가격 시도별 김치찌개 백반 값으로 '하루 2끼 외식×28일'을 계산한 어림값. 헬스장은 Minimal_PT 세션이 공공 체육시설 요금표에서 옮긴 값.",
+  "date": "2026-12-17",
+  "sources": {
+    "rent": { "name": "삼삼엠투 단기임대 지도(공개 목록)", "url": "https://web.33m2.co.kr/guest/search", "date": "2026-12-17", "check": "page" },
+    "food": { "name": "한국소비자원 참가격 외식비(시도별, 2026년 10월)", "url": "https://www.price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do", "date": "2026-10", "check": "page", "note": "참가격은 시도마다 조사 대상 가게가 달라 시도 간 비교가 적절하지 않을 수 있다고 밝힘" },
+    "gym": { "name": "Minimal_PT 조사(각 시 국민체육센터 요금표)", "url": null, "date": "2026-12-17", "check": "summary" }
+  },
+  "foodByProvince": { "제주": 9625, "인천": 8667, "경기": 8841, "강원": 9000, "전북": 9550, "충북": 9714, "경북": 9000, "전남": 8278, "세종": null },
+  "groups": [
+    { "id": "jeju", "name": "제주", "desc": "바다·오름 가까운 섬 생활. 비행기로 오가고, 단기임대 매물이 많다" },
+    { "id": "metro-local", "name": "수도권 로컬", "desc": "서울 강남·신도시가 아닌 수도권 구도심. 전철로 서울에 바로 닿는다" },
+    { "id": "local", "name": "비수도권 로컬", "desc": "지방 중소도시 구도심. 방값이 가장 싸고 공공 체육시설이 저렴하다" },
+    { "id": "newtown", "name": "비수도권 신도시", "desc": "혁신도시·행정도시. 새 건물·넓은 길·공원, 대신 단기 매물이 적고 비싸다" }
+  ],
+  "areas": [
+    { "id": "jeju-city", "group": "jeju", "name": "제주시 (노형·연동·구도심)", "province": "제주", "rent": { "low": 290000, "median": 1120000, "high": 2560000, "n": 168 }, "gym": null, "access": "김포·청주 등에서 비행기", "towns": "노형동·연동·도두동·일도동·삼도동", "infra": "공항·대형마트·병원이 가깝고 신제주(노형·연동) 상권이 크다. 바다까지 차로 10~20분", "nature": 5, "seoul": 2, "choice": 5, "infraScore": 5 },
+    { "id": "seogwipo", "group": "jeju", "name": "서귀포 시내", "province": "제주", "rent": { "low": 480000, "median": 880000, "high": 2120000, "n": 40 }, "gym": null, "access": "제주공항에서 버스·차 약 1시간", "towns": "서귀동·서홍동·동홍동", "infra": "올레시장 중심 구도심, 남쪽 바다·폭포가 걸어서 닿는다. 제주시보다 상권이 작다", "nature": 5, "seoul": 1, "choice": 3, "infraScore": 3 },
+    { "id": "incheon-juan", "group": "metro-local", "name": "인천 주안·숭의 (미추홀구)", "province": "인천", "rent": { "low": 340000, "median": 720000, "high": 1440000, "n": 76 }, "gym": null, "access": "수도권 전철 1호선·인천 2호선", "towns": "숭의동·주안동·도화동·용현동", "infra": "오래된 주거·시장 상권. 전철로 서울·인천공항 접근이 좋다", "nature": 2, "seoul": 5, "choice": 4, "infraScore": 4 },
+    { "id": "uijeongbu", "group": "metro-local", "name": "의정부 구도심", "province": "경기", "rent": { "low": 360000, "median": 840000, "high": 1540000, "n": 115 }, "gym": null, "access": "수도권 전철 1호선·의정부경전철", "towns": "의정부동·호원동·가능동·신곡동", "infra": "의정부역 상권·제일시장. 북한산·도봉산 등산로가 가깝다", "nature": 3, "seoul": 5, "choice": 5, "infraScore": 4 },
+    { "id": "pyeongtaek-old", "group": "metro-local", "name": "평택 구도심 (평택역)", "province": "경기", "rent": { "low": 800000, "median": 1120000, "high": 1260000, "n": 28 }, "gym": null, "access": "수도권 전철 1호선 평택역", "towns": "평택동·합정동·통복동·비전동", "infra": "역 주변 구도심 상권. 단기 매물이 적고 생각보다 비싸다", "nature": 2, "seoul": 3, "choice": 2, "infraScore": 3 },
+    { "id": "wonju", "group": "local", "name": "원주 시내", "province": "강원", "rent": { "low": 440000, "median": 680000, "high": 2200000, "n": 74 }, "gym": 35000, "access": "청량리에서 KTX 약 50분(Minimal_PT)", "towns": "단계동·개운동·명륜동·단구동·우산동", "infra": "중소도시치고 상권·병원이 갖춰져 있고 치악산·원주천이 가깝다", "nature": 4, "seoul": 4, "choice": 4, "infraScore": 4 },
+    { "id": "chuncheon", "group": "local", "name": "춘천 시내", "province": "강원", "rent": { "low": 360000, "median": 800000, "high": 2080000, "n": 120 }, "gym": 40000, "access": "용산에서 ITX-청춘 약 1시간 15분(Minimal_PT)", "towns": "효자동·석사동·퇴계동·교동·온의동", "infra": "대학가·명동 상권, 호수 둘레길. 단기 매물이 비수도권에서 가장 많다", "nature": 4, "seoul": 4, "choice": 5, "infraScore": 4 },
+    { "id": "jeonju-old", "group": "local", "name": "전주 구도심", "province": "전북", "rent": { "low": 340000, "median": 760000, "high": 5080000, "n": 42 }, "gym": null, "access": "KTX 전주역", "towns": "전동·중화산동·경원동·진북동·풍남동", "infra": "한옥마을·남부시장 상권, 음식이 싸고 다양하다", "nature": 3, "seoul": 3, "choice": 3, "infraScore": 4 },
+    { "id": "gangneung", "group": "local", "name": "강릉 시내", "province": "강원", "rent": { "low": 520000, "median": 880000, "high": 6240000, "n": 91 }, "gym": null, "access": "서울역에서 KTX 약 2시간(Minimal_PT)", "towns": "입암동·포남동·옥천동·교동·노암동", "infra": "동해 바다가 가깝고 관광 상권이 크다. 여름 성수기엔 단기 값이 오른다", "nature": 5, "seoul": 3, "choice": 4, "infraScore": 4 },
+    { "id": "chungju", "group": "local", "name": "충주 시내", "province": "충북", "rent": { "low": 600000, "median": 1000000, "high": 1600000, "n": 22 }, "gym": 45000, "access": "판교에서 KTX-이음(Minimal_PT)", "towns": "연수동·교현동·지현동·봉방동", "infra": "구도심 상권, 호수·자전거길. 단기 매물이 적다", "nature": 4, "seoul": 3, "choice": 2, "infraScore": 3 },
+    { "id": "sejong", "group": "newtown", "name": "세종 신도심 (보람·나성·도담)", "province": "세종", "rent": { "low": 488000, "median": 1280000, "high": 1800000, "n": 45 }, "gym": null, "access": "KTX 오송역에서 BRT", "towns": "보람동·어진동·도담동·나성동·고운동·대평동", "infra": "새 아파트·공원·호수공원, 상가는 나성동에 몰려 있고 빈 상가가 많다", "nature": 3, "seoul": 3, "choice": 3, "infraScore": 3 },
+    { "id": "wonju-innocity", "group": "newtown", "name": "원주 혁신도시 (반곡동)", "province": "강원", "rent": { "low": 620000, "median": 920000, "high": 1000000, "n": 10 }, "gym": null, "access": "원주역(KTX)에서 차·버스", "towns": "반곡동·행구동", "infra": "공공기관 단지, 새 상가·공원. 단기 매물 10건뿐", "nature": 4, "seoul": 4, "choice": 1, "infraScore": 3 },
+    { "id": "gimcheon-innocity", "group": "newtown", "name": "김천 혁신도시 (율곡동)", "province": "경북", "rent": { "low": 916000, "median": 960000, "high": 1400000, "n": 10 }, "gym": null, "access": "KTX 김천(구미)역 인근(Minimal_PT: 서울에서 약 1시간 30분)", "towns": "율곡동", "infra": "오피스텔 위주 새 도시, KTX역이 가깝다. 단기 매물 10건뿐", "nature": 3, "seoul": 3, "choice": 1, "infraScore": 3 },
+    { "id": "naju-bitgaram", "group": "newtown", "name": "나주 빛가람 혁신도시", "province": "전남", "rent": { "low": 960000, "median": 1040000, "high": 1400000, "n": 11 }, "gym": null, "access": "KTX 나주역·광주송정역에서 차·버스", "towns": "빛가람동", "infra": "한전 등 공공기관 단지, 호수공원. 상권이 작고 단기 매물 11건뿐", "nature": 3, "seoul": 2, "choice": 1, "infraScore": 2 }
+  ],
+  "scoreNote": "가심비 점수(1~5)는 앱이 정한 기준: 자연(바다·산 접근), 서울 접근(이동 시간·전철), 선택지(단기임대 매물 수: 100건 이상 5, 70~99건 4, 40~69건 3, 20~39건 2, 20건 미만 1), 생활 인프라(상권·병원·마트). 매물 수 외에는 주관 판단이라 참고용."
+}

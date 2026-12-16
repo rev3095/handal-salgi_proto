@@ -1,0 +1,122 @@
+// 국내 한달살기(#/korea): 제주 vs 수도권 로컬 vs 비수도권 로컬 vs 비수도권 신도시. 자료: docs/research/kr-local-2026.json
+// 4주(28일) 기준. 방값=삼삼엠투 방 1개 단기임대 (주 임대료+관리비)×4 중앙값, 식비=참가격 김치찌개 백반×2끼×28일, 헬스=공공 체육센터 월 요금(모르면 미확인).
+import { useMemo } from "react";
+import kr from "../docs/research/kr-local-2026.json";
+import { fmt } from "./ui";
+
+interface Area { id: string; group: string; name: string; province: string; rent: { low: number; median: number; high: number; n: number }; gym: number | null; access: string; towns: string; infra: string; nature: number; seoul: number; infraScore: number }
+const areas = kr.areas as unknown as Area[];
+const food = kr.foodByProvince as Record<string, number | null>;
+
+/** 단기임대 매물 수 → 선택지 점수(1~5) */
+export const choiceScore = (n: number) => (n >= 100 ? 5 : n >= 70 ? 4 : n >= 40 ? 3 : n >= 20 ? 2 : 1);
+export const foodMonth = (province: string) => { const p = food[province]; return p ? p * 2 * 28 : null; };
+
+export interface KrRow { a: Area; foodM: number | null; total: number; gyeongbi: number; simbi: number; incomplete: boolean }
+export function krRows(): KrRow[] {
+  const base = areas.map((a) => {
+    const foodM = foodMonth(a.province);
+    const total = a.rent.median + (foodM ?? 0) + (a.gym ?? 0);
+    const simbi = ((a.nature + a.seoul + choiceScore(a.rent.n) + a.infraScore) / 4) * 20;
+    return { a, foodM, total, simbi, incomplete: foodM == null };
+  });
+  const min = Math.min(...base.filter((b) => !b.incomplete).map((b) => b.total));
+  return base.map((b) => ({ ...b, gyeongbi: Math.round((100 * min) / b.total) }));
+}
+const median = (xs: number[]) => { const s = [...xs].sort((x, y) => x - y); const m = Math.floor(s.length / 2); return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const man = (won: number) => `${fmt(Math.round(won / 10000))}만원`;
+
+export function KrLocal() {
+  const rows = useMemo(krRows, []);
+  const groups = kr.groups.map((g) => {
+    const rs = rows.filter((r) => r.a.group === g.id).sort((x, y) => x.total - y.total);
+    return {
+      g, rs,
+      rentMed: median(rs.map((r) => r.a.rent.median)),
+      totalMed: median(rs.filter((r) => !r.incomplete).map((r) => r.total)),
+      simbi: Math.round(rs.reduce((s, r) => s + r.simbi, 0) / rs.length),
+      supply: rs.reduce((s, r) => s + r.a.rent.n, 0),
+      cheapest: rs[0],
+    };
+  });
+  const byId = Object.fromEntries(groups.map((x) => [x.g.id, x]));
+  const cheapestG = [...groups].sort((x, y) => x.totalMed - y.totalMed)[0];
+  const best = [...rows].filter((r) => !r.incomplete).sort((x, y) => y.gyeongbi + y.simbi - (x.gyeongbi + x.simbi))[0];
+
+  return (
+    <div className="stack">
+      <div className="hero">
+        <p className="kicker">KOREA · 국내 한달살기</p>
+        <h1>제주 vs 수도권 로컬 vs 지방 로컬 vs 지방 신도시</h1>
+        <p>비싼 서울 중심가·수도권 신도시는 빼고, 한 달(4주) 동안 실제로 드는 방값·식비·헬스장 값을 지역별로 비교했습니다.</p>
+      </div>
+
+      <section className="card">
+        <h2>네 가지 비교군 한눈에 (4주 기준)</h2>
+        <div className="table-wrap">
+          <table className="fxa-t wide">
+            <thead><tr><th>비교군</th><th>방값 중앙값<br />(단기임대 4주)</th><th>4주 생활비<br />(방+식비+헬스)</th><th>가심비</th><th>단기 매물 수</th><th>가장 싼 곳</th></tr></thead>
+            <tbody>
+              {groups.map((x) => (
+                <tr key={x.g.id} className={x === cheapestG ? "best" : ""}>
+                  <td><b>{x.g.name}</b><span className="fxa-how">{x.g.desc}</span></td>
+                  <td className="num">{man(x.rentMed)}</td>
+                  <td className="num"><b>{man(x.totalMed)}</b></td>
+                  <td className="num">{x.simbi}점</td>
+                  <td className="num">{fmt(x.supply)}건</td>
+                  <td>{x.cheapest.a.name} {man(x.cheapest.total)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <ul className="fxa-facts">
+          <li><b>가장 싼 비교군은 {cheapestG.g.name}</b>입니다(4주 생활비 중앙값 {man(cheapestG.totalMed)}). 제주보다 {man(byId.jeju.totalMed - cheapestG.totalMed)} 쌉니다.</li>
+          <li><b>지방 신도시는 지방 로컬보다 비쌉니다.</b> 방값 중앙값이 {man(byId.newtown.rentMed)}로 지방 로컬({man(byId.local.rentMed)})보다 {man(byId.newtown.rentMed - byId.local.rentMed)} 높고, 단기 매물이 {fmt(byId.newtown.supply)}건뿐이라 고를 수 있는 방이 적습니다.</li>
+          <li><b>수도권 로컬</b>은 인천 주안·의정부처럼 전철역 구도심이면 지방 로컬과 비슷한 값입니다. 평택처럼 매물이 적은 곳은 오히려 비쌉니다.</li>
+          <li><b>제주</b>는 방값이 가장 비싸지만 단기 매물이 많고, 바다·자연 점수가 가장 높습니다. 서귀포 시내는 제주시보다 방값이 싸고 상권이 작습니다.</li>
+          {best && <li><b>가성비+가심비 합이 가장 높은 곳: {best.a.name}</b> (4주 {man(best.total)}, 가성비 {best.gyeongbi}·가심비 {Math.round(best.simbi)}).</li>}
+        </ul>
+      </section>
+
+      <section className="card">
+        <h2>지역별 실제 가격·의식주·인프라</h2>
+        <p className="sub">방값은 방 1개 단기임대 매물의 4주 값(임대료+관리비, 공과금 대부분 포함). 청소비(보통 4~6만원)와 보증금(퇴실 후 반환)은 뺐습니다.</p>
+        {groups.map((x) => (
+          <div key={x.g.id}>
+            <h3>{x.g.name}</h3>
+            <div className="fxa-grid">
+              {x.rs.map((r) => (
+                <article key={r.a.id} className="fxa-card">
+                  <h4>{r.a.name}</h4>
+                  <table className="fxa-t">
+                    <tbody>
+                      <tr><td>방(4주) 중앙값<span className="fxa-how">{man(r.a.rent.low)}~{man(r.a.rent.high)} · 매물 {r.a.rent.n}건 · {r.a.towns}</span></td><td className="num"><b>{man(r.a.rent.median)}</b></td></tr>
+                      <tr><td>식비(하루 2끼 외식)<span className="fxa-how">{r.a.province} 김치찌개 백반 {food[r.a.province] ? `${fmt(food[r.a.province]!)}원` : "미확인"} × 2 × 28일</span></td><td className="num">{r.foodM != null ? man(r.foodM) : "미확인"}</td></tr>
+                      <tr><td>헬스장(공공 체육센터 월)</td><td className="num">{r.a.gym != null ? man(r.a.gym) : "미확인"}</td></tr>
+                      <tr className="best"><td><b>4주 합계</b>{(r.incomplete || r.a.gym == null) && <span className="fxa-how">미확인 항목은 빼고 더한 값</span>}</td><td className="num"><b>{man(r.total)}</b></td></tr>
+                    </tbody>
+                  </table>
+                  <p className="fxa-how">이동: {r.a.access}</p>
+                  <p className="fxa-how">상권·인프라: {r.a.infra}</p>
+                  <p className="fxa-how">가성비 {r.gyeongbi} · 가심비 {Math.round(r.simbi)} (자연 {r.a.nature} · 서울 접근 {r.a.seoul} · 선택지 {choiceScore(r.a.rent.n)} · 인프라 {r.a.infraScore})</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        ))}
+      </section>
+
+      <section className="card">
+        <h2>기준과 출처</h2>
+        <ul className="fxa-facts">
+          <li>방값: <a href={kr.sources.rent.url} target="_blank" rel="noreferrer noopener">{kr.sources.rent.name}</a> · {kr.sources.rent.date} · 지역 범위 안 방 1개 매물 전체의 중앙값</li>
+          <li>식비: <a href={kr.sources.food.url} target="_blank" rel="noreferrer noopener">{kr.sources.food.name}</a>. {kr.sources.food.note}. 세종은 표에 없어 미확인.</li>
+          <li>헬스장: {kr.sources.gym.name} · {kr.sources.gym.date}. 원주·춘천·충주만 확인, 나머지는 미확인.</li>
+          <li>가성비: 4주 합계가 가장 싼 곳을 100점으로 한 비율. 가심비: {kr.scoreNote}</li>
+          <li>교통비·통신비·공과금 초과분은 넣지 않았습니다. 성수기(제주·강릉 여름)에는 단기임대 값이 오릅니다.</li>
+        </ul>
+      </section>
+    </div>
+  );
+}
