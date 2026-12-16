@@ -436,3 +436,27 @@ footer { font-size: .76rem; line-height: 1.7; }
 .fxa-how { display: block; font-size: .75rem; color: var(--muted, #888); font-weight: 400; }
 .fxa-gap { margin: .5rem 0 0; font-size: .85rem; }
 .fxa-facts li { margin: .35rem 0; line-height: 1.5; }
+
+/* 해외 커뮤니티 */
+.cm-sites { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: .8rem; }
+.cm-site { background: var(--bg); border-radius: 16px; padding: .9rem 1rem; }
+.cm-site.kr-blocked { opacity: .65; }
+.cm-site-head { display: flex; justify-content: space-between; gap: .5rem; align-items: baseline; }
+.cm-kr { font-size: .72rem; padding: .15rem .5rem; border-radius: 999px; white-space: nowrap; }
+.cm-kr.kr-ok { background: rgba(34,160,90,.12); color: #1f7a45; }
+.cm-kr.kr-check { background: rgba(230,160,30,.15); color: #8a5a00; }
+.cm-kr.kr-blocked { background: rgba(200,60,40,.12); color: #a33522; }
+.cm-kind { margin: .3rem 0; font-size: .85rem; color: var(--muted, #777); }
+.cm-site dl { display: grid; grid-template-columns: auto 1fr; gap: .2rem .6rem; margin: 0; font-size: .85rem; }
+.cm-site dt { font-weight: 600; }
+.cm-site dd { margin: 0; }
+.cm-kw { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.cm-kw li { background: var(--bg); border-radius: 999px; padding: .3rem .4rem .3rem .8rem; display: flex; gap: .4rem; align-items: center; }
+.cm-copy { font: inherit; font-size: .75rem; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: .15rem .6rem; cursor: pointer; }
+.cm-ph li { margin: .7rem 0; }
+.cm-ko { margin: 0; font-size: .85rem; color: var(--muted, #777); }
+.cm-local { margin: .2rem 0; font-size: 1.05rem; }
+.cm-btns { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; font-size: .85rem; }
+.cm-in { width: 100%; font: inherit; padding: .6rem; border-radius: 12px; border: 1px solid var(--line); margin-bottom: .5rem; }
+.btn.disabled { opacity: .45; pointer-events: none; }
+.cm-how li { margin: .4rem 0; line-height: 1.55; }

@@ -14,6 +14,7 @@ import { Connect } from "./Connect";
 import { Compare } from "./Compare";
 import { Fx } from "./Fx";
 import { Guide } from "./Guide";
+import { Community } from "./Community";
 
 const KEY = "handal-prefs-v2";
 const OLD_KEY = "handal-prefs-v1"; // v1 → v2: 숙소 기준 기본값이 '현지 월세'로 바뀌어 한 번만 옮겨 담는다
@@ -67,6 +68,7 @@ export default function App() {
   else if (route === "compare") page = <Compare />;
   else if (route === "fx") page = <Fx />;
   else if (route === "guide") page = <Guide key={id ?? ""} />;
+  else if (route === "community") page = <Community />;
   else if (route === "method") page = <Method prefs={prefs} />;
   else if (route === "plan") page = <Plan prefs={prefs} results={results} regionId={id && regionById(id) ? id : undefined} go={go} />;
   else if (route === "input") page = <InputForm prefs={prefs} onChange={setPrefs} onSubmit={() => go("#/result")} />;
@@ -81,6 +83,7 @@ export default function App() {
     ["#/net", { ko: "통신", en: "Connect" }, route === "net"],
     ["#/compare", { ko: "일·태 비교", en: "Compare" }, route === "compare"],
     ["#/guide", { ko: "계약 가이드", en: "Guide" }, route === "guide"],
+    ["#/community", { ko: "해외 커뮤니티", en: "Local" }, route === "community"],
     ["#/fx", { ko: "환율", en: "FX" }, route === "fx"],
     ["#/method", ui.nav.method, route === "method"],
   ];

@@ -1,0 +1,133 @@
+{
+  "_note": "해외 커뮤니티 탭 자료. 사이트는 모두 현지 서비스(한국 서비스 제외). kr = 2026-12-17 대한민국 IP(이 PC, ipinfo 국가 KR)에서 직접 접속한 결과: ok=열림, check=Cloudflare 보안 확인 화면(사람이 확인하면 들어감), blocked=접속 거부. 문장(phrases)은 앱이 작성한 것으로 원어민 검수 전.",
+  "krCheck": { "date": "2026-12-17", "how": "대한민국 IP에서 curl(HTTP 상태)과 앱 내 브라우저로 직접 열어 확인" },
+  "countries": {
+    "JP": {
+      "lang": "일본어", "gt": "ja", "papago": "ja", "messenger": "LINE·이메일·문의 양식",
+      "keywords": ["マンスリーマンション", "短期賃貸", "シェアハウス 短期", "家具付き 1ヶ月"],
+      "sites": [
+        { "name": "ジモティー(jmty.jp)", "url": "https://jmty.jp", "kind": "개인 직거래 게시판", "read": "로그인 없이 열람", "contact": "회원 가입 후 일본어 메시지", "kr": "ok" },
+        { "name": "グッドマンスリー", "url": "https://www.good-monthly.com", "kind": "먼슬리 맨션 모음", "read": "로그인 없이 열람", "contact": "문의 양식·전화(일본어), 카드 가능 업체 있음", "kr": "ok" }
+      ]
+    },
+    "TH": {
+      "lang": "태국어", "gt": "th", "papago": "th", "messenger": "LINE",
+      "keywords": ["ห้องเช่ารายเดือน", "เช่าระยะสั้น", "คอนโดให้เช่า รายเดือน", "หอพัก"],
+      "sites": [
+        { "name": "RentHub.in.th", "url": "https://www.renthub.in.th", "kind": "월세 아파트·หอพัก 목록", "read": "로그인 없이 열람(영어 화면 있음)", "contact": "매물마다 전화·LINE 공개", "kr": "ok" },
+        { "name": "Livinginsider", "url": "https://www.livinginsider.com", "kind": "콘도·집 매물", "read": "로그인 없이 열람", "contact": "글쓴이 전화·LINE(중개인 글 많음)", "kr": "ok" },
+        { "name": "Pantip", "url": "https://pantip.com", "kind": "태국 최대 게시판(질문·후기)", "read": "로그인 없이 읽기", "contact": "글쓰기는 회원 가입 필요. 회원은 태국 신분증 또는 전화번호로 인증하는 것으로 보임(검색 요약)", "kr": "ok" },
+        { "name": "Dot Property TH", "url": "https://www.dotproperty.co.th", "kind": "콘도 매물(중개사)", "read": "로그인 없이 열람", "contact": "중개사 전화·문의, 장기 계약 위주", "kr": "ok" },
+        { "name": "페이스북 방 구하기 그룹(ห้องเช่า …)", "url": "https://www.facebook.com", "kind": "지역 임대 그룹", "read": "페이스북 로그인 필요", "contact": "메신저·LINE", "kr": "ok" }
+      ]
+    },
+    "VN": {
+      "lang": "베트남어", "gt": "vi", "papago": "vi", "messenger": "Zalo",
+      "keywords": ["phòng trọ cho thuê theo tháng", "căn hộ mini cho thuê", "cho thuê ngắn hạn", "studio full nội thất"],
+      "sites": [
+        { "name": "Phongtro123", "url": "https://phongtro123.com", "kind": "방·원룸 매물", "read": "로그인 없이 열람", "contact": "집주인 Zalo·전화", "kr": "ok" },
+        { "name": "Muaban.net", "url": "https://muaban.net", "kind": "생활 광고(방 포함)", "read": "로그인 없이 열람", "contact": "전화·Zalo", "kr": "ok" },
+        { "name": "Chợ Tốt", "url": "https://www.chotot.com", "kind": "현지 중고·매물 장터", "read": "열람 가능", "contact": "앱 채팅·전화", "kr": "ok" },
+        { "name": "VOZ 포럼", "url": "https://voz.vn", "kind": "베트남 대형 커뮤니티(질문·정보)", "read": "로그인 없이 읽기", "contact": "글쓰기는 가입 필요", "kr": "ok" },
+        { "name": "Zalo", "url": "https://zalo.me", "kind": "메신저(집주인 연락 표준)", "read": "—", "contact": "실제 휴대폰 번호로 가입. 해외 번호도 국가 코드를 골라 가입할 수 있다는 현지 안내가 있으나 한국 번호로 되는지는 미확인(검색 요약)", "kr": "ok" }
+      ]
+    },
+    "ID": {
+      "lang": "인도네시아어", "gt": "id", "papago": "id", "messenger": "WhatsApp",
+      "keywords": ["kos bulanan", "kost harian mingguan bulanan", "sewa kamar bulanan", "kos campur"],
+      "sites": [
+        { "name": "Mamikos", "url": "https://mamikos.com", "kind": "kos(월 단위 하숙) 전문", "read": "로그인 없이 열람", "contact": "앱 채팅·WhatsApp", "kr": "ok" },
+        { "name": "OLX Indonesia", "url": "https://www.olx.co.id", "kind": "생활 광고 장터(방 포함)", "read": "열람 가능", "contact": "앱 채팅·WhatsApp", "kr": "ok" },
+        { "name": "Rumah123 kost", "url": "https://www.rumah123.com", "kind": "부동산 매물", "read": "들어갈 때 Cloudflare 보안 확인 화면이 뜸", "contact": "주인 WhatsApp", "kr": "check" },
+        { "name": "Lamudi", "url": "https://www.lamudi.co.id", "kind": "부동산 매물", "read": "한국에서 접속하면 'Access Denied'", "contact": "—", "kr": "blocked" },
+        { "name": "Kaskus", "url": "https://www.kaskus.co.id", "kind": "인도네시아 대형 커뮤니티", "read": "로그인 없이 읽기", "contact": "글쓰기는 가입 필요", "kr": "ok" }
+      ]
+    },
+    "MY": {
+      "lang": "말레이어(영어도 통함)", "gt": "ms", "papago": "en", "messenger": "WhatsApp",
+      "keywords": ["bilik sewa bulanan", "room for rent short term", "studio for rent monthly", "co-living"],
+      "sites": [
+        { "name": "Mudah.my", "url": "https://www.mudah.my", "kind": "현지 최대 생활 광고", "read": "로그인 없이 열람", "contact": "연락 버튼으로 전화·WhatsApp", "kr": "ok" },
+        { "name": "iBilik", "url": "https://www.ibilik.com", "kind": "방 임대 전문", "read": "로그인 없이 열람", "contact": "집주인·co-living 업체 연락", "kr": "ok" },
+        { "name": "Lowyat 포럼", "url": "https://forum.lowyat.net", "kind": "말레이시아 대형 커뮤니티", "read": "들어갈 때 Cloudflare 보안 확인 화면이 뜸", "contact": "글쓰기는 가입 필요", "kr": "check" }
+      ]
+    },
+    "PH": {
+      "lang": "영어·필리핀어(세부아노·힐리가이논)", "gt": "tl", "papago": "en", "messenger": "Facebook Messenger·문자",
+      "keywords": ["room for rent monthly", "bedspace", "transient", "kwarto abangan (세부아노: 방 임대)"],
+      "sites": [
+        { "name": "Dot Property PH", "url": "https://www.dotproperty.com.ph", "kind": "콘도·아파트 매물", "read": "로그인 없이 열람", "contact": "필리핀 휴대폰 번호로 전화·문자", "kr": "ok" },
+        { "name": "PH.rentals", "url": "https://ph.rentals", "kind": "공개 페이스북 매물 글 모음", "read": "로그인 없이 열람", "contact": "원글(페이스북)로 가서 연락", "kr": "ok" },
+        { "name": "Beds and Rooms", "url": "https://bedsandrooms.ph", "kind": "bedspace·방·기숙사", "read": "로그인 없이 열람", "contact": "사이트 문의", "kr": "ok" },
+        { "name": "페이스북 그룹 Iloilo House/Apartment/Room For Rent", "url": "https://facebook.com/groups/221404645294053", "kind": "지역 임대 그룹", "read": "페이스북 로그인 필요", "contact": "메신저로 집주인 직접", "kr": "ok" },
+        { "name": "r/Iloilo", "url": "https://www.reddit.com/r/Iloilo/", "kind": "지역 게시판(영어·힐리가이논)", "read": "로그인 없이 읽기", "contact": "글쓰기는 가입 필요", "kr": "ok" }
+      ]
+    },
+    "TW": {
+      "lang": "중국어(번체)", "gt": "zh-TW", "papago": "zh-TW", "messenger": "LINE",
+      "keywords": ["可短期租賃", "短租 套房", "月租 雅房", "屋主直租"],
+      "sites": [
+        { "name": "591租屋網", "url": "https://rent.591.com.tw", "kind": "대만 최대 임대 매물", "read": "로그인 없이 열람('可短期租賃' 필터)", "contact": "전화·앱 채팅. 외국 번호로 가입되는지는 미확인", "kr": "ok" },
+        { "name": "Dcard 租屋板", "url": "https://www.dcard.tw/f/rent", "kind": "대만 커뮤니티 임대 게시판(후기·주의)", "read": "로그인 없이 읽기", "contact": "글쓰기는 가입 필요", "kr": "ok" }
+      ]
+    }
+  },
+  "phrases": [
+    { "ko": "안녕하세요, 이 방 아직 있나요?",
+      "JP": "こんにちは。このお部屋はまだ空いていますか？",
+      "TH": "สวัสดีครับ ห้องนี้ยังว่างอยู่ไหมครับ",
+      "VN": "Chào anh/chị, phòng này còn trống không ạ?",
+      "ID": "Halo, kamar ini masih tersedia?",
+      "MY": "Hai, bilik ini masih ada lagi?",
+      "PH": "Hi! Is this room still available?",
+      "TW": "您好，請問這間房還在出租嗎？" },
+    { "ko": "한국인이고 ○월 ○일부터 1~2개월 살 방을 찾고 있어요. 월 단위로 계약할 수 있나요?",
+      "JP": "韓国人です。○月○日から1〜2か月住める部屋を探しています。月単位の契約はできますか？",
+      "TH": "ผมเป็นคนเกาหลี กำลังหาห้องพัก 1-2 เดือน ตั้งแต่วันที่ ___ ทำสัญญารายเดือนได้ไหมครับ",
+      "VN": "Tôi là người Hàn Quốc, đang tìm phòng ở 1–2 tháng từ ngày ___. Có thể thuê theo tháng không ạ?",
+      "ID": "Saya orang Korea, mencari kamar untuk 1–2 bulan mulai tanggal ___. Apakah bisa sewa bulanan?",
+      "MY": "Saya dari Korea, mencari bilik untuk 1–2 bulan mulai ___. Boleh sewa bulanan?",
+      "PH": "I'm from Korea and looking for a room for 1–2 months starting ___. Is a monthly contract possible?",
+      "TW": "我是韓國人，想從___開始租1到2個月。請問可以月租嗎？" },
+    { "ko": "월세에 전기·수도·인터넷이 포함인가요? 전기는 1단위(kWh)에 얼마인가요?",
+      "JP": "家賃に電気・水道・ネット代は含まれていますか？",
+      "TH": "ค่าเช่ารวมค่าไฟ ค่าน้ำ และอินเทอร์เน็ตไหมครับ ค่าไฟหน่วยละเท่าไหร่ครับ",
+      "VN": "Giá thuê đã bao gồm điện, nước, wifi chưa ạ? Điện bao nhiêu một số?",
+      "ID": "Apakah harga sewa sudah termasuk listrik, air, dan WiFi? Kalau belum, listriknya berapa per kWh?",
+      "MY": "Sewa termasuk bil elektrik, air dan WiFi? Kalau tidak, berapa per kWh?",
+      "PH": "Does the rent include electricity, water and Wi-Fi? If not, how much per kWh?",
+      "TW": "租金有含水電和網路嗎？電費一度多少？" },
+    { "ko": "보증금은 얼마이고, 나갈 때 언제 돌려받나요?",
+      "JP": "敷金（保証金）はいくらですか？退去後いつ返金されますか？",
+      "TH": "ค่ามัดจำเท่าไหร่ครับ และย้ายออกแล้วจะได้คืนเมื่อไหร่ครับ",
+      "VN": "Tiền cọc bao nhiêu và khi trả phòng thì bao lâu được hoàn lại ạ?",
+      "ID": "Berapa uang depositnya, dan kapan dikembalikan setelah keluar?",
+      "MY": "Berapa deposit, dan bila akan dipulangkan selepas keluar?",
+      "PH": "How much is the deposit, and when will it be returned after I move out?",
+      "TW": "押金多少？退租後什麼時候退還？" },
+    { "ko": "영상통화로 방을 보여 주실 수 있나요?",
+      "JP": "ビデオ通話でお部屋を見せていただけますか？",
+      "TH": "ช่วยวิดีโอคอลให้ดูห้องได้ไหมครับ",
+      "VN": "Anh/chị có thể gọi video cho tôi xem phòng được không ạ?",
+      "ID": "Bisa video call untuk lihat kamarnya?",
+      "MY": "Boleh video call untuk tunjuk bilik?",
+      "PH": "Could you show me the room on a video call?",
+      "TW": "可以用視訊讓我看一下房間嗎？" },
+    { "ko": "돈은 방을 직접 본 뒤에 내고 싶어요.",
+      "JP": "お支払いは、実際にお部屋を見てからにしたいです。",
+      "TH": "ขอจ่ายเงินหลังจากได้ดูห้องจริงก่อนนะครับ",
+      "VN": "Tôi muốn xem phòng trực tiếp rồi mới chuyển tiền ạ.",
+      "ID": "Saya ingin bayar setelah melihat kamarnya langsung.",
+      "MY": "Saya nak bayar selepas tengok bilik sendiri.",
+      "PH": "I'd like to pay after seeing the room in person.",
+      "TW": "我想親自看過房間後再付款。" },
+    { "ko": "단기 체류 외국인도 계약할 수 있나요? 여권으로 되나요?",
+      "JP": "短期滞在の外国人でも契約できますか？パスポートで大丈夫ですか？",
+      "TH": "ชาวต่างชาติเช่าได้ไหมครับ ใช้พาสปอร์ตได้ไหมครับ",
+      "VN": "Người nước ngoài có thuê được không ạ? Dùng hộ chiếu được không?",
+      "ID": "Apakah orang asing boleh sewa? Cukup pakai paspor?",
+      "MY": "Orang asing boleh sewa? Pasport sudah cukup?",
+      "PH": "Can foreigners rent? Is a passport enough?",
+      "TW": "外國人可以租嗎？用護照可以嗎？" }
+  ]
+}
