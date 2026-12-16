@@ -4,9 +4,25 @@ import { useMemo } from "react";
 import kr from "../docs/research/kr-local-2026.json";
 import { fmt } from "./ui";
 
-interface Area { id: string; group: string; name: string; province: string; rent: { low: number; median: number; high: number; n: number }; gym: number | null; access: string; towns: string; infra: string; nature: number; seoul: number; infraScore: number }
-const areas = kr.areas as unknown as Area[];
+interface Area { id: string; group: string; name: string; province: string; rent: { low: number; median: number; high: number; n: number }; gym: number | null; access: string; towns: string; infra: string; nature: number; seoul: number; infraScore: number; lat: number; lon: number }
+export const krAreas = kr.areas as unknown as Area[];
+const areas = krAreas;
+export const krGroups = kr.groups;
 const food = kr.foodByProvince as Record<string, number | null>;
+
+/** 국내에서 nights박 지낼 때 방+식비(원). 방은 4주 값을 일할, 식비는 하루 2끼 외식. 식비 미확인이면 null */
+export function krStayTotal(a: Area, nights: number): number | null {
+  const p = food[a.province];
+  return p ? (a.rent.median * nights) / 28 + p * 2 * nights : null;
+}
+/** 비교군별로 nights박 방+식비가 가장 싼 지역 */
+export function krCheapestByGroup(nights: number) {
+  return kr.groups.map((g) => {
+    const xs = areas.filter((a) => a.group === g.id).map((a) => ({ a, total: krStayTotal(a, nights) })).filter((x) => x.total != null) as { a: Area; total: number }[];
+    xs.sort((x, y) => x.total - y.total);
+    return { g, best: xs[0] };
+  }).filter((x) => x.best);
+}
 
 /** 단기임대 매물 수 → 선택지 점수(1~5) */
 export const choiceScore = (n: number) => (n >= 100 ? 5 : n >= 70 ? 4 : n >= 40 ? 3 : n >= 20 ? 2 : 1);

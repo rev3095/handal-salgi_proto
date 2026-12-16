@@ -5,6 +5,7 @@ import localJson from "../data/local.json";
 import directJson from "../data/direct.json";
 import { regions, countries, countryKo, fx, krwPerEff, bestRoute, exchange } from "./data";
 import { MapView, type Pin } from "./MapView";
+import { krAreas, krGroups } from "./KrLocal";
 import { fmt } from "./ui";
 import { mapsSearchUrl } from "./links";
 import { priceUnit } from "./Guide";
@@ -53,6 +54,19 @@ export function Browse({ go }: { go: (h: string) => void }) {
       return { r, l, cur, cheapKrw };
     })
     .sort((a, b) => a.cheapKrw - b.cheapKrw);
+  // 국내(한국) 핀: 방 1개 단기임대 4주 중앙값(공과금 대부분 포함). 해외 핀(월세)과 기준이 달라 팝업에 적는다
+  const krPins: Pin[] = c === "all" || c === "KR" ? krAreas.map((a) => ({
+    id: `kr-${a.id}`, lat: a.lat, lon: a.lon, wide: true,
+    label: `${Math.round(a.rent.median / 10000)}만원`,
+    tone: "normal",
+    title: `${a.name} · 한국(${krGroups.find((g) => g.id === a.group)?.name ?? ""})`,
+    lines: [
+      `단기임대 방 1개 4주 중앙값 ${fmt(Math.round(a.rent.median / 10000))}만원 (매물 ${a.rent.n}건, ${fmt(Math.round(a.rent.low / 10000))}~${fmt(Math.round(a.rent.high / 10000))}만원)`,
+      "관리비·공과금 대부분 포함, 청소비·보증금(반환) 제외. 출처 삼삼엠투 2026-12-17",
+      `이동: ${a.access}`,
+    ],
+    actions: [{ label: "국내 비교 보기", href: "#/korea" }],
+  })) : [];
 
   return (
     <div className="stack">
@@ -62,6 +76,7 @@ export function Browse({ go }: { go: (h: string) => void }) {
         <div className="chips" role="group" aria-label="나라 선택">
           <button type="button" className={c === "all" ? "on" : ""} onClick={() => setC("all")}>전체</button>
           {cs.map((x) => <button key={x} type="button" className={c === x ? "on" : ""} onClick={() => setC(x)}>{countryKo(x)}</button>)}
+          <button type="button" className={c === "KR" ? "on" : ""} onClick={() => setC("KR")}>한국</button>
         </div>
         <div className="chips" role="group" aria-label="방 종류">
           {([["all", "모든 방"], ["room", "방 한 칸·하숙"], ["studio", "스튜디오·1BR·집"]] as const).map(([k, t]) => (
@@ -80,7 +95,7 @@ export function Browse({ go }: { go: (h: string) => void }) {
         <MapView
           height={460}
           ariaLabel="지역별 현지 월세 지도"
-          pins={list.map(({ r, l, cur }, i): Pin => {
+          pins={[...krPins, ...list.map(({ r, l, cur }, i): Pin => {
             const room = l?.localRent?.room, studio = l?.localRent?.studio;
             const base = room?.median ?? studio?.median ?? null;
             const v = base != null && krwOf(cur) ? Math.round((base * krwOf(cur)) / 10000) : null;
@@ -102,11 +117,12 @@ export function Browse({ go }: { go: (h: string) => void }) {
                 ...(where ? [{ label: "환전소 지도", href: mapsSearchUrl(`${where.split(/[·,]/)[0]} ${r.nameEn}`), external: true }] : []),
               ],
             };
-          })}
+          })]}
         />
-        <p className="hint">핀의 금액은 방 한 칸(없으면 스튜디오) 월세 중앙값을 <b>환전 후 원화</b>로 바꾼 값입니다. 나라를 누르면 그 나라만 보입니다. 핀을 누르면 상세가 나옵니다.</p>
+        <p className="hint">핀의 금액은 해외는 방 한 칸(없으면 스튜디오) 월세 중앙값을 <b>환전 후 원화</b>로 바꾼 값, 한국은 단기임대 방 1개 4주 중앙값입니다. 나라를 누르면 그 나라만 보입니다. 핀을 누르면 상세가 나옵니다.</p>
       </section>
 
+      {c === "KR" && <section className="card"><p>국내 지역은 매물 목록 대신 <a href="#/korea">국내 한달살기</a>에서 제주·수도권 로컬·지방 로컬·지방 신도시를 방값·식비·인프라로 비교합니다.</p></section>}
       <div className="bw-grid">
         {list.map(({ r, l, cur }) => {
           const d = direct.regions[r.id];

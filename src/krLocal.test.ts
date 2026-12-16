@@ -18,3 +18,16 @@ describe("국내 한달살기", () => {
     expect(choiceScore(10)).toBe(1);
   });
 });
+
+import { krStayTotal, krCheapestByGroup, krAreas } from "./KrLocal";
+describe("추천 화면의 국내 비교", () => {
+  it("58박이면 방은 4주 값을 일할, 식비는 하루 2끼", () => {
+    const w = krAreas.find((a) => a.id === "wonju")!;
+    expect(krStayTotal(w, 58)).toBeCloseTo((680000 * 58) / 28 + 9000 * 2 * 58);
+    expect(krStayTotal(krAreas.find((a) => a.id === "sejong")!, 58)).toBeNull();
+  });
+  it("네 비교군마다 가장 싼 지역이 하나씩 나오고 좌표가 있다", () => {
+    expect(krCheapestByGroup(58).length).toBe(4);
+    for (const a of krAreas) expect(a.lat).toBeGreaterThan(33);
+  });
+});

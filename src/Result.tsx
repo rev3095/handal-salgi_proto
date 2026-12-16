@@ -1,3 +1,4 @@
+import { krCheapestByGroup } from "./KrLocal";
 import { useState } from "react";
 import { countryKo, localRentOf, flights, fx, curOf, krwPerEff, bestRoute, type Region } from "./data";
 import { ui } from "./copy";
@@ -342,6 +343,22 @@ export function Result({ prefs, results, go }: Props) {
             비용만 보면 <a href={`#/region/${cheapest.region.id}`}>{cheapest.region.nameKo}</a>({man(cheapest.total)})가 가장 쌉니다.
           </p>
         )}
+      </Section>
+
+      <Section title="국내에서 같은 기간 지내면" sub={`${top.nights}박 기준 · 방(단기임대 4주 중앙값을 일할)+식비(하루 2끼 외식)만 더한 값입니다. 해외는 항공·비자·헬스장 등이 들어간 총비용입니다.`}>
+        <div className="table-wrap">
+          <table className="fxa-t wide">
+            <thead><tr><th>비교군</th><th>가장 싼 지역</th><th>{top.nights}박 방+식비</th><th>해외 1위({top.region.nameKo} {man(top.total)})와 차이</th></tr></thead>
+            <tbody>
+              {krCheapestByGroup(top.nights).map(({ g, best }) => {
+                const t = Math.round(best.total / 10000);
+                const d = t - Math.round(top.total);
+                return <tr key={g.id}><td><b>{g.name}</b></td><td>{best.a.name}</td><td className="num"><b>{t}만원</b></td><td className="num">{d >= 0 ? `${d}만원 더 듦` : `${-d}만원 덜 듦`}</td></tr>;
+              })}
+            </tbody>
+          </table>
+        </div>
+        <p className="hint">국내 값에는 교통·통신·헬스장이 빠져 있어 실제로는 조금 더 듭니다. 지역별 의식주·상권 비교는 <a href="#/korea">국내 한달살기</a>에 있습니다.</p>
       </Section>
 
       <Section title={`${results.length}개 지역 총비용 비교`} sub={`${top.nights}박 기준, 종합 점수 순`}>
