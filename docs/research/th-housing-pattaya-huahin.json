@@ -482,6 +482,18 @@
           "check": "page"
         },
         {
+          "name": "Happitel Apartment, พัทยา, นาเกลือ ซอย 27",
+          "area": "นาเกลือ นาเกลือ",
+          "type": "room",
+          "monthly": 4200,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/happitel-apartment-พัทยา-นาเกลือ-ซอย-27",
+          "terms": "1개월 계약 4,200바트, 보증금 문의, 전기 계량기 요금. 파타야 시내(좀티엔 밖)",
+          "date": "2026-12-09",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
           "name": "Cozy Stay ชัยพฤกษ์",
           "area": "ชัยพฤกษ์ 1",
           "type": "room",
@@ -490,6 +502,90 @@
           "url": "https://www.renthub.in.th/cozy-stay-ชัยพฤกษ์",
           "terms": "보증금 문의, 전기 9바트/หน่วย, 1개월 계약가 없음(장기 기준)",
           "date": "2026-07-31",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "ฝันดีเพลส, หอพักพัทยาใต้, อพาร์ทเม้นท์พัทยา, ห้องพักพัทยาราคาถูก",
+          "area": "หนองปรือ พัทยาใต้",
+          "type": "room",
+          "monthly": 4800,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ฝันดีเพลส-หอพักพัทยาใต้-อพาร์ทเม้นท์พัทยา-ห้องพักพัทยาราคาถูก",
+          "terms": "1개월 계약 4,800바트, 보증금 1개월, 전기 5바트/หน่วย. 파타야 시내(좀티엔 밖)",
+          "date": "2026-11-20",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "ลัคกี้เฮ้าส์ (Lucky House)",
+          "area": "หนองปรือ ถนนพัทยาสาย 2",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ลัคกี้เฮ้าส์-lucky-house",
+          "terms": "1개월 계약 5,000바트, 보증금 금액 미표기, 전기 10바트/หน่วย. 파타야 시내(좀티엔 밖)",
+          "date": "2026-10-04",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "จิมมี่เพลส",
+          "area": "หนองปรือ พัทยากลาง",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/จิมมี่เพลส",
+          "terms": "1개월 계약 6,000바트, 보증금 문의, 전기 9바트/หน่วย. 파타야 시내(좀티엔 밖)",
+          "date": "2026-08-29",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "คิวบิค อพาร์ทเม้นท์ ห้องพักรายเดือน พัทยา",
+          "area": "หนองปรือ สุขุมวิท",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/คิวบิค-อพาร์ทเม้นท์-ห้องพักรายเดือน-พัทยา",
+          "terms": "1개월 계약 8,000바트, 보증금 2개월, 전기 6바트/หน่วย. 파타야 시내(좀티엔 밖)",
+          "date": "2026-10-06",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "Farang house apartments",
+          "area": "บางละมุง 1",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/farang-house-apartments",
+          "terms": "1개월 계약 8,000바트, 보증금 문의, 전기 10바트/หน่วย. 파타야 시내(좀티엔 밖)",
+          "date": "2026-08-05",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "อัลบา เพลซ  อพาร์ทเม้นท์ พัทยา",
+          "area": "หนองปรือ ซอยเนินพลับหวาน",
+          "type": "room",
+          "monthly": 5590,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/อัลบา-เพลซ-อพาร์ทเม้นท์-พัทยา",
+          "terms": "1개월 계약 8,990바트, 보증금 1개월, 전기 문의. 파타야 시내(좀티엔 밖)",
+          "date": "2026-12-01",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "M30 PATTAYA",
+          "area": "หนองปรือ มาบ2",
+          "type": "room",
+          "monthly": 5800,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/m30-pattaya",
+          "terms": "1개월 계약 8,000바트, 보증금 9500바트, 전기 7바트/หน่วย. 파타야 시내(좀티엔 밖)",
+          "date": "2026-11-23",
           "src": "renthub-pattaya",
           "check": "page"
         },
@@ -518,6 +614,30 @@
           "check": "page"
         },
         {
+          "name": "วีไอพี เฮ้าส์ อพาร์ทเม้นท์",
+          "area": "หนองปรือ พัทยาใต้",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/วีไอพี-เฮ้าส์-อพาร์ทเม้นท์",
+          "terms": "1개월 계약 7,000바트, 보증금 금액 미표기, 전기 7바트/หน่วย. 파타야 시내(좀티엔 밖)",
+          "date": "2026-08-12",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "ไดมอนด์ ซิตี้ เพลส พัทยาใต้ (Diamond City Place)",
+          "area": "หนองปรือ พัทยาใต้",
+          "type": "room",
+          "monthly": 6600,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ไดมอนด์-ซิตี้-เพลส-พัทยาใต้-diamond-city-place",
+          "terms": "1개월 계약 9,600바트, 보증금 문의, 전기 7바트/หน่วย. 파타야 시내(좀티엔 밖)",
+          "date": "2026-08-26",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
           "name": "The Blessing Place pattaya",
           "area": "วัดบุณกัญจนา5 บุณกัญจนา",
           "type": "room",
@@ -538,6 +658,18 @@
           "url": "https://www.renthub.in.th/sab-residence--3d01050b",
           "terms": "보증금 8000바트, 전기 6바트/หน่วย, 1개월 계약가 없음(장기 기준)",
           "date": "2026-01-28",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "เดอะโคนี่ อพาร์ตเมนต์",
+          "area": "หนองปรือ พัทยาใต้",
+          "type": "room",
+          "monthly": 9000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เดอะโคนี่-อพาร์ตเมนต์",
+          "terms": "1개월 계약 11,000바트, 보증금 1개월, 전기 8바트/หน่วย. 파타야 시내(좀티엔 밖)",
+          "date": "2026-09-11",
           "src": "renthub-pattaya",
           "check": "page"
         },
