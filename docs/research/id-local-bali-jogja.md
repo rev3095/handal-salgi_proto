@@ -84,3 +84,54 @@
 |---|---|---|
 | 창구 | 3,070,000 = kos 180만 + 식비 90만(15,000×2끼) + 데이터 7만 + 오젝 30만(30회) | 4,945,000 = kost 250만 + 전기 27.5만 + 식비 180만(20,000×3끼) + 7만 + 30만 |
 | 족자 | 1,480,000 = 저가 kos 40만 + 식비 81만(nasi kucing 9개/일) + 7만 + 오젝 20만(20회) | 2,855,000 = Rukita 150만 + 전기 27.5만 + 81만 + 7만 + 20만 |
+
+## 매물 목록 (2026-12-16, Mamikos 목록 페이지 직접 확인)
+목록의 '마지막 갱신일'을 date로 적음(개별 게시일 아님). 보증금·최소 기간·전기는 목록에 없어 매물 페이지 확인 필요. 모두 로컬(Mamikos).
+
+### 발리 창구(Kuta Utara): 20건, Rp1,000,000~6,000,000
+| 이름 | 지역 | 유형 | 월세(IDR) | 조건 |
+|---|---|---|---|---|
+| [Kost Casa De Julia Tipe Deluve Kuta Utara Badung](https://mamikos.com/room/kost-badung-kost-campur-eksklusif-kost-casa-de-julia-tipe-deluve-kuta-utara-badung) | Kuta Utara, Badung | room | 2,700,000 | 혼성(campur) |
+| [Kost Studio Seven Nyun Vvip Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-studio-seven-nyun-vvip-kuta-utara-badung) | Kuta Utara, Kabupaten Badung | studio | 5,500,000 | 혼성(campur) |
+| [Kost Cappie House Kuta Utara Badung](https://mamikos.com/room/kost-kost-campur-eksklusif-kost-cappie-house-kuta-utara-badung) | Kuta Utara, Kabupaten Badung | room | 6,000,000 | 혼성(campur) |
+| [Kost Omah Biu Canggu Akar Room Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-omah-biu-canggu-akar-room-kuta-utara-badung) | Kuta Utara, Kabupaten Badung | room | 5,000,000 | 혼성(campur) |
+| [Kost Cozzy Tipe Standar Kuta Utara Badung](https://mamikos.com/room/kost-badung-kost-campur-eksklusif-kost-cozzy-tipe-standar-kuta-utara-badung) | Kuta Utara, Badung | room | 2,500,000 | 혼성(campur) |
+| [Kost Elit Canggu Tipe A Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-elit-canggu-kuta-utara-badung) | Kecamatan Kuta Utara, Kabupaten Badung | room | 2,500,000 | 혼성(campur) |
+| [Kost Alit II Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-alit-ii-kuta-utara-badung) | Kuta Utara, Kabupaten Badung | room | 2,100,000 | 혼성(campur) |
+| [Kost Surya Jaya Tipe Standar Kuta Utara Badung](https://mamikos.com/room/kost-badung-kost-campur-eksklusif-kost-surya-jaya-tipe-standar-kuta-utara-badung-2) | Kuta Utara, Badung | room | 2,000,000 | 혼성(campur) |
+| [Kost Bengawan Solo Tandeg Badung Bali](https://mamikos.com/room/kost-badung-kost-campur-eksklusif-bengawan-solo-bali-tandeg-badung-bali) | Kuta Utara, Kabupaten Badung | room | 3,000,000 | 혼성(campur) |
+| [Kost Darman Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-darman-kuta-utara-badung) | Kecamatan Kuta Utara, Kabupaten Badung | room | 3,000,000 | 혼성(campur) |
+| [Kost Canggu Baked Tipe Sharing Room Kuta Utara Badung](https://mamikos.com/room/kost-badung-kost-putra-murah-kost-canggu-baked-tipe-sharing-room-kuta-utara-badung) | Kuta Utara, Kabupaten Badung | share | 1,000,000 | 남성 전용 |
+| [Kost Murah dan Lengkap Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-murah-dan-lengkap-kuta-utara-badung) | Kuta Utara, Kabupaten Badung | room | 2,500,000 | 혼성(campur) |
+| [Kost Pachira House Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-pachira-house-kuta-utara-badung) | Kuta Utara, Kabupaten Badung | room | 3,500,000 | 혼성(campur) |
+| [Kost Studio Seven Nyun Tipe A Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-studio-seven-nyun-tipe-a-kuta-utara-badung) | Kuta Utara, Kabupaten Badung | studio | 5,500,000 | 혼성(campur) |
+| [Kost Grand Kesambi Private Residence Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-grand-kesambi-private-residence-kuta-utara-badung) | Kuta Utara, Kabupaten Badung | room | 5,999,994 | 혼성(campur) |
+| [Kost Made Adhi Suryata II Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-made-adhi-suryata-ii-kuta-utara-badung) | Kecamatan Kuta Utara, Kabupaten Badung | room | 2,500,000 | 혼성(campur) |
+| [Kost Griya Anjani Tipe Non Ac Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-griya-anjani-tipe-non-ac-kuta-utara-badung) | Kuta Utara, Kabupaten Badung | room | 2,300,000 | 혼성(campur) |
+| [Kost Omah Biu Canggu Tipe Studio A Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-omah-biu-canggu-tipe-studio-a-kuta-utara-badung) | Kuta Utara, Kabupaten Badung | studio | 4,000,000 | 혼성(campur) |
+| [Kost Casa De Boru Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-casa-de-boru-kuta-utara-badung-2) | Kuta Utara, Kabupaten Badung | room | 3,000,000 | 혼성(campur) |
+| [Kost Niang Tipe A Kuta Utara Badung](https://mamikos.com/room/kost-kabupaten-badung-kost-putra-eksklusif-kost-niang-tipe-a-kuta-utara-badung-2) | Kecamatan Kuta Utara, Kabupaten Badung | room | 1,700,000 | 남성 전용 |
+
+### 족자카르타: 20건, Rp800,000~2,944,000
+| 이름 | 지역 | 유형 | 월세(IDR) | 조건 |
+|---|---|---|---|---|
+| [Kost Apik Nasywa Kledokan Tipe A Yogyakarta](https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-murah-kost-apik-nasywa-kledokan-tipe-a-yogyakarta-2) | Depok, Sleman | room | 810,000 | 여성 전용 |
+| [Kost Apik Nasywa Kledokan Tipe B Yogyakarta](https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-murah-kost-apik-nasywa-kledokan-tipe-b-yogyakarta-2) | Depok, Sleman | room | 810,000 | 여성 전용 |
+| [Kost Apik Intan Tipe A Banguntapan Yogyakarta](https://mamikos.com/room/kost-bantul-kost-putri-eksklusif-kost-apik-intan-tipe-a-banguntapan-yogyakarta) | Banguntapan, Bantul | room | 945,000 | 여성 전용 |
+| [Kost Apik Ardafa Inn Tipe D Umbulharjo Yogyakarta](https://mamikos.com/room/kost-yogyakarta-kost-putra-eksklusif-kost-apik-ardafa-inn-tipe-d-umbulharjo-yogyakarta) | Umbulharjo, Yogyakarta | room | 954,000 | 남성 전용 |
+| [Kost Apik Pandut UGM Tipe A Yogyakarta](https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-murah-kost-apik-pandut-ugm-tipe-a-yogyakarta-2) | Depok, Sleman | room | 800,000 | 여성 전용 |
+| [Kost Apik Intan Tipe B Banguntapan Yogyakarta](https://mamikos.com/room/kost-bantul-kost-putri-murah-kost-apik-intan-tipe-b-banguntapan-yogyakarta) | Banguntapan, Bantul | room | 855,000 | 여성 전용 |
+| [Kost Singgahsini D Mijil Tipe B Banguntapan Yogyakarta](https://mamikos.com/room/kost-kabupaten-bantul-kost-putri-eksklusif-kost-singgahsini-d-mijil-tipe-b-banguntapan-yogyakarta-2) | Banguntapan, Bantul | room | 1,440,000 | 여성 전용 |
+| [Kost Singgahsini Tiara Tipe A Tegalrejo Yogyakarta](https://mamikos.com/room/kost-kota-yogyakarta-kost-putri-eksklusif-kost-singgahsini-tiara-tipe-a-tegalrejo-yogyakarta-2) | Tegalrejo, Yogyakarta | room | 1,440,000 | 여성 전용 |
+| [Kost Singgahsini Tiara Tipe B Tegalrejo Yogyakarta](https://mamikos.com/room/kost-kota-yogyakarta-kost-putri-eksklusif-kost-singgahsini-tiara-tipe-b-tegalrejo-yogyakarta-2) | Tegalrejo, Yogyakarta | room | 1,350,000 | 여성 전용 |
+| [Kost Singgahsini Royal Barima Tipe A Yogyakarta](https://mamikos.com/room/kost-kabupaten-bantul-kost-putri-eksklusif-kost-singgahsini-royal-barima-tipe-a-yogyakarta-2) | Kasihan, Bantul | room | 1,440,000 | 여성 전용 |
+| [Kost Singgahsini Tiara Tipe C Tegalrejo Yogyakarta](https://mamikos.com/room/kost-kota-yogyakarta-kost-putri-eksklusif-kost-singgahsini-tiara-tipe-c-tegalrejo-yogyakarta-2) | Tegalrejo, Yogyakarta | room | 1,080,000 | 여성 전용 |
+| [Kost Singgahsini D Mijil Tipe A Banguntapan Yogyakarta](https://mamikos.com/room/kost-kabupaten-bantul-kost-putri-eksklusif-kost-singgahsini-d-mijil-tipe-a-banguntapan-yogyakarta-2) | Banguntapan, Bantul | room | 1,530,000 | 여성 전용 |
+| [Kost Singgahsini Alur Gading Tipe A Condongcatur Yogyakarta](https://mamikos.com/room/kost-kabupaten-sleman-kost-putra-eksklusif-kost-singgahsini-alur-gading-tipe-a-condongcatur-yogyakarta) | Depok, Sleman | room | 1,574,500 | 남성 전용 |
+| [Kost Singgahsini Kalyana Prime Tipe C Seturan Yogyakarta](https://mamikos.com/room/kost-sleman-kost-putri-eksklusif-kost-singgahsini-kalyana-prime-tipe-c-seturan-yogyakarta-1) | Kecamatan Depok, Kabupaten Sleman | room | 1,410,000 | 여성 전용 |
+| [Kost Singgahsini Kalyana Prime Tipe B Seturan Yogyakarta](https://mamikos.com/room/kost-sleman-kost-putri-eksklusif-kost-singgahsini-kalyana-prime-tipe-b-seturan-yogyakarta-1) | Kecamatan Depok, Kabupaten Sleman | room | 1,504,000 | 여성 전용 |
+| [Kost Singgahsini Lambau Stay Tipe A Godean Yogyakarta](https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-eksklusif-kost-singgahsini-lambau-stay-tipe-a-godean-yogyakarta-2) | Godean, Sleman | room | 1,215,000 | 여성 전용 |
+| [Kost Singgahsini Harmony Co Living UGM Tipe A Yogyakarta](https://mamikos.com/room/kost-kabupaten-sleman-kost-campur-eksklusif-kost-singgahsini-harmony-co-living-ugm-tipe-a-yogyakarta-2) | Mlati, Sleman | room | 2,184,000 | 혼성(campur) |
+| [Kost Apik Mbok Djinten UII Tipe A Yogyakarta](https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-eksklusif-kost-apik-mbok-djinten-uii-tipe-a-yogyakarta-2) | Ngemplak, Sleman | room | 1,170,000 | 여성 전용 |
+| [Kost Singgahsini Puri Anom UGM Tipe B Yogyakarta](https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-eksklusif-kost-singgahsini-puri-anom-ugm-tipe-b-yogyakarta-2) | Depok, Sleman | room | 2,944,000 | 여성 전용 |
+| [Kost Singgahsini Isma UGM Tipe B Yogyakarta](https://mamikos.com/room/kost-sleman-kost-putri-eksklusif-kost-singgahsini-isma-ugm-tipe-b-yogyakarta) | Depok, Sleman | room | 2,047,500 | 여성 전용 |

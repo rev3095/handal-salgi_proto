@@ -1,0 +1,235 @@
+{
+  "source": {
+    "name": "591租屋網(대만 현지 임대 사이트)",
+    "url": "https://rent.591.com.tw/",
+    "checked": "2026-12-16"
+  },
+  "regions": {
+    "taipei": {
+      "searchUrl": "https://rent.591.com.tw/list?region=1&kind=2",
+      "listings": [
+        {
+          "name": "劍潭역 5분 원룸 4.5평, 세탁기",
+          "area": "士林區 前港街",
+          "type": "studio",
+          "price": 10500,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-14",
+          "url": "https://rent.591.com.tw/22515568"
+        },
+        {
+          "name": "石牌역 옆 남성 전용층 원룸 5평",
+          "area": "北投區 裕民六路",
+          "type": "room",
+          "price": 9888,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22467512"
+        },
+        {
+          "name": "六張犁역 근처 여성 전용 원룸 4.5평",
+          "area": "信義區 嘉興街",
+          "type": "room",
+          "price": 10500,
+          "terms": "보증금 2개월, 최소 1년, 전기 台電 요금",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22237744"
+        },
+        {
+          "name": "吳興街 원룸 5평(분할 임대)",
+          "area": "信義區 吳興街",
+          "type": "room",
+          "price": 13000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22471708"
+        },
+        {
+          "name": "廣慈역 300m 셰어 아파트 방 7평",
+          "area": "信義區 福德街",
+          "type": "share",
+          "price": 13000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-12",
+          "url": "https://rent.591.com.tw/22503331"
+        },
+        {
+          "name": "南機場 사회주택 원룸 8.3평, 중개비 없음",
+          "area": "中正區 中華路二段",
+          "type": "studio",
+          "price": 13000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/20355915"
+        },
+        {
+          "name": "新北投 원룸 5평, 개인 욕실·발코니",
+          "area": "北投區 溫泉路",
+          "type": "room",
+          "price": 13000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22469410"
+        },
+        {
+          "name": "內湖역 소형 원룸 4평",
+          "area": "內湖區 內湖路三段",
+          "type": "studio",
+          "price": 13800,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22482405"
+        },
+        {
+          "name": "大安역 근처 원룸 9.6평, 취사 가능",
+          "area": "大安區 信義路四段",
+          "type": "studio",
+          "price": 14000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22423711"
+        },
+        {
+          "name": "市政府역 3분 새 가구 원룸 6평",
+          "area": "信義區 基隆路一段",
+          "type": "studio",
+          "price": 14000,
+          "terms": "보증금 협의, 최소 1년",
+          "date": "2026-12-07",
+          "url": "https://rent.591.com.tw/22235829"
+        },
+        {
+          "name": "內湖역 여성 원룸 10평(공생 주택)",
+          "area": "內湖區 成功路四段",
+          "type": "room",
+          "price": 14300,
+          "terms": "보증금 2개월, 최소 6개월",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/21246297"
+        },
+        {
+          "name": "麟光역 공생 아파트 방 7평",
+          "area": "信義區 和平東路三段",
+          "type": "share",
+          "price": 15000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22487402"
+        }
+      ]
+    },
+    "kaohsiung": {
+      "searchUrl": "https://rent.591.com.tw/list?region=17&kind=3",
+      "listings": [
+        {
+          "name": "고웅대 건공 3평 방, 전기 3원/kWh",
+          "area": "三民區 立志街",
+          "type": "room",
+          "price": 5000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22415211"
+        },
+        {
+          "name": "建工 상권 4평 방, 외국인 가능",
+          "area": "三民區 金山路",
+          "type": "room",
+          "price": 5500,
+          "terms": "보증금 2개월, 최소 6개월",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22403990"
+        },
+        {
+          "name": "高雄역·高醫 근처 장·단기 원룸 8평, 1개월 가능",
+          "area": "三民區 遼寧二街",
+          "type": "room",
+          "price": 5800,
+          "terms": "보증금 2개월, 최소 1개월",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22218446"
+        },
+        {
+          "name": "後驛역 근처 원룸 4평",
+          "area": "三民區 松江街",
+          "type": "studio",
+          "price": 5800,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-15",
+          "url": "https://rent.591.com.tw/22420435"
+        },
+        {
+          "name": "前鎮 소형 원룸 6평, 大遠百 근처",
+          "area": "前鎮區 林森三路",
+          "type": "room",
+          "price": 8000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-11",
+          "url": "https://rent.591.com.tw/22218508"
+        },
+        {
+          "name": "高雄역 근처 신축 원룸 9평",
+          "area": "三民區 長明街",
+          "type": "studio",
+          "price": 8500,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22467040"
+        },
+        {
+          "name": "新崛江 옆 대형 원룸 10.5평",
+          "area": "前金區 仁德街",
+          "type": "studio",
+          "price": 8500,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22465014"
+        },
+        {
+          "name": "高醫 상권 신축 원룸 7평",
+          "area": "三民區 鼎山街",
+          "type": "room",
+          "price": 9900,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-11",
+          "url": "https://rent.591.com.tw/22495752"
+        },
+        {
+          "name": "自強夜市 근처 원룸 5평",
+          "area": "苓雅區 自強三路",
+          "type": "room",
+          "price": 11000,
+          "terms": "보증금 2개월, 최소 6개월",
+          "date": "2026-12-11",
+          "url": "https://rent.591.com.tw/22486453"
+        },
+        {
+          "name": "愛河 근처 리모델링 원룸 10평",
+          "area": "三民區 自強一路",
+          "type": "room",
+          "price": 11500,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-13",
+          "url": "https://rent.591.com.tw/22374847"
+        },
+        {
+          "name": "코스트코 근처 엘리베이터 원룸 8평",
+          "area": "三民區 河堤南路",
+          "type": "studio",
+          "price": 12000,
+          "terms": "보증금 협의, 최소 1년",
+          "date": "2026-12-14",
+          "url": "https://rent.591.com.tw/22511764"
+        },
+        {
+          "name": "巨蛋 근처 원룸 6평, 단기 가능 표시",
+          "area": "鼓山區 華豐街",
+          "type": "studio",
+          "price": 13000,
+          "terms": "보증금 2개월, 최소 1년(목록에 '可短租' 표시)",
+          "date": "2026-12-12",
+          "url": "https://rent.591.com.tw/22504568"
+        }
+      ]
+    }
+  }
+}

@@ -181,7 +181,177 @@
             "src": "jmty-share"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "朝日プラザ博多3",
+          "area": "福岡県福岡市博多区博多駅東１丁目5-10",
+          "type": "studio",
+          "monthly": 93300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=64247",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1900円/日+光熱費880円/日+清掃費9900円. 敷金·礼金 없음. 1K 16.8m². 운영: イエステーション・フラックスコーポレーション（株）",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "博多座・天神 フォレストテラス博多 サンパレス・マリンメッセ",
+          "area": "福岡県福岡市博多区神屋町3-3",
+          "type": "studio",
+          "monthly": 107550,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=63073",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2375円/日+光熱費880円/日+清掃費9900円. 敷金·礼金 없음. 1K 18m². 운영: イエステーション・フラックスコーポレーション（株）",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "さくらす博多駅22",
+          "area": "福岡県福岡市博多区博多駅東２丁目18-20",
+          "type": "studio",
+          "monthly": 114900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=69419",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 16.23m². 운영: サッとくらせる♪さくらす さくらリアルティ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "NA博多北 ８F  NET無料  禁煙",
+          "area": "福岡県福岡市博多区堅粕５丁目6-21",
+          "type": "studio",
+          "monthly": 117900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=60571",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 19m². 운영: センチュリー２１ 福岡住販売(株)",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "さくらす大橋17",
+          "area": "福岡県福岡市南区折立町6-8",
+          "type": "studio",
+          "monthly": 123900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=243407",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2700円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 27.51m². 운영: サッとくらせる♪さくらす さくらリアルティ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "最安値宣言・プライス保証 地下鉄天神南駅・福岡大丸まで徒歩８分 アライドワン天神",
+          "area": "福岡県福岡市中央区春吉２丁目9-25",
+          "type": "studio",
+          "monthly": 125200,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=53697",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費8800円. 敷金·礼金 없음. 1R 16.61m². 운영: 株式会社アライドワン",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "さくらす千代県庁口18",
+          "area": "福岡県福岡市博多区千代４丁目6-6",
+          "type": "studio",
+          "monthly": 129900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=255773",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2900円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 20.44m². 운영: サッとくらせる♪さくらす さくらリアルティ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "モントーレ天神 A  禁煙",
+          "area": "福岡県福岡市中央区春吉２丁目10-6",
+          "type": "studio",
+          "monthly": 132900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=51326",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1R 19.72m². 운영: センチュリー２１ 福岡住販売(株)",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "さくらす大橋8",
+          "area": "福岡県福岡市南区塩原３丁目14-29",
+          "type": "studio",
+          "monthly": 132900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=244157",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1R 22.20m². 운영: サッとくらせる♪さくらす さくらリアルティ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "さくらす博多駅33",
+          "area": "福岡県福岡市博多区博多駅前４丁目28-1",
+          "type": "studio",
+          "monthly": 141900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=185549",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3300円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 21.21m². 운영: サッとくらせる♪さくらす さくらリアルティ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "【審査なし】家賃2万円のドミトリー募集！家具家電・消耗品補充あり...",
+          "area": "福岡市 香椎駅",
+          "type": "share",
+          "monthly": 20000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/fukuoka/est-sha/article-1t92c8",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "【外国籍歓迎（日本語日常会話レベル）/管理会社審査ありで安心】広...",
+          "area": "福岡市 香椎駅",
+          "type": "share",
+          "monthly": 40000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/fukuoka/est-sha/article-1rolwp",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "【11月1日空室予定 1部屋のみのご案内】",
+          "area": "福岡市 七隈駅",
+          "type": "share",
+          "monthly": 28000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/fukuoka/est-sha/article-2edjs",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "生活保護可 入居者様の手出しが0円！！どんな方でも100％審査通...",
+          "area": "福岡市 大橋駅",
+          "type": "share",
+          "monthly": 36000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/fukuoka/est-sha/article-oiat3",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        }
+      ]
     },
     "osaka": {
       "channels": [
@@ -368,7 +538,249 @@
             "src": "jmty-share"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Special Sale 実施中  天王寺駅徒歩8分 11階の快適1K ASmo",
+          "area": "大阪府大阪市天王寺区大道３丁目6-8",
+          "type": "studio",
+          "monthly": 82450,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=310047",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1575円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1K 21.37m². 운영: 株式会社ASVER RESIDENTIAL",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "Wi-Fi無料SステイPS上町台クレストバストイレ別・オートロック・独立洗面台・",
+          "area": "大阪府大阪市天王寺区上汐３丁目6-6",
+          "type": "studio",
+          "monthly": 87900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=162842",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1500円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 24.71m². 운영: 株式会社stoked life",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "年末大感謝セール開催中 賃料・清掃費・寝具代がお得 エイペックス大手通",
+          "area": "大阪府大阪市中央区内淡路町３丁目1-1",
+          "type": "studio",
+          "monthly": 92200,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=240301",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1900円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1K 20.1m². 운영: 株式会社ASVER RESIDENTIAL",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "谷町四丁目駅徒歩6分23超ネット無料の快適1R レジュールアッシュ大阪城WEST",
+          "area": "大阪府大阪市中央区南新町２丁目3-16",
+          "type": "studio",
+          "monthly": 101200,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=166671",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2200円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1R 23.73m². 운영: 株式会社ASVER RESIDENTIAL",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ワールドマンスリーなんばパークス・フロント（禁煙）",
+          "area": "大阪府大阪市浪速区難波中２丁目7-19",
+          "type": "studio",
+          "monthly": 108600,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=171483",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費880円/日+清掃費13200円. 敷金·礼金 없음. 1K 27m². 운영: 株式会社ワールドレジデンシャルパートナー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "フリーステイ難波 なんば駅 徒歩１分",
+          "area": "大阪府大阪市浪速区元町１丁目2-5",
+          "type": "studio",
+          "monthly": 120400,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=174391",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費880円/日+清掃費22000円. 敷金·礼金 없음. 1K 20.8m². 운영: 株式会社フォーリアライズ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo難波SOUTH防犯面に配慮した安心の住環境大国町駅まで徒歩5分",
+          "area": "大阪府大阪市浪速区敷津東１丁目4-3",
+          "type": "studio",
+          "monthly": 129000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=158899",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1K 21m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo堺筋本町フィリア堺筋本町駅まで5分家具家電付きすぐに暮らせる快適ルー",
+          "area": "大阪府大阪市中央区本町橋5-10",
+          "type": "studio",
+          "monthly": 132000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=162408",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2600円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1K 22.75m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo天満東Ⅱ防犯面に配慮した安心の住環境駅まで徒歩7分",
+          "area": "大阪府大阪市北区松ケ枝町3-2",
+          "type": "studio",
+          "monthly": 150000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=162380",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3200円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1K 21m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "リブラブ新大阪11K",
+          "area": "大阪府大阪市淀川区宮原１丁目17-30",
+          "type": "studio",
+          "monthly": 190300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=163412",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料4000円/日+光熱費1500円/日+清掃費25300円. 敷金·礼金 없음. 1DK 23.15m². 운영: 株式会社リブラブ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "【大人気】【1月から1部屋空きます】本町シェアハウス (本町駅徒...",
+          "area": "大阪市 本町駅",
+          "type": "share",
+          "monthly": 40000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-e02vj",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "家賃1ヶ月分無料♪梅田から10分・京橋まで5分♪ 京阪線「関目...",
+          "area": "大阪市 関目駅",
+          "type": "share",
+          "monthly": 34000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-1ctzh8",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "🏡【社会人向け】家賃2.5万円＋光熱費込✨静かなシェアハウス／駅...",
+          "area": "大阪市 岸里玉出駅",
+          "type": "share",
+          "monthly": 25000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-1hop1k",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "天六シェアハウス",
+          "area": "大阪市 天神橋筋六丁目駅",
+          "type": "share",
+          "monthly": 27600,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-8llol",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "梅田まで電車で3駅8分！",
+          "area": "大阪市 崇禅寺駅",
+          "type": "share",
+          "monthly": 25000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-1ca3vg",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "😊家具付き賃貸アパートで家賃35,000円！！ロケーションもバッチリ♪",
+          "area": "大阪市 松屋町駅",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-jm9ph",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "【外国人歓迎】家賃25000+共益費✨保証人不要・即入居OK｜天...",
+          "area": "大阪市 岸里玉出駅",
+          "type": "share",
+          "monthly": 25000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-1hkon2",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "⭐️✳️🌟天王寺徒歩圏 女性専用シェアハウス 家賃3.3万円～",
+          "area": "大阪市 桃谷駅",
+          "type": "share",
+          "monthly": 33000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-9fzzk",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "大阪梅田駅まで徒歩10分・異文化シェアハウス・入居者厳選・布団付個室",
+          "area": "大阪市 大阪駅",
+          "type": "share",
+          "monthly": 50000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-rdcdk",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "梅田駅まで計10分★1部屋空きます★個室シェアハウス🏠",
+          "area": "大阪市 三国駅",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-rxr8x",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        }
+      ]
     },
     "sapporo": {
       "channels": [
@@ -619,6 +1031,164 @@
           "check": "page",
           "note": "전국 요금, 삿포로 지점 유무 미확인"
         }
+      ],
+      "listings": [
+        {
+          "name": "POROKARI北18条駅A北大すぐ近くネット無料",
+          "area": "北海道札幌市北区北１８条西６丁目",
+          "type": "studio",
+          "monthly": 84700,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=147914",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料990円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1R 16.38m². 운영: 株式会社Nexus",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ノースステイ札幌北（無料WIFI）Dタイプ",
+          "area": "北海道札幌市北区新川２条２丁目10-18",
+          "type": "studio",
+          "monthly": 104500,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=125983",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3300円/日+光熱費0円/日+清掃費5500円. 敷金·礼金 없음. 1R 17.96m². 운영: 株式会社ノースステイ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "POROKARI北20条Aエアコンネット無料",
+          "area": "北海道札幌市北区北２１条西７丁目",
+          "type": "studio",
+          "monthly": 106000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=292775",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1700円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1K 19.98m². 운영: 株式会社Nexus",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "北区・さっぽろ駅まで地下鉄で3分最寄駅まで徒歩4分通勤・通学に便利な立地",
+          "area": "北海道札幌市北区北１５条西４丁目1-30",
+          "type": "studio",
+          "monthly": 112300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=323593",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1800円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1K 24.15m². 운영: 株式会社アイーナホーム",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ノースステイN13無料Wi-Fi設置北海道大学近くツイン",
+          "area": "北海道札幌市北区北１３条西３丁目2-1",
+          "type": "studio",
+          "monthly": 118500,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=134950",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費990円/日+清掃費19800円. 敷金·礼金 없음. 1R 42.07m². 운영: 株式会社ノースステイ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "駅近好立地大通駅まで1駅Wi-Fi無料エアコンエレベーターC51",
+          "area": "北海道札幌市中央区南１条西１４丁目1-230",
+          "type": "studio",
+          "monthly": 121300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=319240",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2100円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1DK 4.6m². 운영: 株式会社アイーナホーム",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "北区ペット可南北線北34条まで徒歩3分中心部までのアクセスもしやすい立地エレベー",
+          "area": "北海道札幌市北区北３２条西４丁目1-10",
+          "type": "studio",
+          "monthly": 121300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=164131",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2100円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1K 37.0m². 운영: 株式会社アイーナホーム",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "駅近南北線北18条駅迄徒歩5分 ネット無料C73 307",
+          "area": "北海道札幌市北区北１５条西４丁目1-1",
+          "type": "studio",
+          "monthly": 124300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=323591",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2200円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1DK 31m². 운영: 株式会社アイーナホーム",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "POROKARI札幌医科大学病院J西18丁目駅徒歩2分エアコンエレベーター",
+          "area": "北海道札幌市中央区大通西１６丁目",
+          "type": "studio",
+          "monthly": 127000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=326733",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1DK 36.33m². 운영: 株式会社Nexus",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "POROKARIバスセンター前Dすすきの・大通徒歩圏内エアコンエレベーター複数室",
+          "area": "北海道札幌市中央区南３条東４丁目",
+          "type": "studio",
+          "monthly": 130000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=159544",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1DK 25.29m². 운영: 株式会社Nexus",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "🌸🌸 【1枠空き出ました】狸小路から徒歩1分 女性専用シェアハウ...",
+          "area": "札幌市 バスセンター前駅",
+          "type": "share",
+          "monthly": 30000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1q5liw",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "独立したい方ネイルサロン一角シェア",
+          "area": "札幌市 麻生駅",
+          "type": "share",
+          "monthly": 60000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1rs5mj",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "短期可能！敷金礼金0円ＪＲ八軒駅から徒歩10分ー短期住可能",
+          "area": "札幌市 八軒駅",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1q6563",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        }
       ]
     },
     "naha": {
@@ -868,6 +1438,212 @@
           "check": "none",
           "note": "요금 못 찾음"
         }
+      ],
+      "listings": [
+        {
+          "name": "Wi-Fi無料・シャワートイレ付き・モノレール牧志駅から徒歩4分・近くにスーパー",
+          "area": "沖縄県那覇市安里１丁目8-24",
+          "type": "studio",
+          "monthly": 121500,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=150263",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2700円/日+光熱費800円/日+清掃費16500円. 敷金·礼金 없음. 1R 28m². 운영: 株式会社リアルエステートむつみ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "県庁前駅から10分・国際通りや商業施設が近くお出かけ便利",
+          "area": "沖縄県那覇市泉崎２丁目2-5",
+          "type": "studio",
+          "monthly": 166800,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=315588",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 19.8m². 운영: 株式会社マルユウハウジー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "那覇市中心部・マンスリーマンション・Wi-Fi無料・コンビニ徒歩1分・那覇市内ア",
+          "area": "沖縄県那覇市前島３丁目22-2",
+          "type": "studio",
+          "monthly": 166800,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=176843",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 20m². 운영: 株式会社マルユウハウジー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "県庁前駅から10分・国際通りや商業施設が近くお出かけ便利",
+          "area": "沖縄県那覇市泉崎２丁目2-5",
+          "type": "studio",
+          "monthly": 166800,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=180237",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 19.8m². 운영: 株式会社マルユウハウジー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ゆいレール安里駅まで徒歩5分・ゆいレールおもろまち駅まで徒歩6分・国際通りまで車",
+          "area": "沖縄県那覇市安里３丁目4-17",
+          "type": "studio",
+          "monthly": 203000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=176791",
+          "terms": "マンスリー スーパーショート(1ヶ月以上) 30일 총액=賃料5300円/日+光熱費1100円/日+清掃費11000円. 敷金·礼金 없음. 1K 21.7m². 운영: 株式会社マルユウハウジー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーリブマックスおもろまち駅西アメニティスマートシリーズ",
+          "area": "沖縄県那覇市安里110-9",
+          "type": "studio",
+          "monthly": 84000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=169069",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1R 18.17m². 운영: 株式会社リブ・マックス",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーリブマックス那覇安謝アクシスコートエクセレントシリーズ",
+          "area": "沖縄県那覇市安謝215",
+          "type": "studio",
+          "monthly": 159000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=157400",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料4800円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1K 29.25m². 운영: 株式会社リブ・マックス",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーリブマックス那覇松山ウッドサイド",
+          "area": "沖縄県那覇市松山１丁目12-18",
+          "type": "studio",
+          "monthly": 168000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=180334",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料5100円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1R 25.00m². 운영: 株式会社リブ・マックス",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーリブマックス那覇国際通南グランデコートエクセレントシリーズ",
+          "area": "沖縄県那覇市松尾１丁目17-15",
+          "type": "studio",
+          "monthly": 174000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=161092",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料5300円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1K 22.275m²～. 운영: 株式会社リブ・マックス",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーリブマックス沖縄県庁前レジデンス33平米エクセレントシリーズ",
+          "area": "沖縄県那覇市久茂地３丁目16-19",
+          "type": "studio",
+          "monthly": 174000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=49279",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料5300円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1K～ 28m²～. 운영: 株式会社リブ・マックス",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "■那覇■学生向け◆ﾓﾉﾚｰﾙ駅徒歩1分！20000円〜/月！★保...",
+          "area": "那覇市 儀保駅",
+          "type": "share",
+          "monthly": 20000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-nhk9l",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "那覇市三原/女性専用シェアハウス/一戸建て/安里駅徒歩12分",
+          "area": "那覇市 安里駅",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-1935ys",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "■ﾓﾉﾚｰﾙ安里駅徒歩5分！◆国際通り徒歩10分！◆学生向け、2...",
+          "area": "那覇市 安里駅",
+          "type": "share",
+          "monthly": 28000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-1h9r63",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "那覇識名シェアハウス入居者募集",
+          "area": "那覇市",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-1j3pw1",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "那覇市内✨長期滞在可✨家具家電Wi-Fi完備✨個室完備で長期滞在...",
+          "area": "那覇市",
+          "type": "share",
+          "monthly": 42000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-1aexq0",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "那覇の中心でアクセス抜群✨全国から集まる仲間と楽しいシェアハウス...",
+          "area": "那覇市 県庁前駅",
+          "type": "share",
+          "monthly": 32000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-1857uz",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "☆2021年2月完成女性専用新築シェアハウス☆",
+          "area": "那覇市 牧志駅",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-nfgea",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        }
       ]
     },
     "tokyo": {
@@ -1071,7 +1847,249 @@
             "src": "jmty-share"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "ゲストハウス新都心渋谷笹塚男性専用 寝具・キッチン用品代込",
+          "area": "東京都渋谷区笹塚１丁目53-1",
+          "type": "studio",
+          "monthly": 68650,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=30735",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1434円/日+光熱費451円/日+清掃費12100円. 敷金·礼金 없음. 1R 7.00m²～. 운영: （株）吉住ホーム",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ONLY足立2ペット可在宅・リモートワークに最適つくばエクスプレス線最寄り六町駅",
+          "area": "東京都足立区一ツ家３丁目5-13",
+          "type": "studio",
+          "monthly": 80650,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=143901",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1320円/日+光熱費800円/日+清掃費17050円. 敷金·礼金 없음. 1R 21.9m². 운영: 株式会社新日本コンサルティング",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ONLY足立3ペット可最上階角部屋 高野駅西日暮里駅7分日暮里駅16分直通",
+          "area": "東京都足立区興野２丁目25-12",
+          "type": "studio",
+          "monthly": 80650,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=169300",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1320円/日+光熱費800円/日+清掃費17050円. 敷金·礼金 없음. 1K 15.72m². 운영: 株式会社新日本コンサルティング",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "12月22日より入居可厚さ25超高密度ポケットコイルマットレス使用千代田線始発代",
+          "area": "東京都渋谷区上原１丁目39-9",
+          "type": "studio",
+          "monthly": 125900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=292165",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費880円/日+清掃費27500円. 敷金·礼金 없음. 1R 18.67m². 운영: 株式会社住新コーポレーション",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "2027218入居可厚さ20超高密度ポケットコイルマットレス使用駅徒歩6分池袋・",
+          "area": "東京都板橋区舟渡２丁目13-14",
+          "type": "studio",
+          "monthly": 128900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=266190",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費880円/日+清掃費27500円. 敷金·礼金 없음. 1R 18.51m². 운영: 株式会社住新コーポレーション",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo武蔵関アルモ武蔵関駅まで3分家具家電付きすぐに暮らせる快適ルーム",
+          "area": "東京都練馬区関町東１丁目2-12-3",
+          "type": "studio",
+          "monthly": 138000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=185453",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2800円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1R 13.36m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーステージ浅草２",
+          "area": "東京都台東区千束３丁目8-11",
+          "type": "studio",
+          "monthly": 139500,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=58676",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費990円/日+清掃費19800円. 敷金·礼金 없음. 1K 25.52m². 운영: 株式会社ステージプランナー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo都立家政EAST都立家政駅徒歩10分家具家電付き出張・通勤に便利",
+          "area": "東京都練馬区中村南１丁目5-8",
+          "type": "studio",
+          "monthly": 147000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=174220",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3100円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1R 23.39m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo綾瀬ステーションフロント家具家電付き設備良好綾瀬駅まで徒歩10分の人",
+          "area": "東京都葛飾区堀切７丁目32-4",
+          "type": "studio",
+          "monthly": 154500,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=185581",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3350円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1K 25.46m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ワールドポテンシャル北綾瀬Wi-Fi無料家具家電付き",
+          "area": "東京都足立区大谷田３丁目4-26",
+          "type": "studio",
+          "monthly": 160990,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=183407",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料4000円/日+光熱費600円/日+清掃費22990円. 敷金·礼金 없음. 1K 29m². 운영: ワールドポテンシャル株式会社",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "♪敷金礼金0円♪女性限定シェアハウス 平和台・東武練馬2駅利用可能！",
+          "area": "練馬区 東武練馬駅",
+          "type": "share",
+          "monthly": 50000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-18h3c9",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "北区 シェアハウス 王子駅 シェアハウス 王子シェアルーム王子シ...",
+          "area": "北区 王子駅",
+          "type": "share",
+          "monthly": 43000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-1q2z1g",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "【3ヶ月限定キャンペーン】品川・新馬場駅徒歩2分｜最初の3ヶ月は...",
+          "area": "品川区 新馬場駅",
+          "type": "share",
+          "monthly": 60000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-1tsd4s",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "🎀新宿まで33分🎀全室鍵付き個室・WIFI完備📶女性専用シェアハ...",
+          "area": "新宿区",
+          "type": "share",
+          "monthly": 39000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-1tsbap",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "個室シェアハウス 竹ノ塚駅徒歩6分●ルームシェア●北千住まで10...",
+          "area": "足立区",
+          "type": "share",
+          "monthly": 25000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-13rpdt",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "❣️半個室、ドミトリー 三ノ輪駅(日比谷線)🚶‍♀️徒歩3分。上...",
+          "area": "荒川区 三ノ輪橋駅",
+          "type": "share",
+          "monthly": 32500,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-1pgten",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "港区(麻布十番駅)個室🙋‍♀️1万円のみ初期費用の手続金。個室・...",
+          "area": "港区 麻布十番駅",
+          "type": "share",
+          "monthly": 39500,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-1lsizv",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "24h楽器演奏可!プライベート防音室完備シェアハウス",
+          "area": "足立区 青井駅",
+          "type": "share",
+          "monthly": 62000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-12e7p0",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "現在1部屋空室予定（12/20空室予定）あり！ラフェスタ中十条！...",
+          "area": "北区 十条駅",
+          "type": "share",
+          "monthly": 52000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-u85g",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "現在、女性部屋に空室予定（12月31日空室予定）あり！安くても安...",
+          "area": "北区 王子駅",
+          "type": "share",
+          "monthly": 37000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-qxk4",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        }
+      ]
     },
     "cebu-city": {
       "channels": [
@@ -1378,7 +2396,213 @@
             "src": "tplbuy-cebu"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Sanciangko Residences 4인실 bedspace",
+          "area": "Kamagayan(UV·USC 근처)",
+          "type": "share",
+          "monthly": 4000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-kamagayan-cebu_496523358641-722f-2772-42d1-841c3089",
+          "terms": "최소 6개월",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-apt",
+          "check": "page"
+        },
+        {
+          "name": "Lahug 스튜디오 15㎡(semi-furnished)",
+          "area": "Lahug",
+          "type": "studio",
+          "monthly": 9000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-lahug-cebu_ac191794aae9-db30-6852-2062-ba867f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-apt",
+          "check": "page"
+        },
+        {
+          "name": "BLOQ Residences 콘도 스튜디오(가구 완비)",
+          "area": "Talamban",
+          "type": "condo",
+          "monthly": 11000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-talamban-cebu_15563bcbdcf2-4891-a5a5-9b84-53be67f0",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Camputhaw 스튜디오 12㎡(own T&B·에어컨·WiFi)",
+          "area": "Camputhaw",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-camputhaw-cebu_bc08513f9f70-3bc1-fd32-bd38-906c2089",
+          "terms": "보증금 2개월 + 선불 1개월",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-apt",
+          "check": "page"
+        },
+        {
+          "name": "R. Duterte St. 콘도 스튜디오",
+          "area": "Banawa(Guadalupe)",
+          "type": "condo",
+          "monthly": 12000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-guadalupe-cebu_54554dd616f2-bc0f-6ff2-9eb2-3ae32089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Residencia Edades 콘도 스튜디오 18㎡",
+          "area": "Lahug",
+          "type": "condo",
+          "monthly": 13000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-lahug-cebu_f2d8e4830771-1990-9632-111b-f2306089",
+          "terms": "관리비 ₱1,260 별도",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Banawa 아파트(semi-furnished)",
+          "area": "Guadalupe",
+          "type": "studio",
+          "monthly": 14000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-guadalupe-cebu_bffb588aea08-a421-b562-a5fc-0d867f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-apt",
+          "check": "page"
+        },
+        {
+          "name": "Camputhaw 트윈 스튜디오 18㎡",
+          "area": "Camputhaw",
+          "type": "studio",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-camputhaw-cebu_f16a8eaec002-3ed1-dc62-8ec6-88851089",
+          "terms": "보증금 2개월 + 선불 1개월",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-apt",
+          "check": "page"
+        },
+        {
+          "name": "Persimmon Tower 1 콘도 스튜디오 22㎡",
+          "area": "Mabolo",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-mabolo-cebu_a94829c68d7e-027e-4622-9213-07557f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Mabolo Garden Flats 콘도 스튜디오 20㎡",
+          "area": "Mabolo",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-mabolo-cebu_3fd21b6ccf4a-07e0-8582-e3f1-fad7a089",
+          "terms": "관리비 포함",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Casa Mira Towers 콘도 스튜디오 20㎡(가구)",
+          "area": "Guadalupe",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-guadalupe-cebu_94fb82e63600-4980-ff42-6266-870c8f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Symfoni Alto 20㎡ 스튜디오(새 건물·가구 완비)",
+          "area": "Nichols Heights, Guadalupe",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmx5uafon050gw3nulfayvoeg",
+          "terms": "미확인",
+          "date": "2026-12-05",
+          "src": "tplbuy-cebu",
+          "check": "page"
+        },
+        {
+          "name": "La Guardia Ext. 스튜디오(semi-furnished, 발코니)",
+          "area": "Apas(IT Park 근처)",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmxfh3ai206a6w3nu6rf1ra62",
+          "terms": "장기 계약만",
+          "date": "2026-12-10",
+          "src": "tplbuy-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Mabolo 공용 방 월 단위 all-in(2인)",
+          "area": "Mabolo(IT Park 근처)",
+          "type": "share",
+          "monthly": 15500,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/6-bedroom-apartment-for-rent-in-mabolo-cebu_8c8294755418-f8ff-4d42-7f0d-53d2f089",
+          "terms": "1개월 단기 가능, 공과금 포함(4인 ₱18,500)",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-mabolo-monthly",
+          "check": "page"
+        },
+        {
+          "name": "Casa Mira Labangon 스튜디오(가구 완비)",
+          "area": "Labangon",
+          "type": "condo",
+          "monthly": 17000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmx5r4tbw04wdw3nuq64c4sow",
+          "terms": "관리비·인터넷 포함",
+          "date": "2026-12-04",
+          "src": "tplbuy-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Calyx Centre 콘도 스튜디오 27㎡(가구 완비)",
+          "area": "IT Park",
+          "type": "condo",
+          "monthly": 30000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-cebu-it-park-cebu_38a84c87c7d4-a7b1-ee22-7057-068ad089",
+          "terms": "장기",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Tancor 3 서비스 아파트 1BR 39㎡",
+          "area": "Kasambagan",
+          "type": "condo",
+          "monthly": 30000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-serviced-apartment-for-rent-in-kasambagan-cebu_9d5fe7189f7f-cb00-2982-ca9d-322fa089",
+          "terms": "보증금 2개월 + 선불 1개월, 관리비 없음, 주 1회 청소",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        }
+      ]
     },
     "dumaguete": {
       "channels": [
@@ -1630,7 +2854,153 @@
             "src": "tplbuy-dumaguete"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "선풍기 방·스튜디오(own CR, WiFi, 경비)",
+          "area": "두마게테",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmtdtm8tf0382eu944kbwvjc9",
+          "terms": "전기·수도 별도",
+          "date": "2026-09-10",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Lower Camanjac 방(own CR, 통금 없음)",
+          "area": "Lower Camanjac",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmu561rid021n12d3fi63yn3t",
+          "terms": "선불 1개월 + 보증금 1개월, 계량기 따로",
+          "date": "2026-09-24",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Lower Camanjac 방(같은 집주인)",
+          "area": "Lower Camanjac",
+          "type": "room",
+          "monthly": 7000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmsen3vrm05g811lxv10vf6zr",
+          "terms": "선불 1개월 + 보증금 1개월, 계량기 따로",
+          "date": "2026-08-10",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Lower Camanjac 방(같은 집주인)",
+          "area": "Lower Camanjac",
+          "type": "room",
+          "monthly": 8000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmso7mive07c211lxbgxjqlsf",
+          "terms": "선불 1개월 + 보증금 1개월, 계량기 따로",
+          "date": "2026-09-10",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Piapi 스튜디오 아파트(WiFi 무료)",
+          "area": "Piapi",
+          "type": "studio",
+          "monthly": 8000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwixhvwd01udw3nuu644av0e",
+          "terms": "전기·수도 계량기 따로",
+          "date": "2026-11-17",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "해변 근처 스튜디오(발코니, 인버터 에어컨)",
+          "area": "두마게테(해변 도보 5분)",
+          "type": "studio",
+          "monthly": 8500,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwbyv0b100oxw3nulxwc4kvp",
+          "terms": "전기·수도 계량기 따로, 인터넷 별도",
+          "date": "2026-11-13",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Junob 2BR 아파트",
+          "area": "Junob",
+          "type": "house",
+          "monthly": 18000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/2-bedroom-apartment-for-rent-in-junob-negros-oriental_35efbb4555a8-fce1-00f2-106c-99e48f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Bagacay 2BR 아파트 60㎡(가구)",
+          "area": "Bagacay",
+          "type": "house",
+          "monthly": 19000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/2-bedroom-apartment-for-rent-in-bagacay-negros-oriental_4ca522a9df7f-e1bf-2c92-885d-aff77f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Valencia 스튜디오(가구 완비)",
+          "area": "Valencia East Balabag",
+          "type": "studio",
+          "monthly": 20000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmx5whgx7051vw3nuz779k9lb",
+          "terms": "미확인",
+          "date": "2026-12-04",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Azumi 2BR 타운하우스(가구 완비)",
+          "area": "Batinguel",
+          "type": "house",
+          "monthly": 25000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/2-bedroom-townhouse-for-rent-in-batinguel-negros-oriental_a0fe88b70837-3e6f-8b32-dc0d-d2148f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Talay 3BR 아파트",
+          "area": "Talay",
+          "type": "house",
+          "monthly": 26000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/3-bedroom-apartment-for-rent-in-talay-negros-oriental_2a6238ace8bb-f211-3822-a13a-2d719f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Daro 3BR 2층 아파트",
+          "area": "Daro",
+          "type": "house",
+          "monthly": 35000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/3-bedroom-apartment-for-rent-in-daro-negros-oriental_379d58aba332-da8f-8ba2-c6ba-28e48f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-dumaguete",
+          "check": "page"
+        }
+      ]
     },
     "davao": {
       "channels": [
@@ -1923,7 +3293,189 @@
             "src": "dotproperty-davao-northpoint-monthly"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Brgy. Communal 방(semi-furnished)",
+          "area": "Communal(공항 근처)",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwydjuwx03i6w3nubrgygm1d",
+          "terms": "미확인",
+          "date": "2026-11-28",
+          "src": "tplbuy-davao",
+          "check": "page"
+        },
+        {
+          "name": "1인 방(unfurnished)",
+          "area": "다바오",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwvni4sn0348w3nu28rb3trz",
+          "terms": "보증금 2개월, 전기 서브미터 ₱15/kWh, 수도 ₱55/㎥",
+          "date": "2026-11-27",
+          "src": "tplbuy-davao",
+          "check": "page"
+        },
+        {
+          "name": "개인 욕실 아파트(세탁기·냉장고·온수)",
+          "area": "다바오",
+          "type": "studio",
+          "monthly": 7500,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwbwxylq00nnw3nuyaijwhwa",
+          "terms": "미확인(같은 광고 ₱10,000도 있음)",
+          "date": "2026-11-13",
+          "src": "tplbuy-davao",
+          "check": "page"
+        },
+        {
+          "name": "Ma-a 아파트",
+          "area": "Ma-a",
+          "type": "studio",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-ma-a-davao-del-sur_40534daf8572-a0d1-a882-408b-c3510089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao-apt",
+          "check": "page"
+        },
+        {
+          "name": "Ma-a Road 에어컨 스튜디오(own CR)",
+          "area": "Ma-a",
+          "type": "studio",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwvn2dqf0332w3nuic0d767e",
+          "terms": "전기·수도 계량기 따로",
+          "date": "2026-11-26",
+          "src": "tplbuy-davao",
+          "check": "page"
+        },
+        {
+          "name": "Vivaldi Residences 콘도 스튜디오 24㎡(bare)",
+          "area": "다운타운(Ateneo 옆)",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-sale-or-rent-in-vivaldi-residences-davao-barangay-27-c-davao-del-sur_4b89aace2b16-80af-00e2-d950-f30be089",
+          "terms": "장기",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Camella Northpoint 스튜디오 19.2㎡(가구 완비)",
+          "area": "Bajada",
+          "type": "condo",
+          "monthly": 17500,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-sale-or-rent-in-barangay-19-b-davao-del-sur_fbcb169e0a3e-7cbe-7482-2f74-d1632089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Catalunan Grande 아파트 34㎡(own CR)",
+          "area": "Catalunan Grande",
+          "type": "studio",
+          "monthly": 18000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-catalunan-grande-davao-del-sur_96b8b4b5c22d-2f10-2802-f488-41f6a089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao-apt",
+          "check": "page"
+        },
+        {
+          "name": "Mesatierra Garden Residences 스튜디오 23㎡",
+          "area": "다운타운",
+          "type": "condo",
+          "monthly": 18000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-sale-or-rent-in-barangay-11-b-davao-del-sur_1f33a65852bd-f301-8332-569a-18257089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Camella Northpoint 스튜디오 24㎡(일·주·월 단위)",
+          "area": "Bajada",
+          "type": "condo",
+          "monthly": 20000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-barangay-19-b-davao-del-sur_1602a8bc3179-32be-f122-bb8c-e7d32089",
+          "terms": "1개월 단기 가능",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao-northpoint-monthly",
+          "check": "page"
+        },
+        {
+          "name": "JP Laurel 콘도 스튜디오 23.45㎡(가구 완비)",
+          "area": "Bajada",
+          "type": "condo",
+          "monthly": 20000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-barangay-20-b-davao-del-sur_13fa9a2a8501-b1c1-7f22-c2ff-85532089",
+          "terms": "공과금 별도 + 보증금 + 퇴실 청소비",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Indangan 콘도 스튜디오(가구 완비)",
+          "area": "Indangan",
+          "type": "condo",
+          "monthly": 20000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-indangan-davao-del-sur_ad9126dfaff8-cfaf-9c82-95b9-59410089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Seawind 2BR 콘도 33㎡",
+          "area": "Sasa",
+          "type": "condo",
+          "monthly": 20000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/2-bedroom-condo-for-rent-in-seawind-sasa-davao-del-sur_9cbb8393435c-a781-5e62-ac8c-d8d32089",
+          "terms": "장기",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Matina Enclaves 콘도 스튜디오 32㎡",
+          "area": "Matina",
+          "type": "condo",
+          "monthly": 24000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-matina-crossing-davao-del-sur_aff409ca6045-1b5f-07c2-0700-a3df0089",
+          "terms": "관리비 포함, 주차 ₱5,000 별도, 장기",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Avida Towers 콘도 스튜디오 24㎡(가구 완비)",
+          "area": "C.M. Recto(다운타운)",
+          "type": "condo",
+          "monthly": 25000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-sale-or-rent-in-barangay-34-d-davao-del-sur_73c2d669abbc-9e2f-0492-4292-eff5a089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        }
+      ]
     },
     "iloilo": {
       "channels": [
@@ -2205,7 +3757,141 @@
             "src": "phrentals-iloilo"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "에어컨 방 (2인)",
+          "area": "Sambag, Jaro",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/aircon-room-for-rent-697454e7b0a4406540077f6a",
+          "terms": "미표시",
+          "date": "2026-01-24",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오형 방 (2인)",
+          "area": "Compania Norte, Molo",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/room-for-rent-697453187689979ad50769d6",
+          "terms": "Wi-Fi, 개인 화장실, 전기 개별 계량, 침대",
+          "date": "2026-01-24",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "TERRY's Place 새 방",
+          "area": "Pavia (Robinsons 걸어서)",
+          "type": "room",
+          "monthly": 3750,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/rooms-for-rent-near-robinsons-pavia-685dffc04495ffa284081e26",
+          "terms": "물 무료, 전기 개별 계량",
+          "date": "2025-06-27",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "에어컨 방 (개인 화장실)",
+          "area": "Yulo Drive, Arevalo",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/room-for-rent-67820a5861ea6071910297c6",
+          "terms": "물 무료, 전기 개별 계량",
+          "date": "2025-01-11",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오 20㎡ (가구 없음)",
+          "area": "Ticud, La Paz",
+          "type": "studio",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/apartment-for-rent-673c02507208aeb10e0a626c",
+          "terms": "최소 1년, 선불 1 + 보증금 1, 1BR은 ₱7,000",
+          "date": "2024-11-19",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "방 (2인, 화장실·주방 공용)",
+          "area": "일로일로시",
+          "type": "room",
+          "monthly": 3500,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/1-bed-1-bath-room-only-66ecdc5770507d9d450f484f",
+          "terms": "전기 ₱15/kWh, 펌프비 ₱200",
+          "date": "2024-09-20",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오형 하숙",
+          "area": "Anilao, Pavia",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/studio-type-room-for-rent-anilao-pavia-667633eca85463239b06c4cb",
+          "terms": "침대·개인 욕실, 2인용",
+          "date": "2024-06-22",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "에어컨 방 (개인 화장실)",
+          "area": "Mandurriao (Megaworld 근처)",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/ac-room-for-rent-66383a78e358f259150028c7",
+          "terms": "보증금 1개월",
+          "date": "2024-05-06",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "방 (1~3인)",
+          "area": "NHA, Mandurriao",
+          "type": "room",
+          "monthly": 4000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/affordable-rooms-for-rent-6638359d8c4e3a98b30682be",
+          "terms": "물·인터넷 포함, 전기 개별 계량",
+          "date": "2024-05-06",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "House for rent (Pavia)",
+          "area": "Pavia, Iloilo",
+          "type": "house",
+          "monthly": 7000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/house-for-rent-68689e6f6fcfd243cb0e52ef",
+          "terms": "선불 1개월 + 보증금 1개월",
+          "date": "2025-07-05",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "House for rent (Lumina, Oton)",
+          "area": "Abilay Norte, Oton (시 경계 밖)",
+          "type": "house",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/house-for-rent-6892bf781092b7d7ae0025e5",
+          "terms": "미표시",
+          "date": "2025-08-06",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        }
+      ]
     },
     "bacolod": {
       "channels": [
@@ -2449,7 +4135,129 @@
             "src": "phrentals-bacolod"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "개인 방 (개인 화장실, 반가구)",
+          "area": "Villamonte",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/room-for-rent-69796eea6674ac62fc0d3fdc",
+          "terms": "공과금·Wi-Fi 별도, 장기",
+          "date": "2026-01-28",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "Minguez Residences 스튜디오",
+          "area": "Sum-ag",
+          "type": "studio",
+          "monthly": 7000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/apartment-for-rent-68ae69d8a076fd2cfd0c4416",
+          "terms": "최소 6개월~1년, 광랜 무제한, 전기·수도 개별 계량",
+          "date": "2025-08-27",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "새 2BR 집 (물 포함)",
+          "area": "Cabug",
+          "type": "house",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/house-for-rent-6892c4d2ae7b452ef20dcb0a",
+          "terms": "선불 1 + 보증금 1, 장기만",
+          "date": "2025-08-06",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오 (가구 없음)",
+          "area": "Mansilingan (Panaad 근처)",
+          "type": "studio",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/studio-type-apartment-67c50ffe9ce0823caf0b9799",
+          "terms": "선불 1 + 보증금 1, 최소 6개월",
+          "date": "2025-03-03",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "1BR 집 (주방)",
+          "area": "바콜로드",
+          "type": "condo",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/house-for-rent-67c516459c6205f1ba0ab6d8",
+          "terms": "미표시",
+          "date": "2025-03-03",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "2BR 집",
+          "area": "Mandalagan",
+          "type": "house",
+          "monthly": 11000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/house-for-rent-679083ee7c5b2c47fd04b02e",
+          "terms": "미표시",
+          "date": "2025-01-22",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "2BR 아파트 (에어컨, 경비)",
+          "area": "Lacson Extension",
+          "type": "house",
+          "monthly": 16800,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/apartment-for-lease-at-lacson-extension-bc-670c88e30cf65d0dc404d1f8",
+          "terms": "최소 1년, 보증금 2 + 선불 1",
+          "date": "2024-10-14",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "1BR 집",
+          "area": "Regent Pearl, Alijis",
+          "type": "condo",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/1-bed-1-bath-house-6676344b4452ffc01d0cc0cd",
+          "terms": "최소 1년, 선불 1 + 보증금 2 + 후일자 수표",
+          "date": "2024-06-22",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오 22㎡",
+          "area": "Regent Pearl, Alijis",
+          "type": "studio",
+          "monthly": 6500,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/1-rental-unit-available-6663bd012cd5b0354e0881c6",
+          "terms": "개인 화장실·간이주방",
+          "date": "2024-06-08",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오 (주방, 전기 개별 계량)",
+          "area": "바콜로드",
+          "type": "studio",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/apartment-for-rent-6663b974572997fb840d553d",
+          "terms": "선불 1 + 보증금 1",
+          "date": "2024-06-08",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        }
+      ]
     },
     "chiang-mai": {
       "channels": [
@@ -2728,7 +4536,225 @@
             "src": "renthub"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "หอพักมกรา ใกล้ม.ราชภัฎเชียงใหม่ ฟรี Wi-Fi",
+          "area": "ซ.4 ถ.หมื่นด้ามพร้าคต ช้างเผือก",
+          "type": "studio",
+          "monthly": 2600,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพักมกรา-ใกล้ม-ราชภัฎเชียงใหม่-ฟรี-wi-fi",
+          "terms": "보증 1 เดือน, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-07",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "โฮม 19 เชียงใหม่",
+          "area": "ซ.4 ถ.หัสดิเสวี ช้างเผือก",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/โฮม-19-เชียงใหม่",
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 รวมในค่าห้อง, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-05",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "แอร์รี่ อพาร์ตเมนท์ Airy Apartments (สี่แยกข่วงสิงห์)",
+          "area": "ซ.6 ถ.โชตนา ช้างเผือก",
+          "type": "room",
+          "monthly": 3800,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/แอร์รี่-อพาร์ตเมนท์-airy-apartments-สี่แยกข่วงสิงห์",
+          "terms": "보증 5,000 บาท, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 25 บาท/ยูนิต, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-05",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "บ้านเราเรสซิเดนซ์ (ใกล้มหาวิทยาลัยเชียงใหม่ อยู่ต้นซอยแจ่มฟ้าซุปเปอร์มาร์ท)",
+          "area": "ซ.1 ถ.สุเทพ สุเทพ",
+          "type": "room",
+          "monthly": 3900,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านเราเรสซิเดนซ์-ใกล้มหาวิทยาลัยเชียงใหม่-อยู่ต้นซอยแจ่มฟ้าซุปเปอร์มาร์ท",
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 7 บาท/ยูนิต, 수도 100 บาทต่อคน/เดือน, 인터넷 250 บาท, 기본 1년 계약가",
+          "date": "2026-11-24",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "บ้านเราแมนชั่น (ใกล้มหาวิทยาลัยเชียงใหม่ อยู่ต้นซอยแจ่มฟ้าซุปเปอร์มาร์ท)",
+          "area": "ซ. 1 ถ.สุเทพ สุเทพ",
+          "type": "studio",
+          "monthly": 3500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านเราแมนชั่น-ใกล้มหาวิทยาลัยเชียงใหม่-อยู่ต้นซอยแจ่มฟ้าซุปเปอร์มาร์ท",
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 7 บาท/ยูนิต, 수도 100 บาทต่อคน/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-11-24",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "หอพักหญิง สีวลี (หลัง มช)",
+          "area": "ซ.3 ถ.สุเทพ สุเทพ",
+          "type": "room",
+          "monthly": 3500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพักหญิง-สีวลี-หลัง-มช",
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 โทรสอบถาม, 기본 1년 계약가",
+          "date": "2026-11-04",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "อพาร์ทเมนท์เวียงบัว@สันติธรรม",
+          "area": "ซ.เวียงบัว ถ.เวียงบัว ช้างเผือก",
+          "type": "studio",
+          "monthly": 4000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/อพาร์ทเมนท์เวียงบัว-สันติธรรม",
+          "terms": "보증 5,000 บาท, 선불 1 เดือน, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-10-30",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "HOME19 Chiangmai No2",
+          "area": "ถ.หัสดิเสวี ช้างเผือก",
+          "type": "room",
+          "monthly": 9000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/home19-chiangmai-no2",
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 รวมในค่าห้อง, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-10-29",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ศุภฤกษ์แมนชั่น121 (ใกล้ราขภัฏ,พละ,เทคนิค,อาชีวะ)",
+          "area": "ซ.4 ก ถ.ช้างเผือก ศรีภูมิ",
+          "type": "room",
+          "monthly": 2500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ศุภฤกษ์แมนชั่น121-ใกล้ราขภัฏ-พละ-เทคนิค-อาชีวะ",
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 โทรสอบถาม, 기본 1년 계약가",
+          "date": "2026-10-26",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "หอพักบ้านสุขสวัสดิ์",
+          "area": "ถ.สุเทพ สุเทพ",
+          "type": "studio",
+          "monthly": 5500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพักบ้านสุขสวัสดิ์",
+          "terms": "보증 5,500 บาท, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 25 บาท/ยูนิต, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-10-26",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "กฤษฏิณานิเวศน์ หอพักหญิง (Female Dorm) เชียงใหม่ หน้า ม.ราชภัฎ",
+          "area": "ถ.ประชาอุทิศ ช้างเผือก",
+          "type": "studio",
+          "monthly": 3000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/กฤษฏิณานิเวศน์-หอพักหญิง-female-dorm-เชียงใหม่-หน้า-ม-ราชภัฎ",
+          "terms": "보증 1 เดือน, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 200 บาทต่อคน/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-10-13",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "บ้านธะนะศรี  ถ.ศรีภูมิ",
+          "area": "ซ.6 ก ถ.ศรีภูมิ ศรีภูมิ",
+          "type": "studio",
+          "monthly": 2600,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านธะนะศรี-ถ-ศรีภูมิ",
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 โทรสอบถาม, 기본 1년 계약가",
+          "date": "2026-08-30",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "หอพักหญิงสุดา(ติดราชภัฎเชียงใหม่)",
+          "area": "ซ.1 ถ.หมื่นด้ามพร้าคต ช้างเผือก",
+          "type": "studio",
+          "monthly": 2600,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพักหญิงสุดา-ติดราชภัฎเชียงใหม่",
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-08-19",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ห้องเช่าบ้านคุณยายเชียงใหม่ (ใกล้ยุพราช ใกล้รพ.สวนดอก ในเมืองชม. ) ห้องเต็ม*",
+          "area": "ซ.4 ถ.สิงหราช ศรีภูมิ",
+          "type": "room",
+          "monthly": 3400,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ห้องเช่าบ้านคุณยายเชียงใหม่-ใกล้ยุพราช-ใกล้รพ-สวนดอก-ในเมืองชม-ห้องเต็ม",
+          "terms": "보증 โทรสอบถาม, 선불 ไม่มีเงินล่วงหน้า, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 ราคาต่อยูนิตตามที่การประปากำหนด, 인터넷 โทรสอบถาม, 1개월 단기가 있음",
+          "date": "2026-07-07",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "อัญชัญ 2 อพาร์ทเม้นท์",
+          "area": "ถ.เวียงบัว ช้างเผือก",
+          "type": "studio",
+          "monthly": 4500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/อัญชัญ-2-อพาร์ทเม้นท์",
+          "terms": "보증 10,000 บาท, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 30 บาท/ยูนิต, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-07-01",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ริญญ์รดา ลอฟ์ท เรสซิเดนท์",
+          "area": "ถ.ช้างเผือก  ศรีภูมิ",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ริญญ์รดา-ลอฟ์ท-เรสซิเดนท์",
+          "terms": "보증 4,000 บาท, 선불 ไม่มีเงินล่วงหน้า, 전기 รวมในค่าห้อง, 수도 รวมในค่าห้อง, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-06-23",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "มายเฮ้าส์ 2 @ ราชภัฏ",
+          "area": "ซ.1 ถ.หมื่นด้ามพร้าคต ช้างเผือก",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/มายเฮ้าส์-2-ราชภัฏ",
+          "terms": "보증 โทรสอบถาม, 선불 1 เดือน, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-06-13",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "หอพักจัสมิน2",
+          "area": "ถ.ช้างเผือก ช้างเผือก",
+          "type": "studio",
+          "monthly": 2700,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพักจัสมิน2",
+          "terms": "보증 3,500 บาท, 선불 ไม่มีเงินล่วงหน้า, 전기 7 บาท/ยูนิต, 수도 25 บาท/ยูนิต, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-05-02",
+          "src": "renthub",
+          "check": "page"
+        }
+      ]
     },
     "chiang-rai": {
       "channels": [
@@ -2945,7 +4971,225 @@
             "src": "renthub"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "เอ็ม เรสซิเดนซ์ @เชียงราย",
+          "area": "ถ.หน้า ม ราชภัฎ บ้านดู่",
+          "type": "room",
+          "monthly": 2000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เอ็ม-เรสซิเดนซ์-เชียงราย",
+          "terms": "보증 3,000 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 150 บาทต่อคน/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-09",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ฮานะ อพาร์ทเม้นท์ เชียงของ",
+          "area": "ซ.2 ถ.1020 สถาน เชียงของ เชียงราย",
+          "type": "studio",
+          "monthly": 2400,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ฮานะ-อพาร์ทเม้นท์-เชียงของ",
+          "terms": "보증 800 บาท, 선불 1 เดือน, 전기 6 บาท/ยูนิต, 수도 23 บาท/ยูนิต, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-08",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ห้องว่างให้เช่า สันโค้งหลวงซอย 6/7",
+          "area": "ซ.6/7 ถ.สันโค้งหลวง เวียง",
+          "type": "room",
+          "monthly": 2200,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ห้องว่างให้เช่า-สันโค้งหลวงซอย-6-7",
+          "terms": "보증 1,000 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 150 บาทต่อคน/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-02",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "เลมอนเฮ้าส์",
+          "area": "ถ.ดอยพระบาท รอบเวียง",
+          "type": "studio",
+          "monthly": 3500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เลมอนเฮ้าส์--3d9c051d",
+          "terms": "보증 2,500 บาท, 선불 1 เดือน, 전기 5 บาท/ยูนิต, 수도 22 บาท/ยูนิต, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-02",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "Jkp Residence (เจเคพี เรสซิเดนท์)",
+          "area": "ซ.บ้านใหม่ 26 ริมกก",
+          "type": "room",
+          "monthly": 3500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/jkp-residence-เจเคพี-เรสซิเดนท์",
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 9 บาท/ยูนิต, 수도 120 บาทต่อคน/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-11-03",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "หอพัก วราพร เพลส",
+          "area": "ถ.Tulakhom เวียงพางคำ แม่สาย เชียงราย",
+          "type": "studio",
+          "monthly": 3800,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพัก-วราพร-เพลส",
+          "terms": "보증 4,000 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 100 บาทต่อคน/เดือน, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-11-02",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "บ้านขวัญข้าว",
+          "area": "ริมกก",
+          "type": "room",
+          "monthly": 2500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านขวัญข้าว--2",
+          "terms": "보증 2,000 บาท, 선불 2,500 บาท, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 ราคาต่อยูนิตตามที่การประปากำหนด, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-11-01",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "โรงแรมบ้านสุนทรีเชียงราย",
+          "area": "ซ.ประสานมิตร ถ.หนองบัว รอบเวียง",
+          "type": "studio",
+          "monthly": 9900,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/โรงแรมบ้านสุนทรีเชียงราย",
+          "terms": "보증 5,000 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 รวมในค่าห้อง, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-10-29",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ม่อนแก้ว แมนชั่น สันโค้ง เชียงราย",
+          "area": "ซ.ราชโยธา  2/3 ถ.สันโค้งน้อย รอบเวียง",
+          "type": "room",
+          "monthly": 2400,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ม่อนแก้ว-แมนชั่น-สันโค้ง-เชียงราย",
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 100 บาทต่อคน/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-10-27",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "สลีปสตอรี่ เชียงราย",
+          "area": "ถ.สันโค้งหลวง รอบเวียง",
+          "type": "room",
+          "monthly": 4200,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/สลีปสตอรี่-เชียงราย",
+          "terms": "보증 4,000 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 200 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-10-23",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ฮักล้านนา เรสซิเดนซ์ บ้านดู่ เชียงราย ใกล้ราชภัฏเชียงราย ใกล้สนามบินและบิ๊กซี ใกล้แม็คโคร ใกล้ตลาดสด",
+          "area": "ถ.พหลโยธิน บ้านดู่",
+          "type": "room",
+          "monthly": 3800,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ฮักล้านนา-เรสซิเดนซ์-บ้านดู่-เชียงราย-ใกล้ราชภัฏเชียงราย-ใกล้สนามบินและบิ๊กซี-ใกล้แม็คโคร-ใกล้ตลาดสด",
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 7.5 บาท/ยูนิต, 수도 50 บาทต่อคน/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-10-20",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "เมฆแมนชั่นเชียงราย",
+          "area": "ซ.1 ถ.บ้านริมดอย รอบเวียง",
+          "type": "room",
+          "monthly": 2500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เมฆแมนชั่นเชียงราย",
+          "terms": "보증 3,000-5,000 บาท, 선불 1 เดือน, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-10-20",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ปาป๊ามาม๊า แอท แม่ฟ้าหลวง",
+          "area": "ท่าสุด",
+          "type": "studio",
+          "monthly": 5500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ปาป๊ามาม๊า-แอท-แม่ฟ้าหลวง",
+          "terms": "보증 6,500 บาท, 선불 5,500 บาท, 전기 7 บาท/ยูนิต, 수도 0 บาท/ยูนิต, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-10-09",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "หอพักอิ่นปั๋น",
+          "area": "ถ.ทองวัฒนา รอบเวียง",
+          "type": "room",
+          "monthly": 2600,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพักอิ่นปั๋น",
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 23 บาท/ยูนิต, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-10-02",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ห้องพักบนตึกกลางบ้านอิงดอย",
+          "area": "ถ.ดอยเขาควาย รอบเวียง",
+          "type": "room",
+          "monthly": 4000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ห้องพักบนตึกกลางบ้านอิงดอย--3ca20509",
+          "terms": "보증 8,000 บาท, 선불 1 เดือน, 전기 5 บาท/ยูนิต, 수도 รวมในค่าห้อง, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-10-01",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "พี เจ เฮ้าส์",
+          "area": "ซ.สายธาร ถ.หนองบัว รอบเวียง",
+          "type": "room",
+          "monthly": 2100,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/พี-เจ-เฮ้าส์--2",
+          "terms": "보증 2,000 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 รวมในค่าห้อง, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-09-28",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "หอพักศศิธร",
+          "area": "ซ.11 ถ.สันโค้งหลวง รอบเวียง",
+          "type": "room",
+          "monthly": 2600,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพักศศิธร--3cf0050e",
+          "terms": "보증 2,900-3,200 บาท, 선불 2,900-3,200 บาท, 전기 8 บาท/ยูนิต, 수도 25 บาท/ยูนิต, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-09-18",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "The PS Apartment",
+          "area": "ถ.พหลโยธิน ริมกก",
+          "type": "studio",
+          "monthly": 3500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/the-ps-apartment",
+          "terms": "보증 5,000 บาท, 선불 ไม่มีเงินล่วงหน้า, 전기 7 บาท/ยูนิต, 수도 100 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-09-16",
+          "src": "renthub",
+          "check": "page"
+        }
+      ]
     },
     "udon-thani": {
       "channels": [
@@ -3158,7 +5402,225 @@
             "src": "renthub"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "เดอะ ลีฟวิ่ง คอร์เนอร์",
+          "area": "ถ.พัฒนา บ้านจั่น",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เดอะ-ลีฟวิ่ง-คอร์เนอร์",
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-09",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "เดอะ ลีฟวิ่ง คอร์เนอร์ 2",
+          "area": "ถ.พัฒนา บ้านจั่น",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เดอะ-ลีฟวิ่ง-คอร์เนอร์-2--3d15050f",
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-09",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "อิงน้ำ อพาร์ทเม้น",
+          "area": "ซ.บ้านดงอุดม หมากแข้ง",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/อิงน้ำ-อพาร์ทเม้น",
+          "terms": "보증 5,000 บาท, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 30 บาท/ยูนิต, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-09",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "เดอะสิริ เพลส ใกล้ราชภัฏอุดร มีที่จอดรถ มีรายวัน-รายเดือน",
+          "area": "ซ.บ้านดอนอุดม ถ.อำเภอ หมากแข้ง",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เดอะสิริ-เพลส-ใกล้ราชภัฏอุดร-มีที่จอดรถ-มีรายวัน-รายเดือน",
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 ?, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-09",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "เพชรห้องเช่า ติด Central อุดร กับ บขส.เก่า",
+          "area": "ซ.ฝ่ายราช ถ.ประจักษ์ หมากแข้ง",
+          "type": "room",
+          "monthly": 2500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เพชรห้องเช่า-ติด-central-อุดร-กับ-บขส-เก่า",
+          "terms": "보증 2,000 บาท, 선불 1 เดือน, 전기 ?, 수도 ?, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-09",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ยูดี ไพรด์ อพาร์ทเมนท์",
+          "area": "ซ.บ้านม่วง หมากแข้ง",
+          "type": "studio",
+          "monthly": 4500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ยูดี-ไพรด์-อพาร์ทเมนท์",
+          "terms": "보증 4,500 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 ?, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-12-08",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "หอพักคำหอม มี2ชั้น พร้อมที่จอดรถ หน้าโรงพยาบาลค่ายประจักษ์ ในวงแหวนเทศบาลนคร จ.อุดรธานี...",
+          "area": "ซ.ศิริมงคล1 ถ.รอบเมือง หมากแข้ง",
+          "type": "room",
+          "monthly": 2000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพักคำหอม-มี2ชั้น-พร้อมที่จอดรถ-หน้าโรงพยาบาลค่ายประจักษ์-ในวงแหวนเทศบาลนคร-จ-อุดรธานี",
+          "terms": "보증 1,500 บาท, 선불 1 เดือน, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 ราคาต่อยูนิตตามที่การประปากำหนด, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-08",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ซิตี้ อินน",
+          "area": "ซ.ฝ่ายราช ถ.ประจักษ์ หมากแข้ง",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ซิตี้-อินน",
+          "terms": "보증 3,000 บาท, 선불 โทรสอบถาม, 전기 ?, 수도 200 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-12-03",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "หอพักสตรีอรทัย",
+          "area": "ซ.แสนสุข ถ.ศรีสุข หมากแข้ง",
+          "type": "studio",
+          "monthly": 2400,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพักสตรีอรทัย",
+          "terms": "보증 4,000 บาท, 선불 1 เดือน, 전기 10 บาท/ยูนิต, 수도 150 บาทต่อคน/เดือน, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-12-03",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "หอพักคุณชมพู่",
+          "area": "ูง 10 ถ.นายูง กุมภวาปี กุมภวาปี อุดรธานี",
+          "type": "room",
+          "monthly": 2700,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพักคุณชมพู่",
+          "terms": "보증 1,300 บาท, 선불 2,700 บาท, 전기 8 บาท/ยูนิต, 수도 20 บาท/ยูนิต, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-11-04",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "รัศมี อาพาร์ทเม้น",
+          "area": "ซ.โพธิ์ทอง 5 ถ.พรหมประกาย บ้านเลื่อม",
+          "type": "room",
+          "monthly": 2500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/รัศมี-อาพาร์ทเม้น",
+          "terms": "보증 1,500 บาท, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 20 บาท/ยูนิต, 인터넷 ไม่มีอินเทอร์เน็ต, 기본 1년 계약가",
+          "date": "2026-11-04",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ยูดี เฮ้าส์",
+          "area": "ถ.อดุลยเดช หมากแข้ง",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ยูดี-เฮ้าส์",
+          "terms": "보증 1 เดือน, 선불 ไม่มีเงินล่วงหน้า, 전기 12 บาท/ยูนิต, 수도 200 บาทต่อคน/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-11-02",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ณัฐธิชาห้องเช่า",
+          "area": "ซ.ประทุมสำราญจิต ถ.นิตโย หมากแข้ง",
+          "type": "room",
+          "monthly": 1700,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ณัฐธิชาห้องเช่า",
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-11-02",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "บ้านเช่า ยายบุ๋ม",
+          "area": "เชียงยืน",
+          "type": "room",
+          "monthly": 2500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านเช่า-ยายบุ๋ม",
+          "terms": "보증 1,500 บาท, 선불 ไม่มีเงินล่วงหน้า, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 180 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-10-22",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "พรตระกูลเพลส 1",
+          "area": "ซ.ศรีพินิจ 2 ถ.ทหาร หมากแข้ง",
+          "type": "room",
+          "monthly": 2000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/พรตระกูลเพลส-1",
+          "terms": "보증 4,000 บาท, 선불 1 เดือน, 전기 ?, 수도 ?, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-10-10",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "ที.เค.ซี.คอนโดเทล (ริมหนองประจักษ์)",
+          "area": "ซ.โนนพิบูลย์ ถ.ศุภกิจจรรยา หมากแข้ง",
+          "type": "studio",
+          "monthly": 4000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ที-เค-ซี-คอนโดเทล-ริมหนองประจักษ์",
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 25 บาท/ยูนิต, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-10-02",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "หอพักศรีชมภู",
+          "area": "ถ.อุดร-สกล หนองหาน หนองหาน อุดรธานี",
+          "type": "room",
+          "monthly": 2500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/หอพักศรีชมภู",
+          "terms": "보증 1,000 บาท, 선불 โทรสอบถาม, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 ราคาต่อยูนิตตามที่การประปากำหนด, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-09-21",
+          "src": "renthub",
+          "check": "page"
+        },
+        {
+          "name": "บ้านรัก AP Apartment Udon",
+          "area": "ถ.ทองใหญ่ หมากแข้ง",
+          "type": "room",
+          "monthly": 4700,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านรัก-ap-apartment-udon",
+          "terms": "보증 4,000-4,500 บาท, 선불 1 เดือน, 전기 ?, 수도 ?, 인터넷 ฟรี, 기본 1년 계약가",
+          "date": "2026-09-17",
+          "src": "renthub",
+          "check": "page"
+        }
+      ]
     },
     "pattaya-jomtien": {
       "channels": [
@@ -3449,7 +5911,213 @@
             "src": "renthub-pattaya"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "เอ็น แอนด์ เอ็น เกสเฮ้าส์ ซอยนาจอมเทียน18 พัทยา",
+          "area": "นาจอมเทียน18",
+          "type": "room",
+          "monthly": 2500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เอ็น-แอนด์-เอ็น-เกสเฮ้าส์-ซอยนาจอมเทียน18-พัทยา",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-03-09",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "ติ๋ม อพาร์ทเม้นต์",
+          "area": "5 สุขุมวิทพัทยา 28",
+          "type": "room",
+          "monthly": 2600,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ติ๋ม-อพาร์ทเม้นต์",
+          "terms": "보증금 문의, 전기 7바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-26",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "สุวรรณีเพลส",
+          "area": "สุขุมวิท 69 สุขุมวิท(พัทยา)",
+          "type": "room",
+          "monthly": 2800,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/สุวรรณีเพลส",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-06-25",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "วี เอ็น พัทยา",
+          "area": "ซอยเพนียดช้าง พัทยากลาง",
+          "type": "room",
+          "monthly": 3100,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/วี-เอ็น-พัทยา",
+          "terms": "보증금 5000바트, 전기 5바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-04",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "พบสุข อพาร์ทเม้นท์",
+          "area": "พัทยาใต้",
+          "type": "room",
+          "monthly": 3100,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/พบสุข-อพาร์ทเม้นท์",
+          "terms": "보증금 5000바트, 전기 5바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-03",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "พพาย อพาร์ทเมนต์",
+          "area": "11 เทพประสิทธิ์",
+          "type": "room",
+          "monthly": 3400,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/พพาย-อพาร์ทเมนต์",
+          "terms": "보증금 문의, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-11-27",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "บ้านสุข พัทยา (Baansook Pattaya)",
+          "area": "สุขุมวิทพัทยา 73 สุขุมวิท",
+          "type": "room",
+          "monthly": 3600,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านสุข-พัทยา-baansook-pattaya",
+          "terms": "보증금 2개월, 전기 5바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-07",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "ห้องเช่าพัทยาเหนือ-นาเกลือ เทอมินอล21",
+          "area": "สายหลักพัทยา-นาเกลือ เมืองพัทยา Pattaya City",
+          "type": "room",
+          "monthly": 3900,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ห้องเช่าพัทยาเหนือ-นาเกลือ-เทอมินอล21",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-12-09",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "อินเตอร์เพลส พัทยา",
+          "area": "เทพประสิทธิ์",
+          "type": "room",
+          "monthly": 4000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/อินเตอร์เพลส-พัทยา",
+          "terms": "보증금 6000바트, 전기 7바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-10-15",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "Cozy Stay ชัยพฤกษ์",
+          "area": "ชัยพฤกษ์ 1",
+          "type": "room",
+          "monthly": 4700,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/cozy-stay-ชัยพฤกษ์",
+          "terms": "보증금 문의, 전기 9바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-07-31",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "เพชรรุ่งเรืองพัทยา",
+          "area": "7 เทพประสิทธิ์",
+          "type": "room",
+          "monthly": 5900,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เพชรรุ่งเรืองพัทยา",
+          "terms": "보증금 문의, 전기 5바트/หน่วย, 1개월 계약 가능 6,500바트",
+          "date": "2026-09-15",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "ตะวัน เรสซิเดนท์",
+          "area": "จอมเทียนเวลคัม2 จอมเทียนสายหนึ่ง",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ตะวัน-เรสซิเดนท์",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약 가능 9,500바트",
+          "date": "2026-12-08",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "The Blessing Place pattaya",
+          "area": "วัดบุณกัญจนา5 บุณกัญจนา",
+          "type": "room",
+          "monthly": 8000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/the-blessing-place-pattaya",
+          "terms": "보증금 1개월, 전기 9바트/หน่วย, 1개월 계약 가능 9,500바트",
+          "date": "2026-12-09",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "SAB Residence",
+          "area": "15 ทัพพระยา",
+          "type": "room",
+          "monthly": 8000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/sab-residence--3d01050b",
+          "terms": "보증금 8000바트, 전기 6바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-01-28",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "อเมซอน เรสซิเดนซ์",
+          "area": "บุณย์กัญจนา 5 สุขุมวิท",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/อเมซอน-เรสซิเดนซ์",
+          "terms": "보증금 문의, 전기 계량기 실비, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-12-05",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "โลตัส เฮ้าส์ จอมเทียน",
+          "area": "จอมเทียน 4 เลียบหาดจอมเทียน",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/โลตัส-เฮ้าส์-จอมเทียน",
+          "terms": "보증금 5000바트, 전기 5.5바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-01-22",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "จอมเทียน เวฟส์ เรสซิเดนซ์",
+          "area": "ซอยเวลคัมจอมเทียน 2 ถนนจอมเทียนบีช",
+          "type": "studio",
+          "monthly": 16000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/จอมเทียน-เวฟส์-เรสซิเดนซ์",
+          "terms": "보증금 문의, 전기 포함, 1개월 계약 가능 19,000바트",
+          "date": "2026-10-29",
+          "src": "renthub-pattaya",
+          "check": "page"
+        }
+      ]
     },
     "hua-hin": {
       "channels": [
@@ -3693,7 +6361,225 @@
             "src": "renthub-prachuap"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "เลิศกิจแมนชั่น หัวหิน",
+          "area": "หัวหิน6 เพชรเกษม",
+          "type": "room",
+          "monthly": 2500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เลิศกิจแมนชั่น-หัวหิน",
+          "terms": "보증금 문의, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-10",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "เดอะ สเปซ หัวหิน",
+          "area": "หมู่บ้านทางรถไฟฝั่งตะวันตก เพชรเกษมหัวหินซอย94",
+          "type": "room",
+          "monthly": 3000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เดอะ-สเปซ-หัวหิน",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-10-10",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "เพิร์ล เพลส อพาร์ทเมนท์",
+          "area": "ซ.หัวหิน 88   ถ.เพชรเกษม",
+          "type": "room",
+          "monthly": 3900,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เพิร์ล-เพลส-อพาร์ทเมนท์",
+          "terms": "보증금 2000바트, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-05-31",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "นันดาเฮ้าส์ หัวหิน ห้องเช่ารายเดือน ตรงข้ามโรงพยาบาลหัวหิน (ติดถนนเพชรเกษม ฝั่งขาเข้าหัวหิน)",
+          "area": "หมู่บ้านบ่อฝ้าย เพชรเกษม",
+          "type": "room",
+          "monthly": 4000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/นันดาเฮ้าส์-หัวหิน-ห้องเช่ารายเดือน-ตรงข้ามโรงพยาบาลหัวหิน-ติดถนนเพชรเกษม-ฝั่งขาเข้าหัวหิน",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-28",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "บ้านช้างเกสต์เฮาส์",
+          "area": "49 เพชรเกษม",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านช้างเกสต์เฮาส์",
+          "terms": "보증금 문의, 전기 계량기 실비, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-04-24",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "H12 #ห้องพักใหม่ใกล้ #รพ.หัวหิน #สแตมฟอร์ด #ราชภัฎสวนดุสิต #สนามบินหัวหิน #อนันตราหัวหิน",
+          "area": "หัวหิน 12  ใกล้ รพ.หัวหิน ใกล้ ราชภัฎสวนดุสิต ราชมงคลรัตนโกสิน",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/h12-ห้องพักใหม่ใกล้-รพ-หัวหิน-สแตมฟอร์ด-ราชภัฎสวนดุสิต-สนามบินหัวหิน-อนันตราหัวหิน",
+          "terms": "보증금 5000바트, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-12-09",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "บ้านฟ้าสลาลม อพาร์ทเม้นหัวหิน Apartment Huahin",
+          "area": "ตะเกียบ10 หัวหิน",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านฟ้าสลาลม-อพาร์ทเม้นหัวหิน-apartment-huahin",
+          "terms": "보증금 5000바트, 전기 7바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-10-12",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "บ้านแม่นุ่ม หัวหิน 102",
+          "area": "หัวหิน 102 เพชรเกษม",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านแม่นุ่ม-หัวหิน-102",
+          "terms": "보증금 10000바트, 전기 10바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-10-14",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "อินิเชียล หัวหิน",
+          "area": "หัวหิน 94 เพชรเกษม",
+          "type": "room",
+          "monthly": 6800,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/อินิเชียล-หัวหิน",
+          "terms": "보증금 10000바트, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-11-02",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "เดอะรูม หัวหิน เรสซิเดนซ์",
+          "area": "หัวหิน 94 เจริญพัฒนา 2",
+          "type": "room",
+          "monthly": 7000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เดอะรูม-หัวหิน-เรสซิเดนซ์",
+          "terms": "보증금 문의, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-12-08",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "เมษา",
+          "area": "7 เพชรเกษม",
+          "type": "room",
+          "monthly": 7000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เมษา",
+          "terms": "보증금 7000바트, 전기 계량기 실비, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-05-06",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "เดอะรูม พลัส หัวหิน เรสซิเดนซ์ อาคารสร้างใหม่",
+          "area": "หัวหิน 94 เจริญพัฒนา 2",
+          "type": "room",
+          "monthly": 9500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เดอะรูม-พลัส-หัวหิน-เรสซิเดนซ์-อาคารสร้างใหม่",
+          "terms": "보증금 문의, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-12-08",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "Blue Horizon",
+          "area": "ถนนเพชรเกษม เจแอนด์ที เอ็กซ์เพรส",
+          "type": "studio",
+          "monthly": 10000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/blue-horizon",
+          "terms": "보증금 2개월, 전기 7바트/หน่วย, 1개월 계약 가능 12,000바트",
+          "date": "2026-10-29",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "ซันแอนด์สตาร์ ​อพาร์ทเม้นท์",
+          "area": "ตรงข้ามหัวหิน ซอย 47/1 เพชรเกษม",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ซันแอนด์สตาร์-​อพาร์ทเม้นท์",
+          "terms": "보증금 1개월, 전기 6바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-10-26",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "ยูอาร์ เรสสิเด๊นซ์ แอด หัวหิน",
+          "area": "หัวถนน5 หัวหิน",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ยูอาร์-เรสสิเด๊นซ์-แอด-หัวหิน",
+          "terms": "보증금 1개월, 전기 6바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-11-03",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "ยูอาร์ เดอะ ไพรเวท หัวหิน",
+          "area": "หัวหิน 94(บ่อนไก่ 24) เพชรเกษม",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ยูอาร์-เดอะ-ไพรเวท-หัวหิน--3c8e050a",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약 가능 12,000바트",
+          "date": "2026-02-09",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "บ้านหัวหิน 88",
+          "area": "หมู่บ้านทางรถไฟฝั่งตะวันตก",
+          "type": "studio",
+          "monthly": 20000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านหัวหิน-88",
+          "terms": "보증금 1개월, 전기 계량기 실비, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-06-01",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "ดิเอท หัวหิน",
+          "area": "ตะเกียบ 8 หมู่บ้านตะเกียบ",
+          "type": "studio",
+          "monthly": 20200,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ดิเอท-หัวหิน",
+          "terms": "보증금 1개월, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-06-29",
+          "src": "renthub-prachuap",
+          "check": "page"
+        }
+      ]
     },
     "bali-canggu": {
       "channels": [
@@ -3867,7 +6753,249 @@
             "src": "lamudi-kayutulang"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Kost Casa De Julia Tipe Deluve Kuta Utara Badung",
+          "area": "Kuta Utara, Badung",
+          "type": "room",
+          "monthly": 2700000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-badung-kost-campur-eksklusif-kost-casa-de-julia-tipe-deluve-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Studio Seven Nyun Vvip Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "studio",
+          "monthly": 5500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-studio-seven-nyun-vvip-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Cappie House Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 6000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kost-campur-eksklusif-kost-cappie-house-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Omah Biu Canggu Akar Room Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 5000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-omah-biu-canggu-akar-room-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Cozzy Tipe Standar Kuta Utara Badung",
+          "area": "Kuta Utara, Badung",
+          "type": "room",
+          "monthly": 2500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-badung-kost-campur-eksklusif-kost-cozzy-tipe-standar-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Elit Canggu Tipe A Kuta Utara Badung",
+          "area": "Kecamatan Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 2500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-elit-canggu-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Alit II Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 2100000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-alit-ii-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Surya Jaya Tipe Standar Kuta Utara Badung",
+          "area": "Kuta Utara, Badung",
+          "type": "room",
+          "monthly": 2000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-badung-kost-campur-eksklusif-kost-surya-jaya-tipe-standar-kuta-utara-badung-2",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Bengawan Solo Tandeg Badung Bali",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 3000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-badung-kost-campur-eksklusif-bengawan-solo-bali-tandeg-badung-bali",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Darman Kuta Utara Badung",
+          "area": "Kecamatan Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 3000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-darman-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Canggu Baked Tipe Sharing Room Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "share",
+          "monthly": 1000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-badung-kost-putra-murah-kost-canggu-baked-tipe-sharing-room-kuta-utara-badung",
+          "terms": "남성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Murah dan Lengkap Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 2500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-murah-dan-lengkap-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Pachira House Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 3500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-pachira-house-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Studio Seven Nyun Tipe A Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "studio",
+          "monthly": 5500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-studio-seven-nyun-tipe-a-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Grand Kesambi Private Residence Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 5999994,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-grand-kesambi-private-residence-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Made Adhi Suryata II Kuta Utara Badung",
+          "area": "Kecamatan Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 2500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-made-adhi-suryata-ii-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Griya Anjani Tipe Non Ac Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 2300000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-griya-anjani-tipe-non-ac-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Omah Biu Canggu Tipe Studio A Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "studio",
+          "monthly": 4000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-omah-biu-canggu-tipe-studio-a-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Casa De Boru Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 3000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-casa-de-boru-kuta-utara-badung-2",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Niang Tipe A Kuta Utara Badung",
+          "area": "Kecamatan Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 1700000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-putra-eksklusif-kost-niang-tipe-a-kuta-utara-badung-2",
+          "terms": "남성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        }
+      ]
     },
     "yogyakarta": {
       "channels": [
@@ -4043,7 +7171,249 @@
             "src": "rukita-jakal"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Kost Apik Nasywa Kledokan Tipe A Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 810000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-murah-kost-apik-nasywa-kledokan-tipe-a-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Nasywa Kledokan Tipe B Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 810000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-murah-kost-apik-nasywa-kledokan-tipe-b-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Intan Tipe A Banguntapan Yogyakarta",
+          "area": "Banguntapan, Bantul",
+          "type": "room",
+          "monthly": 945000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-bantul-kost-putri-eksklusif-kost-apik-intan-tipe-a-banguntapan-yogyakarta",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Ardafa Inn Tipe D Umbulharjo Yogyakarta",
+          "area": "Umbulharjo, Yogyakarta",
+          "type": "room",
+          "monthly": 954000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-yogyakarta-kost-putra-eksklusif-kost-apik-ardafa-inn-tipe-d-umbulharjo-yogyakarta",
+          "terms": "남성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Pandut UGM Tipe A Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 800000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-murah-kost-apik-pandut-ugm-tipe-a-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Intan Tipe B Banguntapan Yogyakarta",
+          "area": "Banguntapan, Bantul",
+          "type": "room",
+          "monthly": 855000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-bantul-kost-putri-murah-kost-apik-intan-tipe-b-banguntapan-yogyakarta",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini D Mijil Tipe B Banguntapan Yogyakarta",
+          "area": "Banguntapan, Bantul",
+          "type": "room",
+          "monthly": 1440000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-bantul-kost-putri-eksklusif-kost-singgahsini-d-mijil-tipe-b-banguntapan-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Tiara Tipe A Tegalrejo Yogyakarta",
+          "area": "Tegalrejo, Yogyakarta",
+          "type": "room",
+          "monthly": 1440000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kota-yogyakarta-kost-putri-eksklusif-kost-singgahsini-tiara-tipe-a-tegalrejo-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Tiara Tipe B Tegalrejo Yogyakarta",
+          "area": "Tegalrejo, Yogyakarta",
+          "type": "room",
+          "monthly": 1350000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kota-yogyakarta-kost-putri-eksklusif-kost-singgahsini-tiara-tipe-b-tegalrejo-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Royal Barima Tipe A Yogyakarta",
+          "area": "Kasihan, Bantul",
+          "type": "room",
+          "monthly": 1440000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-bantul-kost-putri-eksklusif-kost-singgahsini-royal-barima-tipe-a-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Tiara Tipe C Tegalrejo Yogyakarta",
+          "area": "Tegalrejo, Yogyakarta",
+          "type": "room",
+          "monthly": 1080000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kota-yogyakarta-kost-putri-eksklusif-kost-singgahsini-tiara-tipe-c-tegalrejo-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini D Mijil Tipe A Banguntapan Yogyakarta",
+          "area": "Banguntapan, Bantul",
+          "type": "room",
+          "monthly": 1530000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-bantul-kost-putri-eksklusif-kost-singgahsini-d-mijil-tipe-a-banguntapan-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Alur Gading Tipe A Condongcatur Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 1574500,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putra-eksklusif-kost-singgahsini-alur-gading-tipe-a-condongcatur-yogyakarta",
+          "terms": "남성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Kalyana Prime Tipe C Seturan Yogyakarta",
+          "area": "Kecamatan Depok, Kabupaten Sleman",
+          "type": "room",
+          "monthly": 1410000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-sleman-kost-putri-eksklusif-kost-singgahsini-kalyana-prime-tipe-c-seturan-yogyakarta-1",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Kalyana Prime Tipe B Seturan Yogyakarta",
+          "area": "Kecamatan Depok, Kabupaten Sleman",
+          "type": "room",
+          "monthly": 1504000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-sleman-kost-putri-eksklusif-kost-singgahsini-kalyana-prime-tipe-b-seturan-yogyakarta-1",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Lambau Stay Tipe A Godean Yogyakarta",
+          "area": "Godean, Sleman",
+          "type": "room",
+          "monthly": 1215000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-eksklusif-kost-singgahsini-lambau-stay-tipe-a-godean-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Harmony Co Living UGM Tipe A Yogyakarta",
+          "area": "Mlati, Sleman",
+          "type": "room",
+          "monthly": 2184000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-campur-eksklusif-kost-singgahsini-harmony-co-living-ugm-tipe-a-yogyakarta-2",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Mbok Djinten UII Tipe A Yogyakarta",
+          "area": "Ngemplak, Sleman",
+          "type": "room",
+          "monthly": 1170000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-eksklusif-kost-apik-mbok-djinten-uii-tipe-a-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Puri Anom UGM Tipe B Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 2944000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-eksklusif-kost-singgahsini-puri-anom-ugm-tipe-b-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Isma UGM Tipe B Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 2047500,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-sleman-kost-putri-eksklusif-kost-singgahsini-isma-ugm-tipe-b-yogyakarta",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        }
+      ]
     },
     "kuala-lumpur": {
       "channels": [
@@ -4240,7 +7610,225 @@
             "src": "ibilik-kl"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Bilik Nuri Court Apartment dkt LRT Cempaka",
+          "area": "Pandan Indah",
+          "type": "room",
+          "monthly": 250,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-nuri-court-apartment-dkt-lrt-cempaka-44449783.htm",
+          "terms": "보증금 RM100(행사가 RM50)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "153. Bilik LELAKI di Plaza Rah Kg Baru, KL & Sekitar KL",
+          "area": "Sentul",
+          "type": "room",
+          "monthly": 300,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/153-bilik-lelaki-di-plaza-rah-kg-baru-kl-sekitar-kl-106074641.htm",
+          "terms": "남성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Nice Single Room Full Furnish @ PV21 Residensi Setapak PV Wangsa Maju",
+          "area": "Setapak",
+          "type": "room",
+          "monthly": 300,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/nice-single-room-full-furnish-pv21-residensi-setapak-pv-wangsa-maju-115745110.htm",
+          "terms": "공과금은 함께 사는 사람들과 나눠 냄",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "0926BilikSewaPerempuan Wangsamaju/KL/Setapak Free Wifi Berjln kaki LRT",
+          "area": "Setapak",
+          "type": "room",
+          "monthly": 335,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/0926biliksewaperempuan-wangsamaju-kl-setapak-free-wifi-berjln-kaki-lrt-115917115.htm",
+          "terms": "보증금 1개월 + 선불 1개월 + 계약서 RM120. 여성 전용",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "LRT🚉 Wangsa Maju, Setapak Central PV128, Jln Genting Kelang, TARUMT✴️",
+          "area": "Setapak",
+          "type": "room",
+          "monthly": 380,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/lrt-wangsa-maju-setapak-central-pv128-jln-genting-kelang-tarumt-112964766.htm",
+          "terms": "월세에 공과금·와이파이 포함",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Bilik sewa murah utk perempuan sahaja",
+          "area": "Segambut",
+          "type": "room",
+          "monthly": 450,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-sewa-murah-utk-perempuan-sahaja-116547526.htm",
+          "terms": "전기·수도 별도(나눠 냄), 보증금 RM450(1개월). 여성 전용",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "female perempuan sj seorg kl kepong mrt2 airocn wifi",
+          "area": "Kepong",
+          "type": "room",
+          "monthly": 471,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/female-perempuan-sj-seorg-kl-kepong-mrt2-airocn-wifi-116546464.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Room Rental Women (Bayu Tasik Condominium) Bdr Sri Permaisuri Cheras",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 500,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/room-rental-women-bayu-tasik-condominium-bdr-sri-permaisuri-cheras-115477034.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Single Room for FEMALE @ Connaught Avenue | MRT Taman Connaught",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 550,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/single-room-for-female-connaught-avenue-mrt-taman-connaught-116320214.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "8km to HKL Bilik sewa perempuan PV3 Condo fully furnished",
+          "area": "Wangsa Maju",
+          "type": "room",
+          "monthly": 550,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/8km-to-hkl-bilik-sewa-perempuan-pv3-condo-fully-furnished-116527971.htm",
+          "terms": "최소 10개월, 보증금 1개월 + 선불 1개월, 공과금 균등 분담. 여성 전용",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "BILIK SINGLE UNTUK WANITA di CHERAS - Kemasukan SEGERA",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 580,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-single-untuk-wanita-di-cheras-kemasukan-segera-115303581.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "MEDIUM ROOM FOR RENT –LAVISTA CONDO, PUCHONG JAYA (Immediate Move-In)",
+          "area": "Puchong",
+          "type": "room",
+          "monthly": 600,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/medium-room-for-rent-lavista-condo-puchong-jaya-immediate-move-in-116546444.htm",
+          "terms": "보증금 1개월, 공과금·와이파이 포함",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Low Deposit Move In Book Now Near Mrt M Vertica Furnished Utilities",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 650,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/low-deposit-move-in-book-now-near-mrt-m-vertica-furnished-utilities-116546985.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Room The Annex Taman Connaught Cheras MRT Taman Connaught",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 650,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/room-the-annex-taman-connaught-cheras-mrt-taman-connaught-110439311.htm",
+          "terms": "공과금 포함(에어컨 전기는 별도 kWh당 0.70), 보증금 1개월, 열쇠·카드 보증금 150",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Master & Medium Room @ Seri Maya Setiawangsa walk to LRT Setiawangsa",
+          "area": "Setiawangsa",
+          "type": "room",
+          "monthly": 700,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/master-medium-room-seri-maya-setiawangsa-walk-to-lrt-setiawangsa-111780988.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Cheras Near Mrt Bandar Tun Hussein Onn Netizen Cheras Junior Book Now",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 750,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/cheras-near-mrt-bandar-tun-hussein-onn-netizen-cheras-junior-book-now-116546997.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Medium Room @ M ASTRA Setapak 2 mins walk to Bus stop to LRT",
+          "area": "Setapak",
+          "type": "room",
+          "monthly": 800,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/medium-room-m-astra-setapak-2-mins-walk-to-bus-stop-to-lrt-115228435.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Master Room for Rent @ LaVista Condo, Puchong Jaya (Immediate Move-In)",
+          "area": "Puchong",
+          "type": "room",
+          "monthly": 850,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/master-room-for-rent-lavista-condo-puchong-jaya-immediate-move-in-116546441.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        }
+      ]
     },
     "penang": {
       "channels": [
@@ -4433,7 +8021,225 @@
             "src": "mudah-pg-rooms"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "mencari penyewa wanita",
+          "area": "Gelugor",
+          "type": "room",
+          "monthly": 270,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/mencari-penyewa-wanita-116525114.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Sungai Ara Idaman Selasih Single Room for Rent",
+          "area": "Sungai Ara",
+          "type": "room",
+          "monthly": 350,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/sungai-ara-idaman-selasih-single-room-for-rent-116274672.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "The Rise, Georgetown",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 350,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/the-rise-georgetown-116539040.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "BJ Court corner unit room",
+          "area": "Bayan Baru",
+          "type": "room",
+          "monthly": 350,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bj-court-corner-unit-room-116530886.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Partially Furnished Penang Bayan Lepas Room For Rent",
+          "area": "Bayan Lepas",
+          "type": "room",
+          "monthly": 380,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/partially-furnished-penang-bayan-lepas-room-for-rent-115761143.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Bilik Non Sharing",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 400,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-non-sharing-116537114.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Bilik single perempuan sahaja",
+          "area": "Bayan Lepas",
+          "type": "room",
+          "monthly": 430,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-single-perempuan-sahaja-116540910.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Cheapest non sharing room in penang island",
+          "area": "Bayan Baru",
+          "type": "room",
+          "monthly": 450,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/cheapest-non-sharing-room-in-penang-island-116534534.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Middle room Nearest USM Gelugor Queen sbay Bayan Lepas",
+          "area": "Gelugor",
+          "type": "room",
+          "monthly": 450,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/middle-room-nearest-usm-gelugor-queen-sbay-bayan-lepas-116525442.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Sri wangsa 1",
+          "area": "Jelutong",
+          "type": "room",
+          "monthly": 480,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/sri-wangsa-1-116546195.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Room for rent",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 480,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/room-for-rent-seberang-jaya-near-lotus-sunway-carnival-116546037.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Cheapest Imperial Grande Penang Near Golden Triangle Room For Rent",
+          "area": "Sungai Ara",
+          "type": "room",
+          "monthly": 490,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/cheapest-imperial-grande-penang-near-golden-triangle-room-for-rent-116322032.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Small Room Jelutong USM Penang",
+          "area": "Jelutong",
+          "type": "room",
+          "monthly": 490,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/small-room-jelutong-usm-penang-115484426.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "bilik untuk disewa di Georgetown 200 sqf",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 500,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-untuk-disewa-di-georgetown-200-sqf-116528952.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Middle Room at Tree Sparina @ Ideal Vision Park, Bayan Lepas",
+          "area": "Bayan Lepas",
+          "type": "room",
+          "monthly": 500,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/middle-room-at-tree-sparina-ideal-vision-park-bayan-lepas-116528813.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "The Rise Collection 3 Room for rent Georgetown",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 550,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/the-rise-collection-3-room-for-rent-georgetown-116543421.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Room For Rent (Female Only) Georgetown Penang",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 550,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/room-for-rent-female-only-georgetown-penang-116543310.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Cozy Single Room at Tg Tokong near 🔥Gurney 🔥Straits Quay 🔥Adventist",
+          "area": "Tanjong Tokong",
+          "type": "room",
+          "monthly": 550,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/cozy-single-room-at-tg-tokong-near-gurney-straits-quay-adventist-116537963.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        }
+      ]
     },
     "taipei": {
       "channels": [
@@ -4600,7 +8406,213 @@
             "src": "591-tpe-suite-lease"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "電梯套房 5坪(1개월 단기 가능)",
+          "area": "萬華區 康定路",
+          "type": "studio",
+          "monthly": 17999,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22501595",
+          "terms": "제목에 '1개월 단기 가능', 관리·수도·전기·인터넷 포함, 고양이 가능",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "新裝潢 套房 10.1坪",
+          "area": "萬華區 西園路二段",
+          "type": "studio",
+          "monthly": 18000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22469571",
+          "terms": "단기 가능, 관리·수도·전기 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "套房 7坪(외국인 OK)",
+          "area": "士林區 中正路",
+          "type": "studio",
+          "monthly": 13000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22424303",
+          "terms": "제목에 'Foreigners OK·단기 OK'",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "套房 6坪(독립 세탁기)",
+          "area": "士林區 社子街",
+          "type": "studio",
+          "monthly": 10999,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22474834",
+          "terms": "단기 가능, 관리·수도·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "北投站 套房 7坪",
+          "area": "北投區 豐年路一段",
+          "type": "studio",
+          "monthly": 10999,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22508411",
+          "terms": "단기 가능, 수도·인터넷·케이블 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "台北車站 근처 電梯套房 9坪",
+          "area": "大同區 華陰街",
+          "type": "studio",
+          "monthly": 16500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/20118843",
+          "terms": "단기 가능, 수도·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "大稻埕 옆 套房 9坪",
+          "area": "大同區 民生西路",
+          "type": "studio",
+          "monthly": 17500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22497880",
+          "terms": "1월 입주, 월 단위 단기 협의, 인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "小巨蛋 근처 호텔식 套房 9坪",
+          "area": "松山區 敦化北路",
+          "type": "studio",
+          "monthly": 18000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22519000",
+          "terms": "단기, 전기 포함, 가격 협의",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "臺大醫院站 套房 5坪",
+          "area": "中正區 南陽街",
+          "type": "studio",
+          "monthly": 8500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22431552",
+          "terms": "장·단기 가능",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "內湖 套房 5坪",
+          "area": "內湖區 新明路246巷",
+          "type": "studio",
+          "monthly": 8500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22367434",
+          "terms": "단기 가능, 관리·인터넷·청소 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "月租 包廂 雅房 3坪(남성)",
+          "area": "南港區 研究院路一段",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22374748",
+          "terms": "보증금 없음, 관리·수도·전기 포함, 단기 가능",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "敦南 雅房 10坪",
+          "area": "大安區 敦化南路一段",
+          "type": "room",
+          "monthly": 12500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22396166",
+          "terms": "단기 가능, 수도·전기·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "共居公寓 雅房 3.3坪",
+          "area": "中正區 仁愛路一段23巷",
+          "type": "room",
+          "monthly": 12500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22480428",
+          "terms": "단기 가능, 보증금 1개월, 관리·수도·전기 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "民生社區 雅房 5坪",
+          "area": "松山區 民生東路四段",
+          "type": "room",
+          "monthly": 12650,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22374347",
+          "terms": "단기 가능, 수도·전기·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "南港站 雅房 4.2坪",
+          "area": "南港區 新民街",
+          "type": "room",
+          "monthly": 10000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22469965",
+          "terms": "제목에 'Short Stay OK'",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "永春站 雅房 4.5坪(집주인 직거래)",
+          "area": "信義區 虎林街",
+          "type": "room",
+          "monthly": 7699,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22372464",
+          "terms": "단기 가능, 인터넷·케이블 포함, 중개 수수료 없음",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "北醫 근처 雅房 6坪",
+          "area": "信義區 吳興街583巷",
+          "type": "room",
+          "monthly": 7500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22392452",
+          "terms": "단기 가능, 수도·가스 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        }
+      ]
     },
     "kaohsiung": {
       "channels": [
@@ -4763,7 +8775,213 @@
             "src": "591-khh-suite"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "美術館 근처 套房 12坪",
+          "area": "鼓山區 銀川街",
+          "type": "studio",
+          "monthly": 11500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22490737",
+          "terms": "제목에 '1개월 단기 가능', 관리·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "中山路 堀江 套房 7.5坪",
+          "area": "新興區 仁智街",
+          "type": "studio",
+          "monthly": 8200,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22360951",
+          "terms": "제목에 '1개월 단기 가능', 관리·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "85大樓 主題套房 12坪",
+          "area": "苓雅區 自強三路(高雄85大樓)",
+          "type": "studio",
+          "monthly": 8000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22393455",
+          "terms": "단기 가능, 중개 수수료 없음, 인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "高醫 套房 5坪",
+          "area": "三民區 青島街",
+          "type": "studio",
+          "monthly": 6000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22370952",
+          "terms": "제목에 '3개월 단기 가능', 관리·수도·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "개인실 5坪",
+          "area": "三民區 愛國路(菁英會館)",
+          "type": "studio",
+          "monthly": 4500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22492688",
+          "terms": "단기 가능, 에어컨·냉장고·TV·광인터넷",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "電梯套房 6坪(高鐵 10분)",
+          "area": "左營區 文慈路",
+          "type": "studio",
+          "monthly": 8500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22506329",
+          "terms": "단기 가능, 수도·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "鳳山站 근처 套房 7坪",
+          "area": "鳳山區 經武路",
+          "type": "studio",
+          "monthly": 7800,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22527777",
+          "terms": "단기 가능, 가격 협의, 관리비 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "三多 MRT 옆 套房 7坪",
+          "area": "苓雅區 中華四路",
+          "type": "studio",
+          "monthly": 7000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22377993",
+          "terms": "단기 가능, 관리·인터넷·청소 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "亞灣 海景套房 11坪",
+          "area": "苓雅區 四維四路",
+          "type": "studio",
+          "monthly": 11000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22393421",
+          "terms": "단기 가능, 관리·인터넷·청소 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "一房一廳 套房 10坪",
+          "area": "三民區 鼎中路",
+          "type": "studio",
+          "monthly": 13500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22454810",
+          "terms": "단기 가능, 관리·수도·인터넷 포함",
+          "date": "2026-12-03",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "85大樓 小資套房 7.4坪",
+          "area": "苓雅區 自強三路(高雄85大樓)",
+          "type": "studio",
+          "monthly": 8000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22446159",
+          "terms": "단기 가능(필터 기준)",
+          "date": "2026-12-02",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "三多站 옆 雅房 5坪",
+          "area": "苓雅區 新光路62巷",
+          "type": "room",
+          "monthly": 3500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22462977",
+          "terms": "제목에 '3개월 단기 가능', 관리·수도·가스 포함",
+          "date": "2026-12-13",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "前鎮 雅房 6坪",
+          "area": "前鎮區 班超路72巷",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22429551",
+          "terms": "단기 가능, 반려동물 가능, 수도·인터넷 포함",
+          "date": "2026-12-10",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "榮總 옆 雅房 5坪",
+          "area": "左營區 榮成三街",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22446283",
+          "terms": "수도·전기 포함, 단기 가능(필터 기준)",
+          "date": "2026-12-16",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "高醫 근처 大雅房 8坪",
+          "area": "三民區 泰安街",
+          "type": "room",
+          "monthly": 4500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22465083",
+          "terms": "관리·수도·전기 포함, 단기 가능(필터 기준)",
+          "date": "2026-12-16",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "衛武營站 근처 雅房 5坪",
+          "area": "苓雅區 正順街",
+          "type": "room",
+          "monthly": 4500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22515150",
+          "terms": "수도·전기·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "文藻·榮總 雅房 2坪",
+          "area": "三民區 鼎強街",
+          "type": "room",
+          "monthly": 3700,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22435517",
+          "terms": "단기 가능, 흡연자 불가",
+          "date": "2026-12-16",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        }
+      ]
     },
     "da-nang": {
       "channels": [
@@ -5000,7 +9218,249 @@
             "src": "phongtro123-danang"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "미케 해변 맞은편 방 20m², 410 Võ Nguyên Giáp",
+          "area": "Ngũ Hành Sơn",
+          "type": "room",
+          "monthly": 3400000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/phong-dep-chi-3-4-trieu-thang-doi-dien-bien-my-khe-pr717830.html",
+          "terms": "에어컨·개인 욕실·와이파이 무료, 전기 4,500동/kWh, 수도 10만/인, 관리 10만",
+          "date": "2026-12-14",
+          "src": "pt123-mykhe-410",
+          "check": "page"
+        },
+        {
+          "name": "Đồng Khoa 7 풀옵션 발코니 40m²",
+          "area": "Ngũ Hành Sơn",
+          "type": "studio",
+          "monthly": 5000000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-full-noi-that-co-ban-cong-dong-khoa-7-ngu-hanh-son-40m2-pr717834.html",
+          "terms": "세탁기·냉장고·엘리베이터, Zalo 연락, 보증금·기간 미기재",
+          "date": "2026-12-14",
+          "src": "phongtro123-danang",
+          "check": "page"
+        },
+        {
+          "name": "Hòa Cường 저가 방(전기·수도 포함)",
+          "area": "Hải Châu",
+          "type": "room",
+          "monthly": 1700000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/tro-gia-re-hoa-cuong-chi-1-700-000-bao-gom-chi-phi-dien-nuoc-pr717690.html",
+          "terms": "전기·수도 포함(제목), 기간 미기재",
+          "date": "2026-12-11",
+          "src": "phongtro123-danang",
+          "check": "page"
+        },
+        {
+          "name": "학생 방 13~17m², Nguyễn Quý Cảnh",
+          "area": "Ngũ Hành Sơn",
+          "type": "room",
+          "monthly": 1800000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-gia-sinh-vien-2033-pr717590.html",
+          "terms": "180만~250만동, 에어컨·와이파이·세탁기 무료",
+          "date": "2026-12-10",
+          "src": "pt123-hoaquy",
+          "check": "page"
+        },
+        {
+          "name": "여학생 전용 방, 102 Hải Hồ",
+          "area": "Hải Châu",
+          "type": "room",
+          "monthly": 1800000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/phong-tro-an-ninh-cho-nu-sinh-vien-gan-cho-dong-da-102-hai-ho-pr315119.html",
+          "terms": "여성만, 개인 화장실",
+          "date": "2026-12-09",
+          "src": "phongtro123-danang",
+          "check": "page"
+        },
+        {
+          "name": "탄케 풀옵션 방, Điện Biên Phủ",
+          "area": "Thanh Khê",
+          "type": "room",
+          "monthly": 3200000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-full-noi-that-tai-khu-vuc-thanh-khe-pr717043.html",
+          "terms": "전기 4,000동/kWh, 수도+관리 15만/인, 외국인 안 받음",
+          "date": "2026-12-01",
+          "src": "pt123-thanhkhe",
+          "check": "page"
+        },
+        {
+          "name": "방 41/8/12 Đặng Thùy Trâm",
+          "area": "Hải Châu",
+          "type": "room",
+          "monthly": 2100000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-dc-41-8-12-dang-thuy-tram-pr686166.html",
+          "terms": "조건 미기재",
+          "date": "2026-11-18",
+          "src": "phongtro123-danang",
+          "check": "page"
+        },
+        {
+          "name": "아동병원 옆 저가 căn hộ",
+          "area": "Ngũ Hành Sơn",
+          "type": "studio",
+          "monthly": 4000000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-can-ho-gia-re-ngay-canh-benh-vien-nhi-da-nang-bv-600-giuong-2-pr671989.html",
+          "terms": "조건 미기재",
+          "date": "2026-12-06",
+          "src": "phongtro123-danang",
+          "check": "page"
+        },
+        {
+          "name": "71 Bình Kỳ 신축 방 22m²",
+          "area": "Ngũ Hành Sơn",
+          "type": "room",
+          "monthly": 3000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-ngu-hanh-son-da-nang/cho-thue-4-phong-moi-100-71-binh-ky-ngu-hanh-son-id71447771",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "404/3 Hùng Vương 방 16m²(Chợ Cồn 300m)",
+          "area": "Thanh Khê",
+          "type": "room",
+          "monthly": 1700000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-thanh-khe-da-nang/phong-tro-404-3-hung-vuong-sach-se-gia-re-id71432587",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "용다리(cầu Rồng) 근처 방 15m²",
+          "area": "Sơn Trà",
+          "type": "room",
+          "monthly": 1500000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-son-tra-da-nang/cho-thue-phong-tro-gan-cau-rong-id71417933",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "An Hải 용다리 근처 방 13m²",
+          "area": "Sơn Trà",
+          "type": "room",
+          "monthly": 2000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-son-tra-da-nang/can-cho-thue-phong-tro-gan-cau-rong-phuong-an-hai-id71432180",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "Nguyễn Chí Thanh 신축 방 16m²",
+          "area": "Hải Châu",
+          "type": "room",
+          "monthly": 3000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-hai-chau-da-nang/phong-tro-moi-xay-16m-nguyen-chi-thanh-hai-chau-da-nang-id71441021",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "Tiểu La 가구 포함 방 22m²",
+          "area": "Hải Châu",
+          "type": "room",
+          "monthly": 4000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-hai-chau-da-nang/phong-o-thoang-mat-day-du-noi-that-tieu-la-hoa-cuong-dn-id71425236",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "Nại Hiên Đông căn hộ mini 22m²",
+          "area": "Sơn Trà",
+          "type": "studio",
+          "monthly": 3900000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-son-tra-da-nang/can-ho-mini-gan-cho-nai-hien-dong-gan-song-han-thuoc-phuong-son-tra-id71433947",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "호텔식 월세 căn hộ 30m²(Hòa Minh)",
+          "area": "Liên Chiểu",
+          "type": "studio",
+          "monthly": 5500000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-lien-chieu-da-nang/can-ho-cho-thue-theo-thang-tai-da-nang-tieu-chuan-khach-san-phong-3-1-tang-3-id71430187",
+          "terms": "월 단위 임대(제목 'theo tháng')",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "Mân Thái 해변 근처 풀옵션 căn hộ 50m²",
+          "area": "Sơn Trà",
+          "type": "studio",
+          "monthly": 6000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-son-tra-da-nang/cho-thue-can-ho-full-noi-that-cao-cap-gan-bien-man-thai-id71423650",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "Hòa Xuân studio 35m²",
+          "area": "Ngũ Hành Sơn",
+          "type": "studio",
+          "monthly": 7000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-quan-ngu-hanh-son-da-nang/cho-thue-can-ho-studio-khu-vuc-hoa-xuan-ngu-hanh-son-id71447506",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-apt",
+          "check": "page"
+        },
+        {
+          "name": "Mỹ An·An Thượng studio 35m²",
+          "area": "Ngũ Hành Sơn",
+          "type": "studio",
+          "monthly": 8000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-quan-ngu-hanh-son-da-nang/can-ho-studio-hien-dai-tai-my-an-an-thuong-id71419393",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-apt",
+          "check": "page"
+        },
+        {
+          "name": "Thanh Khê 해변 전망 căn hộ 40m², 주방 분리",
+          "area": "Thanh Khê",
+          "type": "studio",
+          "monthly": 5000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-quan-thanh-khe-da-nang/trong-can-ho-mat-tien-view-bien-tt-thanh-khe-tach-bep-rieng-biet-id71437171",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-apt",
+          "check": "page"
+        }
+      ]
     },
     "nha-trang": {
       "channels": [
@@ -5212,7 +9672,201 @@
             "src": "pt123-xommoi"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Phước Long 방 20m², 7A Ngô Tất Tố",
+          "area": "Phước Long",
+          "type": "room",
+          "monthly": 2700000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-o-phuoc-long-nha-trang-khanh-hoa-2-700-000vnd-thang-nguoi-pr715727.html",
+          "terms": "보증금 200만동, 전기 4,000동/kWh, 수도+와이파이 10만/인, 밤 10시 문 닫음",
+          "date": "2026-11-06",
+          "src": "pt123-phuoclong",
+          "check": "page"
+        },
+        {
+          "name": "Xóm Mới 시장 근처 스튜디오 28m², 8A Ngô Thời Nhiệm",
+          "area": "Trung tâm",
+          "type": "studio",
+          "monthly": 4500000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-ngay-trung-tam-nha-trang-gan-cho-xom-moi-pr707795.html",
+          "terms": "보증금 1개월, 매달 지불, 계약 유연, 전기 4,500동, 수도 15만/인, 관리 20만",
+          "date": "2026-06-04",
+          "src": "pt123-xommoi",
+          "check": "page"
+        },
+        {
+          "name": "Vĩnh Thạnh 역 시장 저가 방",
+          "area": "Vĩnh Thạnh",
+          "type": "room",
+          "monthly": 1800000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-nha-trang-gia-re-pr705866.html",
+          "terms": "가구·취사 가능, 세탁기 공용",
+          "date": "2026-04-27",
+          "src": "phongtro123-nhatrang",
+          "check": "page"
+        },
+        {
+          "name": "Đoàn Kết 길 방",
+          "area": "Vĩnh Phước",
+          "type": "room",
+          "monthly": 1200000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-duong-doan-ket-nha-trang-khanh-hoa-pr674560.html",
+          "terms": "개인 화장실, 개별 계량기(본문 100만동)",
+          "date": "2026-01-26",
+          "src": "phongtro123-nhatrang",
+          "check": "page"
+        },
+        {
+          "name": "깨끗한 방, 즉시 입주",
+          "area": "TP. Nha Trang",
+          "type": "room",
+          "monthly": 2000000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/phong-tro-sach-se-thoang-mat-tien-nghi-vao-o-ngay-pr688223.html",
+          "terms": "조건 미기재",
+          "date": "2026-01-03",
+          "src": "phongtro123-nhatrang",
+          "check": "page"
+        },
+        {
+          "name": "중심가 바다 전망 방",
+          "area": "Trung tâm",
+          "type": "room",
+          "monthly": 2300000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-sieu-pham-trung-tam-view-bien-pr699037.html",
+          "terms": "조건 미기재",
+          "date": "2025-12-17",
+          "src": "phongtro123-nhatrang",
+          "check": "page"
+        },
+        {
+          "name": "Hoàng Diệu 싱글룸",
+          "area": "TP. Nha Trang",
+          "type": "room",
+          "monthly": 3800000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-tai-hoang-dieu-nha-trang-gia-phong-don-tu-3-800k-va-phong-doi-tu-4-3-trieu-den-4-6-pr694081.html",
+          "terms": "더블 430만~460만동",
+          "date": "2025-10-12",
+          "src": "phongtro123-nhatrang",
+          "check": "page"
+        },
+        {
+          "name": "해변 4성 호텔 방 월세",
+          "area": "Trần Phú",
+          "type": "room",
+          "monthly": 3600000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-khach-san-4-sao-sat-bien-gia-cuc-re-tai-nha-trang-gia-tu-3-6-trieu-pr694037.html",
+          "terms": "조건 미기재",
+          "date": "2025-10-12",
+          "src": "phongtro123-nhatrang",
+          "check": "page"
+        },
+        {
+          "name": "가족용 방",
+          "area": "TP. Nha Trang",
+          "type": "room",
+          "monthly": 1500000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-de-day-them-hoac-de-o-cho-ho-gia-dinh-co-con-nho-pr686721.html",
+          "terms": "조건 미기재",
+          "date": "2025-07-17",
+          "src": "phongtro123-nhatrang",
+          "check": "page"
+        },
+        {
+          "name": "96 Trần Phú 해변 근처 싱글룸",
+          "area": "Lộc Thọ",
+          "type": "room",
+          "monthly": 2800000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-gia-re-o-thang-duong-tran-phu-gan-bien-gan-trung-tam-gia-chi-tu-2-8-trieu-pr681103.html",
+          "terms": "보증금 200만동, 월 단위 계약 가능, 전기 4,000동, 수도 15만, 인터넷 무료",
+          "date": "2025-05-09",
+          "src": "pt123-tranphu96",
+          "check": "page"
+        },
+        {
+          "name": "저가 방 32m²",
+          "area": "TP. Nha Trang",
+          "type": "room",
+          "monthly": 800000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-gia-re-dien-tich-32m2-pr674867.html",
+          "terms": "조건 미기재",
+          "date": "2025-04-11",
+          "src": "phongtro123-nhatrang",
+          "check": "page"
+        },
+        {
+          "name": "중심가 저가 nhà trọ",
+          "area": "Trung tâm",
+          "type": "room",
+          "monthly": 2200000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-nha-tro-phong-tro-gia-re-mua-dich-khu-vuc-tp-nha-trang-pr592407.html",
+          "terms": "조건 미기재",
+          "date": "2025-03-11",
+          "src": "phongtro123-nhatrang",
+          "check": "page"
+        },
+        {
+          "name": "Phước Hạ–Phước Đồng 방",
+          "area": "Phước Đồng(외곽)",
+          "type": "room",
+          "monthly": 800000,
+          "currency": "VND",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-phuoc-ha-phuoc-dong-pr661745.html",
+          "terms": "조건 미기재",
+          "date": "2025-02-03",
+          "src": "phongtro123-nhatrang",
+          "check": "page"
+        },
+        {
+          "name": "Hoàng Hoa Thám 호텔 방 32m²(일·월 단위)",
+          "area": "Lộc Thọ",
+          "type": "room",
+          "monthly": 2800000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-tp-nha-trang-khanh-hoa/cho-thue-phong-khach-san-theo-ngay-thang-hoang-hoa-tham-id71447730",
+          "terms": "일 단위·월 단위 임대(제목)",
+          "date": "2026-12-16",
+          "src": "muaban-kh-room",
+          "check": "page"
+        },
+        {
+          "name": "남냐짱 방 30m²",
+          "area": "Phước Long",
+          "type": "room",
+          "monthly": 2800000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-tp-nha-trang-khanh-hoa/cho-thue-phong-30m2-nam-nha-trang-id71424910",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-kh-room",
+          "check": "page"
+        },
+        {
+          "name": "Lê Hồng Phong 2 발코니 스튜디오 30m²",
+          "area": "Phước Hải",
+          "type": "studio",
+          "monthly": 5000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-tp-nha-trang-khanh-hoa/chinh-chu-cho-thue-phong-studio-co-ban-cong-rieng-tai-le-hong-phong-2-id71384529",
+          "terms": "집주인 직접(chính chủ)",
+          "date": "2026-12-05",
+          "src": "muaban-kh-room",
+          "check": "page"
+        }
+      ]
     }
   },
   "countries": {

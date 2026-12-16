@@ -262,7 +262,225 @@
             "src": "ibilik-kl"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Bilik Nuri Court Apartment dkt LRT Cempaka",
+          "area": "Pandan Indah",
+          "type": "room",
+          "monthly": 250,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-nuri-court-apartment-dkt-lrt-cempaka-44449783.htm",
+          "terms": "보증금 RM100(행사가 RM50)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "153. Bilik LELAKI di Plaza Rah Kg Baru, KL & Sekitar KL",
+          "area": "Sentul",
+          "type": "room",
+          "monthly": 300,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/153-bilik-lelaki-di-plaza-rah-kg-baru-kl-sekitar-kl-106074641.htm",
+          "terms": "남성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Nice Single Room Full Furnish @ PV21 Residensi Setapak PV Wangsa Maju",
+          "area": "Setapak",
+          "type": "room",
+          "monthly": 300,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/nice-single-room-full-furnish-pv21-residensi-setapak-pv-wangsa-maju-115745110.htm",
+          "terms": "공과금은 함께 사는 사람들과 나눠 냄",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "0926BilikSewaPerempuan Wangsamaju/KL/Setapak Free Wifi Berjln kaki LRT",
+          "area": "Setapak",
+          "type": "room",
+          "monthly": 335,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/0926biliksewaperempuan-wangsamaju-kl-setapak-free-wifi-berjln-kaki-lrt-115917115.htm",
+          "terms": "보증금 1개월 + 선불 1개월 + 계약서 RM120. 여성 전용",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "LRT🚉 Wangsa Maju, Setapak Central PV128, Jln Genting Kelang, TARUMT✴️",
+          "area": "Setapak",
+          "type": "room",
+          "monthly": 380,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/lrt-wangsa-maju-setapak-central-pv128-jln-genting-kelang-tarumt-112964766.htm",
+          "terms": "월세에 공과금·와이파이 포함",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Bilik sewa murah utk perempuan sahaja",
+          "area": "Segambut",
+          "type": "room",
+          "monthly": 450,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-sewa-murah-utk-perempuan-sahaja-116547526.htm",
+          "terms": "전기·수도 별도(나눠 냄), 보증금 RM450(1개월). 여성 전용",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "female perempuan sj seorg kl kepong mrt2 airocn wifi",
+          "area": "Kepong",
+          "type": "room",
+          "monthly": 471,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/female-perempuan-sj-seorg-kl-kepong-mrt2-airocn-wifi-116546464.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Room Rental Women (Bayu Tasik Condominium) Bdr Sri Permaisuri Cheras",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 500,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/room-rental-women-bayu-tasik-condominium-bdr-sri-permaisuri-cheras-115477034.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Single Room for FEMALE @ Connaught Avenue | MRT Taman Connaught",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 550,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/single-room-for-female-connaught-avenue-mrt-taman-connaught-116320214.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "8km to HKL Bilik sewa perempuan PV3 Condo fully furnished",
+          "area": "Wangsa Maju",
+          "type": "room",
+          "monthly": 550,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/8km-to-hkl-bilik-sewa-perempuan-pv3-condo-fully-furnished-116527971.htm",
+          "terms": "최소 10개월, 보증금 1개월 + 선불 1개월, 공과금 균등 분담. 여성 전용",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "BILIK SINGLE UNTUK WANITA di CHERAS - Kemasukan SEGERA",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 580,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-single-untuk-wanita-di-cheras-kemasukan-segera-115303581.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "MEDIUM ROOM FOR RENT –LAVISTA CONDO, PUCHONG JAYA (Immediate Move-In)",
+          "area": "Puchong",
+          "type": "room",
+          "monthly": 600,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/medium-room-for-rent-lavista-condo-puchong-jaya-immediate-move-in-116546444.htm",
+          "terms": "보증금 1개월, 공과금·와이파이 포함",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Low Deposit Move In Book Now Near Mrt M Vertica Furnished Utilities",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 650,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/low-deposit-move-in-book-now-near-mrt-m-vertica-furnished-utilities-116546985.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Room The Annex Taman Connaught Cheras MRT Taman Connaught",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 650,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/room-the-annex-taman-connaught-cheras-mrt-taman-connaught-110439311.htm",
+          "terms": "공과금 포함(에어컨 전기는 별도 kWh당 0.70), 보증금 1개월, 열쇠·카드 보증금 150",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Master & Medium Room @ Seri Maya Setiawangsa walk to LRT Setiawangsa",
+          "area": "Setiawangsa",
+          "type": "room",
+          "monthly": 700,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/master-medium-room-seri-maya-setiawangsa-walk-to-lrt-setiawangsa-111780988.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Cheras Near Mrt Bandar Tun Hussein Onn Netizen Cheras Junior Book Now",
+          "area": "Cheras",
+          "type": "room",
+          "monthly": 750,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/cheras-near-mrt-bandar-tun-hussein-onn-netizen-cheras-junior-book-now-116546997.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Medium Room @ M ASTRA Setapak 2 mins walk to Bus stop to LRT",
+          "area": "Setapak",
+          "type": "room",
+          "monthly": 800,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/medium-room-m-astra-setapak-2-mins-walk-to-bus-stop-to-lrt-115228435.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Master Room for Rent @ LaVista Condo, Puchong Jaya (Immediate Move-In)",
+          "area": "Puchong",
+          "type": "room",
+          "monthly": 850,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/master-room-for-rent-lavista-condo-puchong-jaya-immediate-move-in-116546441.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-kl-rooms",
+          "check": "page"
+        }
+      ]
     },
     "penang": {
       "localRent": {
@@ -455,7 +673,225 @@
             "src": "mudah-pg-rooms"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "mencari penyewa wanita",
+          "area": "Gelugor",
+          "type": "room",
+          "monthly": 270,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/mencari-penyewa-wanita-116525114.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Sungai Ara Idaman Selasih Single Room for Rent",
+          "area": "Sungai Ara",
+          "type": "room",
+          "monthly": 350,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/sungai-ara-idaman-selasih-single-room-for-rent-116274672.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "The Rise, Georgetown",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 350,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/the-rise-georgetown-116539040.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "BJ Court corner unit room",
+          "area": "Bayan Baru",
+          "type": "room",
+          "monthly": 350,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bj-court-corner-unit-room-116530886.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Partially Furnished Penang Bayan Lepas Room For Rent",
+          "area": "Bayan Lepas",
+          "type": "room",
+          "monthly": 380,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/partially-furnished-penang-bayan-lepas-room-for-rent-115761143.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Bilik Non Sharing",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 400,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-non-sharing-116537114.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Bilik single perempuan sahaja",
+          "area": "Bayan Lepas",
+          "type": "room",
+          "monthly": 430,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-single-perempuan-sahaja-116540910.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Cheapest non sharing room in penang island",
+          "area": "Bayan Baru",
+          "type": "room",
+          "monthly": 450,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/cheapest-non-sharing-room-in-penang-island-116534534.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Middle room Nearest USM Gelugor Queen sbay Bayan Lepas",
+          "area": "Gelugor",
+          "type": "room",
+          "monthly": 450,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/middle-room-nearest-usm-gelugor-queen-sbay-bayan-lepas-116525442.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Sri wangsa 1",
+          "area": "Jelutong",
+          "type": "room",
+          "monthly": 480,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/sri-wangsa-1-116546195.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Room for rent",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 480,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/room-for-rent-seberang-jaya-near-lotus-sunway-carnival-116546037.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Cheapest Imperial Grande Penang Near Golden Triangle Room For Rent",
+          "area": "Sungai Ara",
+          "type": "room",
+          "monthly": 490,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/cheapest-imperial-grande-penang-near-golden-triangle-room-for-rent-116322032.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Small Room Jelutong USM Penang",
+          "area": "Jelutong",
+          "type": "room",
+          "monthly": 490,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/small-room-jelutong-usm-penang-115484426.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "bilik untuk disewa di Georgetown 200 sqf",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 500,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/bilik-untuk-disewa-di-georgetown-200-sqf-116528952.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Middle Room at Tree Sparina @ Ideal Vision Park, Bayan Lepas",
+          "area": "Bayan Lepas",
+          "type": "room",
+          "monthly": 500,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/middle-room-at-tree-sparina-ideal-vision-park-bayan-lepas-116528813.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-14",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "The Rise Collection 3 Room for rent Georgetown",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 550,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/the-rise-collection-3-room-for-rent-georgetown-116543421.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Room For Rent (Female Only) Georgetown Penang",
+          "area": "Georgetown",
+          "type": "room",
+          "monthly": 550,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/room-for-rent-female-only-georgetown-penang-116543310.htm",
+          "terms": "여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-16",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        },
+        {
+          "name": "Cozy Single Room at Tg Tokong near 🔥Gurney 🔥Straits Quay 🔥Adventist",
+          "area": "Tanjong Tokong",
+          "type": "room",
+          "monthly": 550,
+          "currency": "MYR",
+          "url": "https://www.mudah.my/cozy-single-room-at-tg-tokong-near-gurney-straits-quay-adventist-116537963.htm",
+          "terms": "보증금·최소 기간은 목록에 없음(광고 본문 확인 필요)",
+          "date": "2026-12-15",
+          "src": "mudah-pg-rooms",
+          "check": "page"
+        }
+      ]
     }
   },
   "country": {

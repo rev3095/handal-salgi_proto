@@ -422,7 +422,141 @@
             "src": "phrentals-iloilo"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "에어컨 방 (2인)",
+          "area": "Sambag, Jaro",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/aircon-room-for-rent-697454e7b0a4406540077f6a",
+          "terms": "미표시",
+          "date": "2026-01-24",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오형 방 (2인)",
+          "area": "Compania Norte, Molo",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/room-for-rent-697453187689979ad50769d6",
+          "terms": "Wi-Fi, 개인 화장실, 전기 개별 계량, 침대",
+          "date": "2026-01-24",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "TERRY's Place 새 방",
+          "area": "Pavia (Robinsons 걸어서)",
+          "type": "room",
+          "monthly": 3750,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/rooms-for-rent-near-robinsons-pavia-685dffc04495ffa284081e26",
+          "terms": "물 무료, 전기 개별 계량",
+          "date": "2025-06-27",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "에어컨 방 (개인 화장실)",
+          "area": "Yulo Drive, Arevalo",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/room-for-rent-67820a5861ea6071910297c6",
+          "terms": "물 무료, 전기 개별 계량",
+          "date": "2025-01-11",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오 20㎡ (가구 없음)",
+          "area": "Ticud, La Paz",
+          "type": "studio",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/apartment-for-rent-673c02507208aeb10e0a626c",
+          "terms": "최소 1년, 선불 1 + 보증금 1, 1BR은 ₱7,000",
+          "date": "2024-11-19",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "방 (2인, 화장실·주방 공용)",
+          "area": "일로일로시",
+          "type": "room",
+          "monthly": 3500,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/1-bed-1-bath-room-only-66ecdc5770507d9d450f484f",
+          "terms": "전기 ₱15/kWh, 펌프비 ₱200",
+          "date": "2024-09-20",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오형 하숙",
+          "area": "Anilao, Pavia",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/studio-type-room-for-rent-anilao-pavia-667633eca85463239b06c4cb",
+          "terms": "침대·개인 욕실, 2인용",
+          "date": "2024-06-22",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "에어컨 방 (개인 화장실)",
+          "area": "Mandurriao (Megaworld 근처)",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/ac-room-for-rent-66383a78e358f259150028c7",
+          "terms": "보증금 1개월",
+          "date": "2024-05-06",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "방 (1~3인)",
+          "area": "NHA, Mandurriao",
+          "type": "room",
+          "monthly": 4000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/affordable-rooms-for-rent-6638359d8c4e3a98b30682be",
+          "terms": "물·인터넷 포함, 전기 개별 계량",
+          "date": "2024-05-06",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "House for rent (Pavia)",
+          "area": "Pavia, Iloilo",
+          "type": "house",
+          "monthly": 7000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/house-for-rent-68689e6f6fcfd243cb0e52ef",
+          "terms": "선불 1개월 + 보증금 1개월",
+          "date": "2025-07-05",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        },
+        {
+          "name": "House for rent (Lumina, Oton)",
+          "area": "Abilay Norte, Oton (시 경계 밖)",
+          "type": "house",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/house-for-rent-6892bf781092b7d7ae0025e5",
+          "terms": "미표시",
+          "date": "2025-08-06",
+          "src": "phrentals-iloilo",
+          "check": "page"
+        }
+      ]
     },
     "bacolod": {
       "localRent": {
@@ -632,7 +766,129 @@
             "src": "phrentals-bacolod"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "개인 방 (개인 화장실, 반가구)",
+          "area": "Villamonte",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/room-for-rent-69796eea6674ac62fc0d3fdc",
+          "terms": "공과금·Wi-Fi 별도, 장기",
+          "date": "2026-01-28",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "Minguez Residences 스튜디오",
+          "area": "Sum-ag",
+          "type": "studio",
+          "monthly": 7000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/apartment-for-rent-68ae69d8a076fd2cfd0c4416",
+          "terms": "최소 6개월~1년, 광랜 무제한, 전기·수도 개별 계량",
+          "date": "2025-08-27",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "새 2BR 집 (물 포함)",
+          "area": "Cabug",
+          "type": "house",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/house-for-rent-6892c4d2ae7b452ef20dcb0a",
+          "terms": "선불 1 + 보증금 1, 장기만",
+          "date": "2025-08-06",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오 (가구 없음)",
+          "area": "Mansilingan (Panaad 근처)",
+          "type": "studio",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/studio-type-apartment-67c50ffe9ce0823caf0b9799",
+          "terms": "선불 1 + 보증금 1, 최소 6개월",
+          "date": "2025-03-03",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "1BR 집 (주방)",
+          "area": "바콜로드",
+          "type": "condo",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/house-for-rent-67c516459c6205f1ba0ab6d8",
+          "terms": "미표시",
+          "date": "2025-03-03",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "2BR 집",
+          "area": "Mandalagan",
+          "type": "house",
+          "monthly": 11000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/house-for-rent-679083ee7c5b2c47fd04b02e",
+          "terms": "미표시",
+          "date": "2025-01-22",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "2BR 아파트 (에어컨, 경비)",
+          "area": "Lacson Extension",
+          "type": "house",
+          "monthly": 16800,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/apartment-for-lease-at-lacson-extension-bc-670c88e30cf65d0dc404d1f8",
+          "terms": "최소 1년, 보증금 2 + 선불 1",
+          "date": "2024-10-14",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "1BR 집",
+          "area": "Regent Pearl, Alijis",
+          "type": "condo",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/1-bed-1-bath-house-6676344b4452ffc01d0cc0cd",
+          "terms": "최소 1년, 선불 1 + 보증금 2 + 후일자 수표",
+          "date": "2024-06-22",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오 22㎡",
+          "area": "Regent Pearl, Alijis",
+          "type": "studio",
+          "monthly": 6500,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/1-rental-unit-available-6663bd012cd5b0354e0881c6",
+          "terms": "개인 화장실·간이주방",
+          "date": "2024-06-08",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        },
+        {
+          "name": "스튜디오 (주방, 전기 개별 계량)",
+          "area": "바콜로드",
+          "type": "studio",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://ph.rentals/properties/apartment-for-rent-6663b974572997fb840d553d",
+          "terms": "선불 1 + 보증금 1",
+          "date": "2024-06-08",
+          "src": "phrentals-bacolod",
+          "check": "page"
+        }
+      ]
     }
   },
   "country": {

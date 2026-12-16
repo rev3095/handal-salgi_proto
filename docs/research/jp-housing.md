@@ -477,3 +477,119 @@
 | 那覇 | FIT365 那覇新都心 | 3,278円(税込, 2025-12 캠페인가) | — | https://fit365.jp/wp/wp-content/uploads/sites/138/2025/12/【チラシ】那覇新都心-1208-1215.pdf | 검색 결과 요약에서만 봄 |
 | 공통 | chocoZAP(チョコザップ) | **3,278円**(税込, 2,980円+税) | — | https://chocozap.jp/ | 페이지 열어 확인 (삿포로·나하 지점 유무는 미확인) |
 | 那覇 | 那覇市 奥武山 トレーニング室(시 체육협회 관리) | 미확인 | 미확인 | 那覇市 자료(검색) | 못 찾음 |
+
+---
+
+## 매물 목록 (앱 '매물 둘러보기'용)
+
+- 출처: グッドマンスリー 구별 목록(먼슬리, 30일 총액 계산)과 ジモティー シェアハウス 목록(표시 월세). 모두 페이지 열어 확인. 게시일이 페이지에 없어 `date`는 수집일 2026-12-10. Airbnb 등 대형 예약 사이트는 넣지 않음.
+
+
+### fukuoka (14건, 20,000~141,900円)
+
+| 이름 | 지역 | 유형 | 월(円) | 주소 |
+|---|---|---|---|---|
+| 朝日プラザ博多3 | 福岡県福岡市博多区博多駅東１丁目5-10 | studio | 93,300 | https://www.good-monthly.com/detail/?bukken_no=64247 |
+| 博多座・天神 フォレストテラス博多 サンパレス・マリンメッセ | 福岡県福岡市博多区神屋町3-3 | studio | 107,550 | https://www.good-monthly.com/detail/?bukken_no=63073 |
+| さくらす博多駅22 | 福岡県福岡市博多区博多駅東２丁目18-20 | studio | 114,900 | https://www.good-monthly.com/detail/?bukken_no=69419 |
+| NA博多北 ８F  NET無料  禁煙 | 福岡県福岡市博多区堅粕５丁目6-21 | studio | 117,900 | https://www.good-monthly.com/detail/?bukken_no=60571 |
+| さくらす大橋17 | 福岡県福岡市南区折立町6-8 | studio | 123,900 | https://www.good-monthly.com/detail/?bukken_no=243407 |
+| 最安値宣言・プライス保証 地下鉄天神南駅・福岡大丸まで徒歩８ | 福岡県福岡市中央区春吉２丁目9-25 | studio | 125,200 | https://www.good-monthly.com/detail/?bukken_no=53697 |
+| さくらす千代県庁口18 | 福岡県福岡市博多区千代４丁目6-6 | studio | 129,900 | https://www.good-monthly.com/detail/?bukken_no=255773 |
+| モントーレ天神 A  禁煙 | 福岡県福岡市中央区春吉２丁目10-6 | studio | 132,900 | https://www.good-monthly.com/detail/?bukken_no=51326 |
+| さくらす大橋8 | 福岡県福岡市南区塩原３丁目14-29 | studio | 132,900 | https://www.good-monthly.com/detail/?bukken_no=244157 |
+| さくらす博多駅33 | 福岡県福岡市博多区博多駅前４丁目28-1 | studio | 141,900 | https://www.good-monthly.com/detail/?bukken_no=185549 |
+| 【審査なし】家賃2万円のドミトリー募集！家具家電・消耗品補充 | 福岡市 香椎駅 | share | 20,000 | https://jmty.jp/fukuoka/est-sha/article-1t92c8 |
+| 【外国籍歓迎（日本語日常会話レベル）/管理会社審査ありで安心 | 福岡市 香椎駅 | share | 40,000 | https://jmty.jp/fukuoka/est-sha/article-1rolwp |
+| 【11月1日空室予定 1部屋のみのご案内】 | 福岡市 七隈駅 | share | 28,000 | https://jmty.jp/fukuoka/est-sha/article-2edjs |
+| 生活保護可 入居者様の手出しが0円！！どんな方でも100％審 | 福岡市 大橋駅 | share | 36,000 | https://jmty.jp/fukuoka/est-sha/article-oiat3 |
+
+### osaka (20건, 25,000~190,300円)
+
+| 이름 | 지역 | 유형 | 월(円) | 주소 |
+|---|---|---|---|---|
+| Special Sale 実施中  天王寺駅徒歩8分 11階 | 大阪府大阪市天王寺区大道３丁目6-8 | studio | 82,450 | https://www.good-monthly.com/detail/?bukken_no=310047 |
+| Wi-Fi無料SステイPS上町台クレストバストイレ別・オート | 大阪府大阪市天王寺区上汐３丁目6-6 | studio | 87,900 | https://www.good-monthly.com/detail/?bukken_no=162842 |
+| 年末大感謝セール開催中 賃料・清掃費・寝具代がお得 エイペッ | 大阪府大阪市中央区内淡路町３丁目1-1 | studio | 92,200 | https://www.good-monthly.com/detail/?bukken_no=240301 |
+| 谷町四丁目駅徒歩6分23超ネット無料の快適1R レジュールア | 大阪府大阪市中央区南新町２丁目3-16 | studio | 101,200 | https://www.good-monthly.com/detail/?bukken_no=166671 |
+| ワールドマンスリーなんばパークス・フロント（禁煙） | 大阪府大阪市浪速区難波中２丁目7-19 | studio | 108,600 | https://www.good-monthly.com/detail/?bukken_no=171483 |
+| フリーステイ難波 なんば駅 徒歩１分 | 大阪府大阪市浪速区元町１丁目2-5 | studio | 120,400 | https://www.good-monthly.com/detail/?bukken_no=174391 |
+| BraTTo難波SOUTH防犯面に配慮した安心の住環境大国町 | 大阪府大阪市浪速区敷津東１丁目4-3 | studio | 129,000 | https://www.good-monthly.com/detail/?bukken_no=158899 |
+| BraTTo堺筋本町フィリア堺筋本町駅まで5分家具家電付きす | 大阪府大阪市中央区本町橋5-10 | studio | 132,000 | https://www.good-monthly.com/detail/?bukken_no=162408 |
+| BraTTo天満東Ⅱ防犯面に配慮した安心の住環境駅まで徒歩7 | 大阪府大阪市北区松ケ枝町3-2 | studio | 150,000 | https://www.good-monthly.com/detail/?bukken_no=162380 |
+| リブラブ新大阪11K | 大阪府大阪市淀川区宮原１丁目17-30 | studio | 190,300 | https://www.good-monthly.com/detail/?bukken_no=163412 |
+| 【大人気】【1月から1部屋空きます】本町シェアハウス (本町 | 大阪市 本町駅 | share | 40,000 | https://jmty.jp/osaka/est-sha/article-e02vj |
+| 家賃1ヶ月分無料♪梅田から10分・京橋まで5分♪ 京阪線「関 | 大阪市 関目駅 | share | 34,000 | https://jmty.jp/osaka/est-sha/article-1ctzh8 |
+| 🏡【社会人向け】家賃2.5万円＋光熱費込✨静かなシェアハウス | 大阪市 岸里玉出駅 | share | 25,000 | https://jmty.jp/osaka/est-sha/article-1hop1k |
+| 天六シェアハウス | 大阪市 天神橋筋六丁目駅 | share | 27,600 | https://jmty.jp/osaka/est-sha/article-8llol |
+| 梅田まで電車で3駅8分！ | 大阪市 崇禅寺駅 | share | 25,000 | https://jmty.jp/osaka/est-sha/article-1ca3vg |
+| 😊家具付き賃貸アパートで家賃35,000円！！ロケーションも | 大阪市 松屋町駅 | share | 35,000 | https://jmty.jp/osaka/est-sha/article-jm9ph |
+| 【外国人歓迎】家賃25000+共益費✨保証人不要・即入居OK | 大阪市 岸里玉出駅 | share | 25,000 | https://jmty.jp/osaka/est-sha/article-1hkon2 |
+| ⭐️✳️🌟天王寺徒歩圏 女性専用シェアハウス 家賃3.3万円 | 大阪市 桃谷駅 | share | 33,000 | https://jmty.jp/osaka/est-sha/article-9fzzk |
+| 大阪梅田駅まで徒歩10分・異文化シェアハウス・入居者厳選・布 | 大阪市 大阪駅 | share | 50,000 | https://jmty.jp/osaka/est-sha/article-rdcdk |
+| 梅田駅まで計10分★1部屋空きます★個室シェアハウス🏠 | 大阪市 三国駅 | share | 35,000 | https://jmty.jp/osaka/est-sha/article-rxr8x |
+
+### sapporo (13건, 30,000~130,000円)
+
+| 이름 | 지역 | 유형 | 월(円) | 주소 |
+|---|---|---|---|---|
+| POROKARI北18条駅A北大すぐ近くネット無料 | 北海道札幌市北区北１８条西６丁目 | studio | 84,700 | https://www.good-monthly.com/detail/?bukken_no=147914 |
+| ノースステイ札幌北（無料WIFI）Dタイプ | 北海道札幌市北区新川２条２丁目10-18 | studio | 104,500 | https://www.good-monthly.com/detail/?bukken_no=125983 |
+| POROKARI北20条Aエアコンネット無料 | 北海道札幌市北区北２１条西７丁目 | studio | 106,000 | https://www.good-monthly.com/detail/?bukken_no=292775 |
+| 北区・さっぽろ駅まで地下鉄で3分最寄駅まで徒歩4分通勤・通学 | 北海道札幌市北区北１５条西４丁目1-30 | studio | 112,300 | https://www.good-monthly.com/detail/?bukken_no=323593 |
+| ノースステイN13無料Wi-Fi設置北海道大学近くツイン | 北海道札幌市北区北１３条西３丁目2-1 | studio | 118,500 | https://www.good-monthly.com/detail/?bukken_no=134950 |
+| 駅近好立地大通駅まで1駅Wi-Fi無料エアコンエレベーターC | 北海道札幌市中央区南１条西１４丁目1-230 | studio | 121,300 | https://www.good-monthly.com/detail/?bukken_no=319240 |
+| 北区ペット可南北線北34条まで徒歩3分中心部までのアクセスも | 北海道札幌市北区北３２条西４丁目1-10 | studio | 121,300 | https://www.good-monthly.com/detail/?bukken_no=164131 |
+| 駅近南北線北18条駅迄徒歩5分 ネット無料C73 307 | 北海道札幌市北区北１５条西４丁目1-1 | studio | 124,300 | https://www.good-monthly.com/detail/?bukken_no=323591 |
+| POROKARI札幌医科大学病院J西18丁目駅徒歩2分エアコ | 北海道札幌市中央区大通西１６丁目 | studio | 127,000 | https://www.good-monthly.com/detail/?bukken_no=326733 |
+| POROKARIバスセンター前Dすすきの・大通徒歩圏内エアコ | 北海道札幌市中央区南３条東４丁目 | studio | 130,000 | https://www.good-monthly.com/detail/?bukken_no=159544 |
+| 🌸🌸 【1枠空き出ました】狸小路から徒歩1分 女性専用シェア | 札幌市 バスセンター前駅 | share | 30,000 | https://jmty.jp/hokkaido/est-sha/article-1q5liw |
+| 独立したい方ネイルサロン一角シェア | 札幌市 麻生駅 | share | 60,000 | https://jmty.jp/hokkaido/est-sha/article-1rs5mj |
+| 短期可能！敷金礼金0円ＪＲ八軒駅から徒歩10分ー短期住可能 | 札幌市 八軒駅 | share | 35,000 | https://jmty.jp/hokkaido/est-sha/article-1q6563 |
+
+### naha (17건, 20,000~203,000円)
+
+| 이름 | 지역 | 유형 | 월(円) | 주소 |
+|---|---|---|---|---|
+| Wi-Fi無料・シャワートイレ付き・モノレール牧志駅から徒歩 | 沖縄県那覇市安里１丁目8-24 | studio | 121,500 | https://www.good-monthly.com/detail/?bukken_no=150263 |
+| 県庁前駅から10分・国際通りや商業施設が近くお出かけ便利 | 沖縄県那覇市泉崎２丁目2-5 | studio | 166,800 | https://www.good-monthly.com/detail/?bukken_no=315588 |
+| 那覇市中心部・マンスリーマンション・Wi-Fi無料・コンビニ | 沖縄県那覇市前島３丁目22-2 | studio | 166,800 | https://www.good-monthly.com/detail/?bukken_no=176843 |
+| 県庁前駅から10分・国際通りや商業施設が近くお出かけ便利 | 沖縄県那覇市泉崎２丁目2-5 | studio | 166,800 | https://www.good-monthly.com/detail/?bukken_no=180237 |
+| ゆいレール安里駅まで徒歩5分・ゆいレールおもろまち駅まで徒歩 | 沖縄県那覇市安里３丁目4-17 | studio | 203,000 | https://www.good-monthly.com/detail/?bukken_no=176791 |
+| マンスリーリブマックスおもろまち駅西アメニティスマートシリー | 沖縄県那覇市安里110-9 | studio | 84,000 | https://www.good-monthly.com/detail/?bukken_no=169069 |
+| マンスリーリブマックス那覇安謝アクシスコートエクセレントシリ | 沖縄県那覇市安謝215 | studio | 159,000 | https://www.good-monthly.com/detail/?bukken_no=157400 |
+| マンスリーリブマックス那覇松山ウッドサイド | 沖縄県那覇市松山１丁目12-18 | studio | 168,000 | https://www.good-monthly.com/detail/?bukken_no=180334 |
+| マンスリーリブマックス那覇国際通南グランデコートエクセレント | 沖縄県那覇市松尾１丁目17-15 | studio | 174,000 | https://www.good-monthly.com/detail/?bukken_no=161092 |
+| マンスリーリブマックス沖縄県庁前レジデンス33平米エクセレン | 沖縄県那覇市久茂地３丁目16-19 | studio | 174,000 | https://www.good-monthly.com/detail/?bukken_no=49279 |
+| ■那覇■学生向け◆ﾓﾉﾚｰﾙ駅徒歩1分！20000円〜/月！ | 那覇市 儀保駅 | share | 20,000 | https://jmty.jp/okinawa/est-sha/article-nhk9l |
+| 那覇市三原/女性専用シェアハウス/一戸建て/安里駅徒歩12分 | 那覇市 安里駅 | share | 35,000 | https://jmty.jp/okinawa/est-sha/article-1935ys |
+| ■ﾓﾉﾚｰﾙ安里駅徒歩5分！◆国際通り徒歩10分！◆学生向け | 那覇市 安里駅 | share | 28,000 | https://jmty.jp/okinawa/est-sha/article-1h9r63 |
+| 那覇識名シェアハウス入居者募集 | 那覇市 | share | 35,000 | https://jmty.jp/okinawa/est-sha/article-1j3pw1 |
+| 那覇市内✨長期滞在可✨家具家電Wi-Fi完備✨個室完備で長期 | 那覇市 | share | 42,000 | https://jmty.jp/okinawa/est-sha/article-1aexq0 |
+| 那覇の中心でアクセス抜群✨全国から集まる仲間と楽しいシェアハ | 那覇市 県庁前駅 | share | 32,000 | https://jmty.jp/okinawa/est-sha/article-1857uz |
+| ☆2021年2月完成女性専用新築シェアハウス☆ | 那覇市 牧志駅 | share | 35,000 | https://jmty.jp/okinawa/est-sha/article-nfgea |
+
+### tokyo (20건, 25,000~160,990円)
+
+| 이름 | 지역 | 유형 | 월(円) | 주소 |
+|---|---|---|---|---|
+| ゲストハウス新都心渋谷笹塚男性専用 寝具・キッチン用品代込 | 東京都渋谷区笹塚１丁目53-1 | studio | 68,650 | https://www.good-monthly.com/detail/?bukken_no=30735 |
+| ONLY足立2ペット可在宅・リモートワークに最適つくばエクス | 東京都足立区一ツ家３丁目5-13 | studio | 80,650 | https://www.good-monthly.com/detail/?bukken_no=143901 |
+| ONLY足立3ペット可最上階角部屋 高野駅西日暮里駅7分日暮 | 東京都足立区興野２丁目25-12 | studio | 80,650 | https://www.good-monthly.com/detail/?bukken_no=169300 |
+| 12月22日より入居可厚さ25超高密度ポケットコイルマットレ | 東京都渋谷区上原１丁目39-9 | studio | 125,900 | https://www.good-monthly.com/detail/?bukken_no=292165 |
+| 2027218入居可厚さ20超高密度ポケットコイルマットレス | 東京都板橋区舟渡２丁目13-14 | studio | 128,900 | https://www.good-monthly.com/detail/?bukken_no=266190 |
+| BraTTo武蔵関アルモ武蔵関駅まで3分家具家電付きすぐに暮 | 東京都練馬区関町東１丁目2-12-3 | studio | 138,000 | https://www.good-monthly.com/detail/?bukken_no=185453 |
+| マンスリーステージ浅草２ | 東京都台東区千束３丁目8-11 | studio | 139,500 | https://www.good-monthly.com/detail/?bukken_no=58676 |
+| BraTTo都立家政EAST都立家政駅徒歩10分家具家電付き | 東京都練馬区中村南１丁目5-8 | studio | 147,000 | https://www.good-monthly.com/detail/?bukken_no=174220 |
+| BraTTo綾瀬ステーションフロント家具家電付き設備良好綾瀬 | 東京都葛飾区堀切７丁目32-4 | studio | 154,500 | https://www.good-monthly.com/detail/?bukken_no=185581 |
+| ワールドポテンシャル北綾瀬Wi-Fi無料家具家電付き | 東京都足立区大谷田３丁目4-26 | studio | 160,990 | https://www.good-monthly.com/detail/?bukken_no=183407 |
+| ♪敷金礼金0円♪女性限定シェアハウス 平和台・東武練馬2駅利 | 練馬区 東武練馬駅 | share | 50,000 | https://jmty.jp/tokyo/est-sha/article-18h3c9 |
+| 北区 シェアハウス 王子駅 シェアハウス 王子シェアルーム王 | 北区 王子駅 | share | 43,000 | https://jmty.jp/tokyo/est-sha/article-1q2z1g |
+| 【3ヶ月限定キャンペーン】品川・新馬場駅徒歩2分｜最初の3ヶ | 品川区 新馬場駅 | share | 60,000 | https://jmty.jp/tokyo/est-sha/article-1tsd4s |
+| 🎀新宿まで33分🎀全室鍵付き個室・WIFI完備📶女性専用シェ | 新宿区 | share | 39,000 | https://jmty.jp/tokyo/est-sha/article-1tsbap |
+| 個室シェアハウス 竹ノ塚駅徒歩6分●ルームシェア●北千住まで | 足立区 | share | 25,000 | https://jmty.jp/tokyo/est-sha/article-13rpdt |
+| ❣️半個室、ドミトリー 三ノ輪駅(日比谷線)🚶‍♀️徒歩3分 | 荒川区 三ノ輪橋駅 | share | 32,500 | https://jmty.jp/tokyo/est-sha/article-1pgten |
+| 港区(麻布十番駅)個室🙋‍♀️1万円のみ初期費用の手続金。個 | 港区 麻布十番駅 | share | 39,500 | https://jmty.jp/tokyo/est-sha/article-1lsizv |
+| 24h楽器演奏可!プライベート防音室完備シェアハウス | 足立区 青井駅 | share | 62,000 | https://jmty.jp/tokyo/est-sha/article-12e7p0 |
+| 現在1部屋空室予定（12/20空室予定）あり！ラフェスタ中十 | 北区 十条駅 | share | 52,000 | https://jmty.jp/tokyo/est-sha/article-u85g |
+| 現在、女性部屋に空室予定（12月31日空室予定）あり！安くて | 北区 王子駅 | share | 37,000 | https://jmty.jp/tokyo/est-sha/article-qxk4 |

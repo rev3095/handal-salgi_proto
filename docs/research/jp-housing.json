@@ -275,7 +275,177 @@
             "src": "jmty-share"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "朝日プラザ博多3",
+          "area": "福岡県福岡市博多区博多駅東１丁目5-10",
+          "type": "studio",
+          "monthly": 93300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=64247",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1900円/日+光熱費880円/日+清掃費9900円. 敷金·礼金 없음. 1K 16.8m². 운영: イエステーション・フラックスコーポレーション（株）",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "博多座・天神 フォレストテラス博多 サンパレス・マリンメッセ",
+          "area": "福岡県福岡市博多区神屋町3-3",
+          "type": "studio",
+          "monthly": 107550,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=63073",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2375円/日+光熱費880円/日+清掃費9900円. 敷金·礼金 없음. 1K 18m². 운영: イエステーション・フラックスコーポレーション（株）",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "さくらす博多駅22",
+          "area": "福岡県福岡市博多区博多駅東２丁目18-20",
+          "type": "studio",
+          "monthly": 114900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=69419",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 16.23m². 운영: サッとくらせる♪さくらす さくらリアルティ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "NA博多北 ８F  NET無料  禁煙",
+          "area": "福岡県福岡市博多区堅粕５丁目6-21",
+          "type": "studio",
+          "monthly": 117900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=60571",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 19m². 운영: センチュリー２１ 福岡住販売(株)",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "さくらす大橋17",
+          "area": "福岡県福岡市南区折立町6-8",
+          "type": "studio",
+          "monthly": 123900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=243407",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2700円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 27.51m². 운영: サッとくらせる♪さくらす さくらリアルティ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "最安値宣言・プライス保証 地下鉄天神南駅・福岡大丸まで徒歩８分 アライドワン天神",
+          "area": "福岡県福岡市中央区春吉２丁目9-25",
+          "type": "studio",
+          "monthly": 125200,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=53697",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費8800円. 敷金·礼金 없음. 1R 16.61m². 운영: 株式会社アライドワン",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "さくらす千代県庁口18",
+          "area": "福岡県福岡市博多区千代４丁目6-6",
+          "type": "studio",
+          "monthly": 129900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=255773",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2900円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 20.44m². 운영: サッとくらせる♪さくらす さくらリアルティ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "モントーレ天神 A  禁煙",
+          "area": "福岡県福岡市中央区春吉２丁目10-6",
+          "type": "studio",
+          "monthly": 132900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=51326",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1R 19.72m². 운영: センチュリー２１ 福岡住販売(株)",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "さくらす大橋8",
+          "area": "福岡県福岡市南区塩原３丁目14-29",
+          "type": "studio",
+          "monthly": 132900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=244157",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1R 22.20m². 운영: サッとくらせる♪さくらす さくらリアルティ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "さくらす博多駅33",
+          "area": "福岡県福岡市博多区博多駅前４丁目28-1",
+          "type": "studio",
+          "monthly": 141900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=185549",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3300円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 21.21m². 운영: サッとくらせる♪さくらす さくらリアルティ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "【審査なし】家賃2万円のドミトリー募集！家具家電・消耗品補充あり...",
+          "area": "福岡市 香椎駅",
+          "type": "share",
+          "monthly": 20000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/fukuoka/est-sha/article-1t92c8",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "【外国籍歓迎（日本語日常会話レベル）/管理会社審査ありで安心】広...",
+          "area": "福岡市 香椎駅",
+          "type": "share",
+          "monthly": 40000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/fukuoka/est-sha/article-1rolwp",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "【11月1日空室予定 1部屋のみのご案内】",
+          "area": "福岡市 七隈駅",
+          "type": "share",
+          "monthly": 28000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/fukuoka/est-sha/article-2edjs",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "生活保護可 入居者様の手出しが0円！！どんな方でも100％審査通...",
+          "area": "福岡市 大橋駅",
+          "type": "share",
+          "monthly": 36000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/fukuoka/est-sha/article-oiat3",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        }
+      ]
     },
     "osaka": {
       "localRent": {
@@ -436,7 +606,249 @@
             "src": "jmty-share"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Special Sale 実施中  天王寺駅徒歩8分 11階の快適1K ASmo",
+          "area": "大阪府大阪市天王寺区大道３丁目6-8",
+          "type": "studio",
+          "monthly": 82450,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=310047",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1575円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1K 21.37m². 운영: 株式会社ASVER RESIDENTIAL",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "Wi-Fi無料SステイPS上町台クレストバストイレ別・オートロック・独立洗面台・",
+          "area": "大阪府大阪市天王寺区上汐３丁目6-6",
+          "type": "studio",
+          "monthly": 87900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=162842",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1500円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 24.71m². 운영: 株式会社stoked life",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "年末大感謝セール開催中 賃料・清掃費・寝具代がお得 エイペックス大手通",
+          "area": "大阪府大阪市中央区内淡路町３丁目1-1",
+          "type": "studio",
+          "monthly": 92200,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=240301",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1900円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1K 20.1m². 운영: 株式会社ASVER RESIDENTIAL",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "谷町四丁目駅徒歩6分23超ネット無料の快適1R レジュールアッシュ大阪城WEST",
+          "area": "大阪府大阪市中央区南新町２丁目3-16",
+          "type": "studio",
+          "monthly": 101200,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=166671",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2200円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1R 23.73m². 운영: 株式会社ASVER RESIDENTIAL",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ワールドマンスリーなんばパークス・フロント（禁煙）",
+          "area": "大阪府大阪市浪速区難波中２丁目7-19",
+          "type": "studio",
+          "monthly": 108600,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=171483",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費880円/日+清掃費13200円. 敷金·礼金 없음. 1K 27m². 운영: 株式会社ワールドレジデンシャルパートナー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "フリーステイ難波 なんば駅 徒歩１分",
+          "area": "大阪府大阪市浪速区元町１丁目2-5",
+          "type": "studio",
+          "monthly": 120400,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=174391",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費880円/日+清掃費22000円. 敷金·礼金 없음. 1K 20.8m². 운영: 株式会社フォーリアライズ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo難波SOUTH防犯面に配慮した安心の住環境大国町駅まで徒歩5分",
+          "area": "大阪府大阪市浪速区敷津東１丁目4-3",
+          "type": "studio",
+          "monthly": 129000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=158899",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1K 21m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo堺筋本町フィリア堺筋本町駅まで5分家具家電付きすぐに暮らせる快適ルー",
+          "area": "大阪府大阪市中央区本町橋5-10",
+          "type": "studio",
+          "monthly": 132000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=162408",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2600円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1K 22.75m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo天満東Ⅱ防犯面に配慮した安心の住環境駅まで徒歩7分",
+          "area": "大阪府大阪市北区松ケ枝町3-2",
+          "type": "studio",
+          "monthly": 150000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=162380",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3200円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1K 21m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "リブラブ新大阪11K",
+          "area": "大阪府大阪市淀川区宮原１丁目17-30",
+          "type": "studio",
+          "monthly": 190300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=163412",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料4000円/日+光熱費1500円/日+清掃費25300円. 敷金·礼金 없음. 1DK 23.15m². 운영: 株式会社リブラブ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "【大人気】【1月から1部屋空きます】本町シェアハウス (本町駅徒...",
+          "area": "大阪市 本町駅",
+          "type": "share",
+          "monthly": 40000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-e02vj",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "家賃1ヶ月分無料♪梅田から10分・京橋まで5分♪ 京阪線「関目...",
+          "area": "大阪市 関目駅",
+          "type": "share",
+          "monthly": 34000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-1ctzh8",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "🏡【社会人向け】家賃2.5万円＋光熱費込✨静かなシェアハウス／駅...",
+          "area": "大阪市 岸里玉出駅",
+          "type": "share",
+          "monthly": 25000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-1hop1k",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "天六シェアハウス",
+          "area": "大阪市 天神橋筋六丁目駅",
+          "type": "share",
+          "monthly": 27600,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-8llol",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "梅田まで電車で3駅8分！",
+          "area": "大阪市 崇禅寺駅",
+          "type": "share",
+          "monthly": 25000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-1ca3vg",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "😊家具付き賃貸アパートで家賃35,000円！！ロケーションもバッチリ♪",
+          "area": "大阪市 松屋町駅",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-jm9ph",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "【外国人歓迎】家賃25000+共益費✨保証人不要・即入居OK｜天...",
+          "area": "大阪市 岸里玉出駅",
+          "type": "share",
+          "monthly": 25000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-1hkon2",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "⭐️✳️🌟天王寺徒歩圏 女性専用シェアハウス 家賃3.3万円～",
+          "area": "大阪市 桃谷駅",
+          "type": "share",
+          "monthly": 33000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-9fzzk",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "大阪梅田駅まで徒歩10分・異文化シェアハウス・入居者厳選・布団付個室",
+          "area": "大阪市 大阪駅",
+          "type": "share",
+          "monthly": 50000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-rdcdk",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "梅田駅まで計10分★1部屋空きます★個室シェアハウス🏠",
+          "area": "大阪市 三国駅",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/osaka/est-sha/article-rxr8x",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        }
+      ]
     },
     "sapporo": {
       "localRent": {
@@ -656,6 +1068,164 @@
           "check": "page",
           "note": "전국 요금, 삿포로 지점 유무 미확인"
         }
+      ],
+      "listings": [
+        {
+          "name": "POROKARI北18条駅A北大すぐ近くネット無料",
+          "area": "北海道札幌市北区北１８条西６丁目",
+          "type": "studio",
+          "monthly": 84700,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=147914",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料990円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1R 16.38m². 운영: 株式会社Nexus",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ノースステイ札幌北（無料WIFI）Dタイプ",
+          "area": "北海道札幌市北区新川２条２丁目10-18",
+          "type": "studio",
+          "monthly": 104500,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=125983",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3300円/日+光熱費0円/日+清掃費5500円. 敷金·礼金 없음. 1R 17.96m². 운영: 株式会社ノースステイ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "POROKARI北20条Aエアコンネット無料",
+          "area": "北海道札幌市北区北２１条西７丁目",
+          "type": "studio",
+          "monthly": 106000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=292775",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1700円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1K 19.98m². 운영: 株式会社Nexus",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "北区・さっぽろ駅まで地下鉄で3分最寄駅まで徒歩4分通勤・通学に便利な立地",
+          "area": "北海道札幌市北区北１５条西４丁目1-30",
+          "type": "studio",
+          "monthly": 112300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=323593",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1800円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1K 24.15m². 운영: 株式会社アイーナホーム",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ノースステイN13無料Wi-Fi設置北海道大学近くツイン",
+          "area": "北海道札幌市北区北１３条西３丁目2-1",
+          "type": "studio",
+          "monthly": 118500,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=134950",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費990円/日+清掃費19800円. 敷金·礼金 없음. 1R 42.07m². 운영: 株式会社ノースステイ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "駅近好立地大通駅まで1駅Wi-Fi無料エアコンエレベーターC51",
+          "area": "北海道札幌市中央区南１条西１４丁目1-230",
+          "type": "studio",
+          "monthly": 121300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=319240",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2100円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1DK 4.6m². 운영: 株式会社アイーナホーム",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "北区ペット可南北線北34条まで徒歩3分中心部までのアクセスもしやすい立地エレベー",
+          "area": "北海道札幌市北区北３２条西４丁目1-10",
+          "type": "studio",
+          "monthly": 121300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=164131",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2100円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1K 37.0m². 운영: 株式会社アイーナホーム",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "駅近南北線北18条駅迄徒歩5分 ネット無料C73 307",
+          "area": "北海道札幌市北区北１５条西４丁目1-1",
+          "type": "studio",
+          "monthly": 124300,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=323591",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2200円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1DK 31m². 운영: 株式会社アイーナホーム",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "POROKARI札幌医科大学病院J西18丁目駅徒歩2分エアコンエレベーター",
+          "area": "北海道札幌市中央区大通西１６丁目",
+          "type": "studio",
+          "monthly": 127000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=326733",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1DK 36.33m². 운영: 株式会社Nexus",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "POROKARIバスセンター前Dすすきの・大通徒歩圏内エアコンエレベーター複数室",
+          "area": "北海道札幌市中央区南３条東４丁目",
+          "type": "studio",
+          "monthly": 130000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=159544",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1DK 25.29m². 운영: 株式会社Nexus",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "🌸🌸 【1枠空き出ました】狸小路から徒歩1分 女性専用シェアハウ...",
+          "area": "札幌市 バスセンター前駅",
+          "type": "share",
+          "monthly": 30000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1q5liw",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "独立したい方ネイルサロン一角シェア",
+          "area": "札幌市 麻生駅",
+          "type": "share",
+          "monthly": 60000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1rs5mj",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "短期可能！敷金礼金0円ＪＲ八軒駅から徒歩10分ー短期住可能",
+          "area": "札幌市 八軒駅",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1q6563",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        }
       ]
     },
     "naha": {
@@ -869,6 +1439,212 @@
           "check": "none",
           "note": "요금 못 찾음"
         }
+      ],
+      "listings": [
+        {
+          "name": "Wi-Fi無料・シャワートイレ付き・モノレール牧志駅から徒歩4分・近くにスーパー",
+          "area": "沖縄県那覇市安里１丁目8-24",
+          "type": "studio",
+          "monthly": 121500,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=150263",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2700円/日+光熱費800円/日+清掃費16500円. 敷金·礼金 없음. 1R 28m². 운영: 株式会社リアルエステートむつみ",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "県庁前駅から10分・国際通りや商業施設が近くお出かけ便利",
+          "area": "沖縄県那覇市泉崎２丁目2-5",
+          "type": "studio",
+          "monthly": 166800,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=315588",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 19.8m². 운영: 株式会社マルユウハウジー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "那覇市中心部・マンスリーマンション・Wi-Fi無料・コンビニ徒歩1分・那覇市内ア",
+          "area": "沖縄県那覇市前島３丁目22-2",
+          "type": "studio",
+          "monthly": 166800,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=176843",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 20m². 운영: 株式会社マルユウハウジー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "県庁前駅から10分・国際通りや商業施設が近くお出かけ便利",
+          "area": "沖縄県那覇市泉崎２丁目2-5",
+          "type": "studio",
+          "monthly": 166800,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=180237",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 19.8m². 운영: 株式会社マルユウハウジー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ゆいレール安里駅まで徒歩5分・ゆいレールおもろまち駅まで徒歩6分・国際通りまで車",
+          "area": "沖縄県那覇市安里３丁目4-17",
+          "type": "studio",
+          "monthly": 203000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=176791",
+          "terms": "マンスリー スーパーショート(1ヶ月以上) 30일 총액=賃料5300円/日+光熱費1100円/日+清掃費11000円. 敷金·礼金 없음. 1K 21.7m². 운영: 株式会社マルユウハウジー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーリブマックスおもろまち駅西アメニティスマートシリーズ",
+          "area": "沖縄県那覇市安里110-9",
+          "type": "studio",
+          "monthly": 84000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=169069",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1R 18.17m². 운영: 株式会社リブ・マックス",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーリブマックス那覇安謝アクシスコートエクセレントシリーズ",
+          "area": "沖縄県那覇市安謝215",
+          "type": "studio",
+          "monthly": 159000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=157400",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料4800円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1K 29.25m². 운영: 株式会社リブ・マックス",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーリブマックス那覇松山ウッドサイド",
+          "area": "沖縄県那覇市松山１丁目12-18",
+          "type": "studio",
+          "monthly": 168000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=180334",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料5100円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1R 25.00m². 운영: 株式会社リブ・マックス",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーリブマックス那覇国際通南グランデコートエクセレントシリーズ",
+          "area": "沖縄県那覇市松尾１丁目17-15",
+          "type": "studio",
+          "monthly": 174000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=161092",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料5300円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1K 22.275m²～. 운영: 株式会社リブ・マックス",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーリブマックス沖縄県庁前レジデンス33平米エクセレントシリーズ",
+          "area": "沖縄県那覇市久茂地３丁目16-19",
+          "type": "studio",
+          "monthly": 174000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=49279",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料5300円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1K～ 28m²～. 운영: 株式会社リブ・マックス",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "■那覇■学生向け◆ﾓﾉﾚｰﾙ駅徒歩1分！20000円〜/月！★保...",
+          "area": "那覇市 儀保駅",
+          "type": "share",
+          "monthly": 20000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-nhk9l",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "那覇市三原/女性専用シェアハウス/一戸建て/安里駅徒歩12分",
+          "area": "那覇市 安里駅",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-1935ys",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "■ﾓﾉﾚｰﾙ安里駅徒歩5分！◆国際通り徒歩10分！◆学生向け、2...",
+          "area": "那覇市 安里駅",
+          "type": "share",
+          "monthly": 28000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-1h9r63",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "那覇識名シェアハウス入居者募集",
+          "area": "那覇市",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-1j3pw1",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "那覇市内✨長期滞在可✨家具家電Wi-Fi完備✨個室完備で長期滞在...",
+          "area": "那覇市",
+          "type": "share",
+          "monthly": 42000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-1aexq0",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "那覇の中心でアクセス抜群✨全国から集まる仲間と楽しいシェアハウス...",
+          "area": "那覇市 県庁前駅",
+          "type": "share",
+          "monthly": 32000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-1857uz",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "☆2021年2月完成女性専用新築シェアハウス☆",
+          "area": "那覇市 牧志駅",
+          "type": "share",
+          "monthly": 35000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/okinawa/est-sha/article-nfgea",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        }
       ]
     },
     "tokyo": {
@@ -1038,7 +1814,249 @@
             "src": "jmty-share"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "ゲストハウス新都心渋谷笹塚男性専用 寝具・キッチン用品代込",
+          "area": "東京都渋谷区笹塚１丁目53-1",
+          "type": "studio",
+          "monthly": 68650,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=30735",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1434円/日+光熱費451円/日+清掃費12100円. 敷金·礼金 없음. 1R 7.00m²～. 운영: （株）吉住ホーム",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ONLY足立2ペット可在宅・リモートワークに最適つくばエクスプレス線最寄り六町駅",
+          "area": "東京都足立区一ツ家３丁目5-13",
+          "type": "studio",
+          "monthly": 80650,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=143901",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1320円/日+光熱費800円/日+清掃費17050円. 敷金·礼金 없음. 1R 21.9m². 운영: 株式会社新日本コンサルティング",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ONLY足立3ペット可最上階角部屋 高野駅西日暮里駅7分日暮里駅16分直通",
+          "area": "東京都足立区興野２丁目25-12",
+          "type": "studio",
+          "monthly": 80650,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=169300",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1320円/日+光熱費800円/日+清掃費17050円. 敷金·礼金 없음. 1K 15.72m². 운영: 株式会社新日本コンサルティング",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "12月22日より入居可厚さ25超高密度ポケットコイルマットレス使用千代田線始発代",
+          "area": "東京都渋谷区上原１丁目39-9",
+          "type": "studio",
+          "monthly": 125900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=292165",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費880円/日+清掃費27500円. 敷金·礼金 없음. 1R 18.67m². 운영: 株式会社住新コーポレーション",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "2027218入居可厚さ20超高密度ポケットコイルマットレス使用駅徒歩6分池袋・",
+          "area": "東京都板橋区舟渡２丁目13-14",
+          "type": "studio",
+          "monthly": 128900,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=266190",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費880円/日+清掃費27500円. 敷金·礼金 없음. 1R 18.51m². 운영: 株式会社住新コーポレーション",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo武蔵関アルモ武蔵関駅まで3分家具家電付きすぐに暮らせる快適ルーム",
+          "area": "東京都練馬区関町東１丁目2-12-3",
+          "type": "studio",
+          "monthly": 138000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=185453",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2800円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1R 13.36m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "マンスリーステージ浅草２",
+          "area": "東京都台東区千束３丁目8-11",
+          "type": "studio",
+          "monthly": 139500,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=58676",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費990円/日+清掃費19800円. 敷金·礼金 없음. 1K 25.52m². 운영: 株式会社ステージプランナー",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo都立家政EAST都立家政駅徒歩10分家具家電付き出張・通勤に便利",
+          "area": "東京都練馬区中村南１丁目5-8",
+          "type": "studio",
+          "monthly": 147000,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=174220",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3100円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1R 23.39m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "BraTTo綾瀬ステーションフロント家具家電付き設備良好綾瀬駅まで徒歩10分の人",
+          "area": "東京都葛飾区堀切７丁目32-4",
+          "type": "studio",
+          "monthly": 154500,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=185581",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3350円/日+光熱費1250円/日+清掃費16500円. 敷金·礼金 없음. 1K 25.46m². 운영: 株式会社BraTTo",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "ワールドポテンシャル北綾瀬Wi-Fi無料家具家電付き",
+          "area": "東京都足立区大谷田３丁目4-26",
+          "type": "studio",
+          "monthly": 160990,
+          "currency": "JPY",
+          "url": "https://www.good-monthly.com/detail/?bukken_no=183407",
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料4000円/日+光熱費600円/日+清掃費22990円. 敷金·礼金 없음. 1K 29m². 운영: ワールドポテンシャル株式会社",
+          "date": "2026-12-10",
+          "src": "goodmonthly",
+          "check": "page"
+        },
+        {
+          "name": "♪敷金礼金0円♪女性限定シェアハウス 平和台・東武練馬2駅利用可能！",
+          "area": "練馬区 東武練馬駅",
+          "type": "share",
+          "monthly": 50000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-18h3c9",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "北区 シェアハウス 王子駅 シェアハウス 王子シェアルーム王子シ...",
+          "area": "北区 王子駅",
+          "type": "share",
+          "monthly": 43000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-1q2z1g",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "【3ヶ月限定キャンペーン】品川・新馬場駅徒歩2分｜最初の3ヶ月は...",
+          "area": "品川区 新馬場駅",
+          "type": "share",
+          "monthly": 60000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-1tsd4s",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "🎀新宿まで33分🎀全室鍵付き個室・WIFI完備📶女性専用シェアハ...",
+          "area": "新宿区",
+          "type": "share",
+          "monthly": 39000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-1tsbap",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "個室シェアハウス 竹ノ塚駅徒歩6分●ルームシェア●北千住まで10...",
+          "area": "足立区",
+          "type": "share",
+          "monthly": 25000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-13rpdt",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "❣️半個室、ドミトリー 三ノ輪駅(日比谷線)🚶‍♀️徒歩3分。上...",
+          "area": "荒川区 三ノ輪橋駅",
+          "type": "share",
+          "monthly": 32500,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-1pgten",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "港区(麻布十番駅)個室🙋‍♀️1万円のみ初期費用の手続金。個室・...",
+          "area": "港区 麻布十番駅",
+          "type": "share",
+          "monthly": 39500,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-1lsizv",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "24h楽器演奏可!プライベート防音室完備シェアハウス",
+          "area": "足立区 青井駅",
+          "type": "share",
+          "monthly": 62000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-12e7p0",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "現在1部屋空室予定（12/20空室予定）あり！ラフェスタ中十条！...",
+          "area": "北区 十条駅",
+          "type": "share",
+          "monthly": 52000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-u85g",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        },
+        {
+          "name": "現在、女性部屋に空室予定（12月31日空室予定）あり！安くても安...",
+          "area": "北区 王子駅",
+          "type": "share",
+          "monthly": 37000,
+          "currency": "JPY",
+          "url": "https://jmty.jp/tokyo/est-sha/article-qxk4",
+          "terms": "ジモティー 셰어하우스 목록 표시 월세(共益費·광열비 포함 여부는 글마다 다름). 문의는 가입 후 일본어 메시지",
+          "date": "2026-12-10",
+          "src": "jmty-share",
+          "check": "page"
+        }
+      ]
     }
   },
   "country": {

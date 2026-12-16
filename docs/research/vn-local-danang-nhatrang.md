@@ -133,6 +133,57 @@
 - 냐짱 식비: 서민 식당(cơm bình dân) 한 끼 3만~5만동, 근교 Ninh Hòa 생선 쌀국수(bún cá) 2만5천~3만5천동 `[요약: vietnamtourism.com 2026 냐짱 비용 안내, wanderlog]`. 6절의 냐짱 식비 가정(3만·4만동)은 이 범위 안에 있다.
 - Facebook 그룹은 로그인이 필요해 이번에도 열지 않았다.
 
+## 9. 매물 목록 (앱 listings용, 현지 사이트만) `[열]`
+
+**다낭 (20건)**
+
+| 매물 | 동네 | 유형 | 월세 | 게시일 | 조건 |
+|---|---|---|---|---|---|
+| [미케 해변 맞은편 방 20m², 410 Võ Nguyên Giáp](https://phongtro123.com/phong-dep-chi-3-4-trieu-thang-doi-dien-bien-my-khe-pr717830.html) | Ngũ Hành Sơn | room | 3,400,000 | 2026-12-14 | 에어컨·개인 욕실·와이파이 무료, 전기 4,500동/kWh, 수도 10만/인, 관리 10만 |
+| [Đồng Khoa 7 풀옵션 발코니 40m²](https://phongtro123.com/cho-thue-full-noi-that-co-ban-cong-dong-khoa-7-ngu-hanh-son-40m2-pr717834.html) | Ngũ Hành Sơn | studio | 5,000,000 | 2026-12-14 | 세탁기·냉장고·엘리베이터, Zalo 연락, 보증금·기간 미기재 |
+| [Hòa Cường 저가 방(전기·수도 포함)](https://phongtro123.com/tro-gia-re-hoa-cuong-chi-1-700-000-bao-gom-chi-phi-dien-nuoc-pr717690.html) | Hải Châu | room | 1,700,000 | 2026-12-11 | 전기·수도 포함(제목), 기간 미기재 |
+| [학생 방 13~17m², Nguyễn Quý Cảnh](https://phongtro123.com/cho-thue-phong-tro-gia-sinh-vien-2033-pr717590.html) | Ngũ Hành Sơn | room | 1,800,000 | 2026-12-10 | 180만~250만동, 에어컨·와이파이·세탁기 무료 |
+| [여학생 전용 방, 102 Hải Hồ](https://phongtro123.com/phong-tro-an-ninh-cho-nu-sinh-vien-gan-cho-dong-da-102-hai-ho-pr315119.html) | Hải Châu | room | 1,800,000 | 2026-12-09 | 여성만, 개인 화장실 |
+| [탄케 풀옵션 방, Điện Biên Phủ](https://phongtro123.com/cho-thue-phong-full-noi-that-tai-khu-vuc-thanh-khe-pr717043.html) | Thanh Khê | room | 3,200,000 | 2026-12-01 | 전기 4,000동/kWh, 수도+관리 15만/인, 외국인 안 받음 |
+| [방 41/8/12 Đặng Thùy Trâm](https://phongtro123.com/cho-thue-phong-tro-dc-41-8-12-dang-thuy-tram-pr686166.html) | Hải Châu | room | 2,100,000 | 2026-11-18 | 조건 미기재 |
+| [아동병원 옆 저가 căn hộ](https://phongtro123.com/cho-thue-can-ho-gia-re-ngay-canh-benh-vien-nhi-da-nang-bv-600-giuong-2-pr671989.html) | Ngũ Hành Sơn | studio | 4,000,000 | 2026-12-06 | 조건 미기재 |
+| [71 Bình Kỳ 신축 방 22m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-ngu-hanh-son-da-nang/cho-thue-4-phong-moi-100-71-binh-ky-ngu-hanh-son-id71447771) | Ngũ Hành Sơn | room | 3,000,000 | 2026-12-16 | 조건 미기재 |
+| [404/3 Hùng Vương 방 16m²(Chợ Cồn 300m)](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-thanh-khe-da-nang/phong-tro-404-3-hung-vuong-sach-se-gia-re-id71432587) | Thanh Khê | room | 1,700,000 | 2026-12-16 | 조건 미기재 |
+| [용다리(cầu Rồng) 근처 방 15m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-son-tra-da-nang/cho-thue-phong-tro-gan-cau-rong-id71417933) | Sơn Trà | room | 1,500,000 | 2026-12-16 | 조건 미기재 |
+| [An Hải 용다리 근처 방 13m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-son-tra-da-nang/can-cho-thue-phong-tro-gan-cau-rong-phuong-an-hai-id71432180) | Sơn Trà | room | 2,000,000 | 2026-12-16 | 조건 미기재 |
+| [Nguyễn Chí Thanh 신축 방 16m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-hai-chau-da-nang/phong-tro-moi-xay-16m-nguyen-chi-thanh-hai-chau-da-nang-id71441021) | Hải Châu | room | 3,000,000 | 2026-12-16 | 조건 미기재 |
+| [Tiểu La 가구 포함 방 22m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-hai-chau-da-nang/phong-o-thoang-mat-day-du-noi-that-tieu-la-hoa-cuong-dn-id71425236) | Hải Châu | room | 4,000,000 | 2026-12-16 | 조건 미기재 |
+| [Nại Hiên Đông căn hộ mini 22m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-son-tra-da-nang/can-ho-mini-gan-cho-nai-hien-dong-gan-song-han-thuoc-phuong-son-tra-id71433947) | Sơn Trà | studio | 3,900,000 | 2026-12-16 | 조건 미기재 |
+| [호텔식 월세 căn hộ 30m²(Hòa Minh)](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-lien-chieu-da-nang/can-ho-cho-thue-theo-thang-tai-da-nang-tieu-chuan-khach-san-phong-3-1-tang-3-id71430187) | Liên Chiểu | studio | 5,500,000 | 2026-12-16 | 월 단위 임대(제목 'theo tháng') |
+| [Mân Thái 해변 근처 풀옵션 căn hộ 50m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-son-tra-da-nang/cho-thue-can-ho-full-noi-that-cao-cap-gan-bien-man-thai-id71423650) | Sơn Trà | studio | 6,000,000 | 2026-12-16 | 조건 미기재 |
+| [Hòa Xuân studio 35m²](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-quan-ngu-hanh-son-da-nang/cho-thue-can-ho-studio-khu-vuc-hoa-xuan-ngu-hanh-son-id71447506) | Ngũ Hành Sơn | studio | 7,000,000 | 2026-12-16 | 조건 미기재 |
+| [Mỹ An·An Thượng studio 35m²](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-quan-ngu-hanh-son-da-nang/can-ho-studio-hien-dai-tai-my-an-an-thuong-id71419393) | Ngũ Hành Sơn | studio | 8,000,000 | 2026-12-16 | 조건 미기재 |
+| [Thanh Khê 해변 전망 căn hộ 40m², 주방 분리](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-quan-thanh-khe-da-nang/trong-can-ho-mat-tien-view-bien-tt-thanh-khe-tach-bep-rieng-biet-id71437171) | Thanh Khê | studio | 5,000,000 | 2026-12-16 | 조건 미기재 |
+
+**냐짱 (16건)**
+
+| 매물 | 동네 | 유형 | 월세 | 게시일 | 조건 |
+|---|---|---|---|---|---|
+| [Phước Long 방 20m², 7A Ngô Tất Tố](https://phongtro123.com/cho-thue-phong-tro-o-phuoc-long-nha-trang-khanh-hoa-2-700-000vnd-thang-nguoi-pr715727.html) | Phước Long | room | 2,700,000 | 2026-11-06 | 보증금 200만동, 전기 4,000동/kWh, 수도+와이파이 10만/인, 밤 10시 문 닫음 |
+| [Xóm Mới 시장 근처 스튜디오 28m², 8A Ngô Thời Nhiệm](https://phongtro123.com/cho-thue-phong-ngay-trung-tam-nha-trang-gan-cho-xom-moi-pr707795.html) | Trung tâm | studio | 4,500,000 | 2026-06-04 | 보증금 1개월, 매달 지불, 계약 유연, 전기 4,500동, 수도 15만/인, 관리 20만 |
+| [Vĩnh Thạnh 역 시장 저가 방](https://phongtro123.com/cho-thue-phong-tro-nha-trang-gia-re-pr705866.html) | Vĩnh Thạnh | room | 1,800,000 | 2026-04-27 | 가구·취사 가능, 세탁기 공용 |
+| [Đoàn Kết 길 방](https://phongtro123.com/cho-thue-phong-tro-duong-doan-ket-nha-trang-khanh-hoa-pr674560.html) | Vĩnh Phước | room | 1,200,000 | 2026-01-26 | 개인 화장실, 개별 계량기(본문 100만동) |
+| [깨끗한 방, 즉시 입주](https://phongtro123.com/phong-tro-sach-se-thoang-mat-tien-nghi-vao-o-ngay-pr688223.html) | TP. Nha Trang | room | 2,000,000 | 2026-01-03 | 조건 미기재 |
+| [중심가 바다 전망 방](https://phongtro123.com/cho-thue-phong-tro-sieu-pham-trung-tam-view-bien-pr699037.html) | Trung tâm | room | 2,300,000 | 2025-12-17 | 조건 미기재 |
+| [Hoàng Diệu 싱글룸](https://phongtro123.com/cho-thue-phong-tai-hoang-dieu-nha-trang-gia-phong-don-tu-3-800k-va-phong-doi-tu-4-3-trieu-den-4-6-pr694081.html) | TP. Nha Trang | room | 3,800,000 | 2025-10-12 | 더블 430만~460만동 |
+| [해변 4성 호텔 방 월세](https://phongtro123.com/cho-thue-phong-khach-san-4-sao-sat-bien-gia-cuc-re-tai-nha-trang-gia-tu-3-6-trieu-pr694037.html) | Trần Phú | room | 3,600,000 | 2025-10-12 | 조건 미기재 |
+| [가족용 방](https://phongtro123.com/cho-thue-phong-de-day-them-hoac-de-o-cho-ho-gia-dinh-co-con-nho-pr686721.html) | TP. Nha Trang | room | 1,500,000 | 2025-07-17 | 조건 미기재 |
+| [96 Trần Phú 해변 근처 싱글룸](https://phongtro123.com/cho-thue-phong-gia-re-o-thang-duong-tran-phu-gan-bien-gan-trung-tam-gia-chi-tu-2-8-trieu-pr681103.html) | Lộc Thọ | room | 2,800,000 | 2025-05-09 | 보증금 200만동, 월 단위 계약 가능, 전기 4,000동, 수도 15만, 인터넷 무료 |
+| [저가 방 32m²](https://phongtro123.com/cho-thue-phong-tro-gia-re-dien-tich-32m2-pr674867.html) | TP. Nha Trang | room | 800,000 | 2025-04-11 | 조건 미기재 |
+| [중심가 저가 nhà trọ](https://phongtro123.com/cho-thue-nha-tro-phong-tro-gia-re-mua-dich-khu-vuc-tp-nha-trang-pr592407.html) | Trung tâm | room | 2,200,000 | 2025-03-11 | 조건 미기재 |
+| [Phước Hạ–Phước Đồng 방](https://phongtro123.com/cho-thue-phong-tro-phuoc-ha-phuoc-dong-pr661745.html) | Phước Đồng(외곽) | room | 800,000 | 2025-02-03 | 조건 미기재 |
+| [Hoàng Hoa Thám 호텔 방 32m²(일·월 단위)](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-tp-nha-trang-khanh-hoa/cho-thue-phong-khach-san-theo-ngay-thang-hoang-hoa-tham-id71447730) | Lộc Thọ | room | 2,800,000 | 2026-12-16 | 일 단위·월 단위 임대(제목) |
+| [남냐짱 방 30m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-tp-nha-trang-khanh-hoa/cho-thue-phong-30m2-nam-nha-trang-id71424910) | Phước Long | room | 2,800,000 | 2026-12-16 | 조건 미기재 |
+| [Lê Hồng Phong 2 발코니 스튜디오 30m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-tp-nha-trang-khanh-hoa/chinh-chu-cho-thue-phong-studio-co-ban-cong-rieng-tai-le-hong-phong-2-id71384529) | Phước Hải | studio | 5,000,000 | 2026-12-05 | 집주인 직접(chính chủ) |
+
+- muaban 게시일은 목록에 '오늘(Hôm nay)'로 표시된 것을 조사일(2026-12-16)로 적었다.
+- 냐짱은 최근 6개월 글이 적어 2025년 게시분도 넣었다.
+
 ## 못 찾은 것 / 한계
 
 - chotot·batdongsan 차단으로 매물은 phongtro123 한 곳뿐이다. 냐짱은 새 글이 적어 2025년 게시분까지 넣었다.

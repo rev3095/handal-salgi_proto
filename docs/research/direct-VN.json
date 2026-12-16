@@ -1,0 +1,289 @@
+{
+  "source": {
+    "name": "phongtro123.com · muaban.net (베트남 현지 매물 사이트)",
+    "url": "https://phongtro123.com",
+    "checked": "2026-12-16"
+  },
+  "regions": {
+    "da-nang": {
+      "searchUrl": "https://phongtro123.com/tinh-thanh/da-nang",
+      "listings": [
+        {
+          "name": "미케 해변 맞은편 방 20m², 410 Võ Nguyên Giáp",
+          "area": "Ngũ Hành Sơn",
+          "type": "room",
+          "price": 3400000,
+          "terms": "에어컨·개인 욕실·와이파이 무료, 전기 4,500동/kWh, 수도 10만/인, 관리 10만",
+          "date": "2026-12-14",
+          "url": "https://phongtro123.com/phong-dep-chi-3-4-trieu-thang-doi-dien-bien-my-khe-pr717830.html"
+        },
+        {
+          "name": "Đồng Khoa 7 풀옵션 발코니 40m²",
+          "area": "Ngũ Hành Sơn",
+          "type": "studio",
+          "price": 5000000,
+          "terms": "세탁기·냉장고·엘리베이터, Zalo 연락, 보증금·기간 미기재",
+          "date": "2026-12-14",
+          "url": "https://phongtro123.com/cho-thue-full-noi-that-co-ban-cong-dong-khoa-7-ngu-hanh-son-40m2-pr717834.html"
+        },
+        {
+          "name": "Hòa Cường 저가 방(전기·수도 포함)",
+          "area": "Hải Châu",
+          "type": "room",
+          "price": 1700000,
+          "terms": "전기·수도 포함(제목), 기간 미기재",
+          "date": "2026-12-11",
+          "url": "https://phongtro123.com/tro-gia-re-hoa-cuong-chi-1-700-000-bao-gom-chi-phi-dien-nuoc-pr717690.html"
+        },
+        {
+          "name": "학생 방 13~17m², Nguyễn Quý Cảnh",
+          "area": "Ngũ Hành Sơn",
+          "type": "room",
+          "price": 1800000,
+          "terms": "180만~250만동, 에어컨·와이파이·세탁기 무료",
+          "date": "2026-12-10",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-gia-sinh-vien-2033-pr717590.html"
+        },
+        {
+          "name": "여학생 전용 방, 102 Hải Hồ",
+          "area": "Hải Châu",
+          "type": "room",
+          "price": 1800000,
+          "terms": "여성만, 개인 화장실",
+          "date": "2026-12-09",
+          "url": "https://phongtro123.com/phong-tro-an-ninh-cho-nu-sinh-vien-gan-cho-dong-da-102-hai-ho-pr315119.html"
+        },
+        {
+          "name": "탄케 풀옵션 방, Điện Biên Phủ",
+          "area": "Thanh Khê",
+          "type": "room",
+          "price": 3200000,
+          "terms": "전기 4,000동/kWh, 수도+관리 15만/인, 외국인 안 받음",
+          "date": "2026-12-01",
+          "url": "https://phongtro123.com/cho-thue-phong-full-noi-that-tai-khu-vuc-thanh-khe-pr717043.html"
+        },
+        {
+          "name": "방 41/8/12 Đặng Thùy Trâm",
+          "area": "Hải Châu",
+          "type": "room",
+          "price": 2100000,
+          "terms": null,
+          "date": "2026-11-18",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-dc-41-8-12-dang-thuy-tram-pr686166.html"
+        },
+        {
+          "name": "아동병원 옆 저가 căn hộ",
+          "area": "Ngũ Hành Sơn",
+          "type": "studio",
+          "price": 4000000,
+          "terms": null,
+          "date": "2026-12-06",
+          "url": "https://phongtro123.com/cho-thue-can-ho-gia-re-ngay-canh-benh-vien-nhi-da-nang-bv-600-giuong-2-pr671989.html"
+        },
+        {
+          "name": "71 Bình Kỳ 신축 방 22m²",
+          "area": "Ngũ Hành Sơn",
+          "type": "room",
+          "price": 3000000,
+          "terms": null,
+          "date": "2026-12-16",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-ngu-hanh-son-da-nang/cho-thue-4-phong-moi-100-71-binh-ky-ngu-hanh-son-id71447771"
+        },
+        {
+          "name": "404/3 Hùng Vương 방 16m²(Chợ Cồn 300m)",
+          "area": "Thanh Khê",
+          "type": "room",
+          "price": 1700000,
+          "terms": null,
+          "date": "2026-12-16",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-thanh-khe-da-nang/phong-tro-404-3-hung-vuong-sach-se-gia-re-id71432587"
+        },
+        {
+          "name": "용다리(cầu Rồng) 근처 방 15m²",
+          "area": "Sơn Trà",
+          "type": "room",
+          "price": 1500000,
+          "terms": null,
+          "date": "2026-12-16",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-son-tra-da-nang/cho-thue-phong-tro-gan-cau-rong-id71417933"
+        },
+        {
+          "name": "An Hải 용다리 근처 방 13m²",
+          "area": "Sơn Trà",
+          "type": "room",
+          "price": 2000000,
+          "terms": null,
+          "date": "2026-12-16",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-son-tra-da-nang/can-cho-thue-phong-tro-gan-cau-rong-phuong-an-hai-id71432180"
+        },
+        {
+          "name": "Nguyễn Chí Thanh 신축 방 16m²",
+          "area": "Hải Châu",
+          "type": "room",
+          "price": 3000000,
+          "terms": null,
+          "date": "2026-12-16",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-hai-chau-da-nang/phong-tro-moi-xay-16m-nguyen-chi-thanh-hai-chau-da-nang-id71441021"
+        },
+        {
+          "name": "Tiểu La 가구 포함 방 22m²",
+          "area": "Hải Châu",
+          "type": "room",
+          "price": 4000000,
+          "terms": null,
+          "date": "2026-12-16",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-hai-chau-da-nang/phong-o-thoang-mat-day-du-noi-that-tieu-la-hoa-cuong-dn-id71425236"
+        },
+        {
+          "name": "Nại Hiên Đông căn hộ mini 22m²",
+          "area": "Sơn Trà",
+          "type": "studio",
+          "price": 3900000,
+          "terms": null,
+          "date": "2026-12-16",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-son-tra-da-nang/can-ho-mini-gan-cho-nai-hien-dong-gan-song-han-thuoc-phuong-son-tra-id71433947"
+        }
+      ]
+    },
+    "nha-trang": {
+      "searchUrl": "https://phongtro123.com/tinh-thanh/khanh-hoa/thanh-pho-nha-trang",
+      "listings": [
+        {
+          "name": "Phước Long 방 20m², 7A Ngô Tất Tố",
+          "area": "Phước Long",
+          "type": "room",
+          "price": 2700000,
+          "terms": "보증금 200만동, 전기 4,000동/kWh, 수도+와이파이 10만/인, 밤 10시 문 닫음",
+          "date": "2026-11-06",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-o-phuoc-long-nha-trang-khanh-hoa-2-700-000vnd-thang-nguoi-pr715727.html"
+        },
+        {
+          "name": "Xóm Mới 시장 근처 스튜디오 28m², 8A Ngô Thời Nhiệm",
+          "area": "Trung tâm",
+          "type": "studio",
+          "price": 4500000,
+          "terms": "보증금 1개월, 매달 지불, 계약 유연, 전기 4,500동, 수도 15만/인, 관리 20만",
+          "date": "2026-06-04",
+          "url": "https://phongtro123.com/cho-thue-phong-ngay-trung-tam-nha-trang-gan-cho-xom-moi-pr707795.html"
+        },
+        {
+          "name": "Vĩnh Thạnh 역 시장 저가 방",
+          "area": "Vĩnh Thạnh",
+          "type": "room",
+          "price": 1800000,
+          "terms": "가구·취사 가능, 세탁기 공용",
+          "date": "2026-04-27",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-nha-trang-gia-re-pr705866.html"
+        },
+        {
+          "name": "Đoàn Kết 길 방",
+          "area": "Vĩnh Phước",
+          "type": "room",
+          "price": 1200000,
+          "terms": "개인 화장실, 개별 계량기(본문 100만동)",
+          "date": "2026-01-26",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-duong-doan-ket-nha-trang-khanh-hoa-pr674560.html"
+        },
+        {
+          "name": "깨끗한 방, 즉시 입주",
+          "area": "TP. Nha Trang",
+          "type": "room",
+          "price": 2000000,
+          "terms": null,
+          "date": "2026-01-03",
+          "url": "https://phongtro123.com/phong-tro-sach-se-thoang-mat-tien-nghi-vao-o-ngay-pr688223.html"
+        },
+        {
+          "name": "중심가 바다 전망 방",
+          "area": "Trung tâm",
+          "type": "room",
+          "price": 2300000,
+          "terms": null,
+          "date": "2025-12-17",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-sieu-pham-trung-tam-view-bien-pr699037.html"
+        },
+        {
+          "name": "Hoàng Diệu 싱글룸",
+          "area": "TP. Nha Trang",
+          "type": "room",
+          "price": 3800000,
+          "terms": "더블 430만~460만동",
+          "date": "2025-10-12",
+          "url": "https://phongtro123.com/cho-thue-phong-tai-hoang-dieu-nha-trang-gia-phong-don-tu-3-800k-va-phong-doi-tu-4-3-trieu-den-4-6-pr694081.html"
+        },
+        {
+          "name": "해변 4성 호텔 방 월세",
+          "area": "Trần Phú",
+          "type": "room",
+          "price": 3600000,
+          "terms": null,
+          "date": "2025-10-12",
+          "url": "https://phongtro123.com/cho-thue-phong-khach-san-4-sao-sat-bien-gia-cuc-re-tai-nha-trang-gia-tu-3-6-trieu-pr694037.html"
+        },
+        {
+          "name": "가족용 방",
+          "area": "TP. Nha Trang",
+          "type": "room",
+          "price": 1500000,
+          "terms": null,
+          "date": "2025-07-17",
+          "url": "https://phongtro123.com/cho-thue-phong-de-day-them-hoac-de-o-cho-ho-gia-dinh-co-con-nho-pr686721.html"
+        },
+        {
+          "name": "96 Trần Phú 해변 근처 싱글룸",
+          "area": "Lộc Thọ",
+          "type": "room",
+          "price": 2800000,
+          "terms": "보증금 200만동, 월 단위 계약 가능, 전기 4,000동, 수도 15만, 인터넷 무료",
+          "date": "2025-05-09",
+          "url": "https://phongtro123.com/cho-thue-phong-gia-re-o-thang-duong-tran-phu-gan-bien-gan-trung-tam-gia-chi-tu-2-8-trieu-pr681103.html"
+        },
+        {
+          "name": "저가 방 32m²",
+          "area": "TP. Nha Trang",
+          "type": "room",
+          "price": 800000,
+          "terms": null,
+          "date": "2025-04-11",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-gia-re-dien-tich-32m2-pr674867.html"
+        },
+        {
+          "name": "중심가 저가 nhà trọ",
+          "area": "Trung tâm",
+          "type": "room",
+          "price": 2200000,
+          "terms": null,
+          "date": "2025-03-11",
+          "url": "https://phongtro123.com/cho-thue-nha-tro-phong-tro-gia-re-mua-dich-khu-vuc-tp-nha-trang-pr592407.html"
+        },
+        {
+          "name": "Phước Hạ–Phước Đồng 방",
+          "area": "Phước Đồng(외곽)",
+          "type": "room",
+          "price": 800000,
+          "terms": null,
+          "date": "2025-02-03",
+          "url": "https://phongtro123.com/cho-thue-phong-tro-phuoc-ha-phuoc-dong-pr661745.html"
+        },
+        {
+          "name": "Hoàng Hoa Thám 호텔 방 32m²(일·월 단위)",
+          "area": "Lộc Thọ",
+          "type": "room",
+          "price": 2800000,
+          "terms": "일 단위·월 단위 임대(제목)",
+          "date": "2026-12-16",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-tp-nha-trang-khanh-hoa/cho-thue-phong-khach-san-theo-ngay-thang-hoang-hoa-tham-id71447730"
+        },
+        {
+          "name": "남냐짱 방 30m²",
+          "area": "Phước Long",
+          "type": "room",
+          "price": 2800000,
+          "terms": null,
+          "date": "2026-12-16",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-tp-nha-trang-khanh-hoa/cho-thue-phong-30m2-nam-nha-trang-id71424910"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,682 @@
+{
+  "source": {
+    "name": "ジモティー シェアハウス·短期賃貸 / グッドマンスリー(일본 먼슬리 포털)",
+    "url": "https://jmty.jp/",
+    "checked": "2026-12-10"
+  },
+  "regions": {
+    "fukuoka": {
+      "searchUrl": "https://jmty.jp/fukuoka/est-sha",
+      "listings": [
+        {
+          "name": "셰어하우스 개인실 (福岡市 香椎駅)",
+          "area": "福岡市 香椎駅",
+          "type": "room",
+          "price": 20000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/fukuoka/est-sha/article-1t92c8"
+        },
+        {
+          "name": "셰어하우스 개인실 (福岡市 香椎駅)",
+          "area": "福岡市 香椎駅",
+          "type": "room",
+          "price": 40000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/fukuoka/est-sha/article-1rolwp"
+        },
+        {
+          "name": "셰어하우스 개인실 (福岡市 七隈駅)",
+          "area": "福岡市 七隈駅",
+          "type": "room",
+          "price": 28000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/fukuoka/est-sha/article-2edjs"
+        },
+        {
+          "name": "셰어하우스 개인실 (福岡市 大橋駅)",
+          "area": "福岡市 大橋駅",
+          "type": "room",
+          "price": 36000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/fukuoka/est-sha/article-oiat3"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区博多駅東１)",
+          "area": "福岡県福岡市博多区博多駅東１丁目5-10",
+          "type": "studio",
+          "price": 93300,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1900円/日+光熱費880円/日+清掃費9900円. 敷金·礼金 없음. 1K 16.8m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=64247"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区神屋町3-)",
+          "area": "福岡県福岡市博多区神屋町3-3",
+          "type": "studio",
+          "price": 107550,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2375円/日+光熱費880円/日+清掃費9900円. 敷金·礼金 없음. 1K 18m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=63073"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区博多駅東２)",
+          "area": "福岡県福岡市博多区博多駅東２丁目18-20",
+          "type": "studio",
+          "price": 114900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 16.23m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=69419"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区堅粕５丁目)",
+          "area": "福岡県福岡市博多区堅粕５丁目6-21",
+          "type": "studio",
+          "price": 117900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 19m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=60571"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市南区折立町6-8)",
+          "area": "福岡県福岡市南区折立町6-8",
+          "type": "studio",
+          "price": 123900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2700円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 27.51m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=243407"
+        },
+        {
+          "name": "먼슬리 맨션 1R (福岡県福岡市中央区春吉２丁目)",
+          "area": "福岡県福岡市中央区春吉２丁目9-25",
+          "type": "studio",
+          "price": 125200,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費8800円. 敷金·礼金 없음. 1R 16.61m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=53697"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区千代４丁目)",
+          "area": "福岡県福岡市博多区千代４丁目6-6",
+          "type": "studio",
+          "price": 129900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2900円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 20.44m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=255773"
+        },
+        {
+          "name": "먼슬리 맨션 1R (福岡県福岡市中央区春吉２丁目)",
+          "area": "福岡県福岡市中央区春吉２丁目10-6",
+          "type": "studio",
+          "price": 132900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1R 19.72m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=51326"
+        },
+        {
+          "name": "먼슬리 맨션 1R (福岡県福岡市南区塩原３丁目1)",
+          "area": "福岡県福岡市南区塩原３丁目14-29",
+          "type": "studio",
+          "price": 132900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1R 22.20m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=244157"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区博多駅前４)",
+          "area": "福岡県福岡市博多区博多駅前４丁目28-1",
+          "type": "studio",
+          "price": 141900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3300円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 21.21m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=185549"
+        }
+      ]
+    },
+    "osaka": {
+      "searchUrl": "https://jmty.jp/osaka/est-sha",
+      "listings": [
+        {
+          "name": "셰어하우스 개인실 (大阪市 本町駅)",
+          "area": "大阪市 本町駅",
+          "type": "room",
+          "price": 40000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-e02vj"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 関目駅)",
+          "area": "大阪市 関目駅",
+          "type": "room",
+          "price": 34000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-1ctzh8"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 岸里玉出駅)",
+          "area": "大阪市 岸里玉出駅",
+          "type": "room",
+          "price": 25000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-1hop1k"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 天神橋筋六丁目駅)",
+          "area": "大阪市 天神橋筋六丁目駅",
+          "type": "room",
+          "price": 27600,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-8llol"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 崇禅寺駅)",
+          "area": "大阪市 崇禅寺駅",
+          "type": "room",
+          "price": 25000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-1ca3vg"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 松屋町駅)",
+          "area": "大阪市 松屋町駅",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-jm9ph"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 岸里玉出駅)",
+          "area": "大阪市 岸里玉出駅",
+          "type": "room",
+          "price": 25000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-1hkon2"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 桃谷駅)",
+          "area": "大阪市 桃谷駅",
+          "type": "room",
+          "price": 33000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-9fzzk"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 大阪駅)",
+          "area": "大阪市 大阪駅",
+          "type": "room",
+          "price": 50000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-rdcdk"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 三国駅)",
+          "area": "大阪市 三国駅",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-rxr8x"
+        },
+        {
+          "name": "먼슬리 맨션 1K (大阪府大阪市天王寺区大道３丁)",
+          "area": "大阪府大阪市天王寺区大道３丁目6-8",
+          "type": "studio",
+          "price": 82450,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1575円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1K 21.37m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=310047"
+        },
+        {
+          "name": "먼슬리 맨션 1K (大阪府大阪市天王寺区上汐３丁)",
+          "area": "大阪府大阪市天王寺区上汐３丁目6-6",
+          "type": "studio",
+          "price": 87900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1500円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 24.71m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=162842"
+        },
+        {
+          "name": "먼슬리 맨션 1K (大阪府大阪市中央区内淡路町３)",
+          "area": "大阪府大阪市中央区内淡路町３丁目1-1",
+          "type": "studio",
+          "price": 92200,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1900円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1K 20.1m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=240301"
+        },
+        {
+          "name": "먼슬리 맨션 1R (大阪府大阪市中央区南新町２丁)",
+          "area": "大阪府大阪市中央区南新町２丁目3-16",
+          "type": "studio",
+          "price": 101200,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2200円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1R 23.73m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=166671"
+        },
+        {
+          "name": "먼슬리 맨션 1K (大阪府大阪市浪速区難波中２丁)",
+          "area": "大阪府大阪市浪速区難波中２丁目7-19",
+          "type": "studio",
+          "price": 108600,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費880円/日+清掃費13200円. 敷金·礼金 없음. 1K 27m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=171483"
+        }
+      ]
+    },
+    "sapporo": {
+      "searchUrl": "https://jmty.jp/hokkaido/est-sha",
+      "listings": [
+        {
+          "name": "셰어하우스 개인실 (札幌市 バスセンター前駅)",
+          "area": "札幌市 バスセンター前駅",
+          "type": "room",
+          "price": 30000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1q5liw"
+        },
+        {
+          "name": "셰어하우스 개인실 (札幌市 麻生駅)",
+          "area": "札幌市 麻生駅",
+          "type": "room",
+          "price": 60000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1rs5mj"
+        },
+        {
+          "name": "셰어하우스 개인실 (札幌市 八軒駅)",
+          "area": "札幌市 八軒駅",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1q6563"
+        },
+        {
+          "name": "먼슬리 맨션 1R (北海道札幌市北区北１８条西６)",
+          "area": "北海道札幌市北区北１８条西６丁目",
+          "type": "studio",
+          "price": 84700,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料990円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1R 16.38m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=147914"
+        },
+        {
+          "name": "먼슬리 맨션 1R (北海道札幌市北区新川２条２丁)",
+          "area": "北海道札幌市北区新川２条２丁目10-18",
+          "type": "studio",
+          "price": 104500,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3300円/日+光熱費0円/日+清掃費5500円. 敷金·礼金 없음. 1R 17.96m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=125983"
+        },
+        {
+          "name": "먼슬리 맨션 1K (北海道札幌市北区北２１条西７)",
+          "area": "北海道札幌市北区北２１条西７丁目",
+          "type": "studio",
+          "price": 106000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1700円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1K 19.98m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=292775"
+        },
+        {
+          "name": "먼슬리 맨션 1K (北海道札幌市北区北１５条西４)",
+          "area": "北海道札幌市北区北１５条西４丁目1-30",
+          "type": "studio",
+          "price": 112300,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1800円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1K 24.15m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=323593"
+        },
+        {
+          "name": "먼슬리 맨션 1R (北海道札幌市北区北１３条西３)",
+          "area": "北海道札幌市北区北１３条西３丁目2-1",
+          "type": "studio",
+          "price": 118500,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費990円/日+清掃費19800円. 敷金·礼金 없음. 1R 42.07m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=134950"
+        },
+        {
+          "name": "먼슬리 맨션 1DK (北海道札幌市中央区南１条西１)",
+          "area": "北海道札幌市中央区南１条西１４丁目1-230",
+          "type": "studio",
+          "price": 121300,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2100円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1DK 4.6m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=319240"
+        },
+        {
+          "name": "먼슬리 맨션 1K (北海道札幌市北区北３２条西４)",
+          "area": "北海道札幌市北区北３２条西４丁目1-10",
+          "type": "studio",
+          "price": 121300,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2100円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1K 37.0m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=164131"
+        },
+        {
+          "name": "먼슬리 맨션 1DK (北海道札幌市北区北１５条西４)",
+          "area": "北海道札幌市北区北１５条西４丁目1-1",
+          "type": "studio",
+          "price": 124300,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2200円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1DK 31m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=323591"
+        },
+        {
+          "name": "먼슬리 맨션 1DK (北海道札幌市中央区大通西１６)",
+          "area": "北海道札幌市中央区大通西１６丁目",
+          "type": "studio",
+          "price": 127000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1DK 36.33m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=326733"
+        },
+        {
+          "name": "먼슬리 맨션 1DK (北海道札幌市中央区南３条東４)",
+          "area": "北海道札幌市中央区南３条東４丁目",
+          "type": "studio",
+          "price": 130000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1DK 25.29m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=159544"
+        }
+      ]
+    },
+    "naha": {
+      "searchUrl": "https://jmty.jp/okinawa/est-sha",
+      "listings": [
+        {
+          "name": "셰어하우스 개인실 (那覇市 儀保駅)",
+          "area": "那覇市 儀保駅",
+          "type": "room",
+          "price": 20000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-nhk9l"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市 安里駅)",
+          "area": "那覇市 安里駅",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-1935ys"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市 安里駅)",
+          "area": "那覇市 安里駅",
+          "type": "room",
+          "price": 28000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-1h9r63"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市)",
+          "area": "那覇市",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-1j3pw1"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市)",
+          "area": "那覇市",
+          "type": "room",
+          "price": 42000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-1aexq0"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市 県庁前駅)",
+          "area": "那覇市 県庁前駅",
+          "type": "room",
+          "price": 32000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-1857uz"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市 牧志駅)",
+          "area": "那覇市 牧志駅",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-nfgea"
+        },
+        {
+          "name": "먼슬리 맨션 1R (沖縄県那覇市安里１丁目8-2)",
+          "area": "沖縄県那覇市安里１丁目8-24",
+          "type": "studio",
+          "price": 121500,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2700円/日+光熱費800円/日+清掃費16500円. 敷金·礼金 없음. 1R 28m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=150263"
+        },
+        {
+          "name": "먼슬리 맨션 1K (沖縄県那覇市泉崎２丁目2-5)",
+          "area": "沖縄県那覇市泉崎２丁目2-5",
+          "type": "studio",
+          "price": 166800,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 19.8m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=315588"
+        },
+        {
+          "name": "먼슬리 맨션 1K (沖縄県那覇市前島３丁目22-)",
+          "area": "沖縄県那覇市前島３丁目22-2",
+          "type": "studio",
+          "price": 166800,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 20m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=176843"
+        },
+        {
+          "name": "먼슬리 맨션 1K (沖縄県那覇市泉崎２丁目2-5)",
+          "area": "沖縄県那覇市泉崎２丁目2-5",
+          "type": "studio",
+          "price": 166800,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 19.8m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=180237"
+        },
+        {
+          "name": "먼슬리 맨션 1K (沖縄県那覇市安里３丁目4-1)",
+          "area": "沖縄県那覇市安里３丁目4-17",
+          "type": "studio",
+          "price": 203000,
+          "terms": "マンスリー スーパーショート(1ヶ月以上) 30일 총액=賃料5300円/日+光熱費1100円/日+清掃費11000円. 敷金·礼金 없음. 1K 21.7m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=176791"
+        },
+        {
+          "name": "먼슬리 맨션 1R (沖縄県那覇市安里110-9)",
+          "area": "沖縄県那覇市安里110-9",
+          "type": "studio",
+          "price": 84000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1R 18.17m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=169069"
+        },
+        {
+          "name": "먼슬리 맨션 1K (沖縄県那覇市安謝215)",
+          "area": "沖縄県那覇市安謝215",
+          "type": "studio",
+          "price": 159000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料4800円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1K 29.25m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=157400"
+        },
+        {
+          "name": "먼슬리 맨션 1R (沖縄県那覇市松山１丁目12-)",
+          "area": "沖縄県那覇市松山１丁目12-18",
+          "type": "studio",
+          "price": 168000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料5100円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1R 25.00m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=180334"
+        }
+      ]
+    },
+    "tokyo": {
+      "searchUrl": "https://jmty.jp/tokyo/est-sha",
+      "listings": [
+        {
+          "name": "셰어하우스 개인실 (練馬区 東武練馬駅)",
+          "area": "練馬区 東武練馬駅",
+          "type": "room",
+          "price": 50000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-18h3c9"
+        },
+        {
+          "name": "셰어하우스 개인실 (北区 王子駅)",
+          "area": "北区 王子駅",
+          "type": "room",
+          "price": 43000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-1q2z1g"
+        },
+        {
+          "name": "셰어하우스 개인실 (品川区 新馬場駅)",
+          "area": "品川区 新馬場駅",
+          "type": "room",
+          "price": 60000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-1tsd4s"
+        },
+        {
+          "name": "셰어하우스 개인실 (新宿区)",
+          "area": "新宿区",
+          "type": "room",
+          "price": 39000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-1tsbap"
+        },
+        {
+          "name": "셰어하우스 개인실 (足立区)",
+          "area": "足立区",
+          "type": "room",
+          "price": 25000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-13rpdt"
+        },
+        {
+          "name": "셰어하우스 개인실 (荒川区 三ノ輪橋駅)",
+          "area": "荒川区 三ノ輪橋駅",
+          "type": "room",
+          "price": 32500,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-1pgten"
+        },
+        {
+          "name": "셰어하우스 개인실 (港区 麻布十番駅)",
+          "area": "港区 麻布十番駅",
+          "type": "room",
+          "price": 39500,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-1lsizv"
+        },
+        {
+          "name": "셰어하우스 개인실 (足立区 青井駅)",
+          "area": "足立区 青井駅",
+          "type": "room",
+          "price": 62000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-12e7p0"
+        },
+        {
+          "name": "셰어하우스 개인실 (北区 十条駅)",
+          "area": "北区 十条駅",
+          "type": "room",
+          "price": 52000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-u85g"
+        },
+        {
+          "name": "셰어하우스 개인실 (北区 王子駅)",
+          "area": "北区 王子駅",
+          "type": "room",
+          "price": 37000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-qxk4"
+        },
+        {
+          "name": "먼슬리 맨션 1R (東京都渋谷区笹塚１丁目53-)",
+          "area": "東京都渋谷区笹塚１丁目53-1",
+          "type": "studio",
+          "price": 68650,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1434円/日+光熱費451円/日+清掃費12100円. 敷金·礼金 없음. 1R 7.00m²～",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=30735"
+        },
+        {
+          "name": "먼슬리 맨션 1R (東京都足立区一ツ家３丁目5-)",
+          "area": "東京都足立区一ツ家３丁目5-13",
+          "type": "studio",
+          "price": 80650,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1320円/日+光熱費800円/日+清掃費17050円. 敷金·礼金 없음. 1R 21.9m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=143901"
+        },
+        {
+          "name": "먼슬리 맨션 1K (東京都足立区興野２丁目25-)",
+          "area": "東京都足立区興野２丁目25-12",
+          "type": "studio",
+          "price": 80650,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1320円/日+光熱費800円/日+清掃費17050円. 敷金·礼金 없음. 1K 15.72m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=169300"
+        },
+        {
+          "name": "먼슬리 맨션 1R (東京都渋谷区上原１丁目39-)",
+          "area": "東京都渋谷区上原１丁目39-9",
+          "type": "studio",
+          "price": 125900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費880円/日+清掃費27500円. 敷金·礼金 없음. 1R 18.67m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=292165"
+        },
+        {
+          "name": "먼슬리 맨션 1R (東京都板橋区舟渡２丁目13-)",
+          "area": "東京都板橋区舟渡２丁目13-14",
+          "type": "studio",
+          "price": 128900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費880円/日+清掃費27500円. 敷金·礼金 없음. 1R 18.51m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=266190"
+        }
+      ]
+    }
+  }
+}

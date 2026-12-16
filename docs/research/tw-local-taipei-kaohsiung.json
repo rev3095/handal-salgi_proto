@@ -1,111 +1,885 @@
 {
   "sources": {
-    "591-tpe-suite": { "name": "591租屋網 台北市 獨立套房", "url": "https://rent.591.com.tw/list?region=1&kind=2", "type": "listing", "check": "page", "date": "2026-12-16" },
-    "591-tpe-suite-lease": { "name": "591租屋網 台北市 獨立套房 可短期租賃", "url": "https://rent.591.com.tw/list?region=1&kind=2&other=lease", "type": "listing", "check": "page", "date": "2026-12-16" },
-    "591-tpe-share": { "name": "591租屋網 台北市 分租套房", "url": "https://rent.591.com.tw/list?region=1&kind=3", "type": "listing", "check": "page", "date": "2026-12-16" },
-    "591-tpe-room": { "name": "591租屋網 台北市 雅房", "url": "https://rent.591.com.tw/list?region=1&kind=4", "type": "listing", "check": "page", "date": "2026-12-16" },
-    "591-tpe-room-lease": { "name": "591租屋網 台北市 雅房 可短期租賃", "url": "https://rent.591.com.tw/list?region=1&kind=4&other=lease", "type": "listing", "check": "page", "date": "2026-12-16" },
-    "591-khh-suite": { "name": "591租屋網 高雄市 獨立套房", "url": "https://rent.591.com.tw/list?region=17&kind=2", "type": "listing", "check": "page", "date": "2026-12-16" },
-    "591-khh-suite-lease": { "name": "591租屋網 高雄市 獨立套房 可短期租賃", "url": "https://rent.591.com.tw/list?region=17&kind=2&other=lease", "type": "listing", "check": "page", "date": "2026-12-16" },
-    "591-khh-share": { "name": "591租屋網 高雄市 分租套房", "url": "https://rent.591.com.tw/list?region=17&kind=3", "type": "listing", "check": "page", "date": "2026-12-16" },
-    "591-khh-room": { "name": "591租屋網 高雄市 雅房", "url": "https://rent.591.com.tw/list?region=17&kind=4", "type": "listing", "check": "page", "date": "2026-12-16" },
-    "udn-illegal-str-200": { "name": "聯合報 非法旅宿 罰鍰 200萬元 보도", "url": "https://udn.com/news/story/7326/8916806", "type": "guide", "check": "summary" },
-    "udn-taipei-str-2026": { "name": "經濟日報 北市觀傳局 2026 日租套房 집행 강화", "url": "https://money.udn.com/money/story/5621/9267342", "type": "guide", "check": "summary" },
-    "ltn-rent-contract": { "name": "自由時報 新版 租屋 定型化契約(전기료 규정)", "url": "https://ec.ltn.com.tw/article/paper/1642629", "type": "guide", "check": "summary" },
-    "104-tpass-1200": { "name": "104 職場力 1200 定期票·TPASS 정리", "url": "https://blog.104.com.tw/1200-time-ticket-taiwan/", "type": "guide", "check": "summary" },
-    "numbeo-col": { "name": "Numbeo 생활비(앱 data/regions.json 값)", "url": "https://www.numbeo.com/cost-of-living/", "type": "stat", "check": "page" },
-    "airbnb-search": { "name": "Airbnb 검색(앱 data/regions.json 값)", "url": "https://www.airbnb.co.kr/", "type": "listing", "check": "page" }
+    "591-tpe-suite": {
+      "name": "591租屋網 台北市 獨立套房",
+      "url": "https://rent.591.com.tw/list?region=1&kind=2",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-tpe-suite-lease": {
+      "name": "591租屋網 台北市 獨立套房 可短期租賃",
+      "url": "https://rent.591.com.tw/list?region=1&kind=2&other=lease",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-tpe-share": {
+      "name": "591租屋網 台北市 分租套房",
+      "url": "https://rent.591.com.tw/list?region=1&kind=3",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-tpe-room": {
+      "name": "591租屋網 台北市 雅房",
+      "url": "https://rent.591.com.tw/list?region=1&kind=4",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-tpe-room-lease": {
+      "name": "591租屋網 台北市 雅房 可短期租賃",
+      "url": "https://rent.591.com.tw/list?region=1&kind=4&other=lease",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-khh-suite": {
+      "name": "591租屋網 高雄市 獨立套房",
+      "url": "https://rent.591.com.tw/list?region=17&kind=2",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-khh-suite-lease": {
+      "name": "591租屋網 高雄市 獨立套房 可短期租賃",
+      "url": "https://rent.591.com.tw/list?region=17&kind=2&other=lease",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-khh-share": {
+      "name": "591租屋網 高雄市 分租套房",
+      "url": "https://rent.591.com.tw/list?region=17&kind=3",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-khh-room": {
+      "name": "591租屋網 高雄市 雅房",
+      "url": "https://rent.591.com.tw/list?region=17&kind=4",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "udn-illegal-str-200": {
+      "name": "聯合報 非法旅宿 罰鍰 200萬元 보도",
+      "url": "https://udn.com/news/story/7326/8916806",
+      "type": "guide",
+      "check": "summary"
+    },
+    "udn-taipei-str-2026": {
+      "name": "經濟日報 北市觀傳局 2026 日租套房 집행 강화",
+      "url": "https://money.udn.com/money/story/5621/9267342",
+      "type": "guide",
+      "check": "summary"
+    },
+    "ltn-rent-contract": {
+      "name": "自由時報 新版 租屋 定型化契約(전기료 규정)",
+      "url": "https://ec.ltn.com.tw/article/paper/1642629",
+      "type": "guide",
+      "check": "summary"
+    },
+    "104-tpass-1200": {
+      "name": "104 職場力 1200 定期票·TPASS 정리",
+      "url": "https://blog.104.com.tw/1200-time-ticket-taiwan/",
+      "type": "guide",
+      "check": "summary"
+    },
+    "numbeo-col": {
+      "name": "Numbeo 생활비(앱 data/regions.json 값)",
+      "url": "https://www.numbeo.com/cost-of-living/",
+      "type": "stat",
+      "check": "page"
+    },
+    "airbnb-search": {
+      "name": "Airbnb 검색(앱 data/regions.json 값)",
+      "url": "https://www.airbnb.co.kr/",
+      "type": "listing",
+      "check": "page"
+    },
+    "591-khh-room-lease": {
+      "name": "591租屋網 高雄市 雅房 可短期租賃",
+      "url": "https://rent.591.com.tw/list?region=17&kind=4&other=lease",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    }
   },
   "regions": {
     "taipei": {
       "localRent": {
-        "studio": { "low": 8500, "median": 17990, "high": 52500, "n": 30, "currency": "TWD", "src": "591-tpe-suite-lease", "date": "2026-12-16", "check": "page", "note": "獨立套房 '可短期租賃' 127건 중 1쪽 30건. 단기 필터 없는 전체(2,891건) 1쪽 중앙값은 20,000" },
-        "room": { "low": 6000, "median": 10500, "high": 17600, "n": 30, "currency": "TWD", "src": "591-tpe-room-lease", "date": "2026-12-16", "check": "page", "note": "雅房(공용 욕실) '可短期租賃' 138건 중 1쪽 30건. 전체 829건 1쪽 중앙값 12,000" }
+        "studio": {
+          "low": 8500,
+          "median": 17990,
+          "high": 52500,
+          "n": 30,
+          "currency": "TWD",
+          "src": "591-tpe-suite-lease",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "獨立套房 '可短期租賃' 127건 중 1쪽 30건. 단기 필터 없는 전체(2,891건) 1쪽 중앙값은 20,000"
+        },
+        "room": {
+          "low": 6000,
+          "median": 10500,
+          "high": 17600,
+          "n": 30,
+          "currency": "TWD",
+          "src": "591-tpe-room-lease",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "雅房(공용 욕실) '可短期租賃' 138건 중 1쪽 30건. 전체 829건 1쪽 중앙값 12,000"
+        }
       },
-      "vsBig": { "text": "Airbnb 집 전체 월 중앙값 약 56,600 대만달러(230.2만 원, 앱 값) 대비 591 단기 가능 獨立套房 중앙값 17,990은 약 68% 싸다.", "src": "591-tpe-suite-lease", "check": "page" },
-      "terms": { "deposit": "보증금 1~2개월이 일반적(법정 상한 2개월 규정은 원문 미확인). '免押金' 표시 매물도 있음", "minStay": "591 '可短期租賃' 필터로 단기 가능 매물만 골라야 함(台北 獨立套房 2,891건 중 127건)", "utilities": "전기료는 전기요금 고지서의 '당기 1도 평균 단가'를 넘겨 받을 수 없음(2024 개정 계약 규정)", "src": "ltn-rent-contract" },
+      "vsBig": {
+        "text": "Airbnb 집 전체 월 중앙값 약 56,600 대만달러(230.2만 원, 앱 값) 대비 591 단기 가능 獨立套房 중앙값 17,990은 약 68% 싸다.",
+        "src": "591-tpe-suite-lease",
+        "check": "page"
+      },
+      "terms": {
+        "deposit": "보증금 1~2개월이 일반적(법정 상한 2개월 규정은 원문 미확인). '免押金' 표시 매물도 있음",
+        "minStay": "591 '可短期租賃' 필터로 단기 가능 매물만 골라야 함(台北 獨立套房 2,891건 중 127건)",
+        "utilities": "전기료는 전기요금 고지서의 '당기 1도 평균 단가'를 넘겨 받을 수 없음(2024 개정 계약 규정)",
+        "src": "ltn-rent-contract"
+      },
       "channels": [
-        { "kind": "local", "name": "591租屋網", "url": "https://rent.591.com.tw/list?region=1&other=lease", "lang": "zh-TW", "how": "'可短期租賃' 필터. 獨立套房 127·雅房 138건(2026-12-16). 屋主直租 표시가 중개 수수료 없음", "src": "591-tpe-suite-lease" },
-        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.co.kr/s/Taipei--Taiwan/homes", "lang": "ko", "how": "집 전체 월 중앙값 230.2만 원(앱 값). 30박 미만은 불법 숙박 위험", "src": "airbnb-search" }
+        {
+          "kind": "local",
+          "name": "591租屋網",
+          "url": "https://rent.591.com.tw/list?region=1&other=lease",
+          "lang": "zh-TW",
+          "how": "'可短期租賃' 필터. 獨立套房 127·雅房 138건(2026-12-16). 屋主直租 표시가 중개 수수료 없음",
+          "src": "591-tpe-suite-lease"
+        },
+        {
+          "kind": "big",
+          "name": "Airbnb",
+          "url": "https://www.airbnb.co.kr/s/Taipei--Taiwan/homes",
+          "lang": "ko",
+          "how": "집 전체 월 중앙값 230.2만 원(앱 값). 30박 미만은 불법 숙박 위험",
+          "src": "airbnb-search"
+        }
       ],
       "areas": [
-        { "name": "南港·北投·文山", "text": "단기 가능 雅房 6,000~7,500, 獨立套房 8,500~11,000대가 1쪽에 보임", "good": true, "src": "591-tpe-room-lease" },
-        { "name": "中山·大安·信義 중심", "text": "獨立套房 2만~2.8만이 흔함", "good": false, "src": "591-tpe-suite" }
+        {
+          "name": "南港·北投·文山",
+          "text": "단기 가능 雅房 6,000~7,500, 獨立套房 8,500~11,000대가 1쪽에 보임",
+          "good": true,
+          "src": "591-tpe-room-lease"
+        },
+        {
+          "name": "中山·大安·信義 중심",
+          "text": "獨立套房 2만~2.8만이 흔함",
+          "good": false,
+          "src": "591-tpe-suite"
+        }
       ],
       "tips": [
-        { "text": "日租套房(일·주 단위 숙박)은 불법. 2025-04 개정으로 불법 영업 벌금 최고 200만, 불법 광고 150만 대만달러. 타이베이시는 2026-01-01부터 이행강제금 1회 후 단수·단전", "src": "udn-taipei-str-2026" },
-        { "text": "2026 1분기 불법 일반 숙소 1,174곳 중 불법 日租套房은 타이베이가 410곳으로 최다", "src": "udn-taipei-str-2026" },
-        { "text": "1200 都會通(基北北桃) 정기권 30일 1,200대만달러로 MRT·버스 무제한", "src": "104-tpass-1200" },
-        { "text": "'限女'·'學生' 조건 매물이 많으니 제목을 확인", "src": "591-tpe-suite-lease" }
+        {
+          "text": "日租套房(일·주 단위 숙박)은 불법. 2025-04 개정으로 불법 영업 벌금 최고 200만, 불법 광고 150만 대만달러. 타이베이시는 2026-01-01부터 이행강제금 1회 후 단수·단전",
+          "src": "udn-taipei-str-2026"
+        },
+        {
+          "text": "2026 1분기 불법 일반 숙소 1,174곳 중 불법 日租套房은 타이베이가 410곳으로 최다",
+          "src": "udn-taipei-str-2026"
+        },
+        {
+          "text": "1200 都會通(基北北桃) 정기권 30일 1,200대만달러로 MRT·버스 무제한",
+          "src": "104-tpass-1200"
+        },
+        {
+          "text": "'限女'·'學生' 조건 매물이 많으니 제목을 확인",
+          "src": "591-tpe-suite-lease"
+        }
       ],
       "budget": {
-        "cheapest": { "total": 20700, "currency": "TWD", "items": [
-          { "label": "雅房 월세(南港, 관리·수도·전기 포함, 보증금 없음)", "value": 6000, "src": "591-tpe-room-lease" },
-          { "label": "식비(Numbeo 저가 식당 150×3끼×30일)", "value": 13500, "src": "numbeo-col" },
-          { "label": "교통 1200 정기권", "value": 1200, "src": "104-tpass-1200" }
-        ], "note": "데이터 요금은 미확인이라 빠짐. 식비는 식당 기준이라 자취하면 더 낮음" },
-        "value": { "total": 32690, "currency": "TWD", "items": [
-          { "label": "獨立套房 단기 가능 중앙값", "value": 17990, "src": "591-tpe-suite-lease" },
-          { "label": "식비(Numbeo 150×3×30)", "value": 13500, "src": "numbeo-col" },
-          { "label": "교통 1200 정기권", "value": 1200, "src": "104-tpass-1200" }
-        ], "note": "전기·인터넷 포함 여부는 매물마다 다름" },
+        "cheapest": {
+          "total": 20700,
+          "currency": "TWD",
+          "items": [
+            {
+              "label": "雅房 월세(南港, 관리·수도·전기 포함, 보증금 없음)",
+              "value": 6000,
+              "src": "591-tpe-room-lease"
+            },
+            {
+              "label": "식비(Numbeo 저가 식당 150×3끼×30일)",
+              "value": 13500,
+              "src": "numbeo-col"
+            },
+            {
+              "label": "교통 1200 정기권",
+              "value": 1200,
+              "src": "104-tpass-1200"
+            }
+          ],
+          "note": "데이터 요금은 미확인이라 빠짐. 식비는 식당 기준이라 자취하면 더 낮음"
+        },
+        "value": {
+          "total": 32690,
+          "currency": "TWD",
+          "items": [
+            {
+              "label": "獨立套房 단기 가능 중앙값",
+              "value": 17990,
+              "src": "591-tpe-suite-lease"
+            },
+            {
+              "label": "식비(Numbeo 150×3×30)",
+              "value": 13500,
+              "src": "numbeo-col"
+            },
+            {
+              "label": "교통 1200 정기권",
+              "value": 1200,
+              "src": "104-tpass-1200"
+            }
+          ],
+          "note": "전기·인터넷 포함 여부는 매물마다 다름"
+        },
         "picks": [
-          { "name": "南港 研究院路一段 月租包廂(雅房 3坪, 男性)", "kind": "cheapest", "monthly": 6000, "url": "https://rent.591.com.tw/22374748", "how": "591 단기 가능, 관리·수도·전기 포함, 보증금 없음", "src": "591-tpe-room-lease" },
-          { "name": "大安 泰順街16巷 雅房 5坪", "kind": "cheapest", "monthly": 7000, "url": "https://rent.591.com.tw/22365174", "how": "591 단기 가능, 수도·인터넷 포함", "src": "591-tpe-room-lease" },
-          { "name": "中正 南陽街 獨立套房 5坪(장·단기)", "kind": "value", "monthly": 8500, "url": "https://rent.591.com.tw/22431552", "how": "591 단기 가능, 臺大醫院站 근처", "src": "591-tpe-suite-lease" },
-          { "name": "內湖 新明路246巷 獨立套房 5坪", "kind": "value", "monthly": 8500, "url": "https://rent.591.com.tw/22367434", "how": "591 단기 가능, 관리·인터넷·청소 포함", "src": "591-tpe-suite-lease" }
+          {
+            "name": "南港 研究院路一段 月租包廂(雅房 3坪, 男性)",
+            "kind": "cheapest",
+            "monthly": 6000,
+            "url": "https://rent.591.com.tw/22374748",
+            "how": "591 단기 가능, 관리·수도·전기 포함, 보증금 없음",
+            "src": "591-tpe-room-lease"
+          },
+          {
+            "name": "大安 泰順街16巷 雅房 5坪",
+            "kind": "cheapest",
+            "monthly": 7000,
+            "url": "https://rent.591.com.tw/22365174",
+            "how": "591 단기 가능, 수도·인터넷 포함",
+            "src": "591-tpe-room-lease"
+          },
+          {
+            "name": "中正 南陽街 獨立套房 5坪(장·단기)",
+            "kind": "value",
+            "monthly": 8500,
+            "url": "https://rent.591.com.tw/22431552",
+            "how": "591 단기 가능, 臺大醫院站 근처",
+            "src": "591-tpe-suite-lease"
+          },
+          {
+            "name": "內湖 新明路246巷 獨立套房 5坪",
+            "kind": "value",
+            "monthly": 8500,
+            "url": "https://rent.591.com.tw/22367434",
+            "how": "591 단기 가능, 관리·인터넷·청소 포함",
+            "src": "591-tpe-suite-lease"
+          }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "電梯套房 5坪(1개월 단기 가능)",
+          "area": "萬華區 康定路",
+          "type": "studio",
+          "monthly": 17999,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22501595",
+          "terms": "제목에 '1개월 단기 가능', 관리·수도·전기·인터넷 포함, 고양이 가능",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "新裝潢 套房 10.1坪",
+          "area": "萬華區 西園路二段",
+          "type": "studio",
+          "monthly": 18000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22469571",
+          "terms": "단기 가능, 관리·수도·전기 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "套房 7坪(외국인 OK)",
+          "area": "士林區 中正路",
+          "type": "studio",
+          "monthly": 13000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22424303",
+          "terms": "제목에 'Foreigners OK·단기 OK'",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "套房 6坪(독립 세탁기)",
+          "area": "士林區 社子街",
+          "type": "studio",
+          "monthly": 10999,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22474834",
+          "terms": "단기 가능, 관리·수도·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "北投站 套房 7坪",
+          "area": "北投區 豐年路一段",
+          "type": "studio",
+          "monthly": 10999,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22508411",
+          "terms": "단기 가능, 수도·인터넷·케이블 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "台北車站 근처 電梯套房 9坪",
+          "area": "大同區 華陰街",
+          "type": "studio",
+          "monthly": 16500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/20118843",
+          "terms": "단기 가능, 수도·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "大稻埕 옆 套房 9坪",
+          "area": "大同區 民生西路",
+          "type": "studio",
+          "monthly": 17500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22497880",
+          "terms": "1월 입주, 월 단위 단기 협의, 인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "小巨蛋 근처 호텔식 套房 9坪",
+          "area": "松山區 敦化北路",
+          "type": "studio",
+          "monthly": 18000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22519000",
+          "terms": "단기, 전기 포함, 가격 협의",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "臺大醫院站 套房 5坪",
+          "area": "中正區 南陽街",
+          "type": "studio",
+          "monthly": 8500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22431552",
+          "terms": "장·단기 가능",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "內湖 套房 5坪",
+          "area": "內湖區 新明路246巷",
+          "type": "studio",
+          "monthly": 8500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22367434",
+          "terms": "단기 가능, 관리·인터넷·청소 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "月租 包廂 雅房 3坪(남성)",
+          "area": "南港區 研究院路一段",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22374748",
+          "terms": "보증금 없음, 관리·수도·전기 포함, 단기 가능",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "敦南 雅房 10坪",
+          "area": "大安區 敦化南路一段",
+          "type": "room",
+          "monthly": 12500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22396166",
+          "terms": "단기 가능, 수도·전기·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "共居公寓 雅房 3.3坪",
+          "area": "中正區 仁愛路一段23巷",
+          "type": "room",
+          "monthly": 12500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22480428",
+          "terms": "단기 가능, 보증금 1개월, 관리·수도·전기 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "民生社區 雅房 5坪",
+          "area": "松山區 民生東路四段",
+          "type": "room",
+          "monthly": 12650,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22374347",
+          "terms": "단기 가능, 수도·전기·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "南港站 雅房 4.2坪",
+          "area": "南港區 新民街",
+          "type": "room",
+          "monthly": 10000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22469965",
+          "terms": "제목에 'Short Stay OK'",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "永春站 雅房 4.5坪(집주인 직거래)",
+          "area": "信義區 虎林街",
+          "type": "room",
+          "monthly": 7699,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22372464",
+          "terms": "단기 가능, 인터넷·케이블 포함, 중개 수수료 없음",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "北醫 근처 雅房 6坪",
+          "area": "信義區 吳興街583巷",
+          "type": "room",
+          "monthly": 7500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22392452",
+          "terms": "단기 가능, 수도·가스 포함",
+          "date": "2026-12-16",
+          "src": "591-tpe-room-lease",
+          "check": "page"
+        }
+      ]
     },
     "kaohsiung": {
       "localRent": {
-        "studio": { "low": 4500, "median": 8500, "high": 17500, "n": 30, "currency": "TWD", "src": "591-khh-suite-lease", "date": "2026-12-16", "check": "page", "note": "獨立套房 '可短期租賃' 153건 중 1쪽 30건(창고형 1건 포함). 전체 1,161건 1쪽 중앙값 11,000" },
-        "room": { "low": 2900, "median": 5000, "high": 10000, "n": 30, "currency": "TWD", "src": "591-khh-room", "date": "2026-12-16", "check": "page", "note": "雅房 전체 159건 중 1쪽 30건(단기 필터 미적용)" }
+        "studio": {
+          "low": 4500,
+          "median": 8500,
+          "high": 17500,
+          "n": 30,
+          "currency": "TWD",
+          "src": "591-khh-suite-lease",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "獨立套房 '可短期租賃' 153건 중 1쪽 30건(창고형 1건 포함). 전체 1,161건 1쪽 중앙값 11,000"
+        },
+        "room": {
+          "low": 2900,
+          "median": 5000,
+          "high": 10000,
+          "n": 30,
+          "currency": "TWD",
+          "src": "591-khh-room",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "雅房 전체 159건 중 1쪽 30건(단기 필터 미적용)"
+        }
       },
-      "vsBig": { "text": "Airbnb 집 전체 월 중앙값 약 35,700 대만달러(145.1만 원, 앱 값) 대비 591 단기 가능 獨立套房 중앙값 8,500은 약 76% 싸다.", "src": "591-khh-suite-lease", "check": "page" },
-      "terms": { "deposit": "보증금 1~2개월이 일반적(법정 상한 원문 미확인)", "minStay": "591 '可短期租賃' 필터 사용(獨立套房 1,161건 중 153건). '可短租三個月'처럼 최소 기간을 제목에 적는 매물이 있음", "utilities": "전기료는 고지서 평균 단가 이하로만 받을 수 있음", "src": "ltn-rent-contract" },
+      "vsBig": {
+        "text": "Airbnb 집 전체 월 중앙값 약 35,700 대만달러(145.1만 원, 앱 값) 대비 591 단기 가능 獨立套房 중앙값 8,500은 약 76% 싸다.",
+        "src": "591-khh-suite-lease",
+        "check": "page"
+      },
+      "terms": {
+        "deposit": "보증금 1~2개월이 일반적(법정 상한 원문 미확인)",
+        "minStay": "591 '可短期租賃' 필터 사용(獨立套房 1,161건 중 153건). '可短租三個月'처럼 최소 기간을 제목에 적는 매물이 있음",
+        "utilities": "전기료는 고지서 평균 단가 이하로만 받을 수 있음",
+        "src": "ltn-rent-contract"
+      },
       "channels": [
-        { "kind": "local", "name": "591租屋網", "url": "https://rent.591.com.tw/list?region=17&other=lease", "lang": "zh-TW", "how": "'可短期租賃' 獨立套房 153건(2026-12-16). 三民區 高醫 주변에 싼 방이 몰림", "src": "591-khh-suite-lease" },
-        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.co.kr/s/Kaohsiung--Taiwan/homes", "lang": "ko", "how": "집 전체 월 중앙값 145.1만 원(앱 값)", "src": "airbnb-search" }
+        {
+          "kind": "local",
+          "name": "591租屋網",
+          "url": "https://rent.591.com.tw/list?region=17&other=lease",
+          "lang": "zh-TW",
+          "how": "'可短期租賃' 獨立套房 153건(2026-12-16). 三民區 高醫 주변에 싼 방이 몰림",
+          "src": "591-khh-suite-lease"
+        },
+        {
+          "kind": "big",
+          "name": "Airbnb",
+          "url": "https://www.airbnb.co.kr/s/Kaohsiung--Taiwan/homes",
+          "lang": "ko",
+          "how": "집 전체 월 중앙값 145.1만 원(앱 값)",
+          "src": "airbnb-search"
+        }
       ],
       "areas": [
-        { "name": "三民區(高醫·後驛)", "text": "獨立套房 5,800~6,000, 분租套房 3,800~4,800이 1쪽 최저권", "good": true, "src": "591-khh-suite" },
-        { "name": "前鎮區", "text": "雅房 2,900(최저 매물)", "good": true, "src": "591-khh-room" }
+        {
+          "name": "三民區(高醫·後驛)",
+          "text": "獨立套房 5,800~6,000, 분租套房 3,800~4,800이 1쪽 최저권",
+          "good": true,
+          "src": "591-khh-suite"
+        },
+        {
+          "name": "前鎮區",
+          "text": "雅房 2,900(최저 매물)",
+          "good": true,
+          "src": "591-khh-room"
+        }
       ],
       "tips": [
-        { "text": "가오슝시 TPASS 월 399, 南高屏 생활권 999 대만달러(보도 정리값)", "src": "104-tpass-1200" },
-        { "text": "불법 日租套房 벌금은 전국 공통(최고 200만 대만달러)", "src": "udn-illegal-str-200" },
-        { "text": "단기 필터 결과에 '個人倉庫'(창고) 매물이 섞이니 유형을 확인", "src": "591-khh-suite-lease" }
+        {
+          "text": "가오슝시 TPASS 월 399, 南高屏 생활권 999 대만달러(보도 정리값)",
+          "src": "104-tpass-1200"
+        },
+        {
+          "text": "불법 日租套房 벌금은 전국 공통(최고 200만 대만달러)",
+          "src": "udn-illegal-str-200"
+        },
+        {
+          "text": "단기 필터 결과에 '個人倉庫'(창고) 매물이 섞이니 유형을 확인",
+          "src": "591-khh-suite-lease"
+        }
       ],
       "budget": {
-        "cheapest": { "total": 17049, "currency": "TWD", "items": [
-          { "label": "獨立套房 단기 가능 최저(三民 愛國路, 에어컨·인터넷)", "value": 4500, "src": "591-khh-suite-lease" },
-          { "label": "식비(Numbeo 135×3끼×30일)", "value": 12150, "src": "numbeo-col" },
-          { "label": "교통 가오슝 TPASS", "value": 399, "src": "104-tpass-1200" }
-        ], "note": "데이터 요금 미확인. 전기료 별도일 수 있음" },
-        "value": { "total": 21049, "currency": "TWD", "items": [
-          { "label": "獨立套房 단기 가능 중앙값", "value": 8500, "src": "591-khh-suite-lease" },
-          { "label": "식비(Numbeo 135×3×30)", "value": 12150, "src": "numbeo-col" },
-          { "label": "교통 가오슝 TPASS", "value": 399, "src": "104-tpass-1200" }
-        ], "note": "" },
+        "cheapest": {
+          "total": 17049,
+          "currency": "TWD",
+          "items": [
+            {
+              "label": "獨立套房 단기 가능 최저(三民 愛國路, 에어컨·인터넷)",
+              "value": 4500,
+              "src": "591-khh-suite-lease"
+            },
+            {
+              "label": "식비(Numbeo 135×3끼×30일)",
+              "value": 12150,
+              "src": "numbeo-col"
+            },
+            {
+              "label": "교통 가오슝 TPASS",
+              "value": 399,
+              "src": "104-tpass-1200"
+            }
+          ],
+          "note": "데이터 요금 미확인. 전기료 별도일 수 있음"
+        },
+        "value": {
+          "total": 21049,
+          "currency": "TWD",
+          "items": [
+            {
+              "label": "獨立套房 단기 가능 중앙값",
+              "value": 8500,
+              "src": "591-khh-suite-lease"
+            },
+            {
+              "label": "식비(Numbeo 135×3×30)",
+              "value": 12150,
+              "src": "numbeo-col"
+            },
+            {
+              "label": "교통 가오슝 TPASS",
+              "value": 399,
+              "src": "104-tpass-1200"
+            }
+          ],
+          "note": ""
+        },
         "picks": [
-          { "name": "三民 愛國路 菁英會館 개인실 5坪", "kind": "cheapest", "monthly": 4500, "url": "https://rent.591.com.tw/22492688", "how": "591 단기 가능, 에어컨·냉장고·TV·광인터넷", "src": "591-khh-suite-lease" },
-          { "name": "前鎮 和平二路 雅房 4坪", "kind": "cheapest", "monthly": 2900, "url": "https://rent.591.com.tw/22478864", "how": "591, 단기 가능 여부 미확인", "src": "591-khh-room" },
-          { "name": "三民 青島街 高醫 獨立套房 5坪", "kind": "value", "monthly": 6000, "url": "https://rent.591.com.tw/22370952", "how": "제목에 '3개월 단기 가능', 관리·수도·인터넷 포함", "src": "591-khh-suite" },
-          { "name": "三民 松江街 獨立套房 4坪", "kind": "value", "monthly": 5800, "url": "https://rent.591.com.tw/22420435", "how": "591, 인터넷 포함, 後驛 MRT 근처", "src": "591-khh-suite" }
+          {
+            "name": "三民 愛國路 菁英會館 개인실 5坪",
+            "kind": "cheapest",
+            "monthly": 4500,
+            "url": "https://rent.591.com.tw/22492688",
+            "how": "591 단기 가능, 에어컨·냉장고·TV·광인터넷",
+            "src": "591-khh-suite-lease"
+          },
+          {
+            "name": "前鎮 和平二路 雅房 4坪",
+            "kind": "cheapest",
+            "monthly": 2900,
+            "url": "https://rent.591.com.tw/22478864",
+            "how": "591, 단기 가능 여부 미확인",
+            "src": "591-khh-room"
+          },
+          {
+            "name": "三民 青島街 高醫 獨立套房 5坪",
+            "kind": "value",
+            "monthly": 6000,
+            "url": "https://rent.591.com.tw/22370952",
+            "how": "제목에 '3개월 단기 가능', 관리·수도·인터넷 포함",
+            "src": "591-khh-suite"
+          },
+          {
+            "name": "三民 松江街 獨立套房 4坪",
+            "kind": "value",
+            "monthly": 5800,
+            "url": "https://rent.591.com.tw/22420435",
+            "how": "591, 인터넷 포함, 後驛 MRT 근처",
+            "src": "591-khh-suite"
+          }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "美術館 근처 套房 12坪",
+          "area": "鼓山區 銀川街",
+          "type": "studio",
+          "monthly": 11500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22490737",
+          "terms": "제목에 '1개월 단기 가능', 관리·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "中山路 堀江 套房 7.5坪",
+          "area": "新興區 仁智街",
+          "type": "studio",
+          "monthly": 8200,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22360951",
+          "terms": "제목에 '1개월 단기 가능', 관리·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "85大樓 主題套房 12坪",
+          "area": "苓雅區 自強三路(高雄85大樓)",
+          "type": "studio",
+          "monthly": 8000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22393455",
+          "terms": "단기 가능, 중개 수수료 없음, 인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "高醫 套房 5坪",
+          "area": "三民區 青島街",
+          "type": "studio",
+          "monthly": 6000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22370952",
+          "terms": "제목에 '3개월 단기 가능', 관리·수도·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "개인실 5坪",
+          "area": "三民區 愛國路(菁英會館)",
+          "type": "studio",
+          "monthly": 4500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22492688",
+          "terms": "단기 가능, 에어컨·냉장고·TV·광인터넷",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "電梯套房 6坪(高鐵 10분)",
+          "area": "左營區 文慈路",
+          "type": "studio",
+          "monthly": 8500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22506329",
+          "terms": "단기 가능, 수도·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "鳳山站 근처 套房 7坪",
+          "area": "鳳山區 經武路",
+          "type": "studio",
+          "monthly": 7800,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22527777",
+          "terms": "단기 가능, 가격 협의, 관리비 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "三多 MRT 옆 套房 7坪",
+          "area": "苓雅區 中華四路",
+          "type": "studio",
+          "monthly": 7000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22377993",
+          "terms": "단기 가능, 관리·인터넷·청소 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "亞灣 海景套房 11坪",
+          "area": "苓雅區 四維四路",
+          "type": "studio",
+          "monthly": 11000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22393421",
+          "terms": "단기 가능, 관리·인터넷·청소 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "一房一廳 套房 10坪",
+          "area": "三民區 鼎中路",
+          "type": "studio",
+          "monthly": 13500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22454810",
+          "terms": "단기 가능, 관리·수도·인터넷 포함",
+          "date": "2026-12-03",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "85大樓 小資套房 7.4坪",
+          "area": "苓雅區 自強三路(高雄85大樓)",
+          "type": "studio",
+          "monthly": 8000,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22446159",
+          "terms": "단기 가능(필터 기준)",
+          "date": "2026-12-02",
+          "src": "591-khh-suite-lease",
+          "check": "page"
+        },
+        {
+          "name": "三多站 옆 雅房 5坪",
+          "area": "苓雅區 新光路62巷",
+          "type": "room",
+          "monthly": 3500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22462977",
+          "terms": "제목에 '3개월 단기 가능', 관리·수도·가스 포함",
+          "date": "2026-12-13",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "前鎮 雅房 6坪",
+          "area": "前鎮區 班超路72巷",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22429551",
+          "terms": "단기 가능, 반려동물 가능, 수도·인터넷 포함",
+          "date": "2026-12-10",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "榮總 옆 雅房 5坪",
+          "area": "左營區 榮成三街",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22446283",
+          "terms": "수도·전기 포함, 단기 가능(필터 기준)",
+          "date": "2026-12-16",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "高醫 근처 大雅房 8坪",
+          "area": "三民區 泰安街",
+          "type": "room",
+          "monthly": 4500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22465083",
+          "terms": "관리·수도·전기 포함, 단기 가능(필터 기준)",
+          "date": "2026-12-16",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "衛武營站 근처 雅房 5坪",
+          "area": "苓雅區 正順街",
+          "type": "room",
+          "monthly": 4500,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22515150",
+          "terms": "수도·전기·인터넷 포함",
+          "date": "2026-12-16",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        },
+        {
+          "name": "文藻·榮總 雅房 2坪",
+          "area": "三民區 鼎強街",
+          "type": "room",
+          "monthly": 3700,
+          "currency": "TWD",
+          "url": "https://rent.591.com.tw/22435517",
+          "terms": "단기 가능, 흡연자 불가",
+          "date": "2026-12-16",
+          "src": "591-khh-room-lease",
+          "check": "page"
+        }
+      ]
     }
   },
   "country": {
     "TW": {
       "tips": [
-        { "text": "일·주 단위 숙박을 허가 없이 제공하면 불법(발전관광조례). 2025-04 개정으로 최고 벌금 200만 대만달러", "src": "udn-illegal-str-200" },
-        { "text": "임대료 외 전기료는 고지서의 1도 평균 단가 이하로만 청구 가능", "src": "ltn-rent-contract" }
+        {
+          "text": "일·주 단위 숙박을 허가 없이 제공하면 불법(발전관광조례). 2025-04 개정으로 최고 벌금 200만 대만달러",
+          "src": "udn-illegal-str-200"
+        },
+        {
+          "text": "임대료 외 전기료는 고지서의 1도 평균 단가 이하로만 청구 가능",
+          "src": "ltn-rent-contract"
+        }
       ],
       "costs": [
-        { "label": "1200 都會通 정기권(基北北桃, 30일)", "value": 1200, "unit": "TWD", "src": "104-tpass-1200", "date": "2026-12-16", "check": "summary" },
-        { "label": "가오슝시 TPASS(30일)", "value": 399, "unit": "TWD", "src": "104-tpass-1200", "date": "2026-12-16", "check": "summary" }
+        {
+          "label": "1200 都會通 정기권(基北北桃, 30일)",
+          "value": 1200,
+          "unit": "TWD",
+          "src": "104-tpass-1200",
+          "date": "2026-12-16",
+          "check": "summary"
+        },
+        {
+          "label": "가오슝시 TPASS(30일)",
+          "value": 399,
+          "unit": "TWD",
+          "src": "104-tpass-1200",
+          "date": "2026-12-16",
+          "check": "summary"
+        }
       ]
     }
   }

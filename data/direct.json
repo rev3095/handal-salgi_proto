@@ -1,81 +1,2092 @@
 {
   "note": "현지인이 페이스북 등에 공개로 올린 직거래 임대 글을 PH.rentals(필리핀 임대 매물 모음 사이트)에서 손으로 골라 옮긴 것입니다. 금액은 페소(PHP) 월세, 날짜는 게시일입니다. 조사일 2026-12-10. 대부분 장기 계약 전제이니 한두 달은 집주인과 흥정해야 합니다.",
-  "source": { "name": "PH.rentals", "url": "https://ph.rentals", "checked": "2026-12-10" },
+  "source": {
+    "name": "PH.rentals",
+    "url": "https://ph.rentals",
+    "checked": "2026-12-10"
+  },
   "regions": {
     "cebu-city": {
       "searchUrl": "https://ph.rentals/search?q=cebu%20city",
       "listings": [
-        { "name": "여성 전용 방", "area": "Labangon (CIT 걸어서)", "type": "room", "price": 5000, "terms": "선불 1개월 + 보증금 ₱5,000, 전기 개별 계량", "date": "2026-01-24", "url": "https://ph.rentals/properties/room-for-rent-in-labangon-697433eeeb785ba681095fd8" },
-        { "name": "Uniplace Tower 2 기숙사형 스튜디오", "area": "Urgello (SWU 걸어서)", "type": "studio", "price": 6500, "terms": "1인당 가격, 관리비 포함, 선불 1 + 보증금 1, 여성 선호", "date": "2025-09-30", "url": "https://ph.rentals/properties/dorm-type-unit-68db43f3c9c61599e8085f95" },
-        { "name": "스튜디오 (에어컨·주방)", "area": "Kalubihan, Talamban", "type": "studio", "price": 7000, "terms": "최소 1년, 선불 2 + 보증금 2", "date": "2025-09-04", "url": "https://ph.rentals/properties/studio-apartment-for-rent-68b9078c8a10e92842089d3a" },
-        { "name": "Lovely's Place 방 (개인 욕실)", "area": "Apas/Lahug (IT Park 근처)", "type": "room", "price": 7000, "terms": "선불 1 + 보증금 1, 신분증 사본", "date": "2025-08-14", "url": "https://ph.rentals/properties/room-for-rent-in-apas-689d5a9c8189fc044d08ad4e" },
-        { "name": "콘도 스튜디오", "area": "세부시", "type": "studio", "price": 25000, "terms": "관리비·Wi-Fi 포함", "date": "2025-08-06", "url": "https://ph.rentals/properties/condo-(studio-type)-6892c1cb4a3bb1d8ab069bec" },
-        { "name": "방", "area": "Bulacao (UCPT·ACT 근처)", "type": "room", "price": 3500, "terms": null, "date": "2025-08-06", "url": "https://ph.rentals/properties/room-for-rent-6892b922ccf2f3e438031a60" },
-        { "name": "하숙·bedspace", "area": "Parian (산토니뇨 성당 걸어서)", "type": "room", "price": 2700, "terms": null, "date": "2025-05-17", "url": "https://ph.rentals/properties/boarding-house-6828436606475dd45e071b08" },
-        { "name": "큰 방 (여성 전용, 가구 없음)", "area": "Bulacao Pardo", "type": "room", "price": 6500, "terms": "선불 1 + 보증금 1, 물·조명 전기 무료", "date": "2025-05-17", "url": "https://ph.rentals/properties/big-room-for-rent-6828431eb49e8e1a8a07fd66" },
-        { "name": "방", "area": "Banilad (UC Banilad 뒤)", "type": "room", "price": 3500, "terms": "물 1인 ₱150 별도, 전기 별도", "date": "2025-05-03", "url": "https://ph.rentals/properties/room-for-rent-6815b012799978137b0f40f6" },
-        { "name": "방 (Wi-Fi·물 무료, 공용 화장실)", "area": "Buhisan", "type": "room", "price": 3500, "terms": "전기 개별 계량", "date": "2025-04-05", "url": "https://ph.rentals/properties/room-for-rent-67f0cbf36b3ed325fd0e5e78" },
-        { "name": "JMA's 1BR·스튜디오", "area": "Cogon Pardo", "type": "1br", "price": 5500, "terms": "1BR ₱5,500~6,000, 에어컨 스튜디오 ₱7,000", "date": "2025-04-05", "url": "https://ph.rentals/properties/one,-two-bedroom,-studio-type-apartment-for-rent-67f0c67d4d4aaba1d8097549" }
+        {
+          "name": "여성 전용 방",
+          "area": "Labangon (CIT 걸어서)",
+          "type": "room",
+          "price": 5000,
+          "terms": "선불 1개월 + 보증금 ₱5,000, 전기 개별 계량",
+          "date": "2026-01-24",
+          "url": "https://ph.rentals/properties/room-for-rent-in-labangon-697433eeeb785ba681095fd8"
+        },
+        {
+          "name": "Uniplace Tower 2 기숙사형 스튜디오",
+          "area": "Urgello (SWU 걸어서)",
+          "type": "studio",
+          "price": 6500,
+          "terms": "1인당 가격, 관리비 포함, 선불 1 + 보증금 1, 여성 선호",
+          "date": "2025-09-30",
+          "url": "https://ph.rentals/properties/dorm-type-unit-68db43f3c9c61599e8085f95"
+        },
+        {
+          "name": "스튜디오 (에어컨·주방)",
+          "area": "Kalubihan, Talamban",
+          "type": "studio",
+          "price": 7000,
+          "terms": "최소 1년, 선불 2 + 보증금 2",
+          "date": "2025-09-04",
+          "url": "https://ph.rentals/properties/studio-apartment-for-rent-68b9078c8a10e92842089d3a"
+        },
+        {
+          "name": "Lovely's Place 방 (개인 욕실)",
+          "area": "Apas/Lahug (IT Park 근처)",
+          "type": "room",
+          "price": 7000,
+          "terms": "선불 1 + 보증금 1, 신분증 사본",
+          "date": "2025-08-14",
+          "url": "https://ph.rentals/properties/room-for-rent-in-apas-689d5a9c8189fc044d08ad4e"
+        },
+        {
+          "name": "콘도 스튜디오",
+          "area": "세부시",
+          "type": "studio",
+          "price": 25000,
+          "terms": "관리비·Wi-Fi 포함",
+          "date": "2025-08-06",
+          "url": "https://ph.rentals/properties/condo-(studio-type)-6892c1cb4a3bb1d8ab069bec"
+        },
+        {
+          "name": "방",
+          "area": "Bulacao (UCPT·ACT 근처)",
+          "type": "room",
+          "price": 3500,
+          "terms": null,
+          "date": "2025-08-06",
+          "url": "https://ph.rentals/properties/room-for-rent-6892b922ccf2f3e438031a60"
+        },
+        {
+          "name": "하숙·bedspace",
+          "area": "Parian (산토니뇨 성당 걸어서)",
+          "type": "room",
+          "price": 2700,
+          "terms": null,
+          "date": "2025-05-17",
+          "url": "https://ph.rentals/properties/boarding-house-6828436606475dd45e071b08"
+        },
+        {
+          "name": "큰 방 (여성 전용, 가구 없음)",
+          "area": "Bulacao Pardo",
+          "type": "room",
+          "price": 6500,
+          "terms": "선불 1 + 보증금 1, 물·조명 전기 무료",
+          "date": "2025-05-17",
+          "url": "https://ph.rentals/properties/big-room-for-rent-6828431eb49e8e1a8a07fd66"
+        },
+        {
+          "name": "방",
+          "area": "Banilad (UC Banilad 뒤)",
+          "type": "room",
+          "price": 3500,
+          "terms": "물 1인 ₱150 별도, 전기 별도",
+          "date": "2025-05-03",
+          "url": "https://ph.rentals/properties/room-for-rent-6815b012799978137b0f40f6"
+        },
+        {
+          "name": "방 (Wi-Fi·물 무료, 공용 화장실)",
+          "area": "Buhisan",
+          "type": "room",
+          "price": 3500,
+          "terms": "전기 개별 계량",
+          "date": "2025-04-05",
+          "url": "https://ph.rentals/properties/room-for-rent-67f0cbf36b3ed325fd0e5e78"
+        },
+        {
+          "name": "JMA's 1BR·스튜디오",
+          "area": "Cogon Pardo",
+          "type": "1br",
+          "price": 5500,
+          "terms": "1BR ₱5,500~6,000, 에어컨 스튜디오 ₱7,000",
+          "date": "2025-04-05",
+          "url": "https://ph.rentals/properties/one,-two-bedroom,-studio-type-apartment-for-rent-67f0c67d4d4aaba1d8097549"
+        }
       ]
     },
     "dumaguete": {
       "searchUrl": "https://ph.rentals/search?q=dumaguete",
       "listings": [
-        { "name": "1BR 아파트", "area": "Martisan, Bacong (해변 몇 분)", "type": "1br", "price": 7000, "terms": "선불 1 + 보증금 1, 반려동물 가능", "date": "2025-08-27", "url": "https://ph.rentals/properties/apartment-for-rent---martisan-bacong-68ae668044257b2d1d02c3ad" },
-        { "name": "가구 완비 스튜디오 28㎡", "area": "두마게테", "type": "studio", "price": 14500, "terms": "새 가전·에어컨", "date": "2025-08-06", "url": "https://ph.rentals/properties/apartment-for-rent-6892be821092b7d7ae0025e0" },
-        { "name": "방 (Silliman 걸어서)", "area": "시내", "type": "room", "price": 6000, "terms": "1인 ₱6,000 / 2인 ₱8,000, 물·전기 무료", "date": "2025-05-08", "url": "https://ph.rentals/properties/rooms-for-rent-681c1c22631847233d0d2826" },
-        { "name": "새 방", "area": "Banilad (Robinsons 5분)", "type": "room", "price": 5000, "terms": "선불 1 + 보증금 1, 물·전기 개별 계량, Wi-Fi 무료", "date": "2025-05-03", "url": "https://ph.rentals/properties/room-for-rent-6815aee6407fd8a2df0618b6" },
-        { "name": "새 스튜디오 (반가구, 에어컨)", "area": "Purok Avocado, Balugo", "type": "studio", "price": 11000, "terms": null, "date": "2025-04-05", "url": "https://ph.rentals/properties/house-for-rent:-newly-built-studio-type-(semi-furnished)-67f0c6dd56d2e34bfa0e46d8" },
-        { "name": "방 (1인 ₱3,000 / 2인 ₱4,000)", "area": "Pulantubig (St. Paul 걸어서)", "type": "room", "price": 3000, "terms": "선불 1 + 보증금 1, 물·전기 무료", "date": "2024-11-12", "url": "https://ph.rentals/properties/room-for-rent-673319d46f00b790080b8e12" },
-        { "name": "bedspace (개인 화장실)", "area": "시내까지 한 번 타면 됨", "type": "room", "price": 2200, "terms": "물·전기·Wi-Fi 무료, 취사 가능", "date": "2024-07-05", "url": "https://ph.rentals/properties/bedspacer-6687551413ac0fcc67055238" },
-        { "name": "Marina Spatial 콘도 스튜디오", "area": "두마게테", "type": "studio", "price": 18000, "terms": "최소 6개월, Wi-Fi·관리비 포함, 전기·수도 별도", "date": "2024-07-01", "url": "https://ph.rentals/properties/condo-studio-type-for-rent-668213d09d14d218a6020d26" },
-        { "name": "방 (개인 화장실, 통금 없음)", "area": "Bagacay", "type": "room", "price": 4500, "terms": "선불 없음, 보증금만", "date": "2024-03-11", "url": "https://ph.rentals/properties/room-for-rent-65ee677d36e352302e03cc78" },
-        { "name": "Triple Ds 아파트", "area": "Calindagan (시 고등학교 맞은편)", "type": "1br", "price": 8000, "terms": "₱8,000~13,000", "date": "2024-01-27", "url": "https://ph.rentals/properties/triple-ds-apartment-65b4795a81e9462ac104449d" }
+        {
+          "name": "1BR 아파트",
+          "area": "Martisan, Bacong (해변 몇 분)",
+          "type": "1br",
+          "price": 7000,
+          "terms": "선불 1 + 보증금 1, 반려동물 가능",
+          "date": "2025-08-27",
+          "url": "https://ph.rentals/properties/apartment-for-rent---martisan-bacong-68ae668044257b2d1d02c3ad"
+        },
+        {
+          "name": "가구 완비 스튜디오 28㎡",
+          "area": "두마게테",
+          "type": "studio",
+          "price": 14500,
+          "terms": "새 가전·에어컨",
+          "date": "2025-08-06",
+          "url": "https://ph.rentals/properties/apartment-for-rent-6892be821092b7d7ae0025e0"
+        },
+        {
+          "name": "방 (Silliman 걸어서)",
+          "area": "시내",
+          "type": "room",
+          "price": 6000,
+          "terms": "1인 ₱6,000 / 2인 ₱8,000, 물·전기 무료",
+          "date": "2025-05-08",
+          "url": "https://ph.rentals/properties/rooms-for-rent-681c1c22631847233d0d2826"
+        },
+        {
+          "name": "새 방",
+          "area": "Banilad (Robinsons 5분)",
+          "type": "room",
+          "price": 5000,
+          "terms": "선불 1 + 보증금 1, 물·전기 개별 계량, Wi-Fi 무료",
+          "date": "2025-05-03",
+          "url": "https://ph.rentals/properties/room-for-rent-6815aee6407fd8a2df0618b6"
+        },
+        {
+          "name": "새 스튜디오 (반가구, 에어컨)",
+          "area": "Purok Avocado, Balugo",
+          "type": "studio",
+          "price": 11000,
+          "terms": null,
+          "date": "2025-04-05",
+          "url": "https://ph.rentals/properties/house-for-rent:-newly-built-studio-type-(semi-furnished)-67f0c6dd56d2e34bfa0e46d8"
+        },
+        {
+          "name": "방 (1인 ₱3,000 / 2인 ₱4,000)",
+          "area": "Pulantubig (St. Paul 걸어서)",
+          "type": "room",
+          "price": 3000,
+          "terms": "선불 1 + 보증금 1, 물·전기 무료",
+          "date": "2024-11-12",
+          "url": "https://ph.rentals/properties/room-for-rent-673319d46f00b790080b8e12"
+        },
+        {
+          "name": "bedspace (개인 화장실)",
+          "area": "시내까지 한 번 타면 됨",
+          "type": "room",
+          "price": 2200,
+          "terms": "물·전기·Wi-Fi 무료, 취사 가능",
+          "date": "2024-07-05",
+          "url": "https://ph.rentals/properties/bedspacer-6687551413ac0fcc67055238"
+        },
+        {
+          "name": "Marina Spatial 콘도 스튜디오",
+          "area": "두마게테",
+          "type": "studio",
+          "price": 18000,
+          "terms": "최소 6개월, Wi-Fi·관리비 포함, 전기·수도 별도",
+          "date": "2024-07-01",
+          "url": "https://ph.rentals/properties/condo-studio-type-for-rent-668213d09d14d218a6020d26"
+        },
+        {
+          "name": "방 (개인 화장실, 통금 없음)",
+          "area": "Bagacay",
+          "type": "room",
+          "price": 4500,
+          "terms": "선불 없음, 보증금만",
+          "date": "2024-03-11",
+          "url": "https://ph.rentals/properties/room-for-rent-65ee677d36e352302e03cc78"
+        },
+        {
+          "name": "Triple Ds 아파트",
+          "area": "Calindagan (시 고등학교 맞은편)",
+          "type": "1br",
+          "price": 8000,
+          "terms": "₱8,000~13,000",
+          "date": "2024-01-27",
+          "url": "https://ph.rentals/properties/triple-ds-apartment-65b4795a81e9462ac104449d"
+        }
       ]
     },
     "davao": {
       "searchUrl": "https://ph.rentals/search?q=davao",
       "listings": [
-        { "name": "방 (전기 개별 계량)", "area": "DMSF·Abreeza Mall 걸어서", "type": "room", "price": 2500, "terms": null, "date": "2026-01-28", "url": "https://ph.rentals/properties/room-for-rent-69796f40475a506fea09f398" },
-        { "name": "Mesatierra Garden Residences 스튜디오", "area": "Jacinto Ext.", "type": "studio", "price": 20000, "terms": null, "date": "2025-12-01", "url": "https://ph.rentals/properties/condo-for-rent-692cfd5ad155c378020dca3c" },
-        { "name": "새 방 (에어컨·개인 화장실)", "area": "Cabantian (NCCC 근처)", "type": "room", "price": 4000, "terms": "1~2인", "date": "2025-09-10", "url": "https://ph.rentals/properties/room-for-rent-68c0dd92e97a7e6f3003c8ac" },
-        { "name": "스튜디오 25㎡ (에어컨)", "area": "다바오시", "type": "studio", "price": 8000, "terms": "보증금 1 + 선불 1, 물·전기 개별 계량", "date": "2025-08-14", "url": "https://ph.rentals/properties/studio-apartment-for-rent-689d78ed6cca799c1606c78a" },
-        { "name": "7 Seventeen 1BR", "area": "Lower Cabantian, Buhangin", "type": "1br", "price": 5000, "terms": null, "date": "2025-08-14", "url": "https://ph.rentals/properties/1-bed-1-bath-apartment-689d589c7e3ea6452b07287e" },
-        { "name": "큰 방 (여성 전용)", "area": "Catalunan Pequeño", "type": "room", "price": 5000, "terms": "Wi-Fi·전기·물 포함, 장기만, 침수 없다고 함", "date": "2025-08-14", "url": "https://ph.rentals/properties/room-for-rent-689d55d025e4d3ba9801f7b8" },
-        { "name": "스튜디오 (에어컨·주방)", "area": "Matina Aplaya", "type": "studio", "price": 10000, "terms": "보증금 1 + 선불 1, 물 1인 ₱150", "date": "2025-07-05", "url": "https://ph.rentals/properties/rent-apartment-68689d1de74dedf14903df9e" },
-        { "name": "스튜디오 (600Mbps 인터넷 포함)", "area": "다바오시", "type": "studio", "price": 6800, "terms": "전기 개별 계량, 물은 나눠 냄", "date": "2025-07-05", "url": "https://ph.rentals/properties/apartment-68689ccf6ace41854b0caf0a" },
-        { "name": "스튜디오 (에어컨)", "area": "Dumanlas, Buhangin (SPMC 근처)", "type": "studio", "price": 7000, "terms": "최소 3개월", "date": "2025-06-27", "url": "https://ph.rentals/properties/room-for-rent-685dfc452105a9d55201d868" },
-        { "name": "하숙 방 (2~3인)", "area": "Upper Piedad, Toril", "type": "room", "price": 2500, "terms": "공용 화장실·주방, 전기 개별 계량", "date": "2025-04-05", "url": "https://ph.rentals/properties/boarding-house-67f0cceea530924bb60693c1" },
-        { "name": "새 스튜디오", "area": "Bago-Oshiro, Tugbok (UP Mindanao 근처)", "type": "studio", "price": 6000, "terms": "물 포함, 전기 개별 계량", "date": "2025-01-22", "url": "https://ph.rentals/properties/rooms-for-rent-67908307e7f9834a50061a78" }
+        {
+          "name": "방 (전기 개별 계량)",
+          "area": "DMSF·Abreeza Mall 걸어서",
+          "type": "room",
+          "price": 2500,
+          "terms": null,
+          "date": "2026-01-28",
+          "url": "https://ph.rentals/properties/room-for-rent-69796f40475a506fea09f398"
+        },
+        {
+          "name": "Mesatierra Garden Residences 스튜디오",
+          "area": "Jacinto Ext.",
+          "type": "studio",
+          "price": 20000,
+          "terms": null,
+          "date": "2025-12-01",
+          "url": "https://ph.rentals/properties/condo-for-rent-692cfd5ad155c378020dca3c"
+        },
+        {
+          "name": "새 방 (에어컨·개인 화장실)",
+          "area": "Cabantian (NCCC 근처)",
+          "type": "room",
+          "price": 4000,
+          "terms": "1~2인",
+          "date": "2025-09-10",
+          "url": "https://ph.rentals/properties/room-for-rent-68c0dd92e97a7e6f3003c8ac"
+        },
+        {
+          "name": "스튜디오 25㎡ (에어컨)",
+          "area": "다바오시",
+          "type": "studio",
+          "price": 8000,
+          "terms": "보증금 1 + 선불 1, 물·전기 개별 계량",
+          "date": "2025-08-14",
+          "url": "https://ph.rentals/properties/studio-apartment-for-rent-689d78ed6cca799c1606c78a"
+        },
+        {
+          "name": "7 Seventeen 1BR",
+          "area": "Lower Cabantian, Buhangin",
+          "type": "1br",
+          "price": 5000,
+          "terms": null,
+          "date": "2025-08-14",
+          "url": "https://ph.rentals/properties/1-bed-1-bath-apartment-689d589c7e3ea6452b07287e"
+        },
+        {
+          "name": "큰 방 (여성 전용)",
+          "area": "Catalunan Pequeño",
+          "type": "room",
+          "price": 5000,
+          "terms": "Wi-Fi·전기·물 포함, 장기만, 침수 없다고 함",
+          "date": "2025-08-14",
+          "url": "https://ph.rentals/properties/room-for-rent-689d55d025e4d3ba9801f7b8"
+        },
+        {
+          "name": "스튜디오 (에어컨·주방)",
+          "area": "Matina Aplaya",
+          "type": "studio",
+          "price": 10000,
+          "terms": "보증금 1 + 선불 1, 물 1인 ₱150",
+          "date": "2025-07-05",
+          "url": "https://ph.rentals/properties/rent-apartment-68689d1de74dedf14903df9e"
+        },
+        {
+          "name": "스튜디오 (600Mbps 인터넷 포함)",
+          "area": "다바오시",
+          "type": "studio",
+          "price": 6800,
+          "terms": "전기 개별 계량, 물은 나눠 냄",
+          "date": "2025-07-05",
+          "url": "https://ph.rentals/properties/apartment-68689ccf6ace41854b0caf0a"
+        },
+        {
+          "name": "스튜디오 (에어컨)",
+          "area": "Dumanlas, Buhangin (SPMC 근처)",
+          "type": "studio",
+          "price": 7000,
+          "terms": "최소 3개월",
+          "date": "2025-06-27",
+          "url": "https://ph.rentals/properties/room-for-rent-685dfc452105a9d55201d868"
+        },
+        {
+          "name": "하숙 방 (2~3인)",
+          "area": "Upper Piedad, Toril",
+          "type": "room",
+          "price": 2500,
+          "terms": "공용 화장실·주방, 전기 개별 계량",
+          "date": "2025-04-05",
+          "url": "https://ph.rentals/properties/boarding-house-67f0cceea530924bb60693c1"
+        },
+        {
+          "name": "새 스튜디오",
+          "area": "Bago-Oshiro, Tugbok (UP Mindanao 근처)",
+          "type": "studio",
+          "price": 6000,
+          "terms": "물 포함, 전기 개별 계량",
+          "date": "2025-01-22",
+          "url": "https://ph.rentals/properties/rooms-for-rent-67908307e7f9834a50061a78"
+        }
       ]
     },
     "iloilo": {
       "searchUrl": "https://ph.rentals/search?q=iloilo",
       "listings": [
-        { "name": "에어컨 방 (2인)", "area": "Sambag, Jaro", "type": "room", "price": 6500, "terms": null, "date": "2026-01-24", "url": "https://ph.rentals/properties/aircon-room-for-rent-697454e7b0a4406540077f6a" },
-        { "name": "스튜디오형 방 (2인)", "area": "Compania Norte, Molo", "type": "room", "price": 6500, "terms": "Wi-Fi, 개인 화장실, 전기 개별 계량, 침대", "date": "2026-01-24", "url": "https://ph.rentals/properties/room-for-rent-697453187689979ad50769d6" },
-        { "name": "TERRY's Place 새 방", "area": "Pavia (Robinsons 걸어서)", "type": "room", "price": 3750, "terms": "물 무료, 전기 개별 계량", "date": "2025-06-27", "url": "https://ph.rentals/properties/rooms-for-rent-near-robinsons-pavia-685dffc04495ffa284081e26" },
-        { "name": "에어컨 방 (개인 화장실)", "area": "Yulo Drive, Arevalo", "type": "room", "price": 5000, "terms": "물 무료, 전기 개별 계량", "date": "2025-01-11", "url": "https://ph.rentals/properties/room-for-rent-67820a5861ea6071910297c6" },
-        { "name": "스튜디오 20㎡ (가구 없음)", "area": "Ticud, La Paz", "type": "studio", "price": 5000, "terms": "최소 1년, 선불 1 + 보증금 1, 1BR은 ₱7,000", "date": "2024-11-19", "url": "https://ph.rentals/properties/apartment-for-rent-673c02507208aeb10e0a626c" },
-        { "name": "방 (2인, 화장실·주방 공용)", "area": "일로일로시", "type": "room", "price": 3500, "terms": "전기 ₱15/kWh, 펌프비 ₱200", "date": "2024-09-20", "url": "https://ph.rentals/properties/1-bed-1-bath-room-only-66ecdc5770507d9d450f484f" },
-        { "name": "스튜디오형 하숙", "area": "Anilao, Pavia", "type": "room", "price": 5000, "terms": "침대·개인 욕실, 2인용", "date": "2024-06-22", "url": "https://ph.rentals/properties/studio-type-room-for-rent-anilao-pavia-667633eca85463239b06c4cb" },
-        { "name": "에어컨 방 (개인 화장실)", "area": "Mandurriao (Megaworld 근처)", "type": "room", "price": 6000, "terms": "보증금 1개월", "date": "2024-05-06", "url": "https://ph.rentals/properties/ac-room-for-rent-66383a78e358f259150028c7" },
-        { "name": "방 (1~3인)", "area": "NHA, Mandurriao", "type": "room", "price": 4000, "terms": "물·인터넷 포함, 전기 개별 계량", "date": "2024-05-06", "url": "https://ph.rentals/properties/affordable-rooms-for-rent-6638359d8c4e3a98b30682be" }
+        {
+          "name": "에어컨 방 (2인)",
+          "area": "Sambag, Jaro",
+          "type": "room",
+          "price": 6500,
+          "terms": null,
+          "date": "2026-01-24",
+          "url": "https://ph.rentals/properties/aircon-room-for-rent-697454e7b0a4406540077f6a"
+        },
+        {
+          "name": "스튜디오형 방 (2인)",
+          "area": "Compania Norte, Molo",
+          "type": "room",
+          "price": 6500,
+          "terms": "Wi-Fi, 개인 화장실, 전기 개별 계량, 침대",
+          "date": "2026-01-24",
+          "url": "https://ph.rentals/properties/room-for-rent-697453187689979ad50769d6"
+        },
+        {
+          "name": "TERRY's Place 새 방",
+          "area": "Pavia (Robinsons 걸어서)",
+          "type": "room",
+          "price": 3750,
+          "terms": "물 무료, 전기 개별 계량",
+          "date": "2025-06-27",
+          "url": "https://ph.rentals/properties/rooms-for-rent-near-robinsons-pavia-685dffc04495ffa284081e26"
+        },
+        {
+          "name": "에어컨 방 (개인 화장실)",
+          "area": "Yulo Drive, Arevalo",
+          "type": "room",
+          "price": 5000,
+          "terms": "물 무료, 전기 개별 계량",
+          "date": "2025-01-11",
+          "url": "https://ph.rentals/properties/room-for-rent-67820a5861ea6071910297c6"
+        },
+        {
+          "name": "스튜디오 20㎡ (가구 없음)",
+          "area": "Ticud, La Paz",
+          "type": "studio",
+          "price": 5000,
+          "terms": "최소 1년, 선불 1 + 보증금 1, 1BR은 ₱7,000",
+          "date": "2024-11-19",
+          "url": "https://ph.rentals/properties/apartment-for-rent-673c02507208aeb10e0a626c"
+        },
+        {
+          "name": "방 (2인, 화장실·주방 공용)",
+          "area": "일로일로시",
+          "type": "room",
+          "price": 3500,
+          "terms": "전기 ₱15/kWh, 펌프비 ₱200",
+          "date": "2024-09-20",
+          "url": "https://ph.rentals/properties/1-bed-1-bath-room-only-66ecdc5770507d9d450f484f"
+        },
+        {
+          "name": "스튜디오형 하숙",
+          "area": "Anilao, Pavia",
+          "type": "room",
+          "price": 5000,
+          "terms": "침대·개인 욕실, 2인용",
+          "date": "2024-06-22",
+          "url": "https://ph.rentals/properties/studio-type-room-for-rent-anilao-pavia-667633eca85463239b06c4cb"
+        },
+        {
+          "name": "에어컨 방 (개인 화장실)",
+          "area": "Mandurriao (Megaworld 근처)",
+          "type": "room",
+          "price": 6000,
+          "terms": "보증금 1개월",
+          "date": "2024-05-06",
+          "url": "https://ph.rentals/properties/ac-room-for-rent-66383a78e358f259150028c7"
+        },
+        {
+          "name": "방 (1~3인)",
+          "area": "NHA, Mandurriao",
+          "type": "room",
+          "price": 4000,
+          "terms": "물·인터넷 포함, 전기 개별 계량",
+          "date": "2024-05-06",
+          "url": "https://ph.rentals/properties/affordable-rooms-for-rent-6638359d8c4e3a98b30682be"
+        }
       ]
     },
     "bacolod": {
       "searchUrl": "https://ph.rentals/search?q=bacolod",
       "listings": [
-        { "name": "개인 방 (개인 화장실, 반가구)", "area": "Villamonte", "type": "room", "price": 6500, "terms": "공과금·Wi-Fi 별도, 장기", "date": "2026-01-28", "url": "https://ph.rentals/properties/room-for-rent-69796eea6674ac62fc0d3fdc" },
-        { "name": "Minguez Residences 스튜디오", "area": "Sum-ag", "type": "studio", "price": 7000, "terms": "최소 6개월~1년, 광랜 무제한, 전기·수도 개별 계량", "date": "2025-08-27", "url": "https://ph.rentals/properties/apartment-for-rent-68ae69d8a076fd2cfd0c4416" },
-        { "name": "새 2BR 집 (물 포함)", "area": "Cabug", "type": "house", "price": 5000, "terms": "선불 1 + 보증금 1, 장기만", "date": "2025-08-06", "url": "https://ph.rentals/properties/house-for-rent-6892c4d2ae7b452ef20dcb0a" },
-        { "name": "스튜디오 (가구 없음)", "area": "Mansilingan (Panaad 근처)", "type": "studio", "price": 6000, "terms": "선불 1 + 보증금 1, 최소 6개월", "date": "2025-03-03", "url": "https://ph.rentals/properties/studio-type-apartment-67c50ffe9ce0823caf0b9799" },
-        { "name": "1BR 집 (주방)", "area": "바콜로드", "type": "1br", "price": 5000, "terms": null, "date": "2025-03-03", "url": "https://ph.rentals/properties/house-for-rent-67c516459c6205f1ba0ab6d8" },
-        { "name": "2BR 집", "area": "Mandalagan", "type": "house", "price": 11000, "terms": null, "date": "2025-01-22", "url": "https://ph.rentals/properties/house-for-rent-679083ee7c5b2c47fd04b02e" },
-        { "name": "2BR 아파트 (에어컨, 경비)", "area": "Lacson Extension", "type": "house", "price": 16800, "terms": "최소 1년, 보증금 2 + 선불 1", "date": "2024-10-14", "url": "https://ph.rentals/properties/apartment-for-lease-at-lacson-extension-bc-670c88e30cf65d0dc404d1f8" },
-        { "name": "1BR 집", "area": "Regent Pearl, Alijis", "type": "1br", "price": 6000, "terms": "최소 1년, 선불 1 + 보증금 2 + 후일자 수표", "date": "2024-06-22", "url": "https://ph.rentals/properties/1-bed-1-bath-house-6676344b4452ffc01d0cc0cd" },
-        { "name": "스튜디오 22㎡", "area": "Regent Pearl, Alijis", "type": "studio", "price": 6500, "terms": "개인 화장실·간이주방", "date": "2024-06-08", "url": "https://ph.rentals/properties/1-rental-unit-available-6663bd012cd5b0354e0881c6" },
-        { "name": "스튜디오 (주방, 전기 개별 계량)", "area": "바콜로드", "type": "studio", "price": 6000, "terms": "선불 1 + 보증금 1", "date": "2024-06-08", "url": "https://ph.rentals/properties/apartment-for-rent-6663b974572997fb840d553d" }
+        {
+          "name": "개인 방 (개인 화장실, 반가구)",
+          "area": "Villamonte",
+          "type": "room",
+          "price": 6500,
+          "terms": "공과금·Wi-Fi 별도, 장기",
+          "date": "2026-01-28",
+          "url": "https://ph.rentals/properties/room-for-rent-69796eea6674ac62fc0d3fdc"
+        },
+        {
+          "name": "Minguez Residences 스튜디오",
+          "area": "Sum-ag",
+          "type": "studio",
+          "price": 7000,
+          "terms": "최소 6개월~1년, 광랜 무제한, 전기·수도 개별 계량",
+          "date": "2025-08-27",
+          "url": "https://ph.rentals/properties/apartment-for-rent-68ae69d8a076fd2cfd0c4416"
+        },
+        {
+          "name": "새 2BR 집 (물 포함)",
+          "area": "Cabug",
+          "type": "house",
+          "price": 5000,
+          "terms": "선불 1 + 보증금 1, 장기만",
+          "date": "2025-08-06",
+          "url": "https://ph.rentals/properties/house-for-rent-6892c4d2ae7b452ef20dcb0a"
+        },
+        {
+          "name": "스튜디오 (가구 없음)",
+          "area": "Mansilingan (Panaad 근처)",
+          "type": "studio",
+          "price": 6000,
+          "terms": "선불 1 + 보증금 1, 최소 6개월",
+          "date": "2025-03-03",
+          "url": "https://ph.rentals/properties/studio-type-apartment-67c50ffe9ce0823caf0b9799"
+        },
+        {
+          "name": "1BR 집 (주방)",
+          "area": "바콜로드",
+          "type": "1br",
+          "price": 5000,
+          "terms": null,
+          "date": "2025-03-03",
+          "url": "https://ph.rentals/properties/house-for-rent-67c516459c6205f1ba0ab6d8"
+        },
+        {
+          "name": "2BR 집",
+          "area": "Mandalagan",
+          "type": "house",
+          "price": 11000,
+          "terms": null,
+          "date": "2025-01-22",
+          "url": "https://ph.rentals/properties/house-for-rent-679083ee7c5b2c47fd04b02e"
+        },
+        {
+          "name": "2BR 아파트 (에어컨, 경비)",
+          "area": "Lacson Extension",
+          "type": "house",
+          "price": 16800,
+          "terms": "최소 1년, 보증금 2 + 선불 1",
+          "date": "2024-10-14",
+          "url": "https://ph.rentals/properties/apartment-for-lease-at-lacson-extension-bc-670c88e30cf65d0dc404d1f8"
+        },
+        {
+          "name": "1BR 집",
+          "area": "Regent Pearl, Alijis",
+          "type": "1br",
+          "price": 6000,
+          "terms": "최소 1년, 선불 1 + 보증금 2 + 후일자 수표",
+          "date": "2024-06-22",
+          "url": "https://ph.rentals/properties/1-bed-1-bath-house-6676344b4452ffc01d0cc0cd"
+        },
+        {
+          "name": "스튜디오 22㎡",
+          "area": "Regent Pearl, Alijis",
+          "type": "studio",
+          "price": 6500,
+          "terms": "개인 화장실·간이주방",
+          "date": "2024-06-08",
+          "url": "https://ph.rentals/properties/1-rental-unit-available-6663bd012cd5b0354e0881c6"
+        },
+        {
+          "name": "스튜디오 (주방, 전기 개별 계량)",
+          "area": "바콜로드",
+          "type": "studio",
+          "price": 6000,
+          "terms": "선불 1 + 보증금 1",
+          "date": "2024-06-08",
+          "url": "https://ph.rentals/properties/apartment-for-rent-6663b974572997fb840d553d"
+        }
+      ]
+    },
+    "fukuoka": {
+      "searchUrl": "https://jmty.jp/fukuoka/est-sha",
+      "listings": [
+        {
+          "name": "셰어하우스 개인실 (福岡市 香椎駅)",
+          "area": "福岡市 香椎駅",
+          "type": "room",
+          "price": 20000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/fukuoka/est-sha/article-1t92c8"
+        },
+        {
+          "name": "셰어하우스 개인실 (福岡市 香椎駅)",
+          "area": "福岡市 香椎駅",
+          "type": "room",
+          "price": 40000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/fukuoka/est-sha/article-1rolwp"
+        },
+        {
+          "name": "셰어하우스 개인실 (福岡市 七隈駅)",
+          "area": "福岡市 七隈駅",
+          "type": "room",
+          "price": 28000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/fukuoka/est-sha/article-2edjs"
+        },
+        {
+          "name": "셰어하우스 개인실 (福岡市 大橋駅)",
+          "area": "福岡市 大橋駅",
+          "type": "room",
+          "price": 36000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/fukuoka/est-sha/article-oiat3"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区博多駅東１)",
+          "area": "福岡県福岡市博多区博多駅東１丁目5-10",
+          "type": "studio",
+          "price": 93300,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1900円/日+光熱費880円/日+清掃費9900円. 敷金·礼金 없음. 1K 16.8m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=64247"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区神屋町3-)",
+          "area": "福岡県福岡市博多区神屋町3-3",
+          "type": "studio",
+          "price": 107550,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2375円/日+光熱費880円/日+清掃費9900円. 敷金·礼金 없음. 1K 18m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=63073"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区博多駅東２)",
+          "area": "福岡県福岡市博多区博多駅東２丁目18-20",
+          "type": "studio",
+          "price": 114900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 16.23m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=69419"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区堅粕５丁目)",
+          "area": "福岡県福岡市博多区堅粕５丁目6-21",
+          "type": "studio",
+          "price": 117900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 19m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=60571"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市南区折立町6-8)",
+          "area": "福岡県福岡市南区折立町6-8",
+          "type": "studio",
+          "price": 123900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2700円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 27.51m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=243407"
+        },
+        {
+          "name": "먼슬리 맨션 1R (福岡県福岡市中央区春吉２丁目)",
+          "area": "福岡県福岡市中央区春吉２丁目9-25",
+          "type": "studio",
+          "price": 125200,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費8800円. 敷金·礼金 없음. 1R 16.61m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=53697"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区千代４丁目)",
+          "area": "福岡県福岡市博多区千代４丁目6-6",
+          "type": "studio",
+          "price": 129900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2900円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 20.44m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=255773"
+        },
+        {
+          "name": "먼슬리 맨션 1R (福岡県福岡市中央区春吉２丁目)",
+          "area": "福岡県福岡市中央区春吉２丁目10-6",
+          "type": "studio",
+          "price": 132900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1R 19.72m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=51326"
+        },
+        {
+          "name": "먼슬리 맨션 1R (福岡県福岡市南区塩原３丁目1)",
+          "area": "福岡県福岡市南区塩原３丁目14-29",
+          "type": "studio",
+          "price": 132900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3000円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1R 22.20m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=244157"
+        },
+        {
+          "name": "먼슬리 맨션 1K (福岡県福岡市博多区博多駅前４)",
+          "area": "福岡県福岡市博多区博多駅前４丁目28-1",
+          "type": "studio",
+          "price": 141900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3300円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 21.21m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=185549"
+        }
+      ]
+    },
+    "osaka": {
+      "searchUrl": "https://jmty.jp/osaka/est-sha",
+      "listings": [
+        {
+          "name": "셰어하우스 개인실 (大阪市 本町駅)",
+          "area": "大阪市 本町駅",
+          "type": "room",
+          "price": 40000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-e02vj"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 関目駅)",
+          "area": "大阪市 関目駅",
+          "type": "room",
+          "price": 34000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-1ctzh8"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 岸里玉出駅)",
+          "area": "大阪市 岸里玉出駅",
+          "type": "room",
+          "price": 25000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-1hop1k"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 天神橋筋六丁目駅)",
+          "area": "大阪市 天神橋筋六丁目駅",
+          "type": "room",
+          "price": 27600,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-8llol"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 崇禅寺駅)",
+          "area": "大阪市 崇禅寺駅",
+          "type": "room",
+          "price": 25000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-1ca3vg"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 松屋町駅)",
+          "area": "大阪市 松屋町駅",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-jm9ph"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 岸里玉出駅)",
+          "area": "大阪市 岸里玉出駅",
+          "type": "room",
+          "price": 25000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-1hkon2"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 桃谷駅)",
+          "area": "大阪市 桃谷駅",
+          "type": "room",
+          "price": 33000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-9fzzk"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 大阪駅)",
+          "area": "大阪市 大阪駅",
+          "type": "room",
+          "price": 50000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-rdcdk"
+        },
+        {
+          "name": "셰어하우스 개인실 (大阪市 三国駅)",
+          "area": "大阪市 三国駅",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/osaka/est-sha/article-rxr8x"
+        },
+        {
+          "name": "먼슬리 맨션 1K (大阪府大阪市天王寺区大道３丁)",
+          "area": "大阪府大阪市天王寺区大道３丁目6-8",
+          "type": "studio",
+          "price": 82450,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1575円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1K 21.37m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=310047"
+        },
+        {
+          "name": "먼슬리 맨션 1K (大阪府大阪市天王寺区上汐３丁)",
+          "area": "大阪府大阪市天王寺区上汐３丁目6-6",
+          "type": "studio",
+          "price": 87900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1500円/日+光熱費880円/日+清掃費16500円. 敷金·礼金 없음. 1K 24.71m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=162842"
+        },
+        {
+          "name": "먼슬리 맨션 1K (大阪府大阪市中央区内淡路町３)",
+          "area": "大阪府大阪市中央区内淡路町３丁目1-1",
+          "type": "studio",
+          "price": 92200,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1900円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1K 20.1m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=240301"
+        },
+        {
+          "name": "먼슬리 맨션 1R (大阪府大阪市中央区南新町２丁)",
+          "area": "大阪府大阪市中央区南新町２丁目3-16",
+          "type": "studio",
+          "price": 101200,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2200円/日+光熱費770円/日+清掃費12100円. 敷金·礼金 없음. 1R 23.73m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=166671"
+        },
+        {
+          "name": "먼슬리 맨션 1K (大阪府大阪市浪速区難波中２丁)",
+          "area": "大阪府大阪市浪速区難波中２丁目7-19",
+          "type": "studio",
+          "price": 108600,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費880円/日+清掃費13200円. 敷金·礼金 없음. 1K 27m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=171483"
+        }
+      ]
+    },
+    "sapporo": {
+      "searchUrl": "https://jmty.jp/hokkaido/est-sha",
+      "listings": [
+        {
+          "name": "셰어하우스 개인실 (札幌市 バスセンター前駅)",
+          "area": "札幌市 バスセンター前駅",
+          "type": "room",
+          "price": 30000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1q5liw"
+        },
+        {
+          "name": "셰어하우스 개인실 (札幌市 麻生駅)",
+          "area": "札幌市 麻生駅",
+          "type": "room",
+          "price": 60000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1rs5mj"
+        },
+        {
+          "name": "셰어하우스 개인실 (札幌市 八軒駅)",
+          "area": "札幌市 八軒駅",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/hokkaido/est-sha/article-1q6563"
+        },
+        {
+          "name": "먼슬리 맨션 1R (北海道札幌市北区北１８条西６)",
+          "area": "北海道札幌市北区北１８条西６丁目",
+          "type": "studio",
+          "price": 84700,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料990円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1R 16.38m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=147914"
+        },
+        {
+          "name": "먼슬리 맨션 1R (北海道札幌市北区新川２条２丁)",
+          "area": "北海道札幌市北区新川２条２丁目10-18",
+          "type": "studio",
+          "price": 104500,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3300円/日+光熱費0円/日+清掃費5500円. 敷金·礼金 없음. 1R 17.96m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=125983"
+        },
+        {
+          "name": "먼슬리 맨션 1K (北海道札幌市北区北２１条西７)",
+          "area": "北海道札幌市北区北２１条西７丁目",
+          "type": "studio",
+          "price": 106000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1700円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1K 19.98m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=292775"
+        },
+        {
+          "name": "먼슬리 맨션 1K (北海道札幌市北区北１５条西４)",
+          "area": "北海道札幌市北区北１５条西４丁目1-30",
+          "type": "studio",
+          "price": 112300,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1800円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1K 24.15m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=323593"
+        },
+        {
+          "name": "먼슬리 맨션 1R (北海道札幌市北区北１３条西３)",
+          "area": "北海道札幌市北区北１３条西３丁目2-1",
+          "type": "studio",
+          "price": 118500,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費990円/日+清掃費19800円. 敷金·礼金 없음. 1R 42.07m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=134950"
+        },
+        {
+          "name": "먼슬리 맨션 1DK (北海道札幌市中央区南１条西１)",
+          "area": "北海道札幌市中央区南１条西１４丁目1-230",
+          "type": "studio",
+          "price": 121300,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2100円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1DK 4.6m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=319240"
+        },
+        {
+          "name": "먼슬리 맨션 1K (北海道札幌市北区北３２条西４)",
+          "area": "北海道札幌市北区北３２条西４丁目1-10",
+          "type": "studio",
+          "price": 121300,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2100円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1K 37.0m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=164131"
+        },
+        {
+          "name": "먼슬리 맨션 1DK (北海道札幌市北区北１５条西４)",
+          "area": "北海道札幌市北区北１５条西４丁目1-1",
+          "type": "studio",
+          "price": 124300,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2200円/日+光熱費1100円/日+清掃費25300円. 敷金·礼金 없음. 1DK 31m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=323591"
+        },
+        {
+          "name": "먼슬리 맨션 1DK (北海道札幌市中央区大通西１６)",
+          "area": "北海道札幌市中央区大通西１６丁目",
+          "type": "studio",
+          "price": 127000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1DK 36.33m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=326733"
+        },
+        {
+          "name": "먼슬리 맨션 1DK (北海道札幌市中央区南３条東４)",
+          "area": "北海道札幌市中央区南３条東４丁目",
+          "type": "studio",
+          "price": 130000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費1100円/日+清掃費22000円. 敷金·礼金 없음. 1DK 25.29m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=159544"
+        }
+      ]
+    },
+    "naha": {
+      "searchUrl": "https://jmty.jp/okinawa/est-sha",
+      "listings": [
+        {
+          "name": "셰어하우스 개인실 (那覇市 儀保駅)",
+          "area": "那覇市 儀保駅",
+          "type": "room",
+          "price": 20000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-nhk9l"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市 安里駅)",
+          "area": "那覇市 安里駅",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-1935ys"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市 安里駅)",
+          "area": "那覇市 安里駅",
+          "type": "room",
+          "price": 28000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-1h9r63"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市)",
+          "area": "那覇市",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-1j3pw1"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市)",
+          "area": "那覇市",
+          "type": "room",
+          "price": 42000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-1aexq0"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市 県庁前駅)",
+          "area": "那覇市 県庁前駅",
+          "type": "room",
+          "price": 32000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-1857uz"
+        },
+        {
+          "name": "셰어하우스 개인실 (那覇市 牧志駅)",
+          "area": "那覇市 牧志駅",
+          "type": "room",
+          "price": 35000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/okinawa/est-sha/article-nfgea"
+        },
+        {
+          "name": "먼슬리 맨션 1R (沖縄県那覇市安里１丁目8-2)",
+          "area": "沖縄県那覇市安里１丁目8-24",
+          "type": "studio",
+          "price": 121500,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2700円/日+光熱費800円/日+清掃費16500円. 敷金·礼金 없음. 1R 28m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=150263"
+        },
+        {
+          "name": "먼슬리 맨션 1K (沖縄県那覇市泉崎２丁目2-5)",
+          "area": "沖縄県那覇市泉崎２丁目2-5",
+          "type": "studio",
+          "price": 166800,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 19.8m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=315588"
+        },
+        {
+          "name": "먼슬리 맨션 1K (沖縄県那覇市前島３丁目22-)",
+          "area": "沖縄県那覇市前島３丁目22-2",
+          "type": "studio",
+          "price": 166800,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 20m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=176843"
+        },
+        {
+          "name": "먼슬리 맨션 1K (沖縄県那覇市泉崎２丁目2-5)",
+          "area": "沖縄県那覇市泉崎２丁目2-5",
+          "type": "studio",
+          "price": 166800,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料3800円/日+光熱費1100円/日+清掃費19800円. 敷金·礼金 없음. 1K 19.8m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=180237"
+        },
+        {
+          "name": "먼슬리 맨션 1K (沖縄県那覇市安里３丁目4-1)",
+          "area": "沖縄県那覇市安里３丁目4-17",
+          "type": "studio",
+          "price": 203000,
+          "terms": "マンスリー スーパーショート(1ヶ月以上) 30일 총액=賃料5300円/日+光熱費1100円/日+清掃費11000円. 敷金·礼金 없음. 1K 21.7m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=176791"
+        },
+        {
+          "name": "먼슬리 맨션 1R (沖縄県那覇市安里110-9)",
+          "area": "沖縄県那覇市安里110-9",
+          "type": "studio",
+          "price": 84000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2300円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1R 18.17m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=169069"
+        },
+        {
+          "name": "먼슬리 맨션 1K (沖縄県那覇市安謝215)",
+          "area": "沖縄県那覇市安謝215",
+          "type": "studio",
+          "price": 159000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料4800円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1K 29.25m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=157400"
+        },
+        {
+          "name": "먼슬리 맨션 1R (沖縄県那覇市松山１丁目12-)",
+          "area": "沖縄県那覇市松山１丁目12-18",
+          "type": "studio",
+          "price": 168000,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料5100円/日+光熱費0円/日+清掃費15000円. 敷金·礼金 없음. 1R 25.00m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=180334"
+        }
+      ]
+    },
+    "tokyo": {
+      "searchUrl": "https://jmty.jp/tokyo/est-sha",
+      "listings": [
+        {
+          "name": "셰어하우스 개인실 (練馬区 東武練馬駅)",
+          "area": "練馬区 東武練馬駅",
+          "type": "room",
+          "price": 50000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-18h3c9"
+        },
+        {
+          "name": "셰어하우스 개인실 (北区 王子駅)",
+          "area": "北区 王子駅",
+          "type": "room",
+          "price": 43000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-1q2z1g"
+        },
+        {
+          "name": "셰어하우스 개인실 (品川区 新馬場駅)",
+          "area": "品川区 新馬場駅",
+          "type": "room",
+          "price": 60000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-1tsd4s"
+        },
+        {
+          "name": "셰어하우스 개인실 (新宿区)",
+          "area": "新宿区",
+          "type": "room",
+          "price": 39000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-1tsbap"
+        },
+        {
+          "name": "셰어하우스 개인실 (足立区)",
+          "area": "足立区",
+          "type": "room",
+          "price": 25000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-13rpdt"
+        },
+        {
+          "name": "셰어하우스 개인실 (荒川区 三ノ輪橋駅)",
+          "area": "荒川区 三ノ輪橋駅",
+          "type": "room",
+          "price": 32500,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-1pgten"
+        },
+        {
+          "name": "셰어하우스 개인실 (港区 麻布十番駅)",
+          "area": "港区 麻布十番駅",
+          "type": "room",
+          "price": 39500,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-1lsizv"
+        },
+        {
+          "name": "셰어하우스 개인실 (足立区 青井駅)",
+          "area": "足立区 青井駅",
+          "type": "room",
+          "price": 62000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-12e7p0"
+        },
+        {
+          "name": "셰어하우스 개인실 (北区 十条駅)",
+          "area": "北区 十条駅",
+          "type": "room",
+          "price": 52000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-u85g"
+        },
+        {
+          "name": "셰어하우스 개인실 (北区 王子駅)",
+          "area": "北区 王子駅",
+          "type": "room",
+          "price": 37000,
+          "terms": "ジモティー 표시 월세, 共益費·광열비 포함 여부 글마다 다름",
+          "date": null,
+          "url": "https://jmty.jp/tokyo/est-sha/article-qxk4"
+        },
+        {
+          "name": "먼슬리 맨션 1R (東京都渋谷区笹塚１丁目53-)",
+          "area": "東京都渋谷区笹塚１丁目53-1",
+          "type": "studio",
+          "price": 68650,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1434円/日+光熱費451円/日+清掃費12100円. 敷金·礼金 없음. 1R 7.00m²～",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=30735"
+        },
+        {
+          "name": "먼슬리 맨션 1R (東京都足立区一ツ家３丁目5-)",
+          "area": "東京都足立区一ツ家３丁目5-13",
+          "type": "studio",
+          "price": 80650,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1320円/日+光熱費800円/日+清掃費17050円. 敷金·礼金 없음. 1R 21.9m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=143901"
+        },
+        {
+          "name": "먼슬리 맨션 1K (東京都足立区興野２丁目25-)",
+          "area": "東京都足立区興野２丁目25-12",
+          "type": "studio",
+          "price": 80650,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料1320円/日+光熱費800円/日+清掃費17050円. 敷金·礼金 없음. 1K 15.72m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=169300"
+        },
+        {
+          "name": "먼슬리 맨션 1R (東京都渋谷区上原１丁目39-)",
+          "area": "東京都渋谷区上原１丁目39-9",
+          "type": "studio",
+          "price": 125900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2400円/日+光熱費880円/日+清掃費27500円. 敷金·礼金 없음. 1R 18.67m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=292165"
+        },
+        {
+          "name": "먼슬리 맨션 1R (東京都板橋区舟渡２丁目13-)",
+          "area": "東京都板橋区舟渡２丁目13-14",
+          "type": "studio",
+          "price": 128900,
+          "terms": "マンスリー ショート(1ヶ月以上) 30일 총액=賃料2500円/日+光熱費880円/日+清掃費27500円. 敷金·礼金 없음. 1R 18.51m²",
+          "date": null,
+          "url": "https://www.good-monthly.com/detail/?bukken_no=266190"
+        }
+      ]
+    },
+    "chiang-mai": {
+      "searchUrl": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/เชียงใหม่",
+      "listings": [
+        {
+          "name": "หอพักมกรา ใกล้ม.ราชภัฎเชียงใหม่ ฟรี Wi-Fi",
+          "area": "ซ.4 ถ.หมื่นด้ามพร้าคต ช้างเผือก",
+          "type": "studio",
+          "price": 2600,
+          "terms": "보증 1 เดือน, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-07(갱신일)",
+          "url": "https://www.renthub.in.th/หอพักมกรา-ใกล้ม-ราชภัฎเชียงใหม่-ฟรี-wi-fi"
+        },
+        {
+          "name": "โฮม 19 เชียงใหม่",
+          "area": "ซ.4 ถ.หัสดิเสวี ช้างเผือก",
+          "type": "room",
+          "price": 6500,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 รวมในค่าห้อง, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-05(갱신일)",
+          "url": "https://www.renthub.in.th/โฮม-19-เชียงใหม่"
+        },
+        {
+          "name": "แอร์รี่ อพาร์ตเมนท์ Airy Apartments (สี่แยกข่วงสิงห์)",
+          "area": "ซ.6 ถ.โชตนา ช้างเผือก",
+          "type": "room",
+          "price": 3800,
+          "terms": "보증 5,000 บาท, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 25 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-05(갱신일)",
+          "url": "https://www.renthub.in.th/แอร์รี่-อพาร์ตเมนท์-airy-apartments-สี่แยกข่วงสิงห์"
+        },
+        {
+          "name": "บ้านเราเรสซิเดนซ์ (ใกล้มหาวิทยาลัยเชียงใหม่ อยู่ต้นซอยแจ่มฟ้าซุปเปอร์มาร์ท)",
+          "area": "ซ.1 ถ.สุเทพ สุเทพ",
+          "type": "room",
+          "price": 3900,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 7 บาท/ยูนิต, 수도 100 บาทต่อคน/เดือน, 인터넷 250 บาท, 가격은 1년 계약 기준",
+          "date": "2026-11-24(갱신일)",
+          "url": "https://www.renthub.in.th/บ้านเราเรสซิเดนซ์-ใกล้มหาวิทยาลัยเชียงใหม่-อยู่ต้นซอยแจ่มฟ้าซุปเปอร์มาร์ท"
+        },
+        {
+          "name": "บ้านเราแมนชั่น (ใกล้มหาวิทยาลัยเชียงใหม่ อยู่ต้นซอยแจ่มฟ้าซุปเปอร์มาร์ท)",
+          "area": "ซ. 1 ถ.สุเทพ สุเทพ",
+          "type": "studio",
+          "price": 3500,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 7 บาท/ยูนิต, 수도 100 บาทต่อคน/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-11-24(갱신일)",
+          "url": "https://www.renthub.in.th/บ้านเราแมนชั่น-ใกล้มหาวิทยาลัยเชียงใหม่-อยู่ต้นซอยแจ่มฟ้าซุปเปอร์มาร์ท"
+        },
+        {
+          "name": "หอพักหญิง สีวลี (หลัง มช)",
+          "area": "ซ.3 ถ.สุเทพ สุเทพ",
+          "type": "room",
+          "price": 3500,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 โทรสอบถาม, 가격은 1년 계약 기준",
+          "date": "2026-11-04(갱신일)",
+          "url": "https://www.renthub.in.th/หอพักหญิง-สีวลี-หลัง-มช"
+        },
+        {
+          "name": "อพาร์ทเมนท์เวียงบัว@สันติธรรม",
+          "area": "ซ.เวียงบัว ถ.เวียงบัว ช้างเผือก",
+          "type": "studio",
+          "price": 4000,
+          "terms": "보증 5,000 บาท, 선불 1 เดือน, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-10-30(갱신일)",
+          "url": "https://www.renthub.in.th/อพาร์ทเมนท์เวียงบัว-สันติธรรม"
+        },
+        {
+          "name": "HOME19 Chiangmai No2",
+          "area": "ถ.หัสดิเสวี ช้างเผือก",
+          "type": "room",
+          "price": 9000,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 รวมในค่าห้อง, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-10-29(갱신일)",
+          "url": "https://www.renthub.in.th/home19-chiangmai-no2"
+        },
+        {
+          "name": "ศุภฤกษ์แมนชั่น121 (ใกล้ราขภัฏ,พละ,เทคนิค,อาชีวะ)",
+          "area": "ซ.4 ก ถ.ช้างเผือก ศรีภูมิ",
+          "type": "room",
+          "price": 2500,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 โทรสอบถาม, 가격은 1년 계약 기준",
+          "date": "2026-10-26(갱신일)",
+          "url": "https://www.renthub.in.th/ศุภฤกษ์แมนชั่น121-ใกล้ราขภัฏ-พละ-เทคนิค-อาชีวะ"
+        },
+        {
+          "name": "หอพักบ้านสุขสวัสดิ์",
+          "area": "ถ.สุเทพ สุเทพ",
+          "type": "studio",
+          "price": 5500,
+          "terms": "보증 5,500 บาท, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 25 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-26(갱신일)",
+          "url": "https://www.renthub.in.th/หอพักบ้านสุขสวัสดิ์"
+        },
+        {
+          "name": "กฤษฏิณานิเวศน์ หอพักหญิง (Female Dorm) เชียงใหม่ หน้า ม.ราชภัฎ",
+          "area": "ถ.ประชาอุทิศ ช้างเผือก",
+          "type": "studio",
+          "price": 3000,
+          "terms": "보증 1 เดือน, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 200 บาทต่อคน/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-13(갱신일)",
+          "url": "https://www.renthub.in.th/กฤษฏิณานิเวศน์-หอพักหญิง-female-dorm-เชียงใหม่-หน้า-ม-ราชภัฎ"
+        },
+        {
+          "name": "บ้านธะนะศรี  ถ.ศรีภูมิ",
+          "area": "ซ.6 ก ถ.ศรีภูมิ ศรีภูมิ",
+          "type": "studio",
+          "price": 2600,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 โทรสอบถาม, 가격은 1년 계약 기준",
+          "date": "2026-08-30(갱신일)",
+          "url": "https://www.renthub.in.th/บ้านธะนะศรี-ถ-ศรีภูมิ"
+        },
+        {
+          "name": "หอพักหญิงสุดา(ติดราชภัฎเชียงใหม่)",
+          "area": "ซ.1 ถ.หมื่นด้ามพร้าคต ช้างเผือก",
+          "type": "studio",
+          "price": 2600,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-08-19(갱신일)",
+          "url": "https://www.renthub.in.th/หอพักหญิงสุดา-ติดราชภัฎเชียงใหม่"
+        },
+        {
+          "name": "ห้องเช่าบ้านคุณยายเชียงใหม่ (ใกล้ยุพราช ใกล้รพ.สวนดอก ในเมืองชม. ) ห้องเต็ม*",
+          "area": "ซ.4 ถ.สิงหราช ศรีภูมิ",
+          "type": "room",
+          "price": 3400,
+          "terms": "보증 โทรสอบถาม, 선불 ไม่มีเงินล่วงหน้า, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 ราคาต่อยูนิตตามที่การประปากำหนด, 인터넷 โทรสอบถาม, 1개월 단기가 있음",
+          "date": "2026-07-07(갱신일)",
+          "url": "https://www.renthub.in.th/ห้องเช่าบ้านคุณยายเชียงใหม่-ใกล้ยุพราช-ใกล้รพ-สวนดอก-ในเมืองชม-ห้องเต็ม"
+        },
+        {
+          "name": "อัญชัญ 2 อพาร์ทเม้นท์",
+          "area": "ถ.เวียงบัว ช้างเผือก",
+          "type": "studio",
+          "price": 4500,
+          "terms": "보증 10,000 บาท, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 30 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-07-01(갱신일)",
+          "url": "https://www.renthub.in.th/อัญชัญ-2-อพาร์ทเม้นท์"
+        }
+      ]
+    },
+    "chiang-rai": {
+      "searchUrl": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/เชียงราย",
+      "listings": [
+        {
+          "name": "เอ็ม เรสซิเดนซ์ @เชียงราย",
+          "area": "ถ.หน้า ม ราชภัฎ บ้านดู่",
+          "type": "room",
+          "price": 2000,
+          "terms": "보증 3,000 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 150 บาทต่อคน/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-09(갱신일)",
+          "url": "https://www.renthub.in.th/เอ็ม-เรสซิเดนซ์-เชียงราย"
+        },
+        {
+          "name": "ฮานะ อพาร์ทเม้นท์ เชียงของ",
+          "area": "ซ.2 ถ.1020 สถาน เชียงของ เชียงราย",
+          "type": "studio",
+          "price": 2400,
+          "terms": "보증 800 บาท, 선불 1 เดือน, 전기 6 บาท/ยูนิต, 수도 23 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-08(갱신일)",
+          "url": "https://www.renthub.in.th/ฮานะ-อพาร์ทเม้นท์-เชียงของ"
+        },
+        {
+          "name": "ห้องว่างให้เช่า สันโค้งหลวงซอย 6/7",
+          "area": "ซ.6/7 ถ.สันโค้งหลวง เวียง",
+          "type": "room",
+          "price": 2200,
+          "terms": "보증 1,000 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 150 บาทต่อคน/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-02(갱신일)",
+          "url": "https://www.renthub.in.th/ห้องว่างให้เช่า-สันโค้งหลวงซอย-6-7"
+        },
+        {
+          "name": "เลมอนเฮ้าส์",
+          "area": "ถ.ดอยพระบาท รอบเวียง",
+          "type": "studio",
+          "price": 3500,
+          "terms": "보증 2,500 บาท, 선불 1 เดือน, 전기 5 บาท/ยูนิต, 수도 22 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-02(갱신일)",
+          "url": "https://www.renthub.in.th/เลมอนเฮ้าส์--3d9c051d"
+        },
+        {
+          "name": "Jkp Residence (เจเคพี เรสซิเดนท์)",
+          "area": "ซ.บ้านใหม่ 26 ริมกก",
+          "type": "room",
+          "price": 3500,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 9 บาท/ยูนิต, 수도 120 บาทต่อคน/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-11-03(갱신일)",
+          "url": "https://www.renthub.in.th/jkp-residence-เจเคพี-เรสซิเดนท์"
+        },
+        {
+          "name": "หอพัก วราพร เพลส",
+          "area": "ถ.Tulakhom เวียงพางคำ แม่สาย เชียงราย",
+          "type": "studio",
+          "price": 3800,
+          "terms": "보증 4,000 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 100 บาทต่อคน/เดือน, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-11-02(갱신일)",
+          "url": "https://www.renthub.in.th/หอพัก-วราพร-เพลส"
+        },
+        {
+          "name": "บ้านขวัญข้าว",
+          "area": "ริมกก",
+          "type": "room",
+          "price": 2500,
+          "terms": "보증 2,000 บาท, 선불 2,500 บาท, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 ราคาต่อยูนิตตามที่การประปากำหนด, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-11-01(갱신일)",
+          "url": "https://www.renthub.in.th/บ้านขวัญข้าว--2"
+        },
+        {
+          "name": "โรงแรมบ้านสุนทรีเชียงราย",
+          "area": "ซ.ประสานมิตร ถ.หนองบัว รอบเวียง",
+          "type": "studio",
+          "price": 9900,
+          "terms": "보증 5,000 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 รวมในค่าห้อง, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-29(갱신일)",
+          "url": "https://www.renthub.in.th/โรงแรมบ้านสุนทรีเชียงราย"
+        },
+        {
+          "name": "ม่อนแก้ว แมนชั่น สันโค้ง เชียงราย",
+          "area": "ซ.ราชโยธา  2/3 ถ.สันโค้งน้อย รอบเวียง",
+          "type": "room",
+          "price": 2400,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 100 บาทต่อคน/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-27(갱신일)",
+          "url": "https://www.renthub.in.th/ม่อนแก้ว-แมนชั่น-สันโค้ง-เชียงราย"
+        },
+        {
+          "name": "สลีปสตอรี่ เชียงราย",
+          "area": "ถ.สันโค้งหลวง รอบเวียง",
+          "type": "room",
+          "price": 4200,
+          "terms": "보증 4,000 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 200 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-23(갱신일)",
+          "url": "https://www.renthub.in.th/สลีปสตอรี่-เชียงราย"
+        },
+        {
+          "name": "ฮักล้านนา เรสซิเดนซ์ บ้านดู่ เชียงราย ใกล้ราชภัฏเชียงราย ใกล้สนามบินและบิ๊กซี ใกล้แม็คโคร ใกล้ตลาดสด",
+          "area": "ถ.พหลโยธิน บ้านดู่",
+          "type": "room",
+          "price": 3800,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 7.5 บาท/ยูนิต, 수도 50 บาทต่อคน/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-20(갱신일)",
+          "url": "https://www.renthub.in.th/ฮักล้านนา-เรสซิเดนซ์-บ้านดู่-เชียงราย-ใกล้ราชภัฏเชียงราย-ใกล้สนามบินและบิ๊กซี-ใกล้แม็คโคร-ใกล้ตลาดสด"
+        },
+        {
+          "name": "เมฆแมนชั่นเชียงราย",
+          "area": "ซ.1 ถ.บ้านริมดอย รอบเวียง",
+          "type": "room",
+          "price": 2500,
+          "terms": "보증 3,000-5,000 บาท, 선불 1 เดือน, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-10-20(갱신일)",
+          "url": "https://www.renthub.in.th/เมฆแมนชั่นเชียงราย"
+        },
+        {
+          "name": "ปาป๊ามาม๊า แอท แม่ฟ้าหลวง",
+          "area": "ท่าสุด",
+          "type": "studio",
+          "price": 5500,
+          "terms": "보증 6,500 บาท, 선불 5,500 บาท, 전기 7 บาท/ยูนิต, 수도 0 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-09(갱신일)",
+          "url": "https://www.renthub.in.th/ปาป๊ามาม๊า-แอท-แม่ฟ้าหลวง"
+        },
+        {
+          "name": "หอพักอิ่นปั๋น",
+          "area": "ถ.ทองวัฒนา รอบเวียง",
+          "type": "room",
+          "price": 2600,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 23 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-02(갱신일)",
+          "url": "https://www.renthub.in.th/หอพักอิ่นปั๋น"
+        },
+        {
+          "name": "ห้องพักบนตึกกลางบ้านอิงดอย",
+          "area": "ถ.ดอยเขาควาย รอบเวียง",
+          "type": "room",
+          "price": 4000,
+          "terms": "보증 8,000 บาท, 선불 1 เดือน, 전기 5 บาท/ยูนิต, 수도 รวมในค่าห้อง, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-10-01(갱신일)",
+          "url": "https://www.renthub.in.th/ห้องพักบนตึกกลางบ้านอิงดอย--3ca20509"
+        }
+      ]
+    },
+    "udon-thani": {
+      "searchUrl": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/อุดรธานี",
+      "listings": [
+        {
+          "name": "เดอะ ลีฟวิ่ง คอร์เนอร์",
+          "area": "ถ.พัฒนา บ้านจั่น",
+          "type": "room",
+          "price": 5500,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-09(갱신일)",
+          "url": "https://www.renthub.in.th/เดอะ-ลีฟวิ่ง-คอร์เนอร์"
+        },
+        {
+          "name": "เดอะ ลีฟวิ่ง คอร์เนอร์ 2",
+          "area": "ถ.พัฒนา บ้านจั่น",
+          "type": "room",
+          "price": 5500,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-09(갱신일)",
+          "url": "https://www.renthub.in.th/เดอะ-ลีฟวิ่ง-คอร์เนอร์-2--3d15050f"
+        },
+        {
+          "name": "อิงน้ำ อพาร์ทเม้น",
+          "area": "ซ.บ้านดงอุดม หมากแข้ง",
+          "type": "room",
+          "price": 5000,
+          "terms": "보증 5,000 บาท, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 30 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-09(갱신일)",
+          "url": "https://www.renthub.in.th/อิงน้ำ-อพาร์ทเม้น"
+        },
+        {
+          "name": "เดอะสิริ เพลส ใกล้ราชภัฏอุดร มีที่จอดรถ มีรายวัน-รายเดือน",
+          "area": "ซ.บ้านดอนอุดม ถ.อำเภอ หมากแข้ง",
+          "type": "room",
+          "price": 5000,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 ?, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-09(갱신일)",
+          "url": "https://www.renthub.in.th/เดอะสิริ-เพลส-ใกล้ราชภัฏอุดร-มีที่จอดรถ-มีรายวัน-รายเดือน"
+        },
+        {
+          "name": "เพชรห้องเช่า ติด Central อุดร กับ บขส.เก่า",
+          "area": "ซ.ฝ่ายราช ถ.ประจักษ์ หมากแข้ง",
+          "type": "room",
+          "price": 2500,
+          "terms": "보증 2,000 บาท, 선불 1 เดือน, 전기 ?, 수도 ?, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-09(갱신일)",
+          "url": "https://www.renthub.in.th/เพชรห้องเช่า-ติด-central-อุดร-กับ-บขส-เก่า"
+        },
+        {
+          "name": "ยูดี ไพรด์ อพาร์ทเมนท์",
+          "area": "ซ.บ้านม่วง หมากแข้ง",
+          "type": "studio",
+          "price": 4500,
+          "terms": "보증 4,500 บาท, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 ?, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-12-08(갱신일)",
+          "url": "https://www.renthub.in.th/ยูดี-ไพรด์-อพาร์ทเมนท์"
+        },
+        {
+          "name": "หอพักคำหอม มี2ชั้น พร้อมที่จอดรถ หน้าโรงพยาบาลค่ายประจักษ์ ในวงแหวนเทศบาลนคร จ.อุดรธานี...",
+          "area": "ซ.ศิริมงคล1 ถ.รอบเมือง หมากแข้ง",
+          "type": "room",
+          "price": 2000,
+          "terms": "보증 1,500 บาท, 선불 1 เดือน, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 ราคาต่อยูนิตตามที่การประปากำหนด, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-08(갱신일)",
+          "url": "https://www.renthub.in.th/หอพักคำหอม-มี2ชั้น-พร้อมที่จอดรถ-หน้าโรงพยาบาลค่ายประจักษ์-ในวงแหวนเทศบาลนคร-จ-อุดรธานี"
+        },
+        {
+          "name": "ซิตี้ อินน",
+          "area": "ซ.ฝ่ายราช ถ.ประจักษ์ หมากแข้ง",
+          "type": "room",
+          "price": 6000,
+          "terms": "보증 3,000 บาท, 선불 โทรสอบถาม, 전기 ?, 수도 200 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-03(갱신일)",
+          "url": "https://www.renthub.in.th/ซิตี้-อินน"
+        },
+        {
+          "name": "หอพักสตรีอรทัย",
+          "area": "ซ.แสนสุข ถ.ศรีสุข หมากแข้ง",
+          "type": "studio",
+          "price": 2400,
+          "terms": "보증 4,000 บาท, 선불 1 เดือน, 전기 10 บาท/ยูนิต, 수도 150 บาทต่อคน/เดือน, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-12-03(갱신일)",
+          "url": "https://www.renthub.in.th/หอพักสตรีอรทัย"
+        },
+        {
+          "name": "หอพักคุณชมพู่",
+          "area": "ูง 10 ถ.นายูง กุมภวาปี กุมภวาปี อุดรธานี",
+          "type": "room",
+          "price": 2700,
+          "terms": "보증 1,300 บาท, 선불 2,700 บาท, 전기 8 บาท/ยูนิต, 수도 20 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-11-04(갱신일)",
+          "url": "https://www.renthub.in.th/หอพักคุณชมพู่"
+        },
+        {
+          "name": "รัศมี อาพาร์ทเม้น",
+          "area": "ซ.โพธิ์ทอง 5 ถ.พรหมประกาย บ้านเลื่อม",
+          "type": "room",
+          "price": 2500,
+          "terms": "보증 1,500 บาท, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 20 บาท/ยูนิต, 인터넷 ไม่มีอินเทอร์เน็ต, 가격은 1년 계약 기준",
+          "date": "2026-11-04(갱신일)",
+          "url": "https://www.renthub.in.th/รัศมี-อาพาร์ทเม้น"
+        },
+        {
+          "name": "ยูดี เฮ้าส์",
+          "area": "ถ.อดุลยเดช หมากแข้ง",
+          "type": "room",
+          "price": 5500,
+          "terms": "보증 1 เดือน, 선불 ไม่มีเงินล่วงหน้า, 전기 12 บาท/ยูนิต, 수도 200 บาทต่อคน/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-11-02(갱신일)",
+          "url": "https://www.renthub.in.th/ยูดี-เฮ้าส์"
+        },
+        {
+          "name": "ณัฐธิชาห้องเช่า",
+          "area": "ซ.ประทุมสำราญจิต ถ.นิตโย หมากแข้ง",
+          "type": "room",
+          "price": 1700,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-11-02(갱신일)",
+          "url": "https://www.renthub.in.th/ณัฐธิชาห้องเช่า"
+        },
+        {
+          "name": "บ้านเช่า ยายบุ๋ม",
+          "area": "เชียงยืน",
+          "type": "room",
+          "price": 2500,
+          "terms": "보증 1,500 บาท, 선불 ไม่มีเงินล่วงหน้า, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 180 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-22(갱신일)",
+          "url": "https://www.renthub.in.th/บ้านเช่า-ยายบุ๋ม"
+        },
+        {
+          "name": "พรตระกูลเพลส 1",
+          "area": "ซ.ศรีพินิจ 2 ถ.ทหาร หมากแข้ง",
+          "type": "room",
+          "price": 2000,
+          "terms": "보증 4,000 บาท, 선불 1 เดือน, 전기 ?, 수도 ?, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-10(갱신일)",
+          "url": "https://www.renthub.in.th/พรตระกูลเพลส-1"
+        }
+      ]
+    },
+    "pattaya-jomtien": {
+      "searchUrl": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/พัทยา",
+      "listings": [
+        {
+          "name": "ห้องพักพร้อมอยู่สำหรับผู้หญิงไทยเท่านั้น️ **For THAI WOMAN only!!!!!",
+          "area": "ายหาดพัทยาเหนือ หนองปรือ บางละมุง ชลบุรี",
+          "type": "studio",
+          "price": 5000,
+          "terms": "보증 8,000-10,000 บาท, 선불 โทรสอบถาม, 전기 9 บาท/ยูนิต, 수도 300 บาทต่อคน/เดือน, 인터넷 โทรสอบถาม, 1개월 단기가 있음",
+          "date": "2026-12-16(갱신일)",
+          "url": "https://www.renthub.in.th/ห้องพักพร้อมอยู่สำหรับผู้หญิงไทยเท่านั้น️-for-thai-woman-only"
+        },
+        {
+          "name": "ห้องเช่าพัทยาเหนือ-นาเกลือ เทอมินอล21",
+          "area": "ถ.สายหลักพัทยา-นาเกลือ",
+          "type": "studio",
+          "price": 3900,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 25 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-15(갱신일)",
+          "url": "https://www.renthub.in.th/ห้องเช่าพัทยาเหนือ-นาเกลือ-เทอมินอล21"
+        },
+        {
+          "name": "รัตนา อพาร์ตเมนต์",
+          "area": "ซ.บงกช หนองปรือ บางละมุง ชลบุรี",
+          "type": "studio",
+          "price": 5500,
+          "terms": "보증 5,500 บาท, 선불 5,500 บาท, 전기 9 บาท/ยูนิต, 수도 ?, 인터넷 ไม่มีอินเทอร์เน็ต, 1개월 단기가 있음",
+          "date": "2026-12-15(갱신일)",
+          "url": "https://www.renthub.in.th/รัตนา-อพาร์ตเมนต์"
+        },
+        {
+          "name": "THE PAT (เดอะภัท)",
+          "area": "ซ.บงกช หนองปรือ บางละมุง ชลบุรี",
+          "type": "studio",
+          "price": 6500,
+          "terms": "보증 7,000 บาท, 선불 7,000 บาท, 전기 9 บาท/ยูนิต, 수도 ?, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-12-15(갱신일)",
+          "url": "https://www.renthub.in.th/the-pat-เดอะภัท"
+        },
+        {
+          "name": "The Blessing Place pattaya",
+          "area": "นา5 ถ.บุณกัญจนา หนองปรือ บางละมุง ชลบุรี",
+          "type": "studio",
+          "price": 8000,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 9 บาท/ยูนิต, 수도 200 บาทต่อคน/เดือน, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-12-15(갱신일)",
+          "url": "https://www.renthub.in.th/the-blessing-place-pattaya"
+        },
+        {
+          "name": "จิมมี่เพลส",
+          "area": "ทัย ถ.พัทยากลาง หนองปรือ บางละมุง ชลบุรี",
+          "type": "room",
+          "price": 5000,
+          "terms": "보증 โทรสอบถาม, 선불 1 เดือน, 전기 ?, 수도 ?, 인터넷 100 บาท, 1개월 단기가 있음",
+          "date": "2026-12-12(갱신일)",
+          "url": "https://www.renthub.in.th/จิมมี่เพลส"
+        },
+        {
+          "name": "สมาร์ทเพลสพัทยา, ที่พักพัทยาราคาถูก, ห้องพักพัทยากลางรายวัน, ห้องพักพัทยาหลักร้อย, ห้องรายเดือน",
+          "area": "ช ถ.พัทยาสายสาม หนองปรือ บางละมุง ชลบุรี",
+          "type": "room",
+          "price": 9500,
+          "terms": "보증 5,000 บาท, 선불 1 เดือน, 전기 ?, 수도 ?, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-12-09(갱신일)",
+          "url": "https://www.renthub.in.th/สมาร์ทเพลสพัทยา-ที่พักพัทยาราคาถูก-ห้องพักพัทยากลางรายวัน-ห้องพักพัทยาหลักร้อย-ห้องรายเดือน"
+        },
+        {
+          "name": "ตะวัน เรสซิเดนท์",
+          "area": "อมเทียนสายหนึ่ง หนองปรือ บางละมุง ชลบุรี",
+          "type": "studio",
+          "price": 6000,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 ?, 수도 200 บาทต่อคน/เดือน, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-12-08(갱신일)",
+          "url": "https://www.renthub.in.th/ตะวัน-เรสซิเดนท์"
+        },
+        {
+          "name": "อเมซอน เรสซิเดนซ์",
+          "area": "นา 5 ถ.สุขุมวิท หนองปรือ บางละมุง ชลบุรี",
+          "type": "room",
+          "price": 12000,
+          "terms": "보증 โทรสอบถาม, 선불 1 เดือน, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 ราคาต่อยูนิตตามที่การประปากำหนด, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-05(갱신일)",
+          "url": "https://www.renthub.in.th/อเมซอน-เรสซิเดนซ์"
+        },
+        {
+          "name": "อัลบา เพลซ  อพาร์ทเม้นท์ พัทยา",
+          "area": "ซอยเนินพลับหวาน หนองปรือ บางละมุง ชลบุรี",
+          "type": "room",
+          "price": 5590,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-12-01(갱신일)",
+          "url": "https://www.renthub.in.th/อัลบา-เพลซ-อพาร์ทเม้นท์-พัทยา"
+        },
+        {
+          "name": "คลับรอยัล พัทยา",
+          "area": "ซ.12 ถ.นาเกลือ  นาเกลือ บางละมุง ชลบุรี",
+          "type": "studio",
+          "price": 8000,
+          "terms": "보증 2 เดือน, 선불 1 เดือน, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 34 บาท/ยูนิต, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-11-24(갱신일)",
+          "url": "https://www.renthub.in.th/คลับรอยัล-พัทยา--3d5e0517"
+        },
+        {
+          "name": "M30 PATTAYA",
+          "area": "ถ.มาบ2 หนองปรือ บางละมุง ชลบุรี",
+          "type": "room",
+          "price": 5800,
+          "terms": "보증 9,500 บาท, 선불 1 เดือน, 전기 ?, 수도 ?, 인터넷 ไม่มีอินเทอร์เน็ต, 1개월 단기가 있음",
+          "date": "2026-11-23(갱신일)",
+          "url": "https://www.renthub.in.th/m30-pattaya"
+        },
+        {
+          "name": "โรงแรมอาราวานา เอ็กซ์เพลส - รีเจนซี่ พัทยาเหนือ",
+          "area": "ถ.สายสาม นาเกลือ บางละมุง ชลบุรี",
+          "type": "studio",
+          "price": 9000,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 รวมในค่าห้อง, 수도 รวมในค่าห้อง, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-11-18(갱신일)",
+          "url": "https://www.renthub.in.th/โรงแรมอาราวานา-เอ็กซ์เพลส-รีเจนซี่-พัทยาเหนือ"
+        },
+        {
+          "name": "บ้านวงศ์วิศิฎฐ์(เนินพลับหวาน)",
+          "area": "1 ถ.สุขุมวิท 53 บางละมุง บางละมุง ชลบุรี",
+          "type": "room",
+          "price": 3000,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 9 บาท/ยูนิต, 수도 25 บาท/ยูนิต, 인터넷 โทรสอบถาม, 가격은 1년 계약 기준",
+          "date": "2026-11-09(갱신일)",
+          "url": "https://www.renthub.in.th/บ้านวงศ์วิศิฎฐ์-เนินพลับหวาน"
+        },
+        {
+          "name": "สบาย อพาร์เม้นท์",
+          "area": "ยาเหนือ นาเกลือ หนองปรือ บางละมุง ชลบุรี",
+          "type": "studio",
+          "price": 6000,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 9 บาท/ยูนิต, 수도 30 บาท/ยูนิต, 인터넷 100 บาท, 가격은 1년 계약 기준",
+          "date": "2026-11-04(갱신일)",
+          "url": "https://www.renthub.in.th/สบาย-อพาร์เม้นท์"
+        }
+      ]
+    },
+    "hua-hin": {
+      "searchUrl": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/ประจวบคีรีขันธ์",
+      "listings": [
+        {
+          "name": "เดอะรูม หัวหิน เรสซิเดนซ์",
+          "area": "ริญพัฒนา 2 หัวหิน หัวหิน ประจวบคีรีขันธ์",
+          "type": "room",
+          "price": 7000,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-15(갱신일)",
+          "url": "https://www.renthub.in.th/เดอะรูม-หัวหิน-เรสซิเดนซ์"
+        },
+        {
+          "name": "เดอะรูม พลัส หัวหิน เรสซิเดนซ์ อาคารสร้างใหม่",
+          "area": "ริญพัฒนา 2 หัวหิน หัวหิน ประจวบคีรีขันธ์",
+          "type": "room",
+          "price": 9500,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-15(갱신일)",
+          "url": "https://www.renthub.in.th/เดอะรูม-พลัส-หัวหิน-เรสซิเดนซ์-อาคารสร้างใหม่"
+        },
+        {
+          "name": "เมษา",
+          "area": "ถ.เพชรเกษม หัวหิน หัวหิน ประจวบคีรีขันธ์",
+          "type": "studio",
+          "price": 7000,
+          "terms": "보증 7,000 บาท, 선불 1 เดือน, 전기 ราคาต่อยูนิตตามที่การไฟฟ้ากำหนด, 수도 ?, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-14(갱신일)",
+          "url": "https://www.renthub.in.th/เมษา"
+        },
+        {
+          "name": "H12 #ห้องพักใหม่ใกล้ #รพ.หัวหิน #สแตมฟอร์ด #ราชภัฎสวนดุสิต #สนามบินหัวหิน #อนันตราหัวหิน",
+          "area": "ลรัตนโกสิน หัวหิน หัวหิน ประจวบคีรีขันธ์",
+          "type": "room",
+          "price": 5500,
+          "terms": "보증 5,000 บาท, 선불 โทรสอบถาม, 전기 8 บาท/ยูนิต, 수도 18 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-12-09(갱신일)",
+          "url": "https://www.renthub.in.th/h12-ห้องพักใหม่ใกล้-รพ-หัวหิน-สแตมฟอร์ด-ราชภัฎสวนดุสิต-สนามบินหัวหิน-อนันตราหัวหิน"
+        },
+        {
+          "name": "ยูอาร์ เรสสิเด๊นซ์ แอด หัวหิน",
+          "area": "5 ถ.หัวหิน หนองแก หัวหิน ประจวบคีรีขันธ์",
+          "type": "room",
+          "price": 12000,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 6 บาท/ยูนิต, 수도 200 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-11-03(갱신일)",
+          "url": "https://www.renthub.in.th/ยูอาร์-เรสสิเด๊นซ์-แอด-หัวหิน"
+        },
+        {
+          "name": "อินิเชียล หัวหิน",
+          "area": "ถ.เพชรเกษม หัวหิน หัวหิน ประจวบคีรีขันธ์",
+          "type": "studio",
+          "price": 6800,
+          "terms": "보증 10,000 บาท, 선불 1 เดือน, 전기 โทรสอบถาม, 수도 300 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-11-02(갱신일)",
+          "url": "https://www.renthub.in.th/อินิเชียล-หัวหิน"
+        },
+        {
+          "name": "บ้านปั้นหัวหิน ซอย 86  อยู่ใจกลางเมืองหัวหิน ห้องพักเราเน้นความสะอาด เฟอร์นิเจอร์ครบครัน สะดวก สบาย",
+          "area": ". เพชรเกษม หนองแก หัวหิน ประจวบคีรีขันธ์",
+          "type": "room",
+          "price": 6000,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 200 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-11-01(갱신일)",
+          "url": "https://www.renthub.in.th/บ้านปั้นหัวหิน-ซอย-86-อยู่ใจกลางเมืองหัวหิน-ห้องพักเราเน้นความสะอาด-เฟอร์นิเจอร์ครบครัน-สะดวก-สบาย--3"
+        },
+        {
+          "name": "Blue Horizon",
+          "area": "เอ็กซ์เพรส หนองแก หัวหิน ประจวบคีรีขันธ์",
+          "type": "studio",
+          "price": 10000,
+          "terms": "보증 2 เดือน, 선불 1 เดือน, 전기 7 บาท/ยูนิต, 수도 200 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 1개월 단기가 있음",
+          "date": "2026-10-29(갱신일)",
+          "url": "https://www.renthub.in.th/blue-horizon"
+        },
+        {
+          "name": "ซันแอนด์สตาร์ ​อพาร์ทเม้นท์",
+          "area": "ถ.เพชรเกษม หัวหิน หัวหิน ประจวบคีรีขันธ์",
+          "type": "studio",
+          "price": 12000,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 6 บาท/ยูนิต, 수도 6 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-26(갱신일)",
+          "url": "https://www.renthub.in.th/ซันแอนด์สตาร์-​อพาร์ทเม้นท์"
+        },
+        {
+          "name": "บ้านแม่นุ่ม หัวหิน 102",
+          "area": "ถ.เพชรเกษม หนองแก หัวหิน ประจวบคีรีขันธ์",
+          "type": "room",
+          "price": 6500,
+          "terms": "보증 10,000 บาท, 선불 ไม่มีเงินล่วงหน้า, 전기 10 บาท/ยูนิต, 수도 10 บาท/ยูนิต, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-14(갱신일)",
+          "url": "https://www.renthub.in.th/บ้านแม่นุ่ม-หัวหิน-102"
+        },
+        {
+          "name": "บ้านฟ้าสลาลม อพาร์ทเม้นหัวหิน Apartment Huahin",
+          "area": "0 ถ.หัวหิน หนองแก หัวหิน ประจวบคีรีขันธ์",
+          "type": "room",
+          "price": 5500,
+          "terms": "보증 5,000 บาท, 선불 5,000 บาท, 전기 7 บาท/ยูนิต, 수도 100 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-12(갱신일)",
+          "url": "https://www.renthub.in.th/บ้านฟ้าสลาลม-อพาร์ทเม้นหัวหิน-apartment-huahin"
+        },
+        {
+          "name": "เดอะ สเปซ หัวหิน",
+          "area": "ัวหินซอย94 หัวหิน หัวหิน ประจวบคีรีขันธ์",
+          "type": "room",
+          "price": 3000,
+          "terms": "보증 1 เดือน, 선불 1 เดือน, 전기 8 บาท/ยูนิต, 수도 200 บาทต่อห้อง/เดือน, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-10-10(갱신일)",
+          "url": "https://www.renthub.in.th/เดอะ-สเปซ-หัวหิน"
+        },
+        {
+          "name": "นันดาเฮ้าส์ หัวหิน ห้องเช่ารายเดือน ตรงข้ามโรงพยาบาลหัวหิน (ติดถนนเพชรเกษม ฝั่งขาเข้าหัวหิน)",
+          "area": "ถ.เพชรเกษม หัวหิน หัวหิน ประจวบคีรีขันธ์",
+          "type": "room",
+          "price": 4000,
+          "terms": "보증 1 เดือน, 선불 ไม่มีเงินล่วงหน้า, 전기 ?, 수도 ?, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-09-28(갱신일)",
+          "url": "https://www.renthub.in.th/นันดาเฮ้าส์-หัวหิน-ห้องเช่ารายเดือน-ตรงข้ามโรงพยาบาลหัวหิน-ติดถนนเพชรเกษม-ฝั่งขาเข้าหัวหิน"
+        },
+        {
+          "name": "เลิศกิจแมนชั่น หัวหิน",
+          "area": "ถ.เพชรเกษม หัวหิน หัวหิน ประจวบคีรีขันธ์",
+          "type": "studio",
+          "price": 2500,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 ฟรี, 가격은 1년 계약 기준",
+          "date": "2026-09-10(갱신일)",
+          "url": "https://www.renthub.in.th/เลิศกิจแมนชั่น-หัวหิน"
+        },
+        {
+          "name": "บ้านนันทะ BAAN NUNTA POOL VILLA",
+          "area": "ถ.เพชรเกษม หัวหิน หัวหิน ประจวบคีรีขันธ์",
+          "type": "room",
+          "price": 84000,
+          "terms": "보증 โทรสอบถาม, 선불 โทรสอบถาม, 전기 โทรสอบถาม, 수도 โทรสอบถาม, 인터넷 โทรสอบถาม, 1개월 단기가 있음",
+          "date": "2026-08-08(갱신일)",
+          "url": "https://www.renthub.in.th/บ้านนันทะ-baan-nunta-pool-villa"
+        }
+      ]
+    },
+    "taipei": {
+      "searchUrl": "https://rent.591.com.tw/list?region=1&kind=2",
+      "listings": [
+        {
+          "name": "劍潭역 5분 원룸 4.5평, 세탁기",
+          "area": "士林區 前港街",
+          "type": "studio",
+          "price": 10500,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-14",
+          "url": "https://rent.591.com.tw/22515568"
+        },
+        {
+          "name": "石牌역 옆 남성 전용층 원룸 5평",
+          "area": "北投區 裕民六路",
+          "type": "room",
+          "price": 9888,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22467512"
+        },
+        {
+          "name": "六張犁역 근처 여성 전용 원룸 4.5평",
+          "area": "信義區 嘉興街",
+          "type": "room",
+          "price": 10500,
+          "terms": "보증금 2개월, 최소 1년, 전기 台電 요금",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22237744"
+        },
+        {
+          "name": "吳興街 원룸 5평(분할 임대)",
+          "area": "信義區 吳興街",
+          "type": "room",
+          "price": 13000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22471708"
+        },
+        {
+          "name": "廣慈역 300m 셰어 아파트 방 7평",
+          "area": "信義區 福德街",
+          "type": "share",
+          "price": 13000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-12",
+          "url": "https://rent.591.com.tw/22503331"
+        },
+        {
+          "name": "南機場 사회주택 원룸 8.3평, 중개비 없음",
+          "area": "中正區 中華路二段",
+          "type": "studio",
+          "price": 13000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/20355915"
+        },
+        {
+          "name": "新北投 원룸 5평, 개인 욕실·발코니",
+          "area": "北投區 溫泉路",
+          "type": "room",
+          "price": 13000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22469410"
+        },
+        {
+          "name": "內湖역 소형 원룸 4평",
+          "area": "內湖區 內湖路三段",
+          "type": "studio",
+          "price": 13800,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22482405"
+        },
+        {
+          "name": "大安역 근처 원룸 9.6평, 취사 가능",
+          "area": "大安區 信義路四段",
+          "type": "studio",
+          "price": 14000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22423711"
+        },
+        {
+          "name": "市政府역 3분 새 가구 원룸 6평",
+          "area": "信義區 基隆路一段",
+          "type": "studio",
+          "price": 14000,
+          "terms": "보증금 협의, 최소 1년",
+          "date": "2026-12-07",
+          "url": "https://rent.591.com.tw/22235829"
+        },
+        {
+          "name": "內湖역 여성 원룸 10평(공생 주택)",
+          "area": "內湖區 成功路四段",
+          "type": "room",
+          "price": 14300,
+          "terms": "보증금 2개월, 최소 6개월",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/21246297"
+        },
+        {
+          "name": "麟光역 공생 아파트 방 7평",
+          "area": "信義區 和平東路三段",
+          "type": "share",
+          "price": 15000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22487402"
+        }
+      ]
+    },
+    "kaohsiung": {
+      "searchUrl": "https://rent.591.com.tw/list?region=17&kind=3",
+      "listings": [
+        {
+          "name": "고웅대 건공 3평 방, 전기 3원/kWh",
+          "area": "三民區 立志街",
+          "type": "room",
+          "price": 5000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22415211"
+        },
+        {
+          "name": "建工 상권 4평 방, 외국인 가능",
+          "area": "三民區 金山路",
+          "type": "room",
+          "price": 5500,
+          "terms": "보증금 2개월, 최소 6개월",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22403990"
+        },
+        {
+          "name": "高雄역·高醫 근처 장·단기 원룸 8평, 1개월 가능",
+          "area": "三民區 遼寧二街",
+          "type": "room",
+          "price": 5800,
+          "terms": "보증금 2개월, 최소 1개월",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22218446"
+        },
+        {
+          "name": "後驛역 근처 원룸 4평",
+          "area": "三民區 松江街",
+          "type": "studio",
+          "price": 5800,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-15",
+          "url": "https://rent.591.com.tw/22420435"
+        },
+        {
+          "name": "前鎮 소형 원룸 6평, 大遠百 근처",
+          "area": "前鎮區 林森三路",
+          "type": "room",
+          "price": 8000,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-11",
+          "url": "https://rent.591.com.tw/22218508"
+        },
+        {
+          "name": "高雄역 근처 신축 원룸 9평",
+          "area": "三民區 長明街",
+          "type": "studio",
+          "price": 8500,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22467040"
+        },
+        {
+          "name": "新崛江 옆 대형 원룸 10.5평",
+          "area": "前金區 仁德街",
+          "type": "studio",
+          "price": 8500,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-16",
+          "url": "https://rent.591.com.tw/22465014"
+        },
+        {
+          "name": "高醫 상권 신축 원룸 7평",
+          "area": "三民區 鼎山街",
+          "type": "room",
+          "price": 9900,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-11",
+          "url": "https://rent.591.com.tw/22495752"
+        },
+        {
+          "name": "自強夜市 근처 원룸 5평",
+          "area": "苓雅區 自強三路",
+          "type": "room",
+          "price": 11000,
+          "terms": "보증금 2개월, 최소 6개월",
+          "date": "2026-12-11",
+          "url": "https://rent.591.com.tw/22486453"
+        },
+        {
+          "name": "愛河 근처 리모델링 원룸 10평",
+          "area": "三民區 自強一路",
+          "type": "room",
+          "price": 11500,
+          "terms": "보증금 2개월, 최소 1년",
+          "date": "2026-12-13",
+          "url": "https://rent.591.com.tw/22374847"
+        },
+        {
+          "name": "코스트코 근처 엘리베이터 원룸 8평",
+          "area": "三民區 河堤南路",
+          "type": "studio",
+          "price": 12000,
+          "terms": "보증금 협의, 최소 1년",
+          "date": "2026-12-14",
+          "url": "https://rent.591.com.tw/22511764"
+        },
+        {
+          "name": "巨蛋 근처 원룸 6평, 단기 가능 표시",
+          "area": "鼓山區 華豐街",
+          "type": "studio",
+          "price": 13000,
+          "terms": "보증금 2개월, 최소 1년(목록에 '可短租' 표시)",
+          "date": "2026-12-12",
+          "url": "https://rent.591.com.tw/22504568"
+        }
       ]
     }
   }

@@ -122,3 +122,53 @@
 
 ## 7. 사용한 검색어(현지어)
 sewa bilik deposit 2+1 bulan · Pas My50 RapidKL harga sebulan 2026 · tarif elektrik TNB domestik 2026 · harga nasi campur purata 2026 · Rapid Penang pas bulanan harga 2026 · pelan prabayar internet termurah 30 hari
+
+
+---
+
+## 매물 목록 (로컬, 2026-12-16 수집)
+출처는 로컬 임대 사이트만입니다(태국 RentHub, 말레이시아 Mudah). 태국 날짜는 RentHub 매물 갱신일, 말레이시아 날짜는 목록의 '등록 N일 전'을 날짜로 바꾼 값입니다. 말레이시아 조건은 상세 페이지를 연 8건만 적었습니다(이후 사이트가 요청을 제한함).
+
+### 쿠알라룸푸르 (18건, 250–850 MYR)
+| 이름 | 지역 | 유형 | 월세 | 조건 | 갱신·게시일 | 주소 |
+|---|---|---|---|---|---|---|
+| Bilik Nuri Court Apartment dkt LRT Cempaka | Pandan Indah | room | 250 MYR | 보증금 RM100(행사가 RM50) | 2026-12-16 | https://www.mudah.my/bilik-nuri-court-apartment-dkt-lrt-cempaka-44449783.htm |
+| 153. Bilik LELAKI di Plaza Rah Kg Baru, KL & Sekit | Sentul | room | 300 MYR | 남성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/153-bilik-lelaki-di-plaza-rah-kg-baru-kl-sekitar-kl-106074641.htm |
+| Nice Single Room Full Furnish @ PV21 Residensi Set | Setapak | room | 300 MYR | 공과금은 함께 사는 사람들과 나눠 냄 | 2026-12-16 | https://www.mudah.my/nice-single-room-full-furnish-pv21-residensi-setapak-pv-wangsa-maju-115745110.htm |
+| 0926BilikSewaPerempuan Wangsamaju/KL/Setapak Free  | Setapak | room | 335 MYR | 보증금 1개월 + 선불 1개월 + 계약서 RM120. 여성 전용 | 2026-12-16 | https://www.mudah.my/0926biliksewaperempuan-wangsamaju-kl-setapak-free-wifi-berjln-kaki-lrt-115917115.htm |
+| LRT🚉 Wangsa Maju, Setapak Central PV128, Jln Genti | Setapak | room | 380 MYR | 월세에 공과금·와이파이 포함 | 2026-12-16 | https://www.mudah.my/lrt-wangsa-maju-setapak-central-pv128-jln-genting-kelang-tarumt-112964766.htm |
+| Bilik sewa murah utk perempuan sahaja | Segambut | room | 450 MYR | 전기·수도 별도(나눠 냄), 보증금 RM450(1개월). 여성 전용 | 2026-12-16 | https://www.mudah.my/bilik-sewa-murah-utk-perempuan-sahaja-116547526.htm |
+| female perempuan sj seorg kl kepong mrt2 airocn wi | Kepong | room | 471 MYR | 여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/female-perempuan-sj-seorg-kl-kepong-mrt2-airocn-wifi-116546464.htm |
+| Room Rental Women (Bayu Tasik Condominium) Bdr Sri | Cheras | room | 500 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/room-rental-women-bayu-tasik-condominium-bdr-sri-permaisuri-cheras-115477034.htm |
+| Single Room for FEMALE @ Connaught Avenue | MRT Ta | Cheras | room | 550 MYR | 여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/single-room-for-female-connaught-avenue-mrt-taman-connaught-116320214.htm |
+| 8km to HKL Bilik sewa perempuan PV3 Condo fully fu | Wangsa Maju | room | 550 MYR | 최소 10개월, 보증금 1개월 + 선불 1개월, 공과금 균등 분담. 여성 전용 | 2026-12-16 | https://www.mudah.my/8km-to-hkl-bilik-sewa-perempuan-pv3-condo-fully-furnished-116527971.htm |
+| BILIK SINGLE UNTUK WANITA di CHERAS - Kemasukan SE | Cheras | room | 580 MYR | 여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/bilik-single-untuk-wanita-di-cheras-kemasukan-segera-115303581.htm |
+| MEDIUM ROOM FOR RENT –LAVISTA CONDO, PUCHONG JAYA  | Puchong | room | 600 MYR | 보증금 1개월, 공과금·와이파이 포함 | 2026-12-16 | https://www.mudah.my/medium-room-for-rent-lavista-condo-puchong-jaya-immediate-move-in-116546444.htm |
+| Low Deposit Move In Book Now Near Mrt M Vertica Fu | Cheras | room | 650 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/low-deposit-move-in-book-now-near-mrt-m-vertica-furnished-utilities-116546985.htm |
+| Room The Annex Taman Connaught Cheras MRT Taman Co | Cheras | room | 650 MYR | 공과금 포함(에어컨 전기는 별도 kWh당 0.70), 보증금 1개월, 열쇠·카드 보증금 150 | 2026-12-16 | https://www.mudah.my/room-the-annex-taman-connaught-cheras-mrt-taman-connaught-110439311.htm |
+| Master & Medium Room @ Seri Maya Setiawangsa walk  | Setiawangsa | room | 700 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/master-medium-room-seri-maya-setiawangsa-walk-to-lrt-setiawangsa-111780988.htm |
+| Cheras Near Mrt Bandar Tun Hussein Onn Netizen Che | Cheras | room | 750 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/cheras-near-mrt-bandar-tun-hussein-onn-netizen-cheras-junior-book-now-116546997.htm |
+| Medium Room @ M ASTRA Setapak 2 mins walk to Bus s | Setapak | room | 800 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/medium-room-m-astra-setapak-2-mins-walk-to-bus-stop-to-lrt-115228435.htm |
+| Master Room for Rent @ LaVista Condo, Puchong Jaya | Puchong | room | 850 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/master-room-for-rent-lavista-condo-puchong-jaya-immediate-move-in-116546441.htm |
+
+### 페낭(섬) (18건, 270–550 MYR)
+| 이름 | 지역 | 유형 | 월세 | 조건 | 갱신·게시일 | 주소 |
+|---|---|---|---|---|---|---|
+| mencari penyewa wanita | Gelugor | room | 270 MYR | 여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-14 | https://www.mudah.my/mencari-penyewa-wanita-116525114.htm |
+| Sungai Ara Idaman Selasih Single Room for Rent | Sungai Ara | room | 350 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/sungai-ara-idaman-selasih-single-room-for-rent-116274672.htm |
+| The Rise, Georgetown | Georgetown | room | 350 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-15 | https://www.mudah.my/the-rise-georgetown-116539040.htm |
+| BJ Court corner unit room | Bayan Baru | room | 350 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-14 | https://www.mudah.my/bj-court-corner-unit-room-116530886.htm |
+| Partially Furnished Penang Bayan Lepas Room For Re | Bayan Lepas | room | 380 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-15 | https://www.mudah.my/partially-furnished-penang-bayan-lepas-room-for-rent-115761143.htm |
+| Bilik Non Sharing | Georgetown | room | 400 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-15 | https://www.mudah.my/bilik-non-sharing-116537114.htm |
+| Bilik single perempuan sahaja | Bayan Lepas | room | 430 MYR | 여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/bilik-single-perempuan-sahaja-116540910.htm |
+| Cheapest non sharing room in penang island | Bayan Baru | room | 450 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-15 | https://www.mudah.my/cheapest-non-sharing-room-in-penang-island-116534534.htm |
+| Middle room Nearest USM Gelugor Queen sbay Bayan L | Gelugor | room | 450 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-14 | https://www.mudah.my/middle-room-nearest-usm-gelugor-queen-sbay-bayan-lepas-116525442.htm |
+| Sri wangsa 1 | Jelutong | room | 480 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/sri-wangsa-1-116546195.htm |
+| Room for rent | Georgetown | room | 480 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-15 | https://www.mudah.my/room-for-rent-seberang-jaya-near-lotus-sunway-carnival-116546037.htm |
+| Cheapest Imperial Grande Penang Near Golden Triang | Sungai Ara | room | 490 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/cheapest-imperial-grande-penang-near-golden-triangle-room-for-rent-116322032.htm |
+| Small Room Jelutong USM Penang | Jelutong | room | 490 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-14 | https://www.mudah.my/small-room-jelutong-usm-penang-115484426.htm |
+| bilik untuk disewa di Georgetown 200 sqf | Georgetown | room | 500 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-14 | https://www.mudah.my/bilik-untuk-disewa-di-georgetown-200-sqf-116528952.htm |
+| Middle Room at Tree Sparina @ Ideal Vision Park, B | Bayan Lepas | room | 500 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-14 | https://www.mudah.my/middle-room-at-tree-sparina-ideal-vision-park-bayan-lepas-116528813.htm |
+| The Rise Collection 3 Room for rent Georgetown | Georgetown | room | 550 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/the-rise-collection-3-room-for-rent-georgetown-116543421.htm |
+| Room For Rent (Female Only) Georgetown Penang | Georgetown | room | 550 MYR | 여성 전용. 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-16 | https://www.mudah.my/room-for-rent-female-only-georgetown-penang-116543310.htm |
+| Cozy Single Room at Tg Tokong near 🔥Gurney 🔥Strait | Tanjong Tokong | room | 550 MYR | 보증금·최소 기간은 목록에 없음(광고 본문 확인 필요) | 2026-12-15 | https://www.mudah.my/cozy-single-room-at-tg-tokong-near-gurney-straits-quay-adventist-116537963.htm |

@@ -406,3 +406,29 @@ Airbnb 매물 예: 일로일로 "아비다 타워 3-1026" ₱53,078, "SM 스타�
 | 일로일로 | 가성비 | 6,139 | 8,100 | 3,136 | **17,375** |
 | 바콜로드 | 최저가 | 6,139 | 4,500 | 3,048 | **13,687** |
 | 바콜로드 | 가성비 | 8,139 | 7,200 | 3,048 | **18,387** (수도 별도·미확인) |
+
+## 매물 목록 (PH.rentals 직거래, 페이지 확인 2026-12-10)
+
+| 지역 | 이름 | 동네 | 유형 | 월세(PHP) | 조건 | 게시일 | 링크 |
+|---|---|---|---|---|---|---|---|
+| iloilo | 에어컨 방 (2인) | Sambag, Jaro | room | 6,500 | 미표시 | 2026-01-24 | https://ph.rentals/properties/aircon-room-for-rent-697454e7b0a4406540077f6a |
+| iloilo | 스튜디오형 방 (2인) | Compania Norte, Molo | room | 6,500 | Wi-Fi, 개인 화장실, 전기 개별 계량, 침대 | 2026-01-24 | https://ph.rentals/properties/room-for-rent-697453187689979ad50769d6 |
+| iloilo | TERRY's Place 새 방 | Pavia (Robinsons 걸어서) | room | 3,750 | 물 무료, 전기 개별 계량 | 2025-06-27 | https://ph.rentals/properties/rooms-for-rent-near-robinsons-pavia-685dffc04495ffa284081e26 |
+| iloilo | 에어컨 방 (개인 화장실) | Yulo Drive, Arevalo | room | 5,000 | 물 무료, 전기 개별 계량 | 2025-01-11 | https://ph.rentals/properties/room-for-rent-67820a5861ea6071910297c6 |
+| iloilo | 스튜디오 20㎡ (가구 없음) | Ticud, La Paz | studio | 5,000 | 최소 1년, 선불 1 + 보증금 1, 1BR은 ₱7,000 | 2024-11-19 | https://ph.rentals/properties/apartment-for-rent-673c02507208aeb10e0a626c |
+| iloilo | 방 (2인, 화장실·주방 공용) | 일로일로시 | room | 3,500 | 전기 ₱15/kWh, 펌프비 ₱200 | 2024-09-20 | https://ph.rentals/properties/1-bed-1-bath-room-only-66ecdc5770507d9d450f484f |
+| iloilo | 스튜디오형 하숙 | Anilao, Pavia | room | 5,000 | 침대·개인 욕실, 2인용 | 2024-06-22 | https://ph.rentals/properties/studio-type-room-for-rent-anilao-pavia-667633eca85463239b06c4cb |
+| iloilo | 에어컨 방 (개인 화장실) | Mandurriao (Megaworld 근처) | room | 6,000 | 보증금 1개월 | 2024-05-06 | https://ph.rentals/properties/ac-room-for-rent-66383a78e358f259150028c7 |
+| iloilo | 방 (1~3인) | NHA, Mandurriao | room | 4,000 | 물·인터넷 포함, 전기 개별 계량 | 2024-05-06 | https://ph.rentals/properties/affordable-rooms-for-rent-6638359d8c4e3a98b30682be |
+| bacolod | 개인 방 (개인 화장실, 반가구) | Villamonte | room | 6,500 | 공과금·Wi-Fi 별도, 장기 | 2026-01-28 | https://ph.rentals/properties/room-for-rent-69796eea6674ac62fc0d3fdc |
+| bacolod | Minguez Residences 스튜디오 | Sum-ag | studio | 7,000 | 최소 6개월~1년, 광랜 무제한, 전기·수도 개별 계량 | 2025-08-27 | https://ph.rentals/properties/apartment-for-rent-68ae69d8a076fd2cfd0c4416 |
+| bacolod | 새 2BR 집 (물 포함) | Cabug | house | 5,000 | 선불 1 + 보증금 1, 장기만 | 2025-08-06 | https://ph.rentals/properties/house-for-rent-6892c4d2ae7b452ef20dcb0a |
+| bacolod | 스튜디오 (가구 없음) | Mansilingan (Panaad 근처) | studio | 6,000 | 선불 1 + 보증금 1, 최소 6개월 | 2025-03-03 | https://ph.rentals/properties/studio-type-apartment-67c50ffe9ce0823caf0b9799 |
+| bacolod | 1BR 집 (주방) | 바콜로드 | condo | 5,000 | 미표시 | 2025-03-03 | https://ph.rentals/properties/house-for-rent-67c516459c6205f1ba0ab6d8 |
+| bacolod | 2BR 집 | Mandalagan | house | 11,000 | 미표시 | 2025-01-22 | https://ph.rentals/properties/house-for-rent-679083ee7c5b2c47fd04b02e |
+| bacolod | 2BR 아파트 (에어컨, 경비) | Lacson Extension | house | 16,800 | 최소 1년, 보증금 2 + 선불 1 | 2024-10-14 | https://ph.rentals/properties/apartment-for-lease-at-lacson-extension-bc-670c88e30cf65d0dc404d1f8 |
+| bacolod | 1BR 집 | Regent Pearl, Alijis | condo | 6,000 | 최소 1년, 선불 1 + 보증금 2 + 후일자 수표 | 2024-06-22 | https://ph.rentals/properties/1-bed-1-bath-house-6676344b4452ffc01d0cc0cd |
+| bacolod | 스튜디오 22㎡ | Regent Pearl, Alijis | studio | 6,500 | 개인 화장실·간이주방 | 2024-06-08 | https://ph.rentals/properties/1-rental-unit-available-6663bd012cd5b0354e0881c6 |
+| bacolod | 스튜디오 (주방, 전기 개별 계량) | 바콜로드 | studio | 6,000 | 선불 1 + 보증금 1 | 2024-06-08 | https://ph.rentals/properties/apartment-for-rent-6663b974572997fb840d553d |
+| iloilo | House for rent (Pavia) | Pavia, Iloilo | house | 7,000 | 선불 1개월 + 보증금 1개월 | 2025-07-05 | https://ph.rentals/properties/house-for-rent-68689e6f6fcfd243cb0e52ef |
+| iloilo | House for rent (Lumina, Oton) | Abilay Norte, Oton (시 경계 밖) | house | 15,000 | 미표시 | 2025-08-06 | https://ph.rentals/properties/house-for-rent-6892bf781092b7d7ae0025e5 |

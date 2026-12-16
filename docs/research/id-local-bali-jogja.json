@@ -74,6 +74,16 @@
       "name": "Bisnis.com 통신사 요금 2026-10-06",
       "type": "guide",
       "url": "https://teknologi.bisnis.com/read/20261006/101/2010056/update-paket-rollover-dan-non-rollover-telkomsel-xlsmart-dan-indosat-6-oktober"
+    },
+    "mamikos-canggu": {
+      "name": "Mamikos 창구(Kuta Utara) kos 목록",
+      "type": "listing",
+      "url": "https://mamikos.com/kost/kost-canggu-badung-bali-murah"
+    },
+    "mamikos-jogja": {
+      "name": "Mamikos 족자 kos 목록",
+      "type": "listing",
+      "url": "https://mamikos.com/kost/kost-jogja-murah"
     }
   },
   "regions": {
@@ -249,7 +259,249 @@
             "src": "lamudi-kayutulang"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Kost Casa De Julia Tipe Deluve Kuta Utara Badung",
+          "area": "Kuta Utara, Badung",
+          "type": "room",
+          "monthly": 2700000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-badung-kost-campur-eksklusif-kost-casa-de-julia-tipe-deluve-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Studio Seven Nyun Vvip Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "studio",
+          "monthly": 5500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-studio-seven-nyun-vvip-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Cappie House Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 6000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kost-campur-eksklusif-kost-cappie-house-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Omah Biu Canggu Akar Room Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 5000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-omah-biu-canggu-akar-room-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Cozzy Tipe Standar Kuta Utara Badung",
+          "area": "Kuta Utara, Badung",
+          "type": "room",
+          "monthly": 2500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-badung-kost-campur-eksklusif-kost-cozzy-tipe-standar-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Elit Canggu Tipe A Kuta Utara Badung",
+          "area": "Kecamatan Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 2500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-elit-canggu-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Alit II Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 2100000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-alit-ii-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Surya Jaya Tipe Standar Kuta Utara Badung",
+          "area": "Kuta Utara, Badung",
+          "type": "room",
+          "monthly": 2000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-badung-kost-campur-eksklusif-kost-surya-jaya-tipe-standar-kuta-utara-badung-2",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Bengawan Solo Tandeg Badung Bali",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 3000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-badung-kost-campur-eksklusif-bengawan-solo-bali-tandeg-badung-bali",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Darman Kuta Utara Badung",
+          "area": "Kecamatan Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 3000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-darman-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Canggu Baked Tipe Sharing Room Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "share",
+          "monthly": 1000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-badung-kost-putra-murah-kost-canggu-baked-tipe-sharing-room-kuta-utara-badung",
+          "terms": "남성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Murah dan Lengkap Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 2500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-murah-dan-lengkap-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Pachira House Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 3500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-pachira-house-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Studio Seven Nyun Tipe A Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "studio",
+          "monthly": 5500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-studio-seven-nyun-tipe-a-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Grand Kesambi Private Residence Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 5999994,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-grand-kesambi-private-residence-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Made Adhi Suryata II Kuta Utara Badung",
+          "area": "Kecamatan Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 2500000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-made-adhi-suryata-ii-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Griya Anjani Tipe Non Ac Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 2300000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-griya-anjani-tipe-non-ac-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Omah Biu Canggu Tipe Studio A Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "studio",
+          "monthly": 4000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-omah-biu-canggu-tipe-studio-a-kuta-utara-badung",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Casa De Boru Kuta Utara Badung",
+          "area": "Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 3000000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-campur-eksklusif-kost-casa-de-boru-kuta-utara-badung-2",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        },
+        {
+          "name": "Kost Niang Tipe A Kuta Utara Badung",
+          "area": "Kecamatan Kuta Utara, Kabupaten Badung",
+          "type": "room",
+          "monthly": 1700000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-badung-kost-putra-eksklusif-kost-niang-tipe-a-kuta-utara-badung-2",
+          "terms": "남성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-canggu",
+          "check": "page"
+        }
+      ]
     },
     "yogyakarta": {
       "localRent": {
@@ -425,7 +677,249 @@
             "src": "rukita-jakal"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Kost Apik Nasywa Kledokan Tipe A Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 810000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-murah-kost-apik-nasywa-kledokan-tipe-a-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Nasywa Kledokan Tipe B Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 810000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-murah-kost-apik-nasywa-kledokan-tipe-b-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Intan Tipe A Banguntapan Yogyakarta",
+          "area": "Banguntapan, Bantul",
+          "type": "room",
+          "monthly": 945000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-bantul-kost-putri-eksklusif-kost-apik-intan-tipe-a-banguntapan-yogyakarta",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Ardafa Inn Tipe D Umbulharjo Yogyakarta",
+          "area": "Umbulharjo, Yogyakarta",
+          "type": "room",
+          "monthly": 954000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-yogyakarta-kost-putra-eksklusif-kost-apik-ardafa-inn-tipe-d-umbulharjo-yogyakarta",
+          "terms": "남성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Pandut UGM Tipe A Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 800000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-murah-kost-apik-pandut-ugm-tipe-a-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Intan Tipe B Banguntapan Yogyakarta",
+          "area": "Banguntapan, Bantul",
+          "type": "room",
+          "monthly": 855000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-bantul-kost-putri-murah-kost-apik-intan-tipe-b-banguntapan-yogyakarta",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini D Mijil Tipe B Banguntapan Yogyakarta",
+          "area": "Banguntapan, Bantul",
+          "type": "room",
+          "monthly": 1440000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-bantul-kost-putri-eksklusif-kost-singgahsini-d-mijil-tipe-b-banguntapan-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Tiara Tipe A Tegalrejo Yogyakarta",
+          "area": "Tegalrejo, Yogyakarta",
+          "type": "room",
+          "monthly": 1440000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kota-yogyakarta-kost-putri-eksklusif-kost-singgahsini-tiara-tipe-a-tegalrejo-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Tiara Tipe B Tegalrejo Yogyakarta",
+          "area": "Tegalrejo, Yogyakarta",
+          "type": "room",
+          "monthly": 1350000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kota-yogyakarta-kost-putri-eksklusif-kost-singgahsini-tiara-tipe-b-tegalrejo-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Royal Barima Tipe A Yogyakarta",
+          "area": "Kasihan, Bantul",
+          "type": "room",
+          "monthly": 1440000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-bantul-kost-putri-eksklusif-kost-singgahsini-royal-barima-tipe-a-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Tiara Tipe C Tegalrejo Yogyakarta",
+          "area": "Tegalrejo, Yogyakarta",
+          "type": "room",
+          "monthly": 1080000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kota-yogyakarta-kost-putri-eksklusif-kost-singgahsini-tiara-tipe-c-tegalrejo-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini D Mijil Tipe A Banguntapan Yogyakarta",
+          "area": "Banguntapan, Bantul",
+          "type": "room",
+          "monthly": 1530000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-bantul-kost-putri-eksklusif-kost-singgahsini-d-mijil-tipe-a-banguntapan-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Alur Gading Tipe A Condongcatur Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 1574500,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putra-eksklusif-kost-singgahsini-alur-gading-tipe-a-condongcatur-yogyakarta",
+          "terms": "남성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Kalyana Prime Tipe C Seturan Yogyakarta",
+          "area": "Kecamatan Depok, Kabupaten Sleman",
+          "type": "room",
+          "monthly": 1410000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-sleman-kost-putri-eksklusif-kost-singgahsini-kalyana-prime-tipe-c-seturan-yogyakarta-1",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Kalyana Prime Tipe B Seturan Yogyakarta",
+          "area": "Kecamatan Depok, Kabupaten Sleman",
+          "type": "room",
+          "monthly": 1504000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-sleman-kost-putri-eksklusif-kost-singgahsini-kalyana-prime-tipe-b-seturan-yogyakarta-1",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Lambau Stay Tipe A Godean Yogyakarta",
+          "area": "Godean, Sleman",
+          "type": "room",
+          "monthly": 1215000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-eksklusif-kost-singgahsini-lambau-stay-tipe-a-godean-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Harmony Co Living UGM Tipe A Yogyakarta",
+          "area": "Mlati, Sleman",
+          "type": "room",
+          "monthly": 2184000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-campur-eksklusif-kost-singgahsini-harmony-co-living-ugm-tipe-a-yogyakarta-2",
+          "terms": "혼성(campur). 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Apik Mbok Djinten UII Tipe A Yogyakarta",
+          "area": "Ngemplak, Sleman",
+          "type": "room",
+          "monthly": 1170000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-eksklusif-kost-apik-mbok-djinten-uii-tipe-a-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Puri Anom UGM Tipe B Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 2944000,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-kabupaten-sleman-kost-putri-eksklusif-kost-singgahsini-puri-anom-ugm-tipe-b-yogyakarta-2",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        },
+        {
+          "name": "Kost Singgahsini Isma UGM Tipe B Yogyakarta",
+          "area": "Depok, Sleman",
+          "type": "room",
+          "monthly": 2047500,
+          "currency": "IDR",
+          "url": "https://mamikos.com/room/kost-sleman-kost-putri-eksklusif-kost-singgahsini-isma-ugm-tipe-b-yogyakarta",
+          "terms": "여성 전용. 보증금·최소 기간·전기 포함 여부는 목록에 없음(매물 페이지 확인)",
+          "date": "2026-12-16",
+          "src": "mamikos-jogja",
+          "check": "page"
+        }
+      ]
     }
   },
   "country": {

@@ -371,7 +371,213 @@
             "src": "renthub-pattaya"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "เอ็น แอนด์ เอ็น เกสเฮ้าส์ ซอยนาจอมเทียน18 พัทยา",
+          "area": "นาจอมเทียน18",
+          "type": "room",
+          "monthly": 2500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เอ็น-แอนด์-เอ็น-เกสเฮ้าส์-ซอยนาจอมเทียน18-พัทยา",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-03-09",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "ติ๋ม อพาร์ทเม้นต์",
+          "area": "5 สุขุมวิทพัทยา 28",
+          "type": "room",
+          "monthly": 2600,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ติ๋ม-อพาร์ทเม้นต์",
+          "terms": "보증금 문의, 전기 7바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-26",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "สุวรรณีเพลส",
+          "area": "สุขุมวิท 69 สุขุมวิท(พัทยา)",
+          "type": "room",
+          "monthly": 2800,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/สุวรรณีเพลส",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-06-25",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "วี เอ็น พัทยา",
+          "area": "ซอยเพนียดช้าง พัทยากลาง",
+          "type": "room",
+          "monthly": 3100,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/วี-เอ็น-พัทยา",
+          "terms": "보증금 5000바트, 전기 5바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-04",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "พบสุข อพาร์ทเม้นท์",
+          "area": "พัทยาใต้",
+          "type": "room",
+          "monthly": 3100,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/พบสุข-อพาร์ทเม้นท์",
+          "terms": "보증금 5000바트, 전기 5바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-03",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "พพาย อพาร์ทเมนต์",
+          "area": "11 เทพประสิทธิ์",
+          "type": "room",
+          "monthly": 3400,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/พพาย-อพาร์ทเมนต์",
+          "terms": "보증금 문의, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-11-27",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "บ้านสุข พัทยา (Baansook Pattaya)",
+          "area": "สุขุมวิทพัทยา 73 สุขุมวิท",
+          "type": "room",
+          "monthly": 3600,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านสุข-พัทยา-baansook-pattaya",
+          "terms": "보증금 2개월, 전기 5바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-07",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "ห้องเช่าพัทยาเหนือ-นาเกลือ เทอมินอล21",
+          "area": "สายหลักพัทยา-นาเกลือ เมืองพัทยา Pattaya City",
+          "type": "room",
+          "monthly": 3900,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ห้องเช่าพัทยาเหนือ-นาเกลือ-เทอมินอล21",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-12-09",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "อินเตอร์เพลส พัทยา",
+          "area": "เทพประสิทธิ์",
+          "type": "room",
+          "monthly": 4000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/อินเตอร์เพลส-พัทยา",
+          "terms": "보증금 6000바트, 전기 7바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-10-15",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "Cozy Stay ชัยพฤกษ์",
+          "area": "ชัยพฤกษ์ 1",
+          "type": "room",
+          "monthly": 4700,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/cozy-stay-ชัยพฤกษ์",
+          "terms": "보증금 문의, 전기 9바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-07-31",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "เพชรรุ่งเรืองพัทยา",
+          "area": "7 เทพประสิทธิ์",
+          "type": "room",
+          "monthly": 5900,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เพชรรุ่งเรืองพัทยา",
+          "terms": "보증금 문의, 전기 5바트/หน่วย, 1개월 계약 가능 6,500바트",
+          "date": "2026-09-15",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "ตะวัน เรสซิเดนท์",
+          "area": "จอมเทียนเวลคัม2 จอมเทียนสายหนึ่ง",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ตะวัน-เรสซิเดนท์",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약 가능 9,500바트",
+          "date": "2026-12-08",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "The Blessing Place pattaya",
+          "area": "วัดบุณกัญจนา5 บุณกัญจนา",
+          "type": "room",
+          "monthly": 8000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/the-blessing-place-pattaya",
+          "terms": "보증금 1개월, 전기 9바트/หน่วย, 1개월 계약 가능 9,500바트",
+          "date": "2026-12-09",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "SAB Residence",
+          "area": "15 ทัพพระยา",
+          "type": "room",
+          "monthly": 8000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/sab-residence--3d01050b",
+          "terms": "보증금 8000바트, 전기 6바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-01-28",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "อเมซอน เรสซิเดนซ์",
+          "area": "บุณย์กัญจนา 5 สุขุมวิท",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/อเมซอน-เรสซิเดนซ์",
+          "terms": "보증금 문의, 전기 계량기 실비, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-12-05",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "โลตัส เฮ้าส์ จอมเทียน",
+          "area": "จอมเทียน 4 เลียบหาดจอมเทียน",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/โลตัส-เฮ้าส์-จอมเทียน",
+          "terms": "보증금 5000바트, 전기 5.5바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-01-22",
+          "src": "renthub-pattaya",
+          "check": "page"
+        },
+        {
+          "name": "จอมเทียน เวฟส์ เรสซิเดนซ์",
+          "area": "ซอยเวลคัมจอมเทียน 2 ถนนจอมเทียนบีช",
+          "type": "studio",
+          "monthly": 16000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/จอมเทียน-เวฟส์-เรสซิเดนซ์",
+          "terms": "보증금 문의, 전기 포함, 1개월 계약 가능 19,000바트",
+          "date": "2026-10-29",
+          "src": "renthub-pattaya",
+          "check": "page"
+        }
+      ]
     },
     "hua-hin": {
       "localRent": {
@@ -567,7 +773,225 @@
             "src": "renthub-prachuap"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "เลิศกิจแมนชั่น หัวหิน",
+          "area": "หัวหิน6 เพชรเกษม",
+          "type": "room",
+          "monthly": 2500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เลิศกิจแมนชั่น-หัวหิน",
+          "terms": "보증금 문의, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-10",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "เดอะ สเปซ หัวหิน",
+          "area": "หมู่บ้านทางรถไฟฝั่งตะวันตก เพชรเกษมหัวหินซอย94",
+          "type": "room",
+          "monthly": 3000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เดอะ-สเปซ-หัวหิน",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-10-10",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "เพิร์ล เพลส อพาร์ทเมนท์",
+          "area": "ซ.หัวหิน 88   ถ.เพชรเกษม",
+          "type": "room",
+          "monthly": 3900,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เพิร์ล-เพลส-อพาร์ทเมนท์",
+          "terms": "보증금 2000바트, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-05-31",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "นันดาเฮ้าส์ หัวหิน ห้องเช่ารายเดือน ตรงข้ามโรงพยาบาลหัวหิน (ติดถนนเพชรเกษม ฝั่งขาเข้าหัวหิน)",
+          "area": "หมู่บ้านบ่อฝ้าย เพชรเกษม",
+          "type": "room",
+          "monthly": 4000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/นันดาเฮ้าส์-หัวหิน-ห้องเช่ารายเดือน-ตรงข้ามโรงพยาบาลหัวหิน-ติดถนนเพชรเกษม-ฝั่งขาเข้าหัวหิน",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-09-28",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "บ้านช้างเกสต์เฮาส์",
+          "area": "49 เพชรเกษม",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านช้างเกสต์เฮาส์",
+          "terms": "보증금 문의, 전기 계량기 실비, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-04-24",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "H12 #ห้องพักใหม่ใกล้ #รพ.หัวหิน #สแตมฟอร์ด #ราชภัฎสวนดุสิต #สนามบินหัวหิน #อนันตราหัวหิน",
+          "area": "หัวหิน 12  ใกล้ รพ.หัวหิน ใกล้ ราชภัฎสวนดุสิต ราชมงคลรัตนโกสิน",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/h12-ห้องพักใหม่ใกล้-รพ-หัวหิน-สแตมฟอร์ด-ราชภัฎสวนดุสิต-สนามบินหัวหิน-อนันตราหัวหิน",
+          "terms": "보증금 5000바트, 전기 8바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-12-09",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "บ้านฟ้าสลาลม อพาร์ทเม้นหัวหิน Apartment Huahin",
+          "area": "ตะเกียบ10 หัวหิน",
+          "type": "room",
+          "monthly": 5500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านฟ้าสลาลม-อพาร์ทเม้นหัวหิน-apartment-huahin",
+          "terms": "보증금 5000바트, 전기 7바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-10-12",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "บ้านแม่นุ่ม หัวหิน 102",
+          "area": "หัวหิน 102 เพชรเกษม",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านแม่นุ่ม-หัวหิน-102",
+          "terms": "보증금 10000바트, 전기 10바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-10-14",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "อินิเชียล หัวหิน",
+          "area": "หัวหิน 94 เพชรเกษม",
+          "type": "room",
+          "monthly": 6800,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/อินิเชียล-หัวหิน",
+          "terms": "보증금 10000바트, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-11-02",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "เดอะรูม หัวหิน เรสซิเดนซ์",
+          "area": "หัวหิน 94 เจริญพัฒนา 2",
+          "type": "room",
+          "monthly": 7000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เดอะรูม-หัวหิน-เรสซิเดนซ์",
+          "terms": "보증금 문의, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-12-08",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "เมษา",
+          "area": "7 เพชรเกษม",
+          "type": "room",
+          "monthly": 7000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เมษา",
+          "terms": "보증금 7000바트, 전기 계량기 실비, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-05-06",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "เดอะรูม พลัส หัวหิน เรสซิเดนซ์ อาคารสร้างใหม่",
+          "area": "หัวหิน 94 เจริญพัฒนา 2",
+          "type": "room",
+          "monthly": 9500,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/เดอะรูม-พลัส-หัวหิน-เรสซิเดนซ์-อาคารสร้างใหม่",
+          "terms": "보증금 문의, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-12-08",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "Blue Horizon",
+          "area": "ถนนเพชรเกษม เจแอนด์ที เอ็กซ์เพรส",
+          "type": "studio",
+          "monthly": 10000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/blue-horizon",
+          "terms": "보증금 2개월, 전기 7바트/หน่วย, 1개월 계약 가능 12,000바트",
+          "date": "2026-10-29",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "ซันแอนด์สตาร์ ​อพาร์ทเม้นท์",
+          "area": "ตรงข้ามหัวหิน ซอย 47/1 เพชรเกษม",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ซันแอนด์สตาร์-​อพาร์ทเม้นท์",
+          "terms": "보증금 1개월, 전기 6바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-10-26",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "ยูอาร์ เรสสิเด๊นซ์ แอด หัวหิน",
+          "area": "หัวถนน5 หัวหิน",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ยูอาร์-เรสสิเด๊นซ์-แอด-หัวหิน",
+          "terms": "보증금 1개월, 전기 6바트/หน่วย, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-11-03",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "ยูอาร์ เดอะ ไพรเวท หัวหิน",
+          "area": "หัวหิน 94(บ่อนไก่ 24) เพชรเกษม",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ยูอาร์-เดอะ-ไพรเวท-หัวหิน--3c8e050a",
+          "terms": "보증금 1개월, 전기 8바트/หน่วย, 1개월 계약 가능 12,000바트",
+          "date": "2026-02-09",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "บ้านหัวหิน 88",
+          "area": "หมู่บ้านทางรถไฟฝั่งตะวันตก",
+          "type": "studio",
+          "monthly": 20000,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/บ้านหัวหิน-88",
+          "terms": "보증금 1개월, 전기 계량기 실비, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-06-01",
+          "src": "renthub-prachuap",
+          "check": "page"
+        },
+        {
+          "name": "ดิเอท หัวหิน",
+          "area": "ตะเกียบ 8 หมู่บ้านตะเกียบ",
+          "type": "studio",
+          "monthly": 20200,
+          "currency": "THB",
+          "url": "https://www.renthub.in.th/ดิเอท-หัวหิน",
+          "terms": "보증금 1개월, 전기 문의, 1개월 계약가 없음(장기 기준)",
+          "date": "2026-06-29",
+          "src": "renthub-prachuap",
+          "check": "page"
+        }
+      ]
     }
   },
   "country": {

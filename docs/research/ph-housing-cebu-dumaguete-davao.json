@@ -369,7 +369,213 @@
             "src": "tplbuy-cebu"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Sanciangko Residences 4인실 bedspace",
+          "area": "Kamagayan(UV·USC 근처)",
+          "type": "share",
+          "monthly": 4000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-kamagayan-cebu_496523358641-722f-2772-42d1-841c3089",
+          "terms": "최소 6개월",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-apt",
+          "check": "page"
+        },
+        {
+          "name": "Lahug 스튜디오 15㎡(semi-furnished)",
+          "area": "Lahug",
+          "type": "studio",
+          "monthly": 9000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-lahug-cebu_ac191794aae9-db30-6852-2062-ba867f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-apt",
+          "check": "page"
+        },
+        {
+          "name": "BLOQ Residences 콘도 스튜디오(가구 완비)",
+          "area": "Talamban",
+          "type": "condo",
+          "monthly": 11000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-talamban-cebu_15563bcbdcf2-4891-a5a5-9b84-53be67f0",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Camputhaw 스튜디오 12㎡(own T&B·에어컨·WiFi)",
+          "area": "Camputhaw",
+          "type": "studio",
+          "monthly": 12000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-camputhaw-cebu_bc08513f9f70-3bc1-fd32-bd38-906c2089",
+          "terms": "보증금 2개월 + 선불 1개월",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-apt",
+          "check": "page"
+        },
+        {
+          "name": "R. Duterte St. 콘도 스튜디오",
+          "area": "Banawa(Guadalupe)",
+          "type": "condo",
+          "monthly": 12000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-guadalupe-cebu_54554dd616f2-bc0f-6ff2-9eb2-3ae32089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Residencia Edades 콘도 스튜디오 18㎡",
+          "area": "Lahug",
+          "type": "condo",
+          "monthly": 13000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-lahug-cebu_f2d8e4830771-1990-9632-111b-f2306089",
+          "terms": "관리비 ₱1,260 별도",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Banawa 아파트(semi-furnished)",
+          "area": "Guadalupe",
+          "type": "studio",
+          "monthly": 14000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-guadalupe-cebu_bffb588aea08-a421-b562-a5fc-0d867f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-apt",
+          "check": "page"
+        },
+        {
+          "name": "Camputhaw 트윈 스튜디오 18㎡",
+          "area": "Camputhaw",
+          "type": "studio",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-camputhaw-cebu_f16a8eaec002-3ed1-dc62-8ec6-88851089",
+          "terms": "보증금 2개월 + 선불 1개월",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-apt",
+          "check": "page"
+        },
+        {
+          "name": "Persimmon Tower 1 콘도 스튜디오 22㎡",
+          "area": "Mabolo",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-mabolo-cebu_a94829c68d7e-027e-4622-9213-07557f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Mabolo Garden Flats 콘도 스튜디오 20㎡",
+          "area": "Mabolo",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-mabolo-cebu_3fd21b6ccf4a-07e0-8582-e3f1-fad7a089",
+          "terms": "관리비 포함",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Casa Mira Towers 콘도 스튜디오 20㎡(가구)",
+          "area": "Guadalupe",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-guadalupe-cebu_94fb82e63600-4980-ff42-6266-870c8f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Symfoni Alto 20㎡ 스튜디오(새 건물·가구 완비)",
+          "area": "Nichols Heights, Guadalupe",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmx5uafon050gw3nulfayvoeg",
+          "terms": "미확인",
+          "date": "2026-12-05",
+          "src": "tplbuy-cebu",
+          "check": "page"
+        },
+        {
+          "name": "La Guardia Ext. 스튜디오(semi-furnished, 발코니)",
+          "area": "Apas(IT Park 근처)",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmxfh3ai206a6w3nu6rf1ra62",
+          "terms": "장기 계약만",
+          "date": "2026-12-10",
+          "src": "tplbuy-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Mabolo 공용 방 월 단위 all-in(2인)",
+          "area": "Mabolo(IT Park 근처)",
+          "type": "share",
+          "monthly": 15500,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/6-bedroom-apartment-for-rent-in-mabolo-cebu_8c8294755418-f8ff-4d42-7f0d-53d2f089",
+          "terms": "1개월 단기 가능, 공과금 포함(4인 ₱18,500)",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu-mabolo-monthly",
+          "check": "page"
+        },
+        {
+          "name": "Casa Mira Labangon 스튜디오(가구 완비)",
+          "area": "Labangon",
+          "type": "condo",
+          "monthly": 17000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmx5r4tbw04wdw3nuq64c4sow",
+          "terms": "관리비·인터넷 포함",
+          "date": "2026-12-04",
+          "src": "tplbuy-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Calyx Centre 콘도 스튜디오 27㎡(가구 완비)",
+          "area": "IT Park",
+          "type": "condo",
+          "monthly": 30000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-cebu-it-park-cebu_38a84c87c7d4-a7b1-ee22-7057-068ad089",
+          "terms": "장기",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        },
+        {
+          "name": "Tancor 3 서비스 아파트 1BR 39㎡",
+          "area": "Kasambagan",
+          "type": "condo",
+          "monthly": 30000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-serviced-apartment-for-rent-in-kasambagan-cebu_9d5fe7189f7f-cb00-2982-ca9d-322fa089",
+          "terms": "보증금 2개월 + 선불 1개월, 관리비 없음, 주 1회 청소",
+          "date": "2026-12-10",
+          "src": "dotproperty-cebu",
+          "check": "page"
+        }
+      ]
     },
     "dumaguete": {
       "localRent": {
@@ -556,7 +762,153 @@
             "src": "tplbuy-dumaguete"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "선풍기 방·스튜디오(own CR, WiFi, 경비)",
+          "area": "두마게테",
+          "type": "room",
+          "monthly": 5000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmtdtm8tf0382eu944kbwvjc9",
+          "terms": "전기·수도 별도",
+          "date": "2026-09-10",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Lower Camanjac 방(own CR, 통금 없음)",
+          "area": "Lower Camanjac",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmu561rid021n12d3fi63yn3t",
+          "terms": "선불 1개월 + 보증금 1개월, 계량기 따로",
+          "date": "2026-09-24",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Lower Camanjac 방(같은 집주인)",
+          "area": "Lower Camanjac",
+          "type": "room",
+          "monthly": 7000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmsen3vrm05g811lxv10vf6zr",
+          "terms": "선불 1개월 + 보증금 1개월, 계량기 따로",
+          "date": "2026-08-10",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Lower Camanjac 방(같은 집주인)",
+          "area": "Lower Camanjac",
+          "type": "room",
+          "monthly": 8000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmso7mive07c211lxbgxjqlsf",
+          "terms": "선불 1개월 + 보증금 1개월, 계량기 따로",
+          "date": "2026-09-10",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Piapi 스튜디오 아파트(WiFi 무료)",
+          "area": "Piapi",
+          "type": "studio",
+          "monthly": 8000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwixhvwd01udw3nuu644av0e",
+          "terms": "전기·수도 계량기 따로",
+          "date": "2026-11-17",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "해변 근처 스튜디오(발코니, 인버터 에어컨)",
+          "area": "두마게테(해변 도보 5분)",
+          "type": "studio",
+          "monthly": 8500,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwbyv0b100oxw3nulxwc4kvp",
+          "terms": "전기·수도 계량기 따로, 인터넷 별도",
+          "date": "2026-11-13",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Junob 2BR 아파트",
+          "area": "Junob",
+          "type": "house",
+          "monthly": 18000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/2-bedroom-apartment-for-rent-in-junob-negros-oriental_35efbb4555a8-fce1-00f2-106c-99e48f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Bagacay 2BR 아파트 60㎡(가구)",
+          "area": "Bagacay",
+          "type": "house",
+          "monthly": 19000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/2-bedroom-apartment-for-rent-in-bagacay-negros-oriental_4ca522a9df7f-e1bf-2c92-885d-aff77f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Valencia 스튜디오(가구 완비)",
+          "area": "Valencia East Balabag",
+          "type": "studio",
+          "monthly": 20000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmx5whgx7051vw3nuz779k9lb",
+          "terms": "미확인",
+          "date": "2026-12-04",
+          "src": "tplbuy-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Azumi 2BR 타운하우스(가구 완비)",
+          "area": "Batinguel",
+          "type": "house",
+          "monthly": 25000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/2-bedroom-townhouse-for-rent-in-batinguel-negros-oriental_a0fe88b70837-3e6f-8b32-dc0d-d2148f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Talay 3BR 아파트",
+          "area": "Talay",
+          "type": "house",
+          "monthly": 26000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/3-bedroom-apartment-for-rent-in-talay-negros-oriental_2a6238ace8bb-f211-3822-a13a-2d719f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-dumaguete",
+          "check": "page"
+        },
+        {
+          "name": "Daro 3BR 2층 아파트",
+          "area": "Daro",
+          "type": "house",
+          "monthly": 35000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/3-bedroom-apartment-for-rent-in-daro-negros-oriental_379d58aba332-da8f-8ba2-c6ba-28e48f89",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-dumaguete",
+          "check": "page"
+        }
+      ]
     },
     "davao": {
       "localRent": {
@@ -779,7 +1131,189 @@
             "src": "dotproperty-davao-northpoint-monthly"
           }
         ]
-      }
+      },
+      "listings": [
+        {
+          "name": "Brgy. Communal 방(semi-furnished)",
+          "area": "Communal(공항 근처)",
+          "type": "room",
+          "monthly": 6000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwydjuwx03i6w3nubrgygm1d",
+          "terms": "미확인",
+          "date": "2026-11-28",
+          "src": "tplbuy-davao",
+          "check": "page"
+        },
+        {
+          "name": "1인 방(unfurnished)",
+          "area": "다바오",
+          "type": "room",
+          "monthly": 6500,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwvni4sn0348w3nu28rb3trz",
+          "terms": "보증금 2개월, 전기 서브미터 ₱15/kWh, 수도 ₱55/㎥",
+          "date": "2026-11-27",
+          "src": "tplbuy-davao",
+          "check": "page"
+        },
+        {
+          "name": "개인 욕실 아파트(세탁기·냉장고·온수)",
+          "area": "다바오",
+          "type": "studio",
+          "monthly": 7500,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwbwxylq00nnw3nuyaijwhwa",
+          "terms": "미확인(같은 광고 ₱10,000도 있음)",
+          "date": "2026-11-13",
+          "src": "tplbuy-davao",
+          "check": "page"
+        },
+        {
+          "name": "Ma-a 아파트",
+          "area": "Ma-a",
+          "type": "studio",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-ma-a-davao-del-sur_40534daf8572-a0d1-a882-408b-c3510089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao-apt",
+          "check": "page"
+        },
+        {
+          "name": "Ma-a Road 에어컨 스튜디오(own CR)",
+          "area": "Ma-a",
+          "type": "studio",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.tplbuy.com/rentals/cmwvn2dqf0332w3nuic0d767e",
+          "terms": "전기·수도 계량기 따로",
+          "date": "2026-11-26",
+          "src": "tplbuy-davao",
+          "check": "page"
+        },
+        {
+          "name": "Vivaldi Residences 콘도 스튜디오 24㎡(bare)",
+          "area": "다운타운(Ateneo 옆)",
+          "type": "condo",
+          "monthly": 15000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-sale-or-rent-in-vivaldi-residences-davao-barangay-27-c-davao-del-sur_4b89aace2b16-80af-00e2-d950-f30be089",
+          "terms": "장기",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Camella Northpoint 스튜디오 19.2㎡(가구 완비)",
+          "area": "Bajada",
+          "type": "condo",
+          "monthly": 17500,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-sale-or-rent-in-barangay-19-b-davao-del-sur_fbcb169e0a3e-7cbe-7482-2f74-d1632089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Catalunan Grande 아파트 34㎡(own CR)",
+          "area": "Catalunan Grande",
+          "type": "studio",
+          "monthly": 18000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/apartment-for-rent-in-catalunan-grande-davao-del-sur_96b8b4b5c22d-2f10-2802-f488-41f6a089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao-apt",
+          "check": "page"
+        },
+        {
+          "name": "Mesatierra Garden Residences 스튜디오 23㎡",
+          "area": "다운타운",
+          "type": "condo",
+          "monthly": 18000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-sale-or-rent-in-barangay-11-b-davao-del-sur_1f33a65852bd-f301-8332-569a-18257089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Camella Northpoint 스튜디오 24㎡(일·주·월 단위)",
+          "area": "Bajada",
+          "type": "condo",
+          "monthly": 20000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-barangay-19-b-davao-del-sur_1602a8bc3179-32be-f122-bb8c-e7d32089",
+          "terms": "1개월 단기 가능",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao-northpoint-monthly",
+          "check": "page"
+        },
+        {
+          "name": "JP Laurel 콘도 스튜디오 23.45㎡(가구 완비)",
+          "area": "Bajada",
+          "type": "condo",
+          "monthly": 20000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-barangay-20-b-davao-del-sur_13fa9a2a8501-b1c1-7f22-c2ff-85532089",
+          "terms": "공과금 별도 + 보증금 + 퇴실 청소비",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Indangan 콘도 스튜디오(가구 완비)",
+          "area": "Indangan",
+          "type": "condo",
+          "monthly": 20000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-rent-in-indangan-davao-del-sur_ad9126dfaff8-cfaf-9c82-95b9-59410089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Seawind 2BR 콘도 33㎡",
+          "area": "Sasa",
+          "type": "condo",
+          "monthly": 20000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/2-bedroom-condo-for-rent-in-seawind-sasa-davao-del-sur_9cbb8393435c-a781-5e62-ac8c-d8d32089",
+          "terms": "장기",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Matina Enclaves 콘도 스튜디오 32㎡",
+          "area": "Matina",
+          "type": "condo",
+          "monthly": 24000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/1-bedroom-condo-for-rent-in-matina-crossing-davao-del-sur_aff409ca6045-1b5f-07c2-0700-a3df0089",
+          "terms": "관리비 포함, 주차 ₱5,000 별도, 장기",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        },
+        {
+          "name": "Avida Towers 콘도 스튜디오 24㎡(가구 완비)",
+          "area": "C.M. Recto(다운타운)",
+          "type": "condo",
+          "monthly": 25000,
+          "currency": "PHP",
+          "url": "https://www.dotproperty.com.ph/ads/condo-for-sale-or-rent-in-barangay-34-d-davao-del-sur_73c2d669abbc-9e2f-0492-4292-eff5a089",
+          "terms": "미확인",
+          "date": "2026-12-10",
+          "src": "dotproperty-davao",
+          "check": "page"
+        }
+      ]
     }
   },
   "country": {

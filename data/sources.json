@@ -2251,6 +2251,23 @@
       "name": "PBAPP 수도요금",
       "type": "official",
       "url": "https://pba.com.my/pdf/news/2026/04062026_Pg-Water-Rates-01072026_YB-Zairil-KJ-Appendix.pdf"
+    },
+    "mamikos-canggu": {
+      "name": "Mamikos 창구(Kuta Utara) kos 목록",
+      "type": "listing",
+      "url": "https://mamikos.com/kost/kost-canggu-badung-bali-murah"
+    },
+    "mamikos-jogja": {
+      "name": "Mamikos 족자 kos 목록",
+      "type": "listing",
+      "url": "https://mamikos.com/kost/kost-jogja-murah"
+    },
+    "591-khh-room-lease": {
+      "name": "591租屋網 高雄市 雅房 可短期租賃",
+      "url": "https://rent.591.com.tw/list?region=17&kind=4&other=lease",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
     }
   }
 }
