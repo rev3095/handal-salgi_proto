@@ -39,7 +39,10 @@ export function routesFor(cc: string): ExRouteRow[] {
     summary: exB?.check === "summary",
   });
   const zero = fa.travelCard.zeroFeeCur.includes(cur);
-  out.push({ id: "card", label: "트래블 카드 충전 후 현지 ATM·결제", vs: zero ? 0 : null, how: zero ? "충전 수수료 0%(공식). 현지 ATM이 따로 받는 수수료는 미확인" : "이 통화 충전 수수료 공식 자료 미확인", src: fa.travelCard.src });
+  const [feeLo, feeHi] = fa.travelCard.otherFeePct;
+  out.push(zero
+    ? { id: "card", label: "트래블 카드 충전 후 현지 ATM·결제", vs: 0, how: "충전 수수료 0%(공식). 현지 ATM이 따로 받는 수수료는 미확인", src: fa.travelCard.src }
+    : { id: "card", label: "트래블 카드 충전 후 현지 ATM·결제", vs: (1 / (1 + feeHi / 100) - 1) * 100, how: `충전 수수료 ${feeLo}~${feeHi}%(공식 도움말, 통화별 값은 앱 고시) → 불리한 쪽 ${feeHi}%로 계산. 현지 ATM 수수료 미확인`, src: fa.travelCard.helpSrc });
   const a = exchange.countries[cc]?.routes.filter((r) => /^a/.test(r.id) && r.vsMidPct != null).sort((x, y) => y.vsMidPct! - x.vsMidPct!)[0];
   out.push({ id: "local", label: "원화 현금 들고 가서 현지 환전", vs: a?.vsMidPct ?? null, how: a?.vsMidPct != null ? (a.where ?? "") : "현지 원화 매입 시세 공개 자료 없음", src: a?.src, summary: a?.check === "summary" });
   return out;

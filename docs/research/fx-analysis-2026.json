@@ -7,14 +7,54 @@
     "check": "page",
     "note": "현찰 사실 때 = 매매기준율 × (1 + 현찰 스프레드). 은행 앱 환율 우대를 받으면 스프레드가 우대율만큼 줄어든다(우대율은 은행·통화·이벤트마다 달라 미확인).",
     "byCur": {
-      "USD": { "unit": 1, "mid": 1335.70, "cashBuy": 1359.07, "spreadPct": 1.75 },
-      "JPY": { "unit": 100, "mid": 825.58, "cashBuy": 840.02, "spreadPct": 1.75 },
-      "THB": { "unit": 1, "mid": 39.31, "cashBuy": 41.27, "spreadPct": 5.00 },
-      "TWD": { "unit": 1, "mid": 40.33, "cashBuy": 45.61, "spreadPct": 13.10 },
-      "PHP": { "unit": 1, "mid": 20.91, "cashBuy": 23.00, "spreadPct": 10.00 },
-      "VND": { "unit": 100, "mid": 5.13, "cashBuy": 5.73, "spreadPct": 11.80 },
-      "MYR": { "unit": 1, "mid": 319.55, "cashBuy": 343.19, "spreadPct": 7.40 },
-      "IDR": { "unit": 100, "mid": 7.25, "cashBuy": 7.97, "spreadPct": 10.00 }
+      "USD": {
+        "unit": 1,
+        "mid": 1335.7,
+        "cashBuy": 1359.07,
+        "spreadPct": 1.75
+      },
+      "JPY": {
+        "unit": 100,
+        "mid": 825.58,
+        "cashBuy": 840.02,
+        "spreadPct": 1.75
+      },
+      "THB": {
+        "unit": 1,
+        "mid": 39.31,
+        "cashBuy": 41.27,
+        "spreadPct": 5.0
+      },
+      "TWD": {
+        "unit": 1,
+        "mid": 40.33,
+        "cashBuy": 45.61,
+        "spreadPct": 13.1
+      },
+      "PHP": {
+        "unit": 1,
+        "mid": 20.91,
+        "cashBuy": 23.0,
+        "spreadPct": 10.0
+      },
+      "VND": {
+        "unit": 100,
+        "mid": 5.13,
+        "cashBuy": 5.73,
+        "spreadPct": 11.8
+      },
+      "MYR": {
+        "unit": 1,
+        "mid": 319.55,
+        "cashBuy": 343.19,
+        "spreadPct": 7.4
+      },
+      "IDR": {
+        "unit": 100,
+        "mid": 7.25,
+        "cashBuy": 7.97,
+        "spreadPct": 10.0
+      }
     }
   },
   "travelCard": {
@@ -22,24 +62,72 @@
     "src": "https://www.travel-wallet.com/ko",
     "date": "2026-12-17",
     "check": "page",
-    "zeroFeeCur": ["USD", "JPY", "EUR"],
-    "note": "공식 홈페이지 문구: '달러, 엔, 유로 환전 수수료 0%', '해외 결제 수수료 0%'. 바트·페소·동·링깃·루피아·대만 달러 충전 수수료는 공식 자료를 찾지 못함(미확인). 현지 ATM이 따로 받는 인출 수수료도 나라별 공식 자료 미확인."
+    "zeroFeeCur": [
+      "USD",
+      "JPY",
+      "EUR"
+    ],
+    "note": "공식 홈페이지: '달러, 엔, 유로 환전 수수료 0%'. 공식 도움말(2026-12-17 확인): 원화·달러·엔·유로 외 통화는 충전 시 0.5%~2.5% 수수료, 통화별 정확한 값은 앱 고시. 현지 ATM이 따로 받는 인출 수수료는 나라별 공식 자료 미확인.",
+    "otherFeePct": [
+      0.5,
+      2.5
+    ],
+    "helpSrc": "https://docs.channel.io/travelwallet/ko/articles/%EC%B6%A9%EC%A0%84-%EC%8B%9C-%EC%A0%81%EC%9A%A9-%ED%99%98%EC%9C%A8%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%90%98%EB%82%98%EC%9A%94-531308ca"
   },
   "localUsd": {
-    "TH": { "vsMidPct": -0.1, "src": "https://www.superrichthailand.com/#!/en/exchange", "date": "2026-12-16", "check": "page", "note": "SuperRich USD 100권 매입 33.90" }
+    "TH": {
+      "vsMidPct": -0.1,
+      "src": "https://www.superrichthailand.com/#!/en/exchange",
+      "date": "2026-12-16",
+      "check": "page",
+      "note": "SuperRich USD 100권 매입 33.90"
+    }
   },
   "extraHist": {
     "source": "fawazahmed0 currency-api (비공식 집계, jsDelivr)",
     "url": "https://github.com/fawazahmed0/exchange-api",
     "check": "page",
     "byCur": {
-      "TWD": { "unit": 1, "points": [["2024-12", 44.17], ["2025-12", 46.78], ["2026-12", 40.94]] },
-      "VND": { "unit": 100, "points": [["2024-12", 5.646], ["2025-12", 5.587], ["2026-12", 5.187]] }
+      "TWD": {
+        "unit": 1,
+        "points": [
+          [
+            "2024-12",
+            44.17
+          ],
+          [
+            "2025-12",
+            46.78
+          ],
+          [
+            "2026-12",
+            40.94
+          ]
+        ]
+      },
+      "VND": {
+        "unit": 100,
+        "points": [
+          [
+            "2024-12",
+            5.646
+          ],
+          [
+            "2025-12",
+            5.587
+          ],
+          [
+            "2026-12",
+            5.187
+          ]
+        ]
+      }
     }
   },
   "unresolved": [
-    "필리핀·말레이시아 현지 환전소의 원화 매입 시세: 공개 자료 없음(MaxMoney 사이트에도 원화 시세 미공개, 2026-12-17 확인)",
-    "트래블 카드의 동남아 통화 충전 수수료(트래블월렛·트래블로그): 공식 자료 미확인",
-    "나라별 현지 ATM 인출 수수료: 공식 자료 미확인"
+    "필리핀 현지 환전소의 원화 매입 시세: 공개 자료 없음",
+    "나라별 현지 ATM 인출 수수료: 공식 자료 미확인",
+    "트래블 카드 동남아 통화별 정확한 충전 수수료(공식 범위 0.5~2.5%만 확인, 앱 고시값 미확인)",
+    "태국 ATM 외국 카드 인출 수수료: 은행 공식 표가 사람 확인(CAPTCHA) 뒤에 있어 못 읽음"
   ]
 }

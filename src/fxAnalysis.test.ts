@@ -17,7 +17,7 @@ describe("환전 경로 분석", () => {
   });
   it("확인 안 된 경로는 null(미확인)", () => {
     expect(routesFor("PH").find((r) => r.id === "local")!.vs).toBeNull();
-    expect(routesFor("MY").find((r) => r.id === "card")!.vs).toBeNull();
+    expect(routesFor("MY").find((r) => r.id === "card")!.vs!).toBeCloseTo(-2.44, 1); // 공식 범위 중 불리한 쪽 2.5%
   });
   it("100만원 환산과 환율 추이 값이 있다", () => {
     expect(localFor1M("TH", 0)!).toBeGreaterThan(20000);
