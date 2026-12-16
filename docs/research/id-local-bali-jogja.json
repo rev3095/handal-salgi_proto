@@ -1,81 +1,499 @@
 {
   "sources": {
-    "lamudi-kayutulang": { "name": "Lamudi 창구 Kayu Tulang kost 광고", "type": "listing", "url": "https://www.lamudi.co.id/properti/41032-73-9204ccd65f1a-94c1-19fef68-a01b-7276" },
-    "rumah123-canggu-kost": { "name": "Rumah123 창구 kost 목록", "type": "listing", "url": "https://www.rumah123.com/kost/di-badung/canggu/" },
-    "rumah123-canggu-monthly": { "name": "Rumah123 창구 월세 방 목록(영문)", "type": "listing", "url": "https://www.rumah123.com/en/rent/badung/canggu/monthly/room/" },
-    "expat-canggu-room": { "name": "expat.com 창구 빌라 개인실", "type": "listing", "url": "https://www.expat.com/en/housing/asia/indonesia/bali/45-rooms-for-rent/789927-private-furnished-room-in-balinese-villa-canggu-area-pool-and-fast-wi-fi.html" },
-    "flatio-canggu": { "name": "Flatio 창구", "type": "listing", "url": "https://www.flatio.com/rent/apartment/128343-canggu" },
-    "mamikos-jogja-avg": { "name": "Mamikos 족자 kos 평균 가격 기사", "type": "guide", "url": "https://mamikos.com/info/berapa-sih-rata-rata-harga-kost-di-jogja/" },
-    "rumah123-diy-kost": { "name": "Rumah123 족자 kost 목록", "type": "listing", "url": "https://www.rumah123.com/kost/di-daerah-istimewa-yogyakarta/" },
-    "rukita-pringgondani": { "name": "Rukita Pringgondani Residence", "type": "listing", "url": "https://rukita.co/place/pringgondani-residence-sleman-yogyakarta" },
-    "rukita-jakal": { "name": "Rukita Jakal 일대 kos", "type": "listing", "url": "https://www.rukita.co/en/place/putri-madam-kost-exclusive-syariah-jakal-yogyakarta" },
-    "metrotv-pln-dec": { "name": "Metro TV PLN 전기요금 2026-12", "type": "stat", "url": "https://www.metrotvnews.com/read/N4ECvxXY-tarif-listrik-pln-per-kwh-7-13-desember-2026-cek-daftarnya" }
+    "lamudi-kayutulang": {
+      "name": "Lamudi 창구 Kayu Tulang kost 광고",
+      "type": "listing",
+      "url": "https://www.lamudi.co.id/properti/41032-73-9204ccd65f1a-94c1-19fef68-a01b-7276"
+    },
+    "rumah123-canggu-kost": {
+      "name": "Rumah123 창구 kost 목록",
+      "type": "listing",
+      "url": "https://www.rumah123.com/kost/di-badung/canggu/"
+    },
+    "rumah123-canggu-monthly": {
+      "name": "Rumah123 창구 월세 방 목록(영문)",
+      "type": "listing",
+      "url": "https://www.rumah123.com/en/rent/badung/canggu/monthly/room/"
+    },
+    "expat-canggu-room": {
+      "name": "expat.com 창구 빌라 개인실",
+      "type": "listing",
+      "url": "https://www.expat.com/en/housing/asia/indonesia/bali/45-rooms-for-rent/789927-private-furnished-room-in-balinese-villa-canggu-area-pool-and-fast-wi-fi.html"
+    },
+    "flatio-canggu": {
+      "name": "Flatio 창구",
+      "type": "listing",
+      "url": "https://www.flatio.com/rent/apartment/128343-canggu"
+    },
+    "mamikos-jogja-avg": {
+      "name": "Mamikos 족자 kos 평균 가격 기사",
+      "type": "guide",
+      "url": "https://mamikos.com/info/berapa-sih-rata-rata-harga-kost-di-jogja/"
+    },
+    "rumah123-diy-kost": {
+      "name": "Rumah123 족자 kost 목록",
+      "type": "listing",
+      "url": "https://www.rumah123.com/kost/di-daerah-istimewa-yogyakarta/"
+    },
+    "rukita-pringgondani": {
+      "name": "Rukita Pringgondani Residence",
+      "type": "listing",
+      "url": "https://rukita.co/place/pringgondani-residence-sleman-yogyakarta"
+    },
+    "rukita-jakal": {
+      "name": "Rukita Jakal 일대 kos",
+      "type": "listing",
+      "url": "https://www.rukita.co/en/place/putri-madam-kost-exclusive-syariah-jakal-yogyakarta"
+    },
+    "metrotv-pln-dec": {
+      "name": "Metro TV PLN 전기요금 2026-12",
+      "type": "stat",
+      "url": "https://www.metrotvnews.com/read/N4ECvxXY-tarif-listrik-pln-per-kwh-7-13-desember-2026-cek-daftarnya"
+    },
+    "detik-angkringan": {
+      "name": "detik 족자 앙크링안 메뉴·가격",
+      "type": "guide",
+      "url": "https://www.detik.com/jogja/kuliner/d-7088744/20-menu-angkringan-favorit-dan-sejarahnya-sebagai-ikon-jogja"
+    },
+    "happycow-pande": {
+      "name": "HappyCow Warung Pande 창구 후기",
+      "type": "unofficial",
+      "url": "https://www.happycow.net/reviews/warung-pande-vegan-canggu-93140"
+    },
+    "metrotv-ojol-2026": {
+      "name": "Metro TV 오젝 온라인 요금(Perpres 27/2026)",
+      "type": "stat",
+      "url": "https://www.metrotvnews.com/read/NleC9oEV-begini-hitung-hitungan-pendapatan-ojol-usai-penyesuaian-tarif-aplikasi"
+    },
+    "bisnis-paket-dec": {
+      "name": "Bisnis.com 10만 루피아 이하 데이터 요금 2026-12",
+      "type": "guide",
+      "url": "https://teknologi.bisnis.com/read/20261201/101/2025782/paket-internet-murah-telkomsel-indosat-dan-xl-di-bawah-rp100000-desember-2026"
+    },
+    "bisnis-paket-oct": {
+      "name": "Bisnis.com 통신사 요금 2026-10-06",
+      "type": "guide",
+      "url": "https://teknologi.bisnis.com/read/20261006/101/2010056/update-paket-rollover-dan-non-rollover-telkomsel-xlsmart-dan-indosat-6-oktober"
+    }
   },
   "regions": {
     "bali-canggu": {
       "localRent": {
-        "room": { "low": 1600000, "median": null, "high": 2500000, "n": 1, "currency": "IDR", "src": "lamudi-kayutulang", "date": "2026-12-16", "check": "summary", "note": "Kayu Tulang 현지 kost, 개인욕실·AC·wifi. 건물 매각 광고의 임대 범위" },
-        "studio": { "low": 6500000, "median": null, "high": 18000000, "n": 5, "currency": "IDR", "src": "rumah123-canggu-kost", "date": "2026-12-16", "check": "summary", "note": "Batu Bolong·Berawa·Pererenan 외국인 대상 kos·스튜디오 광고가" }
+        "room": {
+          "low": 1600000,
+          "median": null,
+          "high": 2500000,
+          "n": 1,
+          "currency": "IDR",
+          "src": "lamudi-kayutulang",
+          "date": "2026-12-16",
+          "check": "summary",
+          "note": "Kayu Tulang 현지 kost, 개인욕실·AC·wifi. 건물 매각 광고의 임대 범위"
+        },
+        "studio": {
+          "low": 6500000,
+          "median": null,
+          "high": 18000000,
+          "n": 5,
+          "currency": "IDR",
+          "src": "rumah123-canggu-kost",
+          "date": "2026-12-16",
+          "check": "summary",
+          "note": "Batu Bolong·Berawa·Pererenan 외국인 대상 kos·스튜디오 광고가"
+        }
       },
-      "vsBig": { "text": "현지인용 kost(160만~250만)는 같은 동네 외국인 대상 방(650만~1,000만)보다 60~80% 쌈. Flatio 스튜디오는 467유로/월부터.", "src": "lamudi-kayutulang", "check": "summary" },
-      "terms": { "deposit": "미확인", "minStay": "월 단위 광고가 일반적, 최소 기간 수치 미확인", "utilities": "전기 별도가 흔함(PLN 1,300VA 1,444.70루피아/kWh). 일부 광고는 Total(포함가)", "src": "metrotv-pln-dec" },
+      "vsBig": {
+        "text": "현지인용 kost(160만~250만)는 같은 동네 외국인 대상 방(650만~1,000만)보다 60~80% 쌈. Flatio 스튜디오는 467유로/월부터.",
+        "src": "lamudi-kayutulang",
+        "check": "summary"
+      },
+      "terms": {
+        "deposit": "미확인",
+        "minStay": "월 단위 광고가 일반적, 최소 기간 수치 미확인",
+        "utilities": "전기 별도가 흔함(PLN 1,300VA 1,444.70루피아/kWh). 일부 광고는 Total(포함가)",
+        "src": "metrotv-pln-dec"
+      },
       "channels": [
-        { "kind": "local", "name": "Rumah123 kost", "url": "https://www.rumah123.com/kost/di-badung/canggu/", "lang": "id", "how": "인도네시아어 광고, 주인 WhatsApp 직접 연락", "src": "rumah123-canggu-kost" },
-        { "kind": "local", "name": "Lamudi", "url": "https://www.lamudi.co.id/", "lang": "id", "how": "매물 광고 사이트, 주인 직접 연락", "src": "lamudi-kayutulang" },
-        { "kind": "big", "name": "Flatio", "url": "https://www.flatio.com/rent/apartment/128343-canggu", "lang": "en", "how": "온라인 예약·결제, 외국인 대상", "src": "flatio-canggu" },
-        { "kind": "big", "name": "expat.com 방 게시판", "url": "https://www.expat.com/en/housing/asia/indonesia/bali/45-rooms-for-rent/", "lang": "en", "how": "외국인끼리 방 양도·임대", "src": "expat-canggu-room" }
+        {
+          "kind": "local",
+          "name": "Rumah123 kost",
+          "url": "https://www.rumah123.com/kost/di-badung/canggu/",
+          "lang": "id",
+          "how": "인도네시아어 광고, 주인 WhatsApp 직접 연락",
+          "src": "rumah123-canggu-kost"
+        },
+        {
+          "kind": "local",
+          "name": "Lamudi",
+          "url": "https://www.lamudi.co.id/",
+          "lang": "id",
+          "how": "매물 광고 사이트, 주인 직접 연락",
+          "src": "lamudi-kayutulang"
+        },
+        {
+          "kind": "big",
+          "name": "Flatio",
+          "url": "https://www.flatio.com/rent/apartment/128343-canggu",
+          "lang": "en",
+          "how": "온라인 예약·결제, 외국인 대상",
+          "src": "flatio-canggu"
+        },
+        {
+          "kind": "big",
+          "name": "expat.com 방 게시판",
+          "url": "https://www.expat.com/en/housing/asia/indonesia/bali/45-rooms-for-rent/",
+          "lang": "en",
+          "how": "외국인끼리 방 양도·임대",
+          "src": "expat-canggu-room"
+        }
       ],
       "areas": [
-        { "name": "Kayu Tulang·Kuta Utara 안쪽", "text": "현지인 kost가 많아 월 160만~180만대 방이 있음", "good": true, "src": "lamudi-kayutulang" },
-        { "name": "Batu Bolong·Berawa", "text": "카페·코워킹 밀집, 방값은 외국인 가격(650만+)", "good": false, "src": "rumah123-canggu-kost" }
+        {
+          "name": "Kayu Tulang·Kuta Utara 안쪽",
+          "text": "현지인 kost가 많아 월 160만~180만대 방이 있음",
+          "good": true,
+          "src": "lamudi-kayutulang"
+        },
+        {
+          "name": "Batu Bolong·Berawa",
+          "text": "카페·코워킹 밀집, 방값은 외국인 가격(650만+)",
+          "good": false,
+          "src": "rumah123-canggu-kost"
+        }
       ],
       "tips": [
-        { "text": "같은 '개인욕실·AC·wifi' 조건도 현지인용 kost와 외국인용 방은 3~5배 차이. 해변에서 조금 안쪽 마을을 찾으세요.", "src": "lamudi-kayutulang" },
-        { "text": "광고가에 'Total'이 없으면 전기가 별도일 가능성이 큼. AC를 하루 8시간 쓰면 전기만 월 약 27만 루피아(계산값).", "src": "metrotv-pln-dec" }
+        {
+          "text": "같은 '개인욕실·AC·wifi' 조건도 현지인용 kost와 외국인용 방은 3~5배 차이. 해변에서 조금 안쪽 마을을 찾으세요.",
+          "src": "lamudi-kayutulang"
+        },
+        {
+          "text": "광고가에 'Total'이 없으면 전기가 별도일 가능성이 큼. AC를 하루 8시간 쓰면 전기만 월 약 27만 루피아(계산값).",
+          "src": "metrotv-pln-dec"
+        }
       ],
       "budget": {
-        "cheapest": { "total": 1800000, "currency": "IDR", "items": [{ "label": "Kuta Utara kos(Total 표기)", "value": 1800000, "src": "rumah123-canggu-kost" }, { "label": "식비·교통·데이터", "value": null, "src": "" }], "note": "월세만. 생활비 항목 미확인" },
-        "value": { "total": 2500000, "currency": "IDR", "items": [{ "label": "Kayu Tulang kost 개인욕실·AC·wifi", "value": 2500000, "src": "lamudi-kayutulang" }, { "label": "전기(별도일 경우)", "value": null, "src": "metrotv-pln-dec" }], "note": "월세만. 전기 포함 여부 미확인" },
+        "cheapest": {
+          "total": 3070000,
+          "currency": "IDR",
+          "items": [
+            {
+              "label": "Kuta Utara kos(Total 표기)",
+              "value": 1800000,
+              "src": "rumah123-canggu-kost"
+            },
+            {
+              "label": "식비: 와룽 nasi campur 15,000×하루 2끼×30일(계산)",
+              "value": 900000,
+              "src": "happycow-pande"
+            },
+            {
+              "label": "데이터 Telkomsel 30일",
+              "value": 70000,
+              "src": "bisnis-paket-oct"
+            },
+            {
+              "label": "교통: 오젝 최소요금 1만×월 30회(계산)",
+              "value": 300000,
+              "src": "metrotv-ojol-2026"
+            }
+          ],
+          "note": "월세는 검색 요약값. 식비·교통은 횟수를 가정한 계산값"
+        },
+        "value": {
+          "total": 4945000,
+          "currency": "IDR",
+          "items": [
+            {
+              "label": "Kayu Tulang kost 개인욕실·AC·wifi",
+              "value": 2500000,
+              "src": "lamudi-kayutulang"
+            },
+            {
+              "label": "전기: AC 하루 8시간(계산)",
+              "value": 275000,
+              "src": "metrotv-pln-dec"
+            },
+            {
+              "label": "식비: nasi campur 20,000×하루 3끼×30일(계산)",
+              "value": 1800000,
+              "src": "happycow-pande"
+            },
+            {
+              "label": "데이터 Telkomsel 30일",
+              "value": 70000,
+              "src": "bisnis-paket-oct"
+            },
+            {
+              "label": "교통 오젝 월 30회(계산)",
+              "value": 300000,
+              "src": "metrotv-ojol-2026"
+            }
+          ],
+          "note": "월세는 검색 요약값(매물 페이지 자동 접근 차단)"
+        },
         "picks": [
-          { "name": "Kuta Utara 표준실 kos", "kind": "cheapest", "monthly": 1800000, "url": "https://www.rumah123.com/kost/di-badung/canggu/", "how": "Rumah123 광고 통해 주인 연락, 최소 기간 미확인", "src": "rumah123-canggu-kost" },
-          { "name": "Kayu Tulang 8실 kost", "kind": "value", "monthly": 2500000, "url": "https://www.lamudi.co.id/properti/41032-73-9204ccd65f1a-94c1-19fef68-a01b-7276", "how": "건물 매각 광고, 방 임대 160만~250만. 연락해 임대 가능 여부 확인 필요", "src": "lamudi-kayutulang" }
+          {
+            "name": "Kuta Utara 표준실 kos",
+            "kind": "cheapest",
+            "monthly": 1800000,
+            "url": "https://www.rumah123.com/kost/di-badung/canggu/",
+            "how": "Rumah123 광고 통해 주인 연락, 최소 기간 미확인",
+            "src": "rumah123-canggu-kost"
+          },
+          {
+            "name": "Kayu Tulang 8실 kost",
+            "kind": "value",
+            "monthly": 2500000,
+            "url": "https://www.lamudi.co.id/properti/41032-73-9204ccd65f1a-94c1-19fef68-a01b-7276",
+            "how": "건물 매각 광고, 방 임대 160만~250만. 연락해 임대 가능 여부 확인 필요",
+            "src": "lamudi-kayutulang"
+          }
         ]
       }
     },
     "yogyakarta": {
       "localRent": {
-        "room": { "low": 900000, "median": null, "high": 2000000, "n": null, "currency": "IDR", "src": "mamikos-jogja-avg", "date": "2026-08-24", "check": "summary", "note": "Mamikos 기사의 AC kos 평균 범위" }
+        "room": {
+          "low": 200000,
+          "median": null,
+          "high": 2000000,
+          "n": null,
+          "currency": "IDR",
+          "src": "mamikos-jogja-avg",
+          "date": "2026-08-24",
+          "check": "page",
+          "note": "Mamikos 기사: 저가 kos 20만~40만(공용욕실 가능), AC kos 90만~200만"
+        }
       },
-      "vsBig": { "text": "코리빙 체인 Rukita(wifi·청소 포함 197만~242만)는 로컬 AC kos 최저(90만~125만)보다 약 1.5~2배.", "src": "rukita-jakal", "check": "summary" },
-      "terms": { "deposit": "미확인", "minStay": "월 단위가 일반적(Rukita 월 단위), 수치 미확인", "utilities": "Rukita 등은 전기 별도 명시. PLN 1,300VA 1,444.70루피아/kWh", "src": "rukita-pringgondani" },
+      "vsBig": {
+        "text": "코리빙 체인 Rukita(150만~185만, wifi 포함·전기 별도)는 로컬 AC kos 하단(90만)의 약 1.7~2배, 저가 kos(20만~40만)의 4배 이상.",
+        "src": "rukita-jakal",
+        "check": "page"
+      },
+      "terms": {
+        "deposit": "미확인(Rukita 페이지에 보증금 표기 없음)",
+        "minStay": "Rukita는 월 결제 가능, 12개월 선납 시 최대 12% 할인(Putri Madam 185만→162만)",
+        "utilities": "Rukita는 '전기 미포함' 명시. PLN 1,300VA 1,444.70루피아/kWh",
+        "src": "rukita-jakal"
+      },
       "channels": [
-        { "kind": "local", "name": "Mamikos", "url": "https://mamikos.com/", "lang": "id", "how": "kos 전문 앱. 혼성(campur) 필터, 앱 채팅·WhatsApp로 주인 연락", "src": "mamikos-jogja-avg" },
-        { "kind": "local", "name": "Rumah123 kost", "url": "https://www.rumah123.com/kost/di-daerah-istimewa-yogyakarta/", "lang": "id", "how": "광고 사이트, 주인 직접 연락", "src": "rumah123-diy-kost" },
-        { "kind": "big", "name": "Rukita", "url": "https://rukita.co/", "lang": "id", "how": "코리빙 체인, 온라인 예약·결제", "src": "rukita-jakal" }
+        {
+          "kind": "local",
+          "name": "Mamikos",
+          "url": "https://mamikos.com/",
+          "lang": "id",
+          "how": "kos 전문 앱. 혼성(campur) 필터, 앱 채팅·WhatsApp로 주인 연락",
+          "src": "mamikos-jogja-avg"
+        },
+        {
+          "kind": "local",
+          "name": "Rumah123 kost",
+          "url": "https://www.rumah123.com/kost/di-daerah-istimewa-yogyakarta/",
+          "lang": "id",
+          "how": "광고 사이트, 주인 직접 연락",
+          "src": "rumah123-diy-kost"
+        },
+        {
+          "kind": "big",
+          "name": "Rukita",
+          "url": "https://rukita.co/",
+          "lang": "id",
+          "how": "코리빙 체인, 온라인 예약·결제",
+          "src": "rukita-jakal"
+        }
       ],
       "areas": [
-        { "name": "Jalan Kaliurang(Jakal)·UGM 주변", "text": "대학가라 kos 공급이 가장 많음", "good": true, "src": "rukita-jakal" },
-        { "name": "Sleman(Mlati·Pringgondani)", "text": "125만~150만 AC kos가 있는 외곽 주거지", "good": true, "src": "rukita-pringgondani" }
+        {
+          "name": "Jalan Kaliurang(Jakal)·UGM 주변",
+          "text": "대학가라 kos 공급이 가장 많음",
+          "good": true,
+          "src": "rukita-jakal"
+        },
+        {
+          "name": "Sleman(Mlati·Pringgondani)",
+          "text": "125만~150만 AC kos가 있는 외곽 주거지",
+          "good": true,
+          "src": "rukita-pringgondani"
+        }
       ],
       "tips": [
-        { "text": "kos는 putra(남)·putri(여)·campur(혼성)로 나뉘고 syariah kos도 있음. 외국인은 campur를 찾으세요.", "src": "mamikos-jogja-avg" },
-        { "text": "Rukita 같은 체인은 wifi·세탁·청소가 포함돼도 전기는 별도.", "src": "rukita-pringgondani" }
+        {
+          "text": "kos는 putra(남)·putri(여)·campur(혼성)로 나뉘고 syariah kos도 있음. 외국인은 campur를 찾으세요.",
+          "src": "mamikos-jogja-avg"
+        },
+        {
+          "text": "Rukita 같은 체인은 wifi·세탁·청소가 포함돼도 전기는 별도.",
+          "src": "rukita-pringgondani"
+        }
       ],
       "budget": {
-        "cheapest": { "total": 1250000, "currency": "IDR", "items": [{ "label": "Mlati 여성 전용 kos(Total 표기)", "value": 1250000, "src": "rumah123-diy-kost" }, { "label": "식비·교통·데이터", "value": null, "src": "" }], "note": "월세만. 여성 전용" },
-        "value": { "total": 1500000, "currency": "IDR", "items": [{ "label": "Rukita Pringgondani AC·개인욕실", "value": 1500000, "src": "rukita-pringgondani" }, { "label": "전기(별도)", "value": null, "src": "metrotv-pln-dec" }], "note": "월세만. 전기 별도" },
+        "cheapest": {
+          "total": 1480000,
+          "currency": "IDR",
+          "items": [
+            {
+              "label": "저가 kos(공용욕실·선풍기, Mamikos 범위 상단)",
+              "value": 400000,
+              "src": "mamikos-jogja-avg"
+            },
+            {
+              "label": "식비: 앙크링안 nasi kucing 3,000×하루 9개×30일(계산)",
+              "value": 810000,
+              "src": "detik-angkringan"
+            },
+            {
+              "label": "데이터: Telkomsel Pasti SIMPATI 8GB 30일",
+              "value": 70000,
+              "src": "bisnis-paket-oct"
+            },
+            {
+              "label": "교통: 오젝 최소요금 1만×월 20회(계산)",
+              "value": 200000,
+              "src": "metrotv-ojol-2026"
+            },
+            {
+              "label": "전기",
+              "value": null,
+              "src": ""
+            }
+          ],
+          "note": "전기 포함 여부 미확인. 식비·교통은 횟수를 가정한 계산값"
+        },
+        "value": {
+          "total": 2855000,
+          "currency": "IDR",
+          "items": [
+            {
+              "label": "Rukita Pringgondani AC·개인욕실(wifi 포함)",
+              "value": 1500000,
+              "src": "rukita-pringgondani"
+            },
+            {
+              "label": "전기: AC 하루 8시간 약 190kWh×1,444.70(계산)",
+              "value": 275000,
+              "src": "metrotv-pln-dec"
+            },
+            {
+              "label": "식비(최저가형과 같음, 계산)",
+              "value": 810000,
+              "src": "detik-angkringan"
+            },
+            {
+              "label": "데이터 Telkomsel 30일",
+              "value": 70000,
+              "src": "bisnis-paket-oct"
+            },
+            {
+              "label": "교통 오젝 월 20회(계산)",
+              "value": 200000,
+              "src": "metrotv-ojol-2026"
+            }
+          ],
+          "note": "Rukita Pringgondani는 조회 시점 '만실(Sedang penuh)'"
+        },
         "picks": [
-          { "name": "Mlati 여성 전용 kos", "kind": "cheapest", "monthly": 1250000, "url": "https://www.rumah123.com/kost/di-daerah-istimewa-yogyakarta/", "how": "Rumah123 광고로 연락, 여성만", "src": "rumah123-diy-kost" },
-          { "name": "Rukita Pringgondani Residence", "kind": "value", "monthly": 1500000, "url": "https://rukita.co/place/pringgondani-residence-sleman-yogyakarta", "how": "Rukita 앱·웹 예약, 월 단위", "src": "rukita-pringgondani" },
-          { "name": "Rukita Jakal 일대", "kind": "value", "monthly": 1968000, "url": "https://www.rukita.co/en/place/putri-madam-kost-exclusive-syariah-jakal-yogyakarta", "how": "wifi·세탁·청소 포함, 전기 별도. 여성·syariah 지점일 수 있음", "src": "rukita-jakal" }
+          {
+            "name": "Mamikos 저가 kos(campur)",
+            "kind": "cheapest",
+            "monthly": 400000,
+            "url": "https://mamikos.com/",
+            "how": "앱에서 campur·월 단위 필터 후 채팅",
+            "src": "mamikos-jogja-avg"
+          },
+          {
+            "name": "Mlati 여성 전용 kos",
+            "kind": "cheapest",
+            "monthly": 1250000,
+            "url": "https://www.rumah123.com/kost/di-daerah-istimewa-yogyakarta/",
+            "how": "Rumah123 광고로 연락, 여성만",
+            "src": "rumah123-diy-kost"
+          },
+          {
+            "name": "Rukita Pringgondani Residence",
+            "kind": "value",
+            "monthly": 1500000,
+            "url": "https://rukita.co/place/pringgondani-residence-sleman-yogyakarta",
+            "how": "Rukita 앱·웹, 월 결제. 조회 시 만실(대기 등록)",
+            "src": "rukita-pringgondani"
+          },
+          {
+            "name": "Rukita Putri Madam (Jakal, 여성·syariah)",
+            "kind": "value",
+            "monthly": 1850000,
+            "url": "https://www.rukita.co/en/place/putri-madam-kost-exclusive-syariah-jakal-yogyakarta",
+            "how": "월 결제, 12개월 선납 시 162만. 여성 전용",
+            "src": "rukita-jakal"
+          }
         ]
       }
     }
   },
   "country": {
     "ID": {
-      "tips": [ { "text": "kos는 월 단위 하숙. 욕실이 방 안(kamar mandi dalam)인지 밖(luar)인지 확인하세요.", "src": "mamikos-jogja-avg" } ],
-      "costs": [ { "label": "PLN 가정용 1,300VA 전기 단가", "value": 1444.7, "unit": "IDR/kWh", "src": "metrotv-pln-dec", "date": "2026-12-07", "check": "summary" } ]
+      "tips": [
+        {
+          "text": "kos는 월 단위 하숙. 욕실이 방 안(kamar mandi dalam)인지 밖(luar)인지 확인하세요.",
+          "src": "mamikos-jogja-avg"
+        }
+      ],
+      "costs": [
+        {
+          "label": "PLN 가정용 1,300VA 전기 단가",
+          "value": 1444.7,
+          "unit": "IDR/kWh",
+          "src": "metrotv-pln-dec",
+          "date": "2026-12-07",
+          "check": "summary"
+        },
+        {
+          "label": "오젝 온라인(Zona I: 발리·자바) 최소요금",
+          "value": 8000,
+          "unit": "IDR(8,000~10,000)",
+          "src": "metrotv-ojol-2026",
+          "date": "2026-07-01",
+          "check": "summary"
+        },
+        {
+          "label": "오젝 온라인 추가 요금",
+          "value": 2500,
+          "unit": "IDR/km",
+          "src": "metrotv-ojol-2026",
+          "date": "2026-07-01",
+          "check": "summary"
+        },
+        {
+          "label": "Telkomsel Pasti SIMPATI 8GB 30일",
+          "value": 70000,
+          "unit": "IDR",
+          "src": "bisnis-paket-oct",
+          "date": "2026-10-06",
+          "check": "summary"
+        },
+        {
+          "label": "XL Xtra Combo Flex L 18GB(28일)",
+          "value": 70000,
+          "unit": "IDR",
+          "src": "bisnis-paket-dec",
+          "date": "2026-12-01",
+          "check": "summary"
+        },
+        {
+          "label": "족자 앙크링안 nasi kucing 1개",
+          "value": 3000,
+          "unit": "IDR(2,000~4,000)",
+          "src": "detik-angkringan",
+          "date": "2026-12-16",
+          "check": "summary"
+        },
+        {
+          "label": "창구 와룽 nasi campur 1인분",
+          "value": 20000,
+          "unit": "IDR(10,000~25,000)",
+          "src": "happycow-pande",
+          "date": "2026-12-16",
+          "check": "summary"
+        }
+      ]
     }
   }
 }

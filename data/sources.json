@@ -2126,6 +2126,51 @@
       "name": "thailand.go.th 이민국 수수료(체류 연장 1,900바트)",
       "type": "official",
       "url": "https://www.thailand.go.th/event-detail/001-01-057"
+    },
+    "detik-angkringan": {
+      "name": "detik 족자 앙크링안 메뉴·가격",
+      "type": "guide",
+      "url": "https://www.detik.com/jogja/kuliner/d-7088744/20-menu-angkringan-favorit-dan-sejarahnya-sebagai-ikon-jogja"
+    },
+    "happycow-pande": {
+      "name": "HappyCow Warung Pande 창구 후기",
+      "type": "unofficial",
+      "url": "https://www.happycow.net/reviews/warung-pande-vegan-canggu-93140"
+    },
+    "metrotv-ojol-2026": {
+      "name": "Metro TV 오젝 온라인 요금(Perpres 27/2026)",
+      "type": "stat",
+      "url": "https://www.metrotvnews.com/read/NleC9oEV-begini-hitung-hitungan-pendapatan-ojol-usai-penyesuaian-tarif-aplikasi"
+    },
+    "bisnis-paket-dec": {
+      "name": "Bisnis.com 10만 루피아 이하 데이터 요금 2026-12",
+      "type": "guide",
+      "url": "https://teknologi.bisnis.com/read/20261201/101/2025782/paket-internet-murah-telkomsel-indosat-dan-xl-di-bawah-rp100000-desember-2026"
+    },
+    "bisnis-paket-oct": {
+      "name": "Bisnis.com 통신사 요금 2026-10-06",
+      "type": "guide",
+      "url": "https://teknologi.bisnis.com/read/20261006/101/2010056/update-paket-rollover-dan-non-rollover-telkomsel-xlsmart-dan-indosat-6-oktober"
+    },
+    "muaban-dn-room": {
+      "name": "Muaban.net 다낭 방·원룸 매물",
+      "type": "listing",
+      "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-da-nang"
+    },
+    "muaban-dn-apt": {
+      "name": "Muaban.net 다낭 아파트 매물",
+      "type": "listing",
+      "url": "https://muaban.net/bat-dong-san/cho-thue-can-ho-da-nang"
+    },
+    "muaban-kh-room": {
+      "name": "Muaban.net 카인호아(냐짱) 방 매물",
+      "type": "listing",
+      "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-khanh-hoa"
+    },
+    "vntourism-nt-cost": {
+      "name": "Vietnamtourism 냐짱 실제 하루 비용 2026(검색 요약)",
+      "type": "guide",
+      "url": "https://www.vietnamtourism.com/vi/nha-trang-tiet-kiem-chi-phi-thuc-te-moi-ngay-nam-2026"
     }
   }
 }

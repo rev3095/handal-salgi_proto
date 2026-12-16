@@ -3668,7 +3668,7 @@
       },
       "budget": {
         "cheapest": {
-          "total": 1800000,
+          "total": 3070000,
           "currency": "IDR",
           "items": [
             {
@@ -3677,15 +3677,25 @@
               "src": "rumah123-canggu-kost"
             },
             {
-              "label": "식비·교통·데이터",
-              "value": null,
-              "src": ""
+              "label": "식비: 와룽 nasi campur 15,000×하루 2끼×30일(계산)",
+              "value": 900000,
+              "src": "happycow-pande"
+            },
+            {
+              "label": "데이터 Telkomsel 30일",
+              "value": 70000,
+              "src": "bisnis-paket-oct"
+            },
+            {
+              "label": "교통: 오젝 최소요금 1만×월 30회(계산)",
+              "value": 300000,
+              "src": "metrotv-ojol-2026"
             }
           ],
-          "note": "월세만. 생활비 항목 미확인"
+          "note": "월세는 검색 요약값. 식비·교통은 횟수를 가정한 계산값"
         },
         "value": {
-          "total": 2500000,
+          "total": 4945000,
           "currency": "IDR",
           "items": [
             {
@@ -3694,12 +3704,27 @@
               "src": "lamudi-kayutulang"
             },
             {
-              "label": "전기(별도일 경우)",
-              "value": null,
+              "label": "전기: AC 하루 8시간(계산)",
+              "value": 275000,
               "src": "metrotv-pln-dec"
+            },
+            {
+              "label": "식비: nasi campur 20,000×하루 3끼×30일(계산)",
+              "value": 1800000,
+              "src": "happycow-pande"
+            },
+            {
+              "label": "데이터 Telkomsel 30일",
+              "value": 70000,
+              "src": "bisnis-paket-oct"
+            },
+            {
+              "label": "교통 오젝 월 30회(계산)",
+              "value": 300000,
+              "src": "metrotv-ojol-2026"
             }
           ],
-          "note": "월세만. 전기 포함 여부 미확인"
+          "note": "월세는 검색 요약값(매물 페이지 자동 접근 차단)"
         },
         "picks": [
           {
@@ -3774,64 +3799,102 @@
       ],
       "localRent": {
         "room": {
-          "low": 900000,
+          "low": 200000,
           "median": null,
           "high": 2000000,
           "n": null,
           "currency": "IDR",
           "src": "mamikos-jogja-avg",
           "date": "2026-08-24",
-          "check": "summary",
-          "note": "Mamikos 기사의 AC kos 평균 범위"
+          "check": "page",
+          "note": "Mamikos 기사: 저가 kos 20만~40만(공용욕실 가능), AC kos 90만~200만"
         }
       },
       "vsBig": {
-        "text": "코리빙 체인 Rukita(wifi·청소 포함 197만~242만)는 로컬 AC kos 최저(90만~125만)보다 약 1.5~2배.",
+        "text": "코리빙 체인 Rukita(150만~185만, wifi 포함·전기 별도)는 로컬 AC kos 하단(90만)의 약 1.7~2배, 저가 kos(20만~40만)의 4배 이상.",
         "src": "rukita-jakal",
-        "check": "summary"
+        "check": "page"
       },
       "terms": {
-        "deposit": "미확인",
-        "minStay": "월 단위가 일반적(Rukita 월 단위), 수치 미확인",
-        "utilities": "Rukita 등은 전기 별도 명시. PLN 1,300VA 1,444.70루피아/kWh",
-        "src": "rukita-pringgondani"
+        "deposit": "미확인(Rukita 페이지에 보증금 표기 없음)",
+        "minStay": "Rukita는 월 결제 가능, 12개월 선납 시 최대 12% 할인(Putri Madam 185만→162만)",
+        "utilities": "Rukita는 '전기 미포함' 명시. PLN 1,300VA 1,444.70루피아/kWh",
+        "src": "rukita-jakal"
       },
       "budget": {
         "cheapest": {
-          "total": 1250000,
+          "total": 1480000,
           "currency": "IDR",
           "items": [
             {
-              "label": "Mlati 여성 전용 kos(Total 표기)",
-              "value": 1250000,
-              "src": "rumah123-diy-kost"
+              "label": "저가 kos(공용욕실·선풍기, Mamikos 범위 상단)",
+              "value": 400000,
+              "src": "mamikos-jogja-avg"
             },
             {
-              "label": "식비·교통·데이터",
+              "label": "식비: 앙크링안 nasi kucing 3,000×하루 9개×30일(계산)",
+              "value": 810000,
+              "src": "detik-angkringan"
+            },
+            {
+              "label": "데이터: Telkomsel Pasti SIMPATI 8GB 30일",
+              "value": 70000,
+              "src": "bisnis-paket-oct"
+            },
+            {
+              "label": "교통: 오젝 최소요금 1만×월 20회(계산)",
+              "value": 200000,
+              "src": "metrotv-ojol-2026"
+            },
+            {
+              "label": "전기",
               "value": null,
               "src": ""
             }
           ],
-          "note": "월세만. 여성 전용"
+          "note": "전기 포함 여부 미확인. 식비·교통은 횟수를 가정한 계산값"
         },
         "value": {
-          "total": 1500000,
+          "total": 2855000,
           "currency": "IDR",
           "items": [
             {
-              "label": "Rukita Pringgondani AC·개인욕실",
+              "label": "Rukita Pringgondani AC·개인욕실(wifi 포함)",
               "value": 1500000,
               "src": "rukita-pringgondani"
             },
             {
-              "label": "전기(별도)",
-              "value": null,
+              "label": "전기: AC 하루 8시간 약 190kWh×1,444.70(계산)",
+              "value": 275000,
               "src": "metrotv-pln-dec"
+            },
+            {
+              "label": "식비(최저가형과 같음, 계산)",
+              "value": 810000,
+              "src": "detik-angkringan"
+            },
+            {
+              "label": "데이터 Telkomsel 30일",
+              "value": 70000,
+              "src": "bisnis-paket-oct"
+            },
+            {
+              "label": "교통 오젝 월 20회(계산)",
+              "value": 200000,
+              "src": "metrotv-ojol-2026"
             }
           ],
-          "note": "월세만. 전기 별도"
+          "note": "Rukita Pringgondani는 조회 시점 '만실(Sedang penuh)'"
         },
         "picks": [
+          {
+            "name": "Mamikos 저가 kos(campur)",
+            "kind": "cheapest",
+            "monthly": 400000,
+            "url": "https://mamikos.com/",
+            "how": "앱에서 campur·월 단위 필터 후 채팅",
+            "src": "mamikos-jogja-avg"
+          },
           {
             "name": "Mlati 여성 전용 kos",
             "kind": "cheapest",
@@ -3845,15 +3908,15 @@
             "kind": "value",
             "monthly": 1500000,
             "url": "https://rukita.co/place/pringgondani-residence-sleman-yogyakarta",
-            "how": "Rukita 앱·웹 예약, 월 단위",
+            "how": "Rukita 앱·웹, 월 결제. 조회 시 만실(대기 등록)",
             "src": "rukita-pringgondani"
           },
           {
-            "name": "Rukita Jakal 일대",
+            "name": "Rukita Putri Madam (Jakal, 여성·syariah)",
             "kind": "value",
-            "monthly": 1968000,
+            "monthly": 1850000,
             "url": "https://www.rukita.co/en/place/putri-madam-kost-exclusive-syariah-jakal-yogyakarta",
-            "how": "wifi·세탁·청소 포함, 전기 별도. 여성·syariah 지점일 수 있음",
+            "how": "월 결제, 12개월 선납 시 162만. 여성 전용",
             "src": "rukita-jakal"
           }
         ]
@@ -4620,6 +4683,14 @@
           "lang": "en",
           "how": "월 요금 미확인, 영어 사이트는 로컬의 약 2배라는 분석",
           "src": "vietnamspot-danang"
+        },
+        {
+          "kind": "local",
+          "name": "Muaban.net",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-da-nang",
+          "lang": "vi",
+          "how": "로그인 없이 열람, 전화·Zalo 연락. '외국인 지원' 표시 매물도 있음",
+          "src": "muaban-dn-room"
         }
       ],
       "areas": [
@@ -4665,17 +4736,27 @@
         }
       ],
       "localRent": {
-        "studio": null,
+        "studio": {
+          "low": 3900000,
+          "median": 5750000,
+          "high": 12000000,
+          "n": 12,
+          "currency": "VND",
+          "src": "muaban-dn-apt",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "căn hộ mini·studio 매물(1베드룸 제외): muaban.net 11건 + phongtro123 1건"
+        },
         "room": {
-          "low": 1700000,
-          "median": 3200000,
+          "low": 1000000,
+          "median": 3000000,
           "high": 5000000,
-          "n": 19,
+          "n": 33,
           "currency": "VND",
           "src": "phongtro123-danang",
           "date": "2026-12-16",
           "check": "page",
-          "note": "phòng trọ(원룸형 방), 하이쩌우·응우하인선·껌레·탄케, 2026-10~12 게시, 상업용 1건 제외"
+          "note": "phongtro123 19건 + muaban.net 14건(방만, 아파트형 제외), 2026-10~12 게시"
         }
       },
       "vsBig": {
@@ -4823,6 +4904,14 @@
           "lang": "vi",
           "how": "정기권 120만동/월(검색 요약)",
           "src": "vinpearl-nt-bus"
+        },
+        {
+          "kind": "local",
+          "name": "Muaban.net",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-khanh-hoa",
+          "lang": "vi",
+          "how": "로그인 없이 열람, 전화·Zalo",
+          "src": "muaban-kh-room"
         }
       ],
       "areas": [
@@ -4857,30 +4946,34 @@
         {
           "text": "일부 방은 밤 10시에 문을 닫으니 계약 전에 확인한다",
           "src": "pt123-phuoclong"
+        },
+        {
+          "text": "서민 식당(cơm bình dân) 한 끼 3만~5만동(2026-08 안내, 검색 요약)",
+          "src": "vntourism-nt-cost"
         }
       ],
       "localRent": {
         "studio": {
-          "low": null,
-          "median": 4500000,
-          "high": null,
-          "n": 1,
+          "low": 4500000,
+          "median": 5000000,
+          "high": 13000000,
+          "n": 3,
           "currency": "VND",
-          "src": "pt123-xommoi",
-          "date": "2026-06-04",
+          "src": "muaban-kh-room",
+          "date": "2026-12-16",
           "check": "page",
-          "note": "중심가 28m² 스튜디오 1건"
+          "note": "phongtro123 1건(4.5tr) + muaban.net 2건(5.0·13.0tr), 표본 적음"
         },
         "room": {
           "low": 800000,
-          "median": 2200000,
-          "high": 4500000,
-          "n": 13,
+          "median": 2300000,
+          "high": 7000000,
+          "n": 16,
           "currency": "VND",
           "src": "phongtro123-nhatrang",
           "date": "2026-12-16",
           "check": "page",
-          "note": "phòng trọ·호텔 월세 방, 2025~2026 게시분"
+          "note": "phongtro123 13건 + muaban.net 3건(2.8·2.8·7.0tr), 2025~2026 게시"
         }
       },
       "terms": {
@@ -4900,9 +4993,9 @@
               "src": "phongtro123-nhatrang"
             },
             {
-              "label": "식비(한 끼 3만동×90끼, 다낭 가정 적용)",
+              "label": "식비(한 끼 3만동×90끼, 서민 식당 3만~5만동 기준)",
               "value": 2700000,
-              "src": "nomado-danang-food"
+              "src": "vntourism-nt-cost"
             },
             {
               "label": "Viettel 데이터 SD90",
@@ -4920,7 +5013,7 @@
               "src": "vinpearl-nt-bus"
             }
           ],
-          "note": "공과금·교통비 미확인, 식비는 냐짱 자료가 없어 다낭 기준"
+          "note": "공과금·교통비 미확인. 식비는 냐짱 서민 식당 3만~5만동(검색 요약) 기준"
         },
         "value": {
           "total": 7240000,
@@ -4942,9 +5035,9 @@
               "src": "pt123-tranphu96"
             },
             {
-              "label": "식비(한 끼 4만동×90끼, 다낭 가정 적용)",
+              "label": "식비(한 끼 4만동×90끼, 서민 식당 3만~5만동 기준)",
               "value": 3600000,
-              "src": "nomado-danang-food"
+              "src": "vntourism-nt-cost"
             },
             {
               "label": "Viettel 데이터 SD90",
@@ -6080,6 +6173,54 @@
           "unit": "IDR/kWh",
           "src": "metrotv-pln-dec",
           "date": "2026-12-07",
+          "check": "summary"
+        },
+        {
+          "label": "오젝 온라인(Zona I: 발리·자바) 최소요금",
+          "value": 8000,
+          "unit": "IDR(8,000~10,000)",
+          "src": "metrotv-ojol-2026",
+          "date": "2026-07-01",
+          "check": "summary"
+        },
+        {
+          "label": "오젝 온라인 추가 요금",
+          "value": 2500,
+          "unit": "IDR/km",
+          "src": "metrotv-ojol-2026",
+          "date": "2026-07-01",
+          "check": "summary"
+        },
+        {
+          "label": "Telkomsel Pasti SIMPATI 8GB 30일",
+          "value": 70000,
+          "unit": "IDR",
+          "src": "bisnis-paket-oct",
+          "date": "2026-10-06",
+          "check": "summary"
+        },
+        {
+          "label": "XL Xtra Combo Flex L 18GB(28일)",
+          "value": 70000,
+          "unit": "IDR",
+          "src": "bisnis-paket-dec",
+          "date": "2026-12-01",
+          "check": "summary"
+        },
+        {
+          "label": "족자 앙크링안 nasi kucing 1개",
+          "value": 3000,
+          "unit": "IDR(2,000~4,000)",
+          "src": "detik-angkringan",
+          "date": "2026-12-16",
+          "check": "summary"
+        },
+        {
+          "label": "창구 와룽 nasi campur 1인분",
+          "value": 20000,
+          "unit": "IDR(10,000~25,000)",
+          "src": "happycow-pande",
+          "date": "2026-12-16",
           "check": "summary"
         }
       ]

@@ -1,115 +1,553 @@
 {
   "sources": {
-    "phongtro123-danang": { "name": "Phongtro123 다낭 방 매물 목록", "type": "listing", "url": "https://phongtro123.com/tinh-thanh/da-nang" },
-    "phongtro123-nhatrang": { "name": "Phongtro123 냐짱 방 매물 목록", "type": "listing", "url": "https://phongtro123.com/tinh-thanh/khanh-hoa/thanh-pho-nha-trang" },
-    "pt123-mykhe-410": { "name": "Phongtro123 미케 해변 방(410 Võ Nguyên Giáp)", "type": "listing", "url": "https://phongtro123.com/phong-dep-chi-3-4-trieu-thang-doi-dien-bien-my-khe-pr717830.html" },
-    "pt123-thanhkhe": { "name": "Phongtro123 탄케 풀옵션 방", "type": "listing", "url": "https://phongtro123.com/cho-thue-phong-full-noi-that-tai-khu-vuc-thanh-khe-pr717043.html" },
-    "pt123-hoaquy": { "name": "Phongtro123 응우하인선 학생 방", "type": "listing", "url": "https://phongtro123.com/cho-thue-phong-tro-gia-sinh-vien-2033-pr717590.html" },
-    "pt123-tranphu96": { "name": "Phongtro123 냐짱 96 Trần Phú 월세 방", "type": "listing", "url": "https://phongtro123.com/cho-thue-phong-gia-re-o-thang-duong-tran-phu-gan-bien-gan-trung-tam-gia-chi-tu-2-8-trieu-pr681103.html" },
-    "pt123-xommoi": { "name": "Phongtro123 냐짱 쏨모이 스튜디오", "type": "listing", "url": "https://phongtro123.com/cho-thue-phong-ngay-trung-tam-nha-trang-gan-cho-xom-moi-pr707795.html" },
-    "pt123-phuoclong": { "name": "Phongtro123 냐짱 Phước Long 방", "type": "listing", "url": "https://phongtro123.com/cho-thue-phong-tro-o-phuoc-long-nha-trang-khanh-hoa-2-700-000vnd-thang-nguoi-pr715727.html" },
-    "vietnamspot-danang": { "name": "Vietnamspot 다낭 월세 분석(검색 요약)", "type": "guide", "url": "https://vietnamspot.ru/en/blog/da-nang-rent" },
-    "evn-2026-tariff": { "name": "SGGP 2026-11-01 전기 소매가 기사(검색 요약)", "type": "unofficial", "url": "https://www.sggp.org.vn/chi-tiet-gia-ban-le-dien-ap-dung-tu-ngay-1-11-2026-post880092.html" },
-    "tuoitre-electricity-fine": { "name": "Tuổi Trẻ 집주인 전기료 과다 징수 처벌 기사(검색 요약)", "type": "unofficial", "url": "https://tuoitre.vn/chu-tro-thu-tien-dien-sai-se-bi-phat-nang-nguoi-thue-va-chu-nha-deu-co-noi-niem-rieng-20260503075052179.htm" },
-    "viettelstore-data": { "name": "ViettelStore 월 데이터 요금제(검색 요약)", "type": "unofficial", "url": "https://viettelstore.vn/tin-tuc/goi-cuoc-5g-viettel-thang-re-nhat" },
-    "plo-danang-bus": { "name": "PLO 다낭 버스 요금 기사(검색 요약)", "type": "unofficial", "url": "https://plo.vn/da-nang-hop-nhat-2-tuyen-xe-buyt-noi-tinh-quang-nam-cu-post860816.html" },
-    "nomado-danang-food": { "name": "Nomado 다낭 음식 안내(검색 요약)", "type": "guide", "url": "https://www.nomadotravel.app/vi/guides/what-to-eat-in-da-nang" },
-    "vinpearl-nt-bus": { "name": "Vinpearl 냐짱 버스 안내(검색 요약)", "type": "guide", "url": "https://vinpearl.com/vi/xe-buyt-vinpearl-nha-trang" },
-    "vntourism-camranh-taxi": { "name": "Vietnamtourism 깜라인 공항 이동(검색 요약)", "type": "guide", "url": "https://www.vietnamtourism.com/vi/airports/cam-ranh/transfer" }
+    "phongtro123-danang": {
+      "name": "Phongtro123 다낭 방 매물 목록",
+      "type": "listing",
+      "url": "https://phongtro123.com/tinh-thanh/da-nang"
+    },
+    "phongtro123-nhatrang": {
+      "name": "Phongtro123 냐짱 방 매물 목록",
+      "type": "listing",
+      "url": "https://phongtro123.com/tinh-thanh/khanh-hoa/thanh-pho-nha-trang"
+    },
+    "pt123-mykhe-410": {
+      "name": "Phongtro123 미케 해변 방(410 Võ Nguyên Giáp)",
+      "type": "listing",
+      "url": "https://phongtro123.com/phong-dep-chi-3-4-trieu-thang-doi-dien-bien-my-khe-pr717830.html"
+    },
+    "pt123-thanhkhe": {
+      "name": "Phongtro123 탄케 풀옵션 방",
+      "type": "listing",
+      "url": "https://phongtro123.com/cho-thue-phong-full-noi-that-tai-khu-vuc-thanh-khe-pr717043.html"
+    },
+    "pt123-hoaquy": {
+      "name": "Phongtro123 응우하인선 학생 방",
+      "type": "listing",
+      "url": "https://phongtro123.com/cho-thue-phong-tro-gia-sinh-vien-2033-pr717590.html"
+    },
+    "pt123-tranphu96": {
+      "name": "Phongtro123 냐짱 96 Trần Phú 월세 방",
+      "type": "listing",
+      "url": "https://phongtro123.com/cho-thue-phong-gia-re-o-thang-duong-tran-phu-gan-bien-gan-trung-tam-gia-chi-tu-2-8-trieu-pr681103.html"
+    },
+    "pt123-xommoi": {
+      "name": "Phongtro123 냐짱 쏨모이 스튜디오",
+      "type": "listing",
+      "url": "https://phongtro123.com/cho-thue-phong-ngay-trung-tam-nha-trang-gan-cho-xom-moi-pr707795.html"
+    },
+    "pt123-phuoclong": {
+      "name": "Phongtro123 냐짱 Phước Long 방",
+      "type": "listing",
+      "url": "https://phongtro123.com/cho-thue-phong-tro-o-phuoc-long-nha-trang-khanh-hoa-2-700-000vnd-thang-nguoi-pr715727.html"
+    },
+    "vietnamspot-danang": {
+      "name": "Vietnamspot 다낭 월세 분석(검색 요약)",
+      "type": "guide",
+      "url": "https://vietnamspot.ru/en/blog/da-nang-rent"
+    },
+    "evn-2026-tariff": {
+      "name": "SGGP 2026-11-01 전기 소매가 기사(검색 요약)",
+      "type": "unofficial",
+      "url": "https://www.sggp.org.vn/chi-tiet-gia-ban-le-dien-ap-dung-tu-ngay-1-11-2026-post880092.html"
+    },
+    "tuoitre-electricity-fine": {
+      "name": "Tuổi Trẻ 집주인 전기료 과다 징수 처벌 기사(검색 요약)",
+      "type": "unofficial",
+      "url": "https://tuoitre.vn/chu-tro-thu-tien-dien-sai-se-bi-phat-nang-nguoi-thue-va-chu-nha-deu-co-noi-niem-rieng-20260503075052179.htm"
+    },
+    "viettelstore-data": {
+      "name": "ViettelStore 월 데이터 요금제(검색 요약)",
+      "type": "unofficial",
+      "url": "https://viettelstore.vn/tin-tuc/goi-cuoc-5g-viettel-thang-re-nhat"
+    },
+    "plo-danang-bus": {
+      "name": "PLO 다낭 버스 요금 기사(검색 요약)",
+      "type": "unofficial",
+      "url": "https://plo.vn/da-nang-hop-nhat-2-tuyen-xe-buyt-noi-tinh-quang-nam-cu-post860816.html"
+    },
+    "nomado-danang-food": {
+      "name": "Nomado 다낭 음식 안내(검색 요약)",
+      "type": "guide",
+      "url": "https://www.nomadotravel.app/vi/guides/what-to-eat-in-da-nang"
+    },
+    "vinpearl-nt-bus": {
+      "name": "Vinpearl 냐짱 버스 안내(검색 요약)",
+      "type": "guide",
+      "url": "https://vinpearl.com/vi/xe-buyt-vinpearl-nha-trang"
+    },
+    "vntourism-camranh-taxi": {
+      "name": "Vietnamtourism 깜라인 공항 이동(검색 요약)",
+      "type": "guide",
+      "url": "https://www.vietnamtourism.com/vi/airports/cam-ranh/transfer"
+    },
+    "muaban-dn-room": {
+      "name": "Muaban.net 다낭 방·원룸 매물",
+      "type": "listing",
+      "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-da-nang"
+    },
+    "muaban-dn-apt": {
+      "name": "Muaban.net 다낭 아파트 매물",
+      "type": "listing",
+      "url": "https://muaban.net/bat-dong-san/cho-thue-can-ho-da-nang"
+    },
+    "muaban-kh-room": {
+      "name": "Muaban.net 카인호아(냐짱) 방 매물",
+      "type": "listing",
+      "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-khanh-hoa"
+    },
+    "vntourism-nt-cost": {
+      "name": "Vietnamtourism 냐짱 실제 하루 비용 2026(검색 요약)",
+      "type": "guide",
+      "url": "https://www.vietnamtourism.com/vi/nha-trang-tiet-kiem-chi-phi-thuc-te-moi-ngay-nam-2026"
+    }
   },
   "regions": {
     "da-nang": {
       "localRent": {
-        "studio": null,
-        "room": { "low": 1700000, "median": 3200000, "high": 5000000, "n": 19, "currency": "VND", "src": "phongtro123-danang", "date": "2026-12-16", "check": "page", "note": "phòng trọ(원룸형 방), 하이쩌우·응우하인선·껌레·탄케, 2026-10~12 게시, 상업용 1건 제외" }
+        "studio": {
+          "low": 3900000,
+          "median": 5750000,
+          "high": 12000000,
+          "n": 12,
+          "currency": "VND",
+          "src": "muaban-dn-apt",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "căn hộ mini·studio 매물(1베드룸 제외): muaban.net 11건 + phongtro123 1건"
+        },
+        "room": {
+          "low": 1000000,
+          "median": 3000000,
+          "high": 5000000,
+          "n": 33,
+          "currency": "VND",
+          "src": "phongtro123-danang",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "phongtro123 19건 + muaban.net 14건(방만, 아파트형 제외), 2026-10~12 게시"
+        }
       },
-      "vsBig": { "text": "같은 1베드룸이 베트남어 사이트 700만~900만동, 영어 사이트 1,400만~1,900만동으로 로컬이 약 50% 싸다는 분석이 있다(검색 요약)", "src": "vietnamspot-danang", "check": "summary" },
-      "terms": { "deposit": "보증금 1개월분이 흔하다(다낭 매물 상세에는 명시가 적음)", "minStay": "월 단위로 내는 방이 대부분, 최소 기간은 매물마다 다름", "utilities": "집주인 전기 4,000~4,500동/kWh(EVN 최고 3,844동), 수도 10만~15만동/인, 관리비 10만동/실", "src": "pt123-mykhe-410" },
+      "vsBig": {
+        "text": "같은 1베드룸이 베트남어 사이트 700만~900만동, 영어 사이트 1,400만~1,900만동으로 로컬이 약 50% 싸다는 분석이 있다(검색 요약)",
+        "src": "vietnamspot-danang",
+        "check": "summary"
+      },
+      "terms": {
+        "deposit": "보증금 1개월분이 흔하다(다낭 매물 상세에는 명시가 적음)",
+        "minStay": "월 단위로 내는 방이 대부분, 최소 기간은 매물마다 다름",
+        "utilities": "집주인 전기 4,000~4,500동/kWh(EVN 최고 3,844동), 수도 10만~15만동/인, 관리비 10만동/실",
+        "src": "pt123-mykhe-410"
+      },
       "channels": [
-        { "kind": "local", "name": "Phongtro123", "url": "https://phongtro123.com/tinh-thanh/da-nang", "lang": "vi", "how": "로그인 없이 매물 열람, 집주인에게 Zalo·전화 연락. 외국인 거부 집도 있음", "src": "phongtro123-danang" },
-        { "kind": "local", "name": "Zalo", "url": null, "lang": "vi", "how": "거의 모든 집주인 연락 수단, 베트남어 메시지(번역기)", "src": "phongtro123-danang" },
-        { "kind": "local", "name": "Chợ Tốt(chotot.com)", "url": "https://www.chotot.com", "lang": "vi", "how": "현지 매물·중고 사이트(이번 조사에서는 접속 차단으로 미확인)", "src": "phongtro123-danang" },
-        { "kind": "local", "name": "DanaBus 앱", "url": null, "lang": "vi", "how": "다낭 버스 노선과 실시간 위치 조회(검색 요약)", "src": "plo-danang-bus" },
-        { "kind": "big", "name": "Airbnb", "url": "https://www.airbnb.com/da-nang-vietnam/stays/monthly", "lang": "en", "how": "월 요금 미확인, 영어 사이트는 로컬의 약 2배라는 분석", "src": "vietnamspot-danang" }
+        {
+          "kind": "local",
+          "name": "Phongtro123",
+          "url": "https://phongtro123.com/tinh-thanh/da-nang",
+          "lang": "vi",
+          "how": "로그인 없이 매물 열람, 집주인에게 Zalo·전화 연락. 외국인 거부 집도 있음",
+          "src": "phongtro123-danang"
+        },
+        {
+          "kind": "local",
+          "name": "Muaban.net",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-da-nang",
+          "lang": "vi",
+          "how": "로그인 없이 열람, 전화·Zalo 연락. '외국인 지원' 표시 매물도 있음",
+          "src": "muaban-dn-room"
+        },
+        {
+          "kind": "local",
+          "name": "Zalo",
+          "url": null,
+          "lang": "vi",
+          "how": "거의 모든 집주인 연락 수단, 베트남어 메시지(번역기)",
+          "src": "phongtro123-danang"
+        },
+        {
+          "kind": "local",
+          "name": "Chợ Tốt(chotot.com)",
+          "url": "https://www.chotot.com",
+          "lang": "vi",
+          "how": "현지 매물·중고 사이트(이번 조사에서는 접속 차단으로 미확인)",
+          "src": "phongtro123-danang"
+        },
+        {
+          "kind": "local",
+          "name": "DanaBus 앱",
+          "url": null,
+          "lang": "vi",
+          "how": "다낭 버스 노선과 실시간 위치 조회(검색 요약)",
+          "src": "plo-danang-bus"
+        },
+        {
+          "kind": "big",
+          "name": "Airbnb",
+          "url": "https://www.airbnb.com/da-nang-vietnam/stays/monthly",
+          "lang": "en",
+          "how": "월 요금 미확인, 영어 사이트는 로컬의 약 2배라는 분석",
+          "src": "vietnamspot-danang"
+        }
       ],
       "areas": [
-        { "name": "Ngũ Hành Sơn(미케 해변 남쪽·대학가)", "text": "해변 근처 방 300만~500만동, 학생 방 180만~250만동으로 매물이 가장 많다", "good": true, "src": "phongtro123-danang" },
-        { "name": "Hải Châu(중심가)", "text": "170만~400만동 저가 방이 있고 시장(Đống Đa)이 가깝다", "good": true, "src": "phongtro123-danang" },
-        { "name": "Cẩm Lệ", "text": "250만~420만동으로 조금 싸지만 해변·중심에서 멀다", "good": true, "src": "phongtro123-danang" }
+        {
+          "name": "Ngũ Hành Sơn(미케 해변 남쪽·대학가)",
+          "text": "해변 근처 방 300만~500만동, 학생 방 180만~250만동으로 매물이 가장 많다",
+          "good": true,
+          "src": "phongtro123-danang"
+        },
+        {
+          "name": "Hải Châu(중심가)",
+          "text": "170만~400만동 저가 방이 있고 시장(Đống Đa)이 가깝다",
+          "good": true,
+          "src": "phongtro123-danang"
+        },
+        {
+          "name": "Cẩm Lệ",
+          "text": "250만~420만동으로 조금 싸지만 해변·중심에서 멀다",
+          "good": true,
+          "src": "phongtro123-danang"
+        }
       ],
       "tips": [
-        { "text": "전기는 집주인이 kWh당 4,000~4,500동을 받는 경우가 많다. EVN 가정용 최고 단가 3,844동보다 비싸게 받는 것은 2026년부터 벌금 대상", "src": "tuoitre-electricity-fine" },
-        { "text": "'외국인 안 받음'이라고 적은 매물이 있으니 연락 전에 본문을 확인한다", "src": "pt123-thanhkhe" },
-        { "text": "보증금은 집주인 신원을 확인하고 영수증을 받은 뒤에 내고, 월 비용 항목을 모두 계약서에 적는다(매물 사이트 경고)", "src": "phongtro123-danang" },
-        { "text": "버스 정기권은 노선 2번 기준 월 70만동(검색 요약)", "src": "plo-danang-bus" },
-        { "text": "Viettel 직영 데이터 요금제는 월 9만~10만동(SD90/SD100, 검색 요약)", "src": "viettelstore-data" }
+        {
+          "text": "전기는 집주인이 kWh당 4,000~4,500동을 받는 경우가 많다. EVN 가정용 최고 단가 3,844동보다 비싸게 받는 것은 2026년부터 벌금 대상",
+          "src": "tuoitre-electricity-fine"
+        },
+        {
+          "text": "'외국인 안 받음'이라고 적은 매물이 있으니 연락 전에 본문을 확인한다",
+          "src": "pt123-thanhkhe"
+        },
+        {
+          "text": "보증금은 집주인 신원을 확인하고 영수증을 받은 뒤에 내고, 월 비용 항목을 모두 계약서에 적는다(매물 사이트 경고)",
+          "src": "phongtro123-danang"
+        },
+        {
+          "text": "버스 정기권은 노선 2번 기준 월 70만동(검색 요약)",
+          "src": "plo-danang-bus"
+        },
+        {
+          "text": "Viettel 직영 데이터 요금제는 월 9만~10만동(SD90/SD100, 검색 요약)",
+          "src": "viettelstore-data"
+        }
       ],
       "budget": {
-        "cheapest": { "total": 5190000, "currency": "VND", "items": [
-          { "label": "Hòa Cường 저가 방(전기·수도 포함)", "value": 1700000, "src": "phongtro123-danang" },
-          { "label": "식비(한 끼 3만동×90끼, 추정)", "value": 2700000, "src": "nomado-danang-food" },
-          { "label": "Viettel 데이터 SD90", "value": 90000, "src": "viettelstore-data" },
-          { "label": "버스 정기권", "value": 700000, "src": "plo-danang-bus" }
-        ], "note": "식비는 서민 식당 2만5천~5만동(검색 요약) 기준 추정" },
-        "value": { "total": 8665000, "currency": "VND", "items": [
-          { "label": "미케 해변 방(개인 욕실·에어컨·와이파이)", "value": 3400000, "src": "pt123-mykhe-410" },
-          { "label": "전기 150kWh×4,500동(사용량 추정)", "value": 675000, "src": "pt123-mykhe-410" },
-          { "label": "수도+관리비", "value": 200000, "src": "pt123-mykhe-410" },
-          { "label": "식비(한 끼 4만동×90끼, 추정)", "value": 3600000, "src": "nomado-danang-food" },
-          { "label": "Viettel 데이터 SD90", "value": 90000, "src": "viettelstore-data" },
-          { "label": "버스 정기권", "value": 700000, "src": "plo-danang-bus" }
-        ], "note": "전기 사용량·식비는 가정치" },
+        "cheapest": {
+          "total": 5190000,
+          "currency": "VND",
+          "items": [
+            {
+              "label": "Hòa Cường 저가 방(전기·수도 포함)",
+              "value": 1700000,
+              "src": "phongtro123-danang"
+            },
+            {
+              "label": "식비(한 끼 3만동×90끼, 추정)",
+              "value": 2700000,
+              "src": "nomado-danang-food"
+            },
+            {
+              "label": "Viettel 데이터 SD90",
+              "value": 90000,
+              "src": "viettelstore-data"
+            },
+            {
+              "label": "버스 정기권",
+              "value": 700000,
+              "src": "plo-danang-bus"
+            }
+          ],
+          "note": "식비는 서민 식당 2만5천~5만동(검색 요약) 기준 추정"
+        },
+        "value": {
+          "total": 8665000,
+          "currency": "VND",
+          "items": [
+            {
+              "label": "미케 해변 방(개인 욕실·에어컨·와이파이)",
+              "value": 3400000,
+              "src": "pt123-mykhe-410"
+            },
+            {
+              "label": "전기 150kWh×4,500동(사용량 추정)",
+              "value": 675000,
+              "src": "pt123-mykhe-410"
+            },
+            {
+              "label": "수도+관리비",
+              "value": 200000,
+              "src": "pt123-mykhe-410"
+            },
+            {
+              "label": "식비(한 끼 4만동×90끼, 추정)",
+              "value": 3600000,
+              "src": "nomado-danang-food"
+            },
+            {
+              "label": "Viettel 데이터 SD90",
+              "value": 90000,
+              "src": "viettelstore-data"
+            },
+            {
+              "label": "버스 정기권",
+              "value": 700000,
+              "src": "plo-danang-bus"
+            }
+          ],
+          "note": "전기 사용량·식비는 가정치"
+        },
         "picks": [
-          { "name": "Hòa Cường 저가 방(전기·수도 포함)", "kind": "cheapest", "monthly": 1700000, "url": "https://phongtro123.com/tinh-thanh/da-nang", "how": "Phongtro123 매물(2026-12-11), 최소 기간 미확인", "src": "phongtro123-danang" },
-          { "name": "여학생 전용 방, 102 Hải Hồ(Đống Đa 시장 100m)", "kind": "cheapest", "monthly": 1800000, "url": "https://phongtro123.com/phong-tro-an-ninh-cho-nu-sinh-vien-gan-cho-dong-da-102-hai-ho-pr315119.html", "how": "전화·Zalo, 여성만", "src": "phongtro123-danang" },
-          { "name": "응우하인선 학생 방(Nguyễn Quý Cảnh)", "kind": "cheapest", "monthly": 1800000, "url": "https://phongtro123.com/cho-thue-phong-tro-gia-sinh-vien-2033-pr717590.html", "how": "Zalo 0912211917, 180만~250만동, 에어컨·와이파이·세탁기", "src": "pt123-hoaquy" },
-          { "name": "미케 해변 맞은편 방, 410 Võ Nguyên Giáp", "kind": "value", "monthly": 3400000, "url": "https://phongtro123.com/phong-dep-chi-3-4-trieu-thang-doi-dien-bien-my-khe-pr717830.html", "how": "개인 욕실·에어컨·와이파이 무료, 장기 선호", "src": "pt123-mykhe-410" },
-          { "name": "Đồng Khoa 7 풀옵션 40m²", "kind": "value", "monthly": 5000000, "url": "https://phongtro123.com/cho-thue-full-noi-that-co-ban-cong-dong-khoa-7-ngu-hanh-son-40m2-pr717834.html", "how": "Zalo 0775582126, 세탁기·냉장고·엘리베이터", "src": "phongtro123-danang" }
+          {
+            "name": "Hòa Cường 저가 방(전기·수도 포함)",
+            "kind": "cheapest",
+            "monthly": 1700000,
+            "url": "https://phongtro123.com/tinh-thanh/da-nang",
+            "how": "Phongtro123 매물(2026-12-11), 최소 기간 미확인",
+            "src": "phongtro123-danang"
+          },
+          {
+            "name": "여학생 전용 방, 102 Hải Hồ(Đống Đa 시장 100m)",
+            "kind": "cheapest",
+            "monthly": 1800000,
+            "url": "https://phongtro123.com/phong-tro-an-ninh-cho-nu-sinh-vien-gan-cho-dong-da-102-hai-ho-pr315119.html",
+            "how": "전화·Zalo, 여성만",
+            "src": "phongtro123-danang"
+          },
+          {
+            "name": "응우하인선 학생 방(Nguyễn Quý Cảnh)",
+            "kind": "cheapest",
+            "monthly": 1800000,
+            "url": "https://phongtro123.com/cho-thue-phong-tro-gia-sinh-vien-2033-pr717590.html",
+            "how": "Zalo 0912211917, 180만~250만동, 에어컨·와이파이·세탁기",
+            "src": "pt123-hoaquy"
+          },
+          {
+            "name": "미케 해변 맞은편 방, 410 Võ Nguyên Giáp",
+            "kind": "value",
+            "monthly": 3400000,
+            "url": "https://phongtro123.com/phong-dep-chi-3-4-trieu-thang-doi-dien-bien-my-khe-pr717830.html",
+            "how": "개인 욕실·에어컨·와이파이 무료, 장기 선호",
+            "src": "pt123-mykhe-410"
+          },
+          {
+            "name": "Đồng Khoa 7 풀옵션 40m²",
+            "kind": "value",
+            "monthly": 5000000,
+            "url": "https://phongtro123.com/cho-thue-full-noi-that-co-ban-cong-dong-khoa-7-ngu-hanh-son-40m2-pr717834.html",
+            "how": "Zalo 0775582126, 세탁기·냉장고·엘리베이터",
+            "src": "phongtro123-danang"
+          }
         ]
       }
     },
     "nha-trang": {
       "localRent": {
-        "studio": { "low": null, "median": 4500000, "high": null, "n": 1, "currency": "VND", "src": "pt123-xommoi", "date": "2026-06-04", "check": "page", "note": "중심가 28m² 스튜디오 1건" },
-        "room": { "low": 800000, "median": 2200000, "high": 4500000, "n": 13, "currency": "VND", "src": "phongtro123-nhatrang", "date": "2026-12-16", "check": "page", "note": "phòng trọ·호텔 월세 방, 2025~2026 게시분" }
+        "studio": {
+          "low": 4500000,
+          "median": 5000000,
+          "high": 13000000,
+          "n": 3,
+          "currency": "VND",
+          "src": "muaban-kh-room",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "phongtro123 1건(4.5tr) + muaban.net 2건(5.0·13.0tr), 표본 적음"
+        },
+        "room": {
+          "low": 800000,
+          "median": 2300000,
+          "high": 7000000,
+          "n": 16,
+          "currency": "VND",
+          "src": "phongtro123-nhatrang",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "phongtro123 13건 + muaban.net 3건(2.8·2.8·7.0tr), 2025~2026 게시"
+        }
       },
-      "terms": { "deposit": "보증금 1개월분 또는 200만동", "minStay": "월 단위 계약 가능('hd từng tháng', '계약 유연')", "utilities": "전기 4,000~4,500동/kWh, 수도 10만~15만동/인, 관리비 20만동(스튜디오)", "src": "pt123-tranphu96" },
+      "terms": {
+        "deposit": "보증금 1개월분 또는 200만동",
+        "minStay": "월 단위 계약 가능('hd từng tháng', '계약 유연')",
+        "utilities": "전기 4,000~4,500동/kWh, 수도 10만~15만동/인, 관리비 20만동(스튜디오)",
+        "src": "pt123-tranphu96"
+      },
       "channels": [
-        { "kind": "local", "name": "Phongtro123", "url": "https://phongtro123.com/tinh-thanh/khanh-hoa/thanh-pho-nha-trang", "lang": "vi", "how": "로그인 없이 열람, Zalo 연락. 새 글이 적다", "src": "phongtro123-nhatrang" },
-        { "kind": "local", "name": "Zalo", "url": null, "lang": "vi", "how": "집주인 연락. 일부는 카카오톡·WhatsApp도 받는다", "src": "pt123-xommoi" },
-        { "kind": "local", "name": "Phương Trang 냐짱–깜라인 버스", "url": null, "lang": "vi", "how": "정기권 120만동/월(검색 요약)", "src": "vinpearl-nt-bus" }
+        {
+          "kind": "local",
+          "name": "Phongtro123",
+          "url": "https://phongtro123.com/tinh-thanh/khanh-hoa/thanh-pho-nha-trang",
+          "lang": "vi",
+          "how": "로그인 없이 열람, Zalo 연락. 새 글이 적다",
+          "src": "phongtro123-nhatrang"
+        },
+        {
+          "kind": "local",
+          "name": "Muaban.net",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-khanh-hoa",
+          "lang": "vi",
+          "how": "로그인 없이 열람, 전화·Zalo",
+          "src": "muaban-kh-room"
+        },
+        {
+          "kind": "local",
+          "name": "Zalo",
+          "url": null,
+          "lang": "vi",
+          "how": "집주인 연락. 일부는 카카오톡·WhatsApp도 받는다",
+          "src": "pt123-xommoi"
+        },
+        {
+          "kind": "local",
+          "name": "Phương Trang 냐짱–깜라인 버스",
+          "url": null,
+          "lang": "vi",
+          "how": "정기권 120만동/월(검색 요약)",
+          "src": "vinpearl-nt-bus"
+        }
       ],
       "areas": [
-        { "name": "Lộc Thọ·Trần Phú(해변 중심)", "text": "해변 길 월세 방 280만~450만동, 월 단위 계약 가능", "good": true, "src": "pt123-tranphu96" },
-        { "name": "Phước Long", "text": "공항 가는 길 쪽 조용한 동네, 270만동 방(밤 10시 문 닫음)", "good": true, "src": "pt123-phuoclong" },
-        { "name": "Vĩnh Thạnh·Phước Đồng(외곽)", "text": "80만~180만동으로 가장 싸지만 중심·해변에서 멀다", "good": false, "src": "phongtro123-nhatrang" }
+        {
+          "name": "Lộc Thọ·Trần Phú(해변 중심)",
+          "text": "해변 길 월세 방 280만~450만동, 월 단위 계약 가능",
+          "good": true,
+          "src": "pt123-tranphu96"
+        },
+        {
+          "name": "Phước Long",
+          "text": "공항 가는 길 쪽 조용한 동네, 270만동 방(밤 10시 문 닫음)",
+          "good": true,
+          "src": "pt123-phuoclong"
+        },
+        {
+          "name": "Vĩnh Thạnh·Phước Đồng(외곽)",
+          "text": "80만~180만동으로 가장 싸지만 중심·해변에서 멀다",
+          "good": false,
+          "src": "phongtro123-nhatrang"
+        }
       ],
       "tips": [
-        { "text": "Xóm Mới 시장 근처에 도미토리 침대 월 120만동, 스튜디오 450만동 매물이 있다", "src": "phongtro123-nhatrang" },
-        { "text": "깜라인 공항↔빈펄은 VinBus 16-2번 5만동, 택시는 30만~33만동(검색 요약)", "src": "vntourism-camranh-taxi" },
-        { "text": "일부 방은 밤 10시에 문을 닫으니 계약 전에 확인한다", "src": "pt123-phuoclong" }
+        {
+          "text": "Xóm Mới 시장 근처에 도미토리 침대 월 120만동, 스튜디오 450만동 매물이 있다",
+          "src": "phongtro123-nhatrang"
+        },
+        {
+          "text": "깜라인 공항↔빈펄은 VinBus 16-2번 5만동, 택시는 30만~33만동(검색 요약)",
+          "src": "vntourism-camranh-taxi"
+        },
+        {
+          "text": "일부 방은 밤 10시에 문을 닫으니 계약 전에 확인한다",
+          "src": "pt123-phuoclong"
+        },
+        {
+          "text": "서민 식당(cơm bình dân) 한 끼 3만~5만동(2026-08 안내, 검색 요약)",
+          "src": "vntourism-nt-cost"
+        }
       ],
       "budget": {
-        "cheapest": { "total": 3990000, "currency": "VND", "items": [
-          { "label": "도미토리 침대(Xóm Mới 근처)", "value": 1200000, "src": "phongtro123-nhatrang" },
-          { "label": "식비(한 끼 3만동×90끼, 다낭 가정 적용)", "value": 2700000, "src": "nomado-danang-food" },
-          { "label": "Viettel 데이터 SD90", "value": 90000, "src": "viettelstore-data" },
-          { "label": "공과금", "value": null, "src": "phongtro123-nhatrang" },
-          { "label": "시내 교통", "value": null, "src": "vinpearl-nt-bus" }
-        ], "note": "공과금·교통비 미확인, 식비는 냐짱 자료가 없어 다낭 기준" },
-        "value": { "total": 7240000, "currency": "VND", "items": [
-          { "label": "96 Trần Phú 싱글룸(해변 근처)", "value": 2800000, "src": "pt123-tranphu96" },
-          { "label": "전기 150kWh×4,000동(사용량 추정)", "value": 600000, "src": "pt123-tranphu96" },
-          { "label": "수도(인터넷 무료)", "value": 150000, "src": "pt123-tranphu96" },
-          { "label": "식비(한 끼 4만동×90끼, 다낭 가정 적용)", "value": 3600000, "src": "nomado-danang-food" },
-          { "label": "Viettel 데이터 SD90", "value": 90000, "src": "viettelstore-data" }
-        ], "note": "교통비 미확인, 보증금 200만동 별도" },
+        "cheapest": {
+          "total": 3990000,
+          "currency": "VND",
+          "items": [
+            {
+              "label": "도미토리 침대(Xóm Mới 근처)",
+              "value": 1200000,
+              "src": "phongtro123-nhatrang"
+            },
+            {
+              "label": "식비(한 끼 3만동×90끼, 서민 식당 3만~5만동 기준)",
+              "value": 2700000,
+              "src": "vntourism-nt-cost"
+            },
+            {
+              "label": "Viettel 데이터 SD90",
+              "value": 90000,
+              "src": "viettelstore-data"
+            },
+            {
+              "label": "공과금",
+              "value": null,
+              "src": "phongtro123-nhatrang"
+            },
+            {
+              "label": "시내 교통",
+              "value": null,
+              "src": "vinpearl-nt-bus"
+            }
+          ],
+          "note": "공과금·교통비 미확인. 식비는 냐짱 서민 식당 3만~5만동(검색 요약) 기준"
+        },
+        "value": {
+          "total": 7240000,
+          "currency": "VND",
+          "items": [
+            {
+              "label": "96 Trần Phú 싱글룸(해변 근처)",
+              "value": 2800000,
+              "src": "pt123-tranphu96"
+            },
+            {
+              "label": "전기 150kWh×4,000동(사용량 추정)",
+              "value": 600000,
+              "src": "pt123-tranphu96"
+            },
+            {
+              "label": "수도(인터넷 무료)",
+              "value": 150000,
+              "src": "pt123-tranphu96"
+            },
+            {
+              "label": "식비(한 끼 4만동×90끼, 서민 식당 3만~5만동 기준)",
+              "value": 3600000,
+              "src": "vntourism-nt-cost"
+            },
+            {
+              "label": "Viettel 데이터 SD90",
+              "value": 90000,
+              "src": "viettelstore-data"
+            }
+          ],
+          "note": "교통비 미확인, 보증금 200만동 별도"
+        },
         "picks": [
-          { "name": "Đoàn Kết 길 방(Vĩnh Phước)", "kind": "cheapest", "monthly": 1200000, "url": "https://phongtro123.com/cho-thue-phong-tro-duong-doan-ket-nha-trang-khanh-hoa-pr674560.html", "how": "전화 0353776378, 개인 화장실·개별 계량기", "src": "phongtro123-nhatrang" },
-          { "name": "Vĩnh Thạnh 역 시장 저가 방", "kind": "cheapest", "monthly": 1800000, "url": "https://phongtro123.com/cho-thue-phong-tro-nha-trang-gia-re-pr705866.html", "how": "Zalo 0837641357, 가구·취사 가능", "src": "phongtro123-nhatrang" },
-          { "name": "96 Trần Phú 월세 방", "kind": "value", "monthly": 2800000, "url": "https://phongtro123.com/cho-thue-phong-gia-re-o-thang-duong-tran-phu-gan-bien-gan-trung-tam-gia-chi-tu-2-8-trieu-pr681103.html", "how": "Zalo 0708353002, 보증금 200만동, 월 단위 계약", "src": "pt123-tranphu96" },
-          { "name": "Phước Long 방(7A Ngô Tất Tố)", "kind": "value", "monthly": 2700000, "url": "https://phongtro123.com/cho-thue-phong-tro-o-phuoc-long-nha-trang-khanh-hoa-2-700-000vnd-thang-nguoi-pr715727.html", "how": "Zalo 0388192561, 개인 욕실, 보증금 200만동", "src": "pt123-phuoclong" },
-          { "name": "Xóm Mới 근처 스튜디오(8A Ngô Thời Nhiệm)", "kind": "value", "monthly": 4500000, "url": "https://phongtro123.com/cho-thue-phong-ngay-trung-tam-nha-trang-gan-cho-xom-moi-pr707795.html", "how": "Zalo·카카오톡·WhatsApp, 보증금 1개월, 계약 유연", "src": "pt123-xommoi" }
+          {
+            "name": "Đoàn Kết 길 방(Vĩnh Phước)",
+            "kind": "cheapest",
+            "monthly": 1200000,
+            "url": "https://phongtro123.com/cho-thue-phong-tro-duong-doan-ket-nha-trang-khanh-hoa-pr674560.html",
+            "how": "전화 0353776378, 개인 화장실·개별 계량기",
+            "src": "phongtro123-nhatrang"
+          },
+          {
+            "name": "Vĩnh Thạnh 역 시장 저가 방",
+            "kind": "cheapest",
+            "monthly": 1800000,
+            "url": "https://phongtro123.com/cho-thue-phong-tro-nha-trang-gia-re-pr705866.html",
+            "how": "Zalo 0837641357, 가구·취사 가능",
+            "src": "phongtro123-nhatrang"
+          },
+          {
+            "name": "96 Trần Phú 월세 방",
+            "kind": "value",
+            "monthly": 2800000,
+            "url": "https://phongtro123.com/cho-thue-phong-gia-re-o-thang-duong-tran-phu-gan-bien-gan-trung-tam-gia-chi-tu-2-8-trieu-pr681103.html",
+            "how": "Zalo 0708353002, 보증금 200만동, 월 단위 계약",
+            "src": "pt123-tranphu96"
+          },
+          {
+            "name": "Phước Long 방(7A Ngô Tất Tố)",
+            "kind": "value",
+            "monthly": 2700000,
+            "url": "https://phongtro123.com/cho-thue-phong-tro-o-phuoc-long-nha-trang-khanh-hoa-2-700-000vnd-thang-nguoi-pr715727.html",
+            "how": "Zalo 0388192561, 개인 욕실, 보증금 200만동",
+            "src": "pt123-phuoclong"
+          },
+          {
+            "name": "Xóm Mới 근처 스튜디오(8A Ngô Thời Nhiệm)",
+            "kind": "value",
+            "monthly": 4500000,
+            "url": "https://phongtro123.com/cho-thue-phong-ngay-trung-tam-nha-trang-gan-cho-xom-moi-pr707795.html",
+            "how": "Zalo·카카오톡·WhatsApp, 보증금 1개월, 계약 유연",
+            "src": "pt123-xommoi"
+          }
         ]
       }
     }
@@ -117,14 +555,48 @@
   "country": {
     "VN": {
       "tips": [
-        { "text": "2026-11-01부터 가정용 전기는 5단계, 1,901~3,844동/kWh. 집주인이 이보다 비싸게 받으면 벌금 2,000만~3,000만동(검색 요약)", "src": "evn-2026-tariff" },
-        { "text": "베트남어 매물 사이트가 영어 사이트보다 약 절반 가격이라는 분석이 있다(검색 요약)", "src": "vietnamspot-danang" }
+        {
+          "text": "2026-11-01부터 가정용 전기는 5단계, 1,901~3,844동/kWh. 집주인이 이보다 비싸게 받으면 벌금 2,000만~3,000만동(검색 요약)",
+          "src": "evn-2026-tariff"
+        },
+        {
+          "text": "베트남어 매물 사이트가 영어 사이트보다 약 절반 가격이라는 분석이 있다(검색 요약)",
+          "src": "vietnamspot-danang"
+        }
       ],
       "costs": [
-        { "label": "EVN 가정용 전기 최고 단가", "value": 3844, "unit": "VND/kWh", "src": "evn-2026-tariff", "date": "2026-11-01", "check": "summary" },
-        { "label": "집주인 전기 단가(흔한 값)", "value": 4000, "unit": "VND/kWh", "src": "pt123-tranphu96", "date": "2026-12-16", "check": "page" },
-        { "label": "Viettel 월 데이터 SD90", "value": 90000, "unit": "VND/월", "src": "viettelstore-data", "date": "2026-11-19", "check": "summary" },
-        { "label": "다낭 버스 정기권(2번 노선)", "value": 700000, "unit": "VND/월", "src": "plo-danang-bus", "date": "2026-12-16", "check": "summary" }
+        {
+          "label": "EVN 가정용 전기 최고 단가",
+          "value": 3844,
+          "unit": "VND/kWh",
+          "src": "evn-2026-tariff",
+          "date": "2026-11-01",
+          "check": "summary"
+        },
+        {
+          "label": "집주인 전기 단가(흔한 값)",
+          "value": 4000,
+          "unit": "VND/kWh",
+          "src": "pt123-tranphu96",
+          "date": "2026-12-16",
+          "check": "page"
+        },
+        {
+          "label": "Viettel 월 데이터 SD90",
+          "value": 90000,
+          "unit": "VND/월",
+          "src": "viettelstore-data",
+          "date": "2026-11-19",
+          "check": "summary"
+        },
+        {
+          "label": "다낭 버스 정기권(2번 노선)",
+          "value": 700000,
+          "unit": "VND/월",
+          "src": "plo-danang-bus",
+          "date": "2026-12-16",
+          "check": "summary"
+        }
       ]
     }
   }

@@ -65,3 +65,22 @@
 ## 못 찾은 것
 - 개별 매물 페이지 재확인, 보증금 관행, 최소 계약 기간 수치.
 - 에어비앤비 월 요금, 현지 식당 한 끼, 교통비, Telkomsel 월 데이터 요금.
+
+## 후속(2026-12-16): 빈칸 채움
+페이지를 직접 연 값(check: page):
+- Rukita Pringgondani: Rp1.500.000/월, wifi 포함, 전기 미포함, AC·개인욕실. 조회 시 만실. [Rukita](https://rukita.co/place/pringgondani-residence-sleman-yogyakarta) (대형)
+- Rukita Putri Madam(Jakal, 여성·syariah): 월 결제 Rp1.850.000, 12개월 선납 시 최대 12% 할인 Rp1.620.000. wifi·청소 포함, 전기 별도. [Rukita](https://www.rukita.co/en/place/putri-madam-kost-exclusive-syariah-jakal-yogyakarta) (대형)
+- Mamikos 기사(2026-08-24): 저가 kos Rp200.000~400.000(공용욕실 가능), 2인실 35만~60만, AC kos 90만~200만. [Mamikos](https://mamikos.com/info/berapa-sih-rata-rata-harga-kost-di-jogja/) (로컬)
+- Lamudi·Rumah123는 자동 접근이 막혀 창구 값은 여전히 검색 요약.
+
+검색 요약 값(check: summary):
+- 식비: 족자 nasi kucing 3,000~4,000([detik](https://www.detik.com/jogja/kuliner/d-7088744/20-menu-angkringan-favorit-dan-sejarahnya-sebagai-ikon-jogja)). 창구 와룽 nasi campur 10,000~25,000([HappyCow](https://www.happycow.net/reviews/warung-pande-vegan-canggu-93140)). (로컬)
+- 교통: 오젝 온라인 Zona I(발리·자바) 최소요금 8,000~10,000, 추가 2,500/km, Perpres 27/2026 기준 2026-07-01 시행([Metro TV](https://www.metrotvnews.com/read/NleC9oEV-begini-hitung-hitungan-pendapatan-ojol-usai-penyesuaian-tarif-aplikasi)). (대형: Gojek·Grab)
+- 데이터: Telkomsel Pasti SIMPATI 8GB 30일 Rp70.000, 13GB Rp100.000([Bisnis 10월](https://teknologi.bisnis.com/read/20261006/101/2010056/update-paket-rollover-dan-non-rollover-telkomsel-xlsmart-dan-indosat-6-oktober)). XL Xtra Combo Flex L 18GB Rp70.000, 다만 28일([Bisnis 12월](https://teknologi.bisnis.com/read/20261201/101/2025782/paket-internet-murah-telkomsel-indosat-dan-xl-di-bawah-rp100000-desember-2026)). (로컬 통신사)
+- 보증금: 두 도시 모두 찾지 못함(미확인).
+
+### 다시 계산한 월 총액 (IDR, 식비·교통은 횟수 가정 계산)
+| 도시 | 최저가형 | 가성비형 |
+|---|---|---|
+| 창구 | 3,070,000 = kos 180만 + 식비 90만(15,000×2끼) + 데이터 7만 + 오젝 30만(30회) | 4,945,000 = kost 250만 + 전기 27.5만 + 식비 180만(20,000×3끼) + 7만 + 30만 |
+| 족자 | 1,480,000 = 저가 kos 40만 + 식비 81만(nasi kucing 9개/일) + 7만 + 오젝 20만(20회) | 2,855,000 = Rukita 150만 + 전기 27.5만 + 81만 + 7만 + 20만 |
