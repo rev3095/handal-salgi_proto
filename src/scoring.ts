@@ -1,3 +1,4 @@
+import waterJson from "../docs/research/water-2026.json";
 // 비용 계산과 가성비·가심비 점수. 계산식 설명: docs/기획서.md, 화면의 '계산식' 탭.
 import {
   regions, flights, gyms, entry, climate, safety, meta, toManwon, curKo, countries, fx, localRentOf, localLivingOf,
@@ -43,9 +44,9 @@ export const DEFAULT_PREFS: Prefs = {
   alpha: 50,
 };
 
-export const COST_KEYS = ["lodging", "food", "gym", "pt", "flight", "visa"] as const;
+export const COST_KEYS = ["lodging", "food", "gym", "pt", "flight", "visa", "water"] as const;
 export type CostKey = (typeof COST_KEYS)[number];
-export const COST_LABEL: Record<CostKey, string> = { lodging: "숙소", food: "식비", gym: "헬스장", pt: "PT", flight: "항공·이동", visa: "비자·입국 비용" };
+export const COST_LABEL: Record<CostKey, string> = { lodging: "숙소", food: "식비", gym: "헬스장", pt: "PT", flight: "항공·이동", visa: "비자·입국 비용", water: "수도요금" };
 
 export interface CostItem { key: CostKey; manwon: number; formula: string; datum: Datum; missing?: string }
 export interface SubScore { key: FactorKey; score: number; detail: string; datums: Datum[]; uncertain?: string }
@@ -194,6 +195,16 @@ function computeOne(r: Region, p: Prefs): Omit<RegionResult, "gaseongbi" | "fina
 
   // 식비
   const meal = nbOrImputed("meal");
+  // 수도요금: 현지 월세(공과금 별도) 기준일 때만 더한다. 미확인이면 0원 + 표시
+  if (p.lodgingBasis === "local") {
+    const w = (waterJson.regions as Record<string, { value: number | null; currency: string; m3: number; src: string; date: string; note?: string }>)[r.id];
+    const months = nights / 30;
+    if (w && w.value != null) {
+      costs.push({ key: "water", manwon: toManwon(w.value * months, r.country), formula: `월 ${w.value.toLocaleString()}${cur}(${w.m3}m³, 상수도만) × ${months.toFixed(1)}개월`, datum: { v: w.value, unit: cur + "/월", src: `water-${r.id}`, url: w.src, date: w.date, note: w.note } });
+    } else {
+      costs.push({ key: "water", manwon: 0, formula: "수도요금 미확인 — 총비용에서 빠짐", datum: { v: null, unit: cur + "/월", src: null }, missing: "수도요금 미확인" });
+    }
+  }
   costs.push({ key: "food", manwon: toManwon((meal.v as number) * 3 * nights, r.country), formula: `한 끼 ${meal.v}${cur} × 하루 3끼 × ${nights}일`, datum: meal });
 
   // 헬스장

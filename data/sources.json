@@ -2171,6 +2171,86 @@
       "name": "Vietnamtourism 냐짱 실제 하루 비용 2026(검색 요약)",
       "type": "guide",
       "url": "https://www.vietnamtourism.com/vi/nha-trang-tiet-kiem-chi-phi-thuc-te-moi-ngay-nam-2026"
+    },
+    "water-cebu-city": {
+      "name": "MCWD (Metropolitan Cebu Water District) 수도요금 (검색 요약)",
+      "type": "unofficial",
+      "url": "https://www.sunstar.com.ph/cebu/metro-cebu-water-bills-to-rise-by-p23-starting-april-1"
+    },
+    "water-dumaguete": {
+      "name": "Metro Dumaguete Water 수도요금 (검색 요약)",
+      "type": "unofficial",
+      "url": "https://mirror.pia.gov.ph/news/2022/03/23/mdw-applies-water-rate-hike-by-june"
+    },
+    "water-davao": {
+      "name": "Davao City Water District (DCWD) 수도요금 (검색 요약)",
+      "type": "unofficial",
+      "url": "https://livedavao-a9l.pages.dev/tools/water-bill"
+    },
+    "water-iloilo": {
+      "name": "Metro Pacific Iloilo Water (MPIW) 수도요금 (검색 요약)",
+      "type": "unofficial",
+      "url": "https://www.sunstar.com.ph/iloilo/metro-pacific-iloilo-water-to-implement-rate-adjustment-starting-november-2025"
+    },
+    "water-bacolod": {
+      "name": "BACIWA-PrimeWater 수도요금 (검색 요약)",
+      "type": "unofficial",
+      "url": "https://bacolodcity.gov.ph/wp-content/uploads/2024/09/Reso-342.pdf"
+    },
+    "water-tokyo": {
+      "name": "東京都水道局(23区) 수도요금",
+      "type": "official",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/tetsuduki/ryokin/keisan_23"
+    },
+    "water-osaka": {
+      "name": "大阪市水道局 수도요금",
+      "type": "official",
+      "url": "https://www.city.osaka.lg.jp/suido/page/0000321790.html"
+    },
+    "water-fukuoka": {
+      "name": "福岡市水道局 수도요금",
+      "type": "official",
+      "url": "https://www.city.fukuoka.lg.jp/mizu/eigyo/0018_3_2.html"
+    },
+    "water-sapporo": {
+      "name": "札幌市水道局 수도요금",
+      "type": "official",
+      "url": "https://www.city.sapporo.jp/suido/riyosya/ryokin/ryokin/calc.html"
+    },
+    "water-naha": {
+      "name": "那覇市上下水道局 수도요금",
+      "type": "official",
+      "url": "https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/006/877/13mm20mm_r0804-0812.pdf"
+    },
+    "water-da-nang": {
+      "name": "DAWACO (Cấp nước Đà Nẵng) 수도요금 (검색 요약)",
+      "type": "unofficial",
+      "url": "https://caselaw.vn/van-ban-phap-luat/581115-quyet-dinh-so-2967-qd-ubnd-ngay-31-12-2024-ve-gia-ban-le-nuoc-sach-sinh-hoat-tren-dia-ban-thanh-pho-da-nang"
+    },
+    "water-nha-trang": {
+      "name": "KHAWASCO (Cấp thoát nước Khánh Hòa) 수도요금 (검색 요약)",
+      "type": "unofficial",
+      "url": "https://caselaw.vn/van-ban-phap-luat/334757-quyet-dinh-so-1763-qd-ubnd-ngay-07-06-2019-ve-phe-duyet-phuong-an-gia-tieu-thu-nuoc-sach-tren-dia-ban-thanh-pho-nha-trang-huyen-dien-khanh-va-mot-so-vung-cua-huyen-cam-lam-tinh-khanh-hoa-do-cong-ty-co-phan-cap-thoat-nuoc-khanh-hoa-san-xuat-cung-ung"
+    },
+    "water-taipei": {
+      "name": "臺北自來水事業處 수도요금",
+      "type": "official",
+      "url": "https://www.water.gov.taipei/News_Content.aspx?n=30E4EDA27F6D9953&sms=87415A8B9CE81B16&s=451916B5DE7ECE31"
+    },
+    "water-kaohsiung": {
+      "name": "台灣自來水公司 수도요금 (검색 요약)",
+      "type": "unofficial",
+      "url": "https://www.water.gov.tw/ch/Subject/Detail/1288?nodeId=813"
+    },
+    "water-kuala-lumpur": {
+      "name": "Air Selangor 수도요금 (검색 요약)",
+      "type": "unofficial",
+      "url": "https://www.malaymail.com/news/malaysia/2025/08/01/selangor-water-tariffs-to-rise-from-sept-1-no-changes-for-low-use-domestic-users-new-rate-introduced-for-data-centres/186146"
+    },
+    "water-penang": {
+      "name": "PBAPP 수도요금",
+      "type": "official",
+      "url": "https://pba.com.my/pdf/news/2026/04062026_Pg-Water-Rates-01072026_YB-Zairil-KJ-Appendix.pdf"
     }
   }
 }
