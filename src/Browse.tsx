@@ -5,6 +5,7 @@ import localJson from "../data/local.json";
 import directJson from "../data/direct.json";
 import { regions, countries, countryKo, fx } from "./data";
 import { fmt } from "./ui";
+import { mapsSearchUrl } from "./links";
 
 type Rent = { low?: number | null; median: number | null; high?: number | null; n?: number | null; currency: string; date?: string; check?: string };
 type Channel = { kind: string; name: string; url: string; lang?: string; how?: string };
@@ -96,7 +97,8 @@ export function Browse({ go }: { go: (h: string) => void }) {
                 <ul className="bw-list">
                   {top.map((x) => (
                     <li key={x.url}>
-                      <a href={x.url} target="_blank" rel="noreferrer noopener"><span className="tag">{TYPE_KO[x.type] ?? x.type}</span> {x.name} ↗{x.stale && <small className="stale-tag"> 1년 넘은 글</small>}</a>
+                      <span className="bw-l"><a href={x.url} target="_blank" rel="noreferrer noopener"><span className="tag">{TYPE_KO[x.type] ?? x.type}</span> {x.name} ↗{x.stale && <small className="stale-tag"> 1년 넘은 글</small>}</a>
+                      {x.area && <a className="map-pin" href={mapsSearchUrl(`${x.area}, ${r.nameEn}`)} target="_blank" rel="noreferrer noopener" title="구글 지도에서 동네 위치 보기">📍 {x.area}</a>}</span>
                       <b>{fmt(x.price)} {x.currency ?? cur} <small>{won(x.price, x.currency ?? cur)}</small></b>
                     </li>
                   ))}

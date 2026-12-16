@@ -3,6 +3,7 @@ import { useState } from "react";
 import directJson from "../data/direct.json";
 import { fx, regions, countries } from "./data";
 import { fmt } from "./ui";
+import { mapsSearchUrl } from "./links";
 
 interface Listing { name: string; area: string; type: "room" | "studio" | "1br" | "house"; price: number; terms: string | null; date: string; url: string }
 const direct = directJson as unknown as {
@@ -54,7 +55,7 @@ export function DirectListings({ id }: { id: string }) {
           <li key={l.url}>
             <span>
               <span className="tag">{TYPE_KO[l.type]}</span> <a href={l.url} target="_blank" rel="noreferrer noopener">{l.name} ↗</a>
-              <small className="hint"> · {l.area} · 게시 {l.date}</small>
+              <small className="hint"> · <a href={mapsSearchUrl(`${l.area}, ${regions.find((r) => r.id === id)!.nameEn}`)} target="_blank" rel="noreferrer noopener">📍 {l.area}</a> · 게시 {l.date}</small>
               {l.terms && <small className="direct-terms">{l.terms}</small>}
             </span>
             <b>{sym}{fmt(l.price)}{unit}<small className="hint">/월{man(l.price)}</small></b>
