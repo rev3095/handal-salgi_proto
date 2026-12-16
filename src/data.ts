@@ -114,8 +114,19 @@ export const localLivingOf = (id: string): { meal?: Datum; gym?: Datum } => {
 };
 /** 현지 직접 계약 스튜디오(없으면 방 한 칸) 월세. data/local.json */
 export const localRentOf = (id: string): LocalRent | undefined => {
-  const lr = (localJson as unknown as { regions: Record<string, { localRent?: { studio?: LocalRent; room?: LocalRent } }> }).regions[id]?.localRent;
-  return lr?.studio?.median != null ? lr.studio : lr?.room?.median != null ? lr.room : undefined;
+  const reg = (localJson as unknown as { regions: Record<string, { localRent?: { studio?: LocalRent; room?: LocalRent }; listings?: { type: string; monthly: number | null; currency: string; src?: string; date?: string; check?: string; stale?: boolean }[] }> }).regions[id];
+  const lr = reg?.localRent;
+  if (lr?.studio?.median != null) return lr.studio;
+  if (lr?.room?.median != null) return lr.room;
+  // 조사 요약에 중앙값이 없으면 현지 매물 목록(오래된 글 제외)의 중앙값을 쓴다. 스튜디오류 5건 이상이면 그것, 아니면 전체
+  const ls = (reg?.listings ?? []).filter((x) => x.monthly != null && !x.stale);
+  const studio = ls.filter((x) => x.type !== "room");
+  const use = studio.length >= 5 ? studio : ls;
+  if (use.length < 5) return undefined;
+  const v = use.map((x) => x.monthly!).sort((p, q) => p - q);
+  const m = v.length % 2 ? v[v.length >> 1] : (v[v.length / 2 - 1] + v[v.length / 2]) / 2;
+  const first = use.find((x) => x.src) ?? use[0];
+  return { median: m, currency: use[0].currency, src: first.src ?? "", date: first.date ?? "", n: use.length, check: use.some((x) => x.check === "summary") ? "summary" : "page" };
 };
 export const flights = flightsJson as unknown as {
   source: string; date: string; origin: string; out: string; back: string; note: string;
