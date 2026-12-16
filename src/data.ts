@@ -94,6 +94,23 @@ export const fx = fxJson as { source: string; fetchedAt: string; rateDate: strin
 
 import localJson from "../data/local.json";
 type LocalRent = { median: number | null; currency: string; src: string; date: string; n: number | null; check: string };
+type LocalMeal = { low: number | null; currency: string; items: { value: number; src: string; date?: string }[]; note?: string };
+type LocalGym = { name: string; monthly: number | null; currency: string; src: string | null };
+/** Numbeo 값이 없을 때 쓰는 현지 조사값(한 끼 하한, 헬스장 월 회비 중앙값). data/local.json */
+export const localLivingOf = (id: string): { meal?: Datum; gym?: Datum } => {
+  const r = (localJson as unknown as { regions: Record<string, { mealCheap?: LocalMeal; gyms?: LocalGym[] }> }).regions[id];
+  const out: { meal?: Datum; gym?: Datum } = {};
+  if (r?.mealCheap?.low != null) {
+    const it = r.mealCheap.items.find((x) => x.value === r.mealCheap!.low);
+    out.meal = { v: r.mealCheap.low, unit: r.mealCheap.currency, src: it?.src ?? null, date: it?.date ?? null, n: r.mealCheap.items.length, nNote: "현지 조사 한 끼 가격 하한", note: r.mealCheap.note };
+  }
+  const gs = (r?.gyms ?? []).filter((g) => g.monthly != null).sort((a, b) => a.monthly! - b.monthly!);
+  if (gs.length) {
+    const g = gs[Math.floor((gs.length - 1) / 2)];
+    out.gym = { v: g.monthly, unit: g.currency + "/월", src: g.src, n: gs.length, nNote: `현지 헬스장 ${gs.length}곳 월 회비 중앙값(${g.name})` };
+  }
+  return out;
+};
 /** 현지 직접 계약 스튜디오(없으면 방 한 칸) 월세. data/local.json */
 export const localRentOf = (id: string): LocalRent | undefined => {
   const lr = (localJson as unknown as { regions: Record<string, { localRent?: { studio?: LocalRent; room?: LocalRent } }> }).regions[id]?.localRent;

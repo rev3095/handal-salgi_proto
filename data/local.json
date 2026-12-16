@@ -554,7 +554,72 @@
             "src": "jmty-share"
           }
         ]
-      }
+      },
+      "mealCheap": {
+        "low": 480,
+        "high": 560,
+        "currency": "JPY",
+        "items": [
+          {
+            "name": "東京五十番 正油ラーメン",
+            "value": 480,
+            "src": "hnp-onecoin-2023",
+            "date": "2023-09-12",
+            "check": "page"
+          },
+          {
+            "name": "塩ホルモン定食(焼肉店, 西区)",
+            "value": 490,
+            "src": "hnp-onecoin-2023",
+            "date": "2023-09-12",
+            "check": "page"
+          },
+          {
+            "name": "日替わり定食·日替わり弁当",
+            "value": 550,
+            "src": "hnp-onecoin-2023",
+            "date": "2023-09-12",
+            "check": "page"
+          },
+          {
+            "name": "すき家 牛丼 並盛(전국)",
+            "value": 480,
+            "src": "sukiya-2026",
+            "date": "2026-07-08",
+            "check": "summary"
+          }
+        ],
+        "note": "지역 식당 값은 2023년 기사(오래됨). 체인 牛丼 480円"
+      },
+      "gyms": [
+        {
+          "name": "エニタイムフィットネス 札幌大通店",
+          "monthly": 8980,
+          "visit": null,
+          "currency": "JPY",
+          "src": "anytime-sapporoodori",
+          "check": "page",
+          "note": "비지터 이용 가능(금액 미표시)"
+        },
+        {
+          "name": "札幌市 체육관 개인 이용(일반)",
+          "monthly": 6300,
+          "visit": 430,
+          "currency": "JPY",
+          "src": "sapporo-gym-fee",
+          "check": "page",
+          "note": "1ヵ月券·当日券. 트레이닝실 포함 여부 표에 명시 없음"
+        },
+        {
+          "name": "chocoZAP",
+          "monthly": 3278,
+          "visit": null,
+          "currency": "JPY",
+          "src": "chocozap",
+          "check": "page",
+          "note": "전국 요금, 삿포로 지점 유무 미확인"
+        }
+      ]
     },
     "naha": {
       "channels": [
@@ -745,7 +810,65 @@
             "src": "jmty"
           }
         ]
-      }
+      },
+      "mealCheap": {
+        "low": 480,
+        "high": null,
+        "currency": "JPY",
+        "items": [
+          {
+            "name": "すき家 牛丼 並盛(전국)",
+            "value": 480,
+            "src": "sukiya-2026",
+            "date": "2026-07-08",
+            "check": "summary"
+          },
+          {
+            "name": "小禄 도시락 가게 가격대 하한",
+            "value": 150,
+            "src": "ekiten-oroku",
+            "date": "2026-12-16",
+            "check": "summary"
+          }
+        ],
+        "note": "나하 지역 식당 한 끼 값은 페이지로 확인 못 함"
+      },
+      "gyms": [
+        {
+          "name": "エニタイムフィットネス 那覇新都心店",
+          "monthly": 7590,
+          "visit": 2200,
+          "currency": "JPY",
+          "src": "anytime-nahashintoshin",
+          "check": "page"
+        },
+        {
+          "name": "エニタイムフィットネス 牧志店",
+          "monthly": 7480,
+          "visit": 2200,
+          "currency": "JPY",
+          "src": "anytime-makishi",
+          "check": "page"
+        },
+        {
+          "name": "chocoZAP",
+          "monthly": 3278,
+          "visit": null,
+          "currency": "JPY",
+          "src": "chocozap",
+          "check": "page",
+          "note": "전국 요금, 나하 지점 유무 미확인"
+        },
+        {
+          "name": "那覇市 奥武山 トレーニング室",
+          "monthly": null,
+          "visit": null,
+          "currency": "JPY",
+          "src": null,
+          "check": "none",
+          "note": "요금 못 찾음"
+        }
+      ]
     },
     "tokyo": {
       "channels": [

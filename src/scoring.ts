@@ -1,6 +1,6 @@
 // 비용 계산과 가성비·가심비 점수. 계산식 설명: docs/기획서.md, 화면의 '계산식' 탭.
 import {
-  regions, flights, gyms, entry, climate, safety, meta, toManwon, curKo, countries, fx, localRentOf,
+  regions, flights, gyms, entry, climate, safety, meta, toManwon, curKo, countries, fx, localRentOf, localLivingOf,
   numbeoDatum, airbnbDatum, budgetListing, listingDatum, flightDatum, ptDatum, safetyDatum, factDatum,
   type Region, type Datum, type Country, type VisaTier,
 } from "./data";
@@ -184,6 +184,8 @@ function computeOne(r: Region, p: Prefs): Omit<RegionResult, "gaseongbi" | "fina
   const nbOrImputed = (field: "meal" | "gym") => {
     const d = numbeoDatum(r, field);
     if (typeof d.v === "number" && d.v > 0) return d;
+    const lv = localLivingOf(r.id)[field];
+    if (lv && typeof lv.v === "number" && lv.v > 0) return lv;
     const vals = regions.filter((x) => x.country === r.country && typeof x.numbeo[field] === "number" && x.numbeo[field] > 0).map((x) => x.numbeo[field]).sort((a, b) => a - b);
     const v = vals.length ? vals[Math.floor((vals.length - 1) / 2)] : 0;
     warnings.push(`${field === "meal" ? "식비" : "헬스장 월 회비"}는 이 지역 자료가 없어 같은 나라 다른 지역 값으로 추정했습니다.`);

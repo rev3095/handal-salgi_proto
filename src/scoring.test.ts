@@ -204,3 +204,14 @@ describe("숙소 기준: 현지 월세(data/local.json)", () => {
 describe("기본값", () => {
   it("숙소 비용 기준 기본값은 현지 월세", () => expect(DEFAULT_PREFS.lodgingBasis).toBe("local"));
 });
+
+describe("Numbeo가 없는 지역은 현지 조사값을 먼저 쓴다", () => {
+  it("나하 식비, 삿포로 헬스장은 추정(imputed)이 아니라 현지 조사값", () => {
+    const rs = computeAll(prefs({ gym: true } as Partial<Prefs>));
+    const na = byId(rs, "naha"), sp = byId(rs, "sapporo");
+    expect(cost(na, "food")!.datum.flag).not.toBe("imputed");
+    expect(cost(na, "food")!.datum.v).toBe(480);
+    const g = cost(sp, "gym");
+    if (g) { expect(g.datum.flag).not.toBe("imputed"); expect(g.datum.v).toBe(6300); }
+  });
+});
