@@ -13,13 +13,16 @@ import { Connect } from "./Connect";
 import { Compare } from "./Compare";
 import { Fx } from "./Fx";
 
-const KEY = "handal-prefs-v1";
+const KEY = "handal-prefs-v2";
+const OLD_KEY = "handal-prefs-v1"; // v1 → v2: 숙소 기준 기본값이 '현지 월세'로 바뀌어 한 번만 옮겨 담는다
 
 function loadPrefs(): Prefs {
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) {
-      const p = JSON.parse(raw);
+    const old = raw ? null : localStorage.getItem(OLD_KEY);
+    if (raw || old) {
+      const p = JSON.parse((raw ?? old)!);
+      if (old) p.lodgingBasis = "local";
       return { ...DEFAULT_PREFS, ...p, weights: { ...DEFAULT_PREFS.weights, ...(p.weights ?? {}) } };
     }
   } catch { /* 저장소를 못 쓰는 환경에서는 기본값 */ }
