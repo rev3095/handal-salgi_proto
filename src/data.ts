@@ -94,7 +94,7 @@ export const meta = sourcesJson as unknown as {
 export const fx = fxJson as { source: string; fetchedAt: string; rateDate: string; rateDateBy?: Record<string, string>; usd: Record<string, number>; krwPer: Record<string, number> };
 
 import localJson from "../data/local.json";
-type LocalRent = { median: number | null; currency: string; src: string; date: string; n: number | null; check: string };
+type LocalRent = { median: number | null; currency: string; src: string; date: string; n: number | null; check: string; note?: string };
 type LocalMeal = { low: number | null; currency: string; items: { value: number; src: string; date?: string }[]; note?: string };
 type LocalGym = { name: string; monthly: number | null; currency: string; src: string | null };
 /** Numbeo 값이 없을 때 쓰는 현지 조사값(한 끼 하한, 헬스장 월 회비 중앙값). data/local.json */
@@ -126,7 +126,7 @@ export const localRentOf = (id: string): LocalRent | undefined => {
   const v = use.map((x) => x.monthly!).sort((p, q) => p - q);
   const m = v.length % 2 ? v[v.length >> 1] : (v[v.length / 2 - 1] + v[v.length / 2]) / 2;
   const first = use.find((x) => x.src) ?? use[0];
-  return { median: m, currency: use[0].currency, src: first.src ?? "", date: first.date ?? "", n: use.length, check: use.some((x) => x.check === "summary") ? "summary" : "page" };
+  return { median: m, currency: use[0].currency, src: first.src ?? "", date: first.date ?? "", n: use.length, note: "현지 매물 목록 중앙값(오래된 글 제외)", check: use.some((x) => x.check === "summary") ? "summary" : "page" };
 };
 export const flights = flightsJson as unknown as {
   source: string; date: string; origin: string; out: string; back: string; note: string;

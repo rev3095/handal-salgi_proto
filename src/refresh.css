@@ -415,3 +415,5 @@ footer { font-size: .76rem; line-height: 1.7; }
 .fx-ex-card li { display: flex; gap: .5rem; align-items: baseline; flex-wrap: wrap; }
 .fx-ex-card li span { flex: 1; }
 .fx-ex-best { font-size: .88rem; margin: 0; }
+.bw-list li { flex-wrap: wrap; }
+.bw-why { flex-basis: 100%; color: var(--muted, #666); font-size: .78rem; }

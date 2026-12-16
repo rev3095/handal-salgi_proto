@@ -2303,6 +2303,31 @@
       "name": "muaban.net 칸호아 căn hộ 임대 목록",
       "type": "local-listing",
       "url": "https://muaban.net/bat-dong-san/cho-thue-can-ho-khanh-hoa"
+    },
+    "tw-rent-act-art7": {
+      "name": "租賃住宅市場發展及管理條例 第7條(押金 2개월 상한, 臺北市法規)",
+      "type": "official",
+      "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL087224"
+    },
+    "vn-tamtru-foreigner": {
+      "name": "Thư viện Pháp luật: 외국인 tạm trú 신고(12시간, 장기 임대는 계약자) (검색 요약)",
+      "type": "guide",
+      "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/thu-tuc-dang-ky-tam-tru-cho-nguoi-nuoc-ngoai-tai-viet-nam-158663.html"
+    },
+    "id-apoa-imigrasi": {
+      "name": "Ditjen Imigrasi: 숙소 운영자 APOA 외국인 신고 의무(UU 6/2011 Pasal 72)",
+      "type": "official",
+      "url": "https://imigrasi.go.id/berita/2025/03/26/pengelola-penginapan-wajib-lapor-keberadaan-tamu-asing-lewat-apoa"
+    },
+    "id-kos-imigrasi-ternate": {
+      "name": "Kantor Imigrasi Ternate: Rumah Kos 포함 외국인 신고 의무 공문(2026-05)",
+      "type": "official",
+      "url": "https://ternate.imigrasi.go.id/attachments/20260519074151Surat_Kewajiban_Pelaporan_Orang_Asing_di_Tempat_Penginapan.pdf"
+    },
+    "my-lhdn-stamp": {
+      "name": "LHDN 인지세 교육 자료(방 임대계약도 인지세 대상) (검색 요약)",
+      "type": "official",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/T2023_slaid-duti-setem.pdf"
     }
   }
 }

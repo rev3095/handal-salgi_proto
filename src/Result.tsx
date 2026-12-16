@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { countryKo, flights, fx, curOf, krwPerEff, bestRoute, type Region } from "./data";
+import { countryKo, localRentOf, flights, fx, curOf, krwPerEff, bestRoute, type Region } from "./data";
 import { ui } from "./copy";
 import { COST_KEYS, COST_LABEL, FACTORS, computeAll, reasons, type Prefs, type RegionResult, type CostKey } from "./scoring";
 import { Bar, Cite, ExtLink, Section, fmt, man } from "./ui";
@@ -121,6 +121,10 @@ export function CostTable({ r }: { r: RegionResult }) {
           </span>
           <span className="costmeta">
             {c.formula}
+            {c.key === "lodging" && (() => {
+              const lr = localRentOf(r.region.id);
+              return lr && c.datum.src === lr.src && c.datum.v != null ? <><br /><small className="hint">표본: {lr.note ?? "현지 월세"} · {lr.n ?? "?"}건의 중앙값 · {lr.date} · {lr.check === "summary" ? "검색 요약" : "페이지 확인"} · <a href={`#/guide/${r.region.country}`}>계약 가이드</a></small></> : null;
+            })()}
             <br />
             <Cite d={c.datum} />
             {c.missing && <em className="warn"> {c.missing}</em>}

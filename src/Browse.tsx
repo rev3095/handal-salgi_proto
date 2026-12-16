@@ -7,10 +7,11 @@ import { regions, countries, countryKo, fx, krwPerEff, bestRoute, exchange } fro
 import { MapView, type Pin } from "./MapView";
 import { fmt } from "./ui";
 import { mapsSearchUrl } from "./links";
+import { priceUnit } from "./Guide";
 
 type Rent = { low?: number | null; median: number | null; high?: number | null; n?: number | null; currency: string; date?: string; check?: string };
 type Channel = { kind: string; name: string; url: string; lang?: string; how?: string };
-type Listing = { name: string; area: string; type: string; price: number; currency?: string; date: string; url: string; stale?: boolean };
+type Listing = { name: string; area: string; type: string; price: number; currency?: string; date: string; url: string; stale?: boolean; terms?: string; check?: string; local?: boolean; country?: string };
 type LocalListing = { name: string; area?: string; type: string; monthly: number | null; currency: string; url: string | null; terms?: string; date?: string; check?: string };
 const local = localJson as unknown as { regions: Record<string, { channels: Channel[]; localRent?: { studio?: Rent; room?: Rent }; listings?: LocalListing[] }> };
 const direct = directJson as unknown as { regions: Record<string, { searchUrl: string; listings: Listing[] }> };
@@ -72,7 +73,7 @@ export function Browse({ go }: { go: (h: string) => void }) {
             <button key={v} type="button" className={maxWon === v ? "on" : ""} onClick={() => setMaxWon(v)}>{v ? `월 ${v}만원 이하` : "가격 전체"}</button>
           ))}
         </div>
-        <p className="hint">원화는 이번 주 환율 기준 환산값입니다. <a href="#/input">조건 넣고 추천받기 →</a></p>
+        <p className="hint">가격이 어떻게 나왔고 어떻게 계약하는지는 <a href="#/guide">계약 가이드</a>를 보세요. 원화는 이번 주 환율 기준 환산값입니다. <a href="#/input">조건 넣고 추천받기 →</a></p>
       </section>
 
       <section className="card bw-map">
@@ -110,7 +111,7 @@ export function Browse({ go }: { go: (h: string) => void }) {
         {list.map(({ r, l, cur }) => {
           const d = direct.regions[r.id];
           // 직거래 글(direct.json) + 현지 사이트·커뮤니티 매물(local.json listings), 주소가 같으면 한 번만
-          const all: Listing[] = [...(d?.listings ?? []), ...(l?.listings ?? []).filter((x) => x.monthly != null && x.url).map((x) => ({ name: x.name, area: x.area ?? "", type: x.type, price: x.monthly as number, currency: x.currency, date: x.date ?? "", url: x.url as string, stale: (x as { stale?: boolean }).stale }))];
+          const all: Listing[] = [...(d?.listings ?? []), ...(l?.listings ?? []).filter((x) => x.monthly != null && x.url).map((x) => ({ name: x.name, area: x.area ?? "", type: x.type, price: x.monthly as number, currency: x.currency, date: x.date ?? "", url: x.url as string, stale: (x as { stale?: boolean }).stale, terms: x.terms, check: x.check, local: true }))];
           const seen = new Set<string>();
           const uniq = all.filter((x) => !seen.has(x.url) && !!seen.add(x.url));
           const fit = uniq
@@ -135,6 +136,7 @@ export function Browse({ go }: { go: (h: string) => void }) {
                       <span className="bw-l"><a href={x.url} target="_blank" rel="noreferrer noopener"><span className="tag">{TYPE_KO[x.type] ?? x.type}</span> {x.name} ↗{x.stale && <small className="stale-tag"> 1년 넘은 글</small>}</a>
                       {x.area && <a className="map-pin" href={mapsSearchUrl(`${x.area}, ${r.nameEn}`)} target="_blank" rel="noreferrer noopener" title="구글 지도에서 동네 위치 보기">📍 {x.area}</a>}</span>
                       <b>{fmt(x.price)} {x.currency ?? cur} <small>{won(x.price, x.currency ?? cur)}</small></b>
+                      <small className="bw-why">근거: {priceUnit(x)} · 게시·조사일 {x.date || "미확인"} · {x.check === "summary" ? "검색 요약" : x.check === "page" ? "페이지 확인" : x.local ? "확인 방식 미확인" : "직거래 글 페이지"} · 지불·계약 방식은 <a href={`#/guide/${r.country}`}>계약 가이드</a></small>
                     </li>
                   ))}
                 </ul>
