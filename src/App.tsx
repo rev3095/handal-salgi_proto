@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { Browse } from "./Browse";
 import { regionById } from "./data";
 import { ui, t } from "./copy";
 import { Intro } from "./Intro";
@@ -66,10 +67,12 @@ export default function App() {
   else if (route === "fx") page = <Fx />;
   else if (route === "method") page = <Method prefs={prefs} />;
   else if (route === "plan") page = <Plan prefs={prefs} results={results} regionId={id && regionById(id) ? id : undefined} go={go} />;
-  else page = <InputForm prefs={prefs} onChange={setPrefs} onSubmit={() => go("#/result")} />;
+  else if (route === "input") page = <InputForm prefs={prefs} onChange={setPrefs} onSubmit={() => go("#/result")} />;
+  else page = <Browse go={go} />;
 
   const nav: [string, { ko: string; en: string }, boolean][] = [
-    ["#/", ui.nav.input, !route],
+    ["#/", { ko: "매물 보기", en: "Listings" }, !route],
+    ["#/input", ui.nav.input, route === "input"],
     ["#/result", ui.nav.result, route === "result"],
     ["#/regions", ui.nav.regions, route === "regions" || route === "region"],
     ["#/plan", ui.nav.plan, route === "plan"],

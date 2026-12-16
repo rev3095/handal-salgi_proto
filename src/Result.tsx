@@ -225,7 +225,7 @@ export function Result({ prefs, results, go }: Props) {
     return (
       <Section title="조건에 맞는 지역이 없습니다">
         <p>조건을 완화해 다시 시도해 주세요.</p>
-        <button className="btn primary" onClick={() => go("#/")}>조건 바꾸기</button>
+        <button className="btn primary" onClick={() => go("#/input")}>조건 바꾸기</button>
       </Section>
     );
   const why = reasons(top, results, prefs);
@@ -243,7 +243,7 @@ export function Result({ prefs, results, go }: Props) {
         <span>
           {prefs.checkin} ~ {prefs.checkout} ({top.nights}박) · 예산 {fmt(prefs.budget)}만원 · {prefs.origin} 출발 · PT 주 {prefs.ptPerWeek}회 · 숙소 {prefs.lodgingBasis === "median" ? "중앙값" : prefs.lodgingBasis === "local" ? "현지 월세" : "저가 매물"} 기준
         </span>
-        <button className="btn ghost sm" onClick={() => go("#/")}>조건 바꾸기</button>
+        <button className="btn ghost sm" onClick={() => go("#/input")}>조건 바꾸기</button>
       </div>
 
       <section className="card pick">

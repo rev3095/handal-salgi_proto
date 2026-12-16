@@ -1,7 +1,7 @@
 // 직거래 매물: 현지인이 공개로 올린 임대 글(PH.rentals에서 손으로 옮김). data/direct.json
 import { useState } from "react";
 import directJson from "../data/direct.json";
-import { fx } from "./data";
+import { fx, regions, countries } from "./data";
 import { fmt } from "./ui";
 
 interface Listing { name: string; area: string; type: "room" | "studio" | "1br" | "house"; price: number; terms: string | null; date: string; url: string }
@@ -27,7 +27,10 @@ export function DirectListings({ id }: { id: string }) {
   const shown = d.listings
     .filter((l) => f === "all" || (f === "room" ? l.type === "room" : l.type === "studio" || l.type === "1br"))
     .sort((a, b) => a.price - b.price);
-  const krw = fx.krwPer["PHP"];
+  const cur = countries[regions.find((r) => r.id === id)!.country].currency;
+  const sym = cur === "PHP" ? "₱" : "";
+  const unit = sym ? "" : ` ${cur}`;
+  const krw = fx.krwPer[cur];
   const man = (p: number) => (krw ? ` (약 ${fmt(Math.round((p * krw) / 10000))}만원)` : "");
   const med = shown.length ? median(shown.map((l) => l.price)) : null;
 
@@ -44,7 +47,7 @@ export function DirectListings({ id }: { id: string }) {
             {label}
           </button>
         ))}
-        {med != null && <span className="hint">월세 중앙값 <b>₱{fmt(med)}</b>{man(med)} · {shown.length}건</span>}
+        {med != null && <span className="hint">월세 중앙값 <b>{sym}{fmt(med)}{unit}</b>{man(med)} · {shown.length}건</span>}
       </div>
       <ul className="listing direct-list">
         {shown.map((l) => (
@@ -54,7 +57,7 @@ export function DirectListings({ id }: { id: string }) {
               <small className="hint"> · {l.area} · 게시 {l.date}</small>
               {l.terms && <small className="direct-terms">{l.terms}</small>}
             </span>
-            <b>₱{fmt(l.price)}<small className="hint">/월{man(l.price)}</small></b>
+            <b>{sym}{fmt(l.price)}{unit}<small className="hint">/월{man(l.price)}</small></b>
           </li>
         ))}
       </ul>

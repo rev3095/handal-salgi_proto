@@ -1,0 +1,95 @@
+// 매물 둘러보기: 예산 입력 없이 바로 지역별 현지 월세·직거래 매물·현지 사이트를 본다.
+// 가격은 현지 커뮤니티·현지 매물 사이트 조사값(data/local.json, data/direct.json)만 쓰고, 원화는 현재 환율로 환산.
+import { useState } from "react";
+import localJson from "../data/local.json";
+import directJson from "../data/direct.json";
+import { regions, countries, countryKo, fx } from "./data";
+import { fmt } from "./ui";
+
+type Rent = { low?: number | null; median: number | null; high?: number | null; n?: number | null; currency: string; date?: string; check?: string };
+type Channel = { kind: string; name: string; url: string; lang?: string; how?: string };
+type Listing = { name: string; area: string; type: string; price: number; currency?: string; date: string; url: string };
+const local = localJson as unknown as { regions: Record<string, { channels: Channel[]; localRent?: { studio?: Rent; room?: Rent } }> };
+const direct = directJson as unknown as { regions: Record<string, { searchUrl: string; listings: Listing[] }> };
+
+const won = (v: number | null | undefined, cur: string) => {
+  const k = fx.krwPer[cur];
+  return v != null && k ? `약 ${fmt(Math.round((v * k) / 10000))}만원` : "";
+};
+const TYPE_KO: Record<string, string> = { room: "방", studio: "스튜디오", "1br": "1BR", house: "집" };
+
+function RentLine({ label, r }: { label: string; r?: Rent }) {
+  if (!r || r.median == null) return <div className="bw-rent"><span className="l">{label}</span><span className="v muted">미확인</span></div>;
+  return (
+    <div className="bw-rent">
+      <span className="l">{label}</span>
+      <span className="v">{won(r.median, r.currency)}<small>/월</small></span>
+      <span className="s">{fmt(r.median)} {r.currency}{r.low != null && r.high != null ? ` · ${fmt(r.low)}~${fmt(r.high)}` : ""}{r.n ? ` · ${r.n}건` : ""}{r.check === "summary" ? " · 검색 요약" : ""}</span>
+    </div>
+  );
+}
+
+export function Browse({ go }: { go: (h: string) => void }) {
+  const cs = [...new Set(regions.map((r) => r.country))];
+  const [c, setC] = useState<string>("all");
+  const list = regions
+    .filter((r) => c === "all" || r.country === c)
+    .map((r) => {
+      const l = local.regions[r.id];
+      const cur = (countries as Record<string, { currency: string }>)[r.country]?.currency ?? "";
+      const base = l?.localRent?.room?.median ?? l?.localRent?.studio?.median ?? null;
+      const cheapKrw = base != null && fx.krwPer[cur] ? base * fx.krwPer[cur] : Infinity;
+      return { r, l, cur, cheapKrw };
+    })
+    .sort((a, b) => a.cheapKrw - b.cheapKrw);
+
+  return (
+    <div className="stack">
+      <section className="card bw-hero">
+        <h1>현지 매물 바로 보기</h1>
+        <p>예산을 정하지 않아도 됩니다. 현지인이 쓰는 매물 사이트·커뮤니티에서 조사한 월세를 원화로 바꿔 싼 순서로 보여 줍니다. 에어비앤비 같은 해외 예약 사이트 가격이 아닙니다.</p>
+        <div className="chips" role="group" aria-label="나라 선택">
+          <button type="button" className={c === "all" ? "on" : ""} onClick={() => setC("all")}>전체</button>
+          {cs.map((x) => <button key={x} type="button" className={c === x ? "on" : ""} onClick={() => setC(x)}>{countryKo(x)}</button>)}
+        </div>
+        <p className="hint">원화는 이번 주 환율 기준 환산값입니다. <a href="#/input">조건 넣고 추천받기 →</a></p>
+      </section>
+
+      <div className="bw-grid">
+        {list.map(({ r, l, cur }) => {
+          const d = direct.regions[r.id];
+          const top = d ? [...d.listings].sort((a, b) => a.price - b.price).slice(0, 3) : [];
+          const ch = (l?.channels ?? []).filter((x) => x.kind !== "big").slice(0, 4);
+          return (
+            <article key={r.id} className="card bw-card">
+              <header>
+                <h2>{r.nameKo} <small>{countryKo(r.country)} · {r.area}</small></h2>
+              </header>
+              <div className="bw-rents">
+                <RentLine label="방 한 칸·하숙" r={l?.localRent?.room} />
+                <RentLine label="스튜디오·원룸" r={l?.localRent?.studio} />
+              </div>
+              {top.length > 0 && (
+                <ul className="bw-list">
+                  {top.map((x) => (
+                    <li key={x.url}>
+                      <a href={x.url} target="_blank" rel="noreferrer noopener"><span className="tag">{TYPE_KO[x.type] ?? x.type}</span> {x.name} ↗</a>
+                      <b>{fmt(x.price)} {x.currency ?? cur} <small>{won(x.price, x.currency ?? cur)}</small></b>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {ch.length > 0 && (
+                <div className="bw-ch">
+                  {ch.map((x) => <a key={x.url} className="btn ghost sm" href={x.url} target="_blank" rel="noreferrer noopener" title={x.how}>{x.name} ↗</a>)}
+                </div>
+              )}
+              <button type="button" className="btn sm" onClick={() => go(`#/region/${r.id}`)}>지역 자세히</button>
+            </article>
+          );
+        })}
+      </div>
+      <p className="hint">매물 글은 이미 마감됐을 수 있습니다. 방을 직접 보고 계약서를 받기 전에는 송금하지 마세요.</p>
+    </div>
+  );
+}
