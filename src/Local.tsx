@@ -1,3 +1,4 @@
+import water from "../docs/research/water-2026.json";
 // 로컬(현지인 방식) 정보: 현지 월세, 대형 업체 대비, 계약 관행, 현지 채널, 동네, 요령. data/local.json
 import localJson from "../data/local.json";
 import { meta, fx, curOf, type Country } from "./data";
@@ -107,12 +108,20 @@ export function LocalPanel({ id, country }: { id: string; country: Country }) {
   const ch = l.channels.filter((c) => c.kind !== "big");
   const big = l.channels.filter((c) => c.kind === "big");
   const save = l.vsBig ? pct(l.vsBig.text) : null;
+  const w = (water.regions as Record<string, { value: number | null; currency: string; m3: number; src: string; date: string; check: string; note?: string }>)[id];
   const terms = [["보증금·선불", l.terms?.deposit], ["최소 계약", l.terms?.minStay], ["별도 비용", l.terms?.utilities]].filter(([, v]) => v) as [string, string][];
   return (
     <div className="local">
       <div className="lc-stats">
         <RentCard label="스튜디오·원룸" r={l.localRent?.studio} country={country} />
         <RentCard label="하숙·방 한 칸" r={l.localRent?.room} country={country} />
+        {w && (
+          <div className="lc-stat">
+            <span className="l">수도요금 (월 {w.m3}m³)</span>
+            <span className="v">{w.value != null ? `${w.value.toLocaleString()} ${w.currency}` : "미확인"}</span>
+            {w.value != null && <a className="hint" href={w.src} target="_blank" rel="noreferrer noopener">{w.check === "page" ? "공식 요금표" : "검색 요약"} · {w.date}</a>}
+          </div>
+        )}
         {save && (
           <div className="lc-stat save">
             <span className="l">대형 예약 사이트 대비</span>
