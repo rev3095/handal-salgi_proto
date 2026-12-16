@@ -9,7 +9,8 @@ const PHP = fx.krwPer.PHP, THB = fx.krwPer.THB;
 const near = (v: number, base: number) => { expect(v).toBeGreaterThan(base * 0.88); expect(v).toBeLessThan(base * 1.12); };
 import { DEFAULT_PREFS, FACTORS, climateScore, computeAll, imputedPt, imputedPtInfo, nightsBetween, stayClimate, visaInfo, visaTier, type Prefs } from "./scoring";
 
-const prefs = (over: Partial<Prefs> = {}): Prefs => ({ ...DEFAULT_PREFS, ...over, weights: { ...DEFAULT_PREFS.weights, ...(over.weights ?? {}) } });
+// 기존 시나리오는 에어비앤비 중앙값 기준으로 쓰였으므로 기본값(현지 월세) 대신 median 으로 고정
+const prefs = (over: Partial<Prefs> = {}): Prefs => ({ ...DEFAULT_PREFS, lodgingBasis: "median", ...over, weights: { ...DEFAULT_PREFS.weights, ...(over.weights ?? {}) } });
 const byId = (rs: ReturnType<typeof computeAll>, id: string) => rs.find((r) => r.region.id === id)!;
 const cost = (r: ReturnType<typeof byId>, key: string) => r.costs.find((c) => c.key === key);
 
@@ -198,4 +199,8 @@ describe("숙소 기준: 현지 월세(data/local.json)", () => {
       expect(a).toBeLessThanOrEqual(b + 1e-6);
     }
   });
+});
+
+describe("기본값", () => {
+  it("숙소 비용 기준 기본값은 현지 월세", () => expect(DEFAULT_PREFS.lodgingBasis).toBe("local"));
 });

@@ -38,7 +38,7 @@ export const DEFAULT_PREFS: Prefs = {
   ptPerWeek: 0,
   beach: "any",
   city: "any",
-  lodgingBasis: "median",
+  lodgingBasis: "local",
   weights: { climate: 2, gym: 4, beach: 0, convenience: 3, safety: 3, city: 0 },
   alpha: 50,
 };
