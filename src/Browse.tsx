@@ -33,6 +33,10 @@ function RentLine({ label, r }: { label: string; r?: Rent }) {
 export function Browse({ go }: { go: (h: string) => void }) {
   const cs = [...new Set(regions.map((r) => r.country))];
   const [c, setC] = useState<string>("all");
+  const [kind, setKind] = useState<"all" | "room" | "studio">("all");
+  const [maxWon, setMaxWon] = useState<number>(0); // 만원, 0 = 제한 없음
+  const [open, setOpen] = useState<Record<string, boolean>>({});
+  const toWon = (p: number, cur: string) => (fx.krwPer[cur] ? (p * fx.krwPer[cur]) / 10000 : Infinity);
   const list = regions
     .filter((r) => c === "all" || r.country === c)
     .map((r) => {
@@ -53,6 +57,16 @@ export function Browse({ go }: { go: (h: string) => void }) {
           <button type="button" className={c === "all" ? "on" : ""} onClick={() => setC("all")}>전체</button>
           {cs.map((x) => <button key={x} type="button" className={c === x ? "on" : ""} onClick={() => setC(x)}>{countryKo(x)}</button>)}
         </div>
+        <div className="chips" role="group" aria-label="방 종류">
+          {([["all", "모든 방"], ["room", "방 한 칸·하숙"], ["studio", "스튜디오·1BR·집"]] as const).map(([k, t]) => (
+            <button key={k} type="button" className={kind === k ? "on" : ""} onClick={() => setKind(k)}>{t}</button>
+          ))}
+        </div>
+        <div className="chips" role="group" aria-label="월세 상한">
+          {[0, 30, 50, 80].map((v) => (
+            <button key={v} type="button" className={maxWon === v ? "on" : ""} onClick={() => setMaxWon(v)}>{v ? `월 ${v}만원 이하` : "가격 전체"}</button>
+          ))}
+        </div>
         <p className="hint">원화는 이번 주 환율 기준 환산값입니다. <a href="#/input">조건 넣고 추천받기 →</a></p>
       </section>
 
@@ -63,7 +77,11 @@ export function Browse({ go }: { go: (h: string) => void }) {
           const all: Listing[] = [...(d?.listings ?? []), ...(l?.listings ?? []).filter((x) => x.monthly != null && x.url).map((x) => ({ name: x.name, area: x.area ?? "", type: x.type, price: x.monthly as number, currency: x.currency, date: x.date ?? "", url: x.url as string }))];
           const seen = new Set<string>();
           const uniq = all.filter((x) => !seen.has(x.url) && !!seen.add(x.url));
-          const top = [...uniq].sort((a, b) => a.price - b.price).slice(0, 5);
+          const fit = uniq
+            .filter((x) => kind === "all" || (kind === "room" ? x.type === "room" : x.type !== "room"))
+            .filter((x) => !maxWon || toWon(x.price, x.currency ?? cur) <= maxWon)
+            .sort((a, b) => a.price - b.price);
+          const top = open[r.id] ? fit : fit.slice(0, 5);
           const ch = (l?.channels ?? []).filter((x) => x.kind !== "big").slice(0, 4);
           return (
             <article key={r.id} className="card bw-card">
@@ -83,6 +101,9 @@ export function Browse({ go }: { go: (h: string) => void }) {
                     </li>
                   ))}
                 </ul>
+              )}
+              {fit.length > 5 && (
+                <button type="button" className="btn ghost sm" onClick={() => setOpen({ ...open, [r.id]: !open[r.id] })}>{open[r.id] ? "접기" : `매물 ${fit.length}건 모두 보기`}</button>
               )}
               {ch.length > 0 && (
                 <div className="bw-ch">
