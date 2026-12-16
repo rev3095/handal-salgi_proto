@@ -38,11 +38,12 @@ export function ResultsMap({ results, height }: { results: RegionResult[]; heigh
 export function Regions({ results }: { results: RegionResult[] }) {
   const [country, setCountry] = useState<string>("all");
   const [zone, setZone] = useState<string>("all");
+  const [maxCost, setMaxCost] = useState<number>(0); // 0 = 제한 없음(만원)
   const topId = results.find((r) => !r.excluded)?.region.id;
 
   const shown = useMemo(
-    () => results.filter((r) => (country === "all" || r.region.country === country) && (zone === "all" || r.region.zone === zone)),
-    [results, country, zone],
+    () => results.filter((r) => (country === "all" || r.region.country === country) && (zone === "all" || r.region.zone === zone) && (!maxCost || r.total <= maxCost)),
+    [results, country, zone, maxCost],
   );
   // 나라 → 권역 → 지역(종합 순위 순). 지역이 있는 권역만 보여 준다.
   const groups = countryCodes
@@ -66,6 +67,11 @@ export function Regions({ results }: { results: RegionResult[] }) {
       </div>
 
       <Section title="지도">
+        <div className="chips" role="group" aria-label="총비용 상한">
+          {[0, 200, 300, 400].map((v) => (
+            <button key={v} type="button" className={maxCost === v ? "on" : ""} onClick={() => setMaxCost(v)}>{v ? `${v}만원 이하` : "비용 전체"}</button>
+          ))}
+        </div>
         <div className="chips" role="group" aria-label="나라 선택">
           <button type="button" className={country === "all" ? "on" : ""} onClick={() => { setCountry("all"); setZone("all"); }}>전체</button>
           {countryCodes.map((c) => (
