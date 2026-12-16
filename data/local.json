@@ -3769,7 +3769,8 @@
           "terms": "미표시",
           "date": "2026-01-24",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": false
         },
         {
           "name": "스튜디오형 방 (2인)",
@@ -3781,7 +3782,8 @@
           "terms": "Wi-Fi, 개인 화장실, 전기 개별 계량, 침대",
           "date": "2026-01-24",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": false
         },
         {
           "name": "TERRY's Place 새 방",
@@ -3793,7 +3795,8 @@
           "terms": "물 무료, 전기 개별 계량",
           "date": "2025-06-27",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "에어컨 방 (개인 화장실)",
@@ -3805,7 +3808,8 @@
           "terms": "물 무료, 전기 개별 계량",
           "date": "2025-01-11",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "스튜디오 20㎡ (가구 없음)",
@@ -3817,7 +3821,8 @@
           "terms": "최소 1년, 선불 1 + 보증금 1, 1BR은 ₱7,000",
           "date": "2024-11-19",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "방 (2인, 화장실·주방 공용)",
@@ -3829,7 +3834,8 @@
           "terms": "전기 ₱15/kWh, 펌프비 ₱200",
           "date": "2024-09-20",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "스튜디오형 하숙",
@@ -3841,7 +3847,8 @@
           "terms": "침대·개인 욕실, 2인용",
           "date": "2024-06-22",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "에어컨 방 (개인 화장실)",
@@ -3853,7 +3860,8 @@
           "terms": "보증금 1개월",
           "date": "2024-05-06",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "방 (1~3인)",
@@ -3865,7 +3873,8 @@
           "terms": "물·인터넷 포함, 전기 개별 계량",
           "date": "2024-05-06",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "House for rent (Pavia)",
@@ -3877,7 +3886,8 @@
           "terms": "선불 1개월 + 보증금 1개월",
           "date": "2025-07-05",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "House for rent (Lumina, Oton)",
@@ -3889,7 +3899,8 @@
           "terms": "미표시",
           "date": "2025-08-06",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         }
       ]
     },
@@ -4147,7 +4158,8 @@
           "terms": "공과금·Wi-Fi 별도, 장기",
           "date": "2026-01-28",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": false
         },
         {
           "name": "Minguez Residences 스튜디오",
@@ -4159,7 +4171,8 @@
           "terms": "최소 6개월~1년, 광랜 무제한, 전기·수도 개별 계량",
           "date": "2025-08-27",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "새 2BR 집 (물 포함)",
@@ -4171,7 +4184,8 @@
           "terms": "선불 1 + 보증금 1, 장기만",
           "date": "2025-08-06",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "스튜디오 (가구 없음)",
@@ -4183,7 +4197,8 @@
           "terms": "선불 1 + 보증금 1, 최소 6개월",
           "date": "2025-03-03",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "1BR 집 (주방)",
@@ -4195,7 +4210,8 @@
           "terms": "미표시",
           "date": "2025-03-03",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "2BR 집",
@@ -4207,7 +4223,8 @@
           "terms": "미표시",
           "date": "2025-01-22",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "2BR 아파트 (에어컨, 경비)",
@@ -4219,7 +4236,8 @@
           "terms": "최소 1년, 보증금 2 + 선불 1",
           "date": "2024-10-14",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "1BR 집",
@@ -4231,7 +4249,8 @@
           "terms": "최소 1년, 선불 1 + 보증금 2 + 후일자 수표",
           "date": "2024-06-22",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "스튜디오 22㎡",
@@ -4243,7 +4262,8 @@
           "terms": "개인 화장실·간이주방",
           "date": "2024-06-08",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "스튜디오 (주방, 전기 개별 계량)",
@@ -4255,7 +4275,8 @@
           "terms": "선불 1 + 보증금 1",
           "date": "2024-06-08",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         }
       ]
     },
@@ -9459,6 +9480,78 @@
           "date": "2026-12-16",
           "src": "muaban-dn-apt",
           "check": "page"
+        },
+        {
+          "name": "Hòa Nam 8 신축 căn hộ 30m²",
+          "area": "Liên Chiểu",
+          "type": "studio",
+          "monthly": 4890000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-lien-chieu-da-nang/can-ho-moi-danh-cho-ban-hoa-nam-8-lien-chieu-id71417166",
+          "terms": "조건 미기재",
+          "date": "2026-12-04",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "대학가 근처 풀옵션 căn hộ 45m²",
+          "area": "Thanh Khê",
+          "type": "studio",
+          "monthly": 6000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-thanh-khe-da-nang/can-ho-full-noi-that-gan-cac-truong-dai-hoc-id71446819",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "Hòa Xuân 코너 풀옵션 căn hộ 40m²",
+          "area": "Cẩm Lệ",
+          "type": "studio",
+          "monthly": 6000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-quan-cam-le-da-nang/cc-cho-thue-can-ho-full-noi-that-xin-can-goc-o-ket-hop-kinh-doanh-id71447161",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-apt",
+          "check": "page"
+        },
+        {
+          "name": "Hòa Thọ Đông 도로변 풀옵션 방 30m² (집주인 직접)",
+          "area": "Cẩm Lệ",
+          "type": "room",
+          "monthly": 4500000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-cam-le-da-nang/phong-mat-tien-full-noi-that-chinh-chu-id71446915",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "120 Nguyễn Lương Bằng 방 12m²",
+          "area": "Liên Chiểu",
+          "type": "room",
+          "monthly": 1000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-lien-chieu-da-nang/phong-tro-120-nguyen-luong-bang-id71446821",
+          "terms": "조건 미기재",
+          "date": "2026-12-16",
+          "src": "muaban-dn-room",
+          "check": "page"
+        },
+        {
+          "name": "Nguyễn Văn Linh 방 20m²",
+          "area": "Thanh Khê",
+          "type": "room",
+          "monthly": 1900000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-thanh-khe-da-nang/con-1-phong-tai-duong-nguyen-van-linh-id71445247",
+          "terms": "조건 미기재",
+          "date": "2026-12-15",
+          "src": "muaban-dn-room",
+          "check": "page"
         }
       ]
     },
@@ -9538,14 +9631,14 @@
       "localRent": {
         "studio": {
           "low": 4500000,
-          "median": 5000000,
-          "high": 13000000,
-          "n": 3,
+          "median": 8000000,
+          "high": 13900000,
+          "n": 10,
           "currency": "VND",
-          "src": "muaban-kh-room",
+          "src": "muaban-kh-apt",
           "date": "2026-12-16",
           "check": "page",
-          "note": "phongtro123 1건(4.5tr) + muaban.net 2건(5.0·13.0tr), 표본 적음"
+          "note": "상세 페이지를 연 studio·căn hộ mini 매물(1베드룸 제외): muaban.net 9건 + phongtro123 1건. 이전 표본의 출처 불명 13tr 1건은 중복 가능성이 있어 뺌"
         },
         "room": {
           "low": 800000,
@@ -9864,6 +9957,102 @@
           "terms": "집주인 직접(chính chủ)",
           "date": "2026-12-05",
           "src": "muaban-kh-room",
+          "check": "page"
+        },
+        {
+          "name": "Vĩnh Nguyên 신축 studio 40m² (독립층)",
+          "area": "Vĩnh Nguyên",
+          "type": "studio",
+          "monthly": 13000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/cho-thue-apartment-can-ho-1-studio-moi-100-1-tang-rieng-biet-khu-trung-tam-gan-bien-thanh-pho-id71433055",
+          "terms": "조건 미기재",
+          "date": "2026-12-10",
+          "src": "muaban-kh-apt",
+          "check": "page"
+        },
+        {
+          "name": "Starcity 아파트 40m², 바다 측면 전망",
+          "area": "Lộc Thọ",
+          "type": "studio",
+          "monthly": 13900000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/cho-thue-can-ho-chung-cu-tp-nha-trang-khanh-hoa/cho-thue-can-ho-starcity-cao-cap-view-xeo-bien-13-9-trieu-id71413883",
+          "terms": "조건 미기재",
+          "date": "2026-12-03",
+          "src": "muaban-kh-apt",
+          "check": "page"
+        },
+        {
+          "name": "해변 근처 신축 căn hộ 25m²",
+          "area": "Vĩnh Hòa",
+          "type": "studio",
+          "monthly": 6000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/cho-thue-can-ho-moi-gan-bien-gia-6-trieu-thang-id71419639",
+          "terms": "조건 미기재",
+          "date": "2026-12-05",
+          "src": "muaban-kh-apt",
+          "check": "page"
+        },
+        {
+          "name": "studio 침대 2개·발코니 45m²",
+          "area": "Tân Lập",
+          "type": "studio",
+          "monthly": 8000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/cho-thue-can-ho-studio-2-giuong-sieu-dep-co-ban-cong-trung-tam-thanh-id71426156",
+          "terms": "조건 미기재",
+          "date": "2026-12-08",
+          "src": "muaban-kh-apt",
+          "check": "page"
+        },
+        {
+          "name": "Virgo 근처 중심가 studio 35m²",
+          "area": "Tân Lập",
+          "type": "studio",
+          "monthly": 9000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/can-ho-studio-trung-tam-gan-can-ho-virgo-nha-trang-id71436012",
+          "terms": "조건 미기재",
+          "date": "2026-12-11",
+          "src": "muaban-kh-apt",
+          "check": "page"
+        },
+        {
+          "name": "Bùi Thị Xuân 풀옵션 căn hộ 45m²",
+          "area": "Phước Tiến",
+          "type": "studio",
+          "monthly": 8000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/cho-thue-can-ho-bui-thi-xuan-nha-trang-full-noi-that-id71429583",
+          "terms": "조건 미기재",
+          "date": "2026-12-09",
+          "src": "muaban-kh-apt",
+          "check": "page"
+        },
+        {
+          "name": "Nguyễn Thiện Thuật 풀옵션 căn hộ 20m²",
+          "area": "Lộc Thọ",
+          "type": "studio",
+          "monthly": 7000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/cho-thue-can-ho-nguyen-thien-thuat-nha-trang-full-noi-that-id71436010",
+          "terms": "조건 미기재",
+          "date": "2026-12-11",
+          "src": "muaban-kh-apt",
+          "check": "page"
+        },
+        {
+          "name": "중심가 luxury studio 35m² 풀옵션",
+          "area": "Lộc Thọ",
+          "type": "studio",
+          "monthly": 13000000,
+          "currency": "VND",
+          "url": "https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/can-ho-studio-luxury-cho-thue-full-noi-that-tttp-nha-trang-id71433105",
+          "terms": "조건 미기재",
+          "date": "2026-12-10",
+          "src": "muaban-kh-apt",
           "check": "page"
         }
       ]

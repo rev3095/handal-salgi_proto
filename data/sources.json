@@ -2268,6 +2268,41 @@
       "type": "listing",
       "check": "page",
       "date": "2026-12-16"
+    },
+    "water-chiang-mai": {
+      "name": "กปภ. (Provincial Waterworks Authority) 수도요금",
+      "type": "official",
+      "url": "https://www.pwa.co.th/en/contents/service/customer-guide"
+    },
+    "water-pattaya-jomtien": {
+      "name": "กปภ. (PWA) 수도요금",
+      "type": "official",
+      "url": "https://www.pwa.co.th/en/contents/service/customer-guide"
+    },
+    "water-hua-hin": {
+      "name": "กปภ. (PWA) 수도요금",
+      "type": "official",
+      "url": "https://www.pwa.co.th/en/contents/service/customer-guide"
+    },
+    "water-chiang-rai": {
+      "name": "กปภ. (PWA) 수도요금",
+      "type": "official",
+      "url": "https://www.pwa.co.th/en/contents/service/customer-guide"
+    },
+    "water-udon-thani": {
+      "name": "กปภ. (PWA) 수도요금",
+      "type": "official",
+      "url": "https://www.pwa.co.th/en/contents/service/customer-guide"
+    },
+    "water-yogyakarta": {
+      "name": "PDAM Tirtamarta Yogyakarta 수도요금 (검색 요약)",
+      "type": "unofficial",
+      "url": "https://jdih.jogjakota.go.id/index.php/Pages/download_file/l6KRow70k3R3D70k3R3D"
+    },
+    "muaban-kh-apt": {
+      "name": "muaban.net 칸호아 căn hộ 임대 목록",
+      "type": "local-listing",
+      "url": "https://muaban.net/bat-dong-san/cho-thue-can-ho-khanh-hoa"
     }
   }
 }

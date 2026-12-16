@@ -434,7 +434,8 @@
           "terms": "미표시",
           "date": "2026-01-24",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": false
         },
         {
           "name": "스튜디오형 방 (2인)",
@@ -446,7 +447,8 @@
           "terms": "Wi-Fi, 개인 화장실, 전기 개별 계량, 침대",
           "date": "2026-01-24",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": false
         },
         {
           "name": "TERRY's Place 새 방",
@@ -458,7 +460,8 @@
           "terms": "물 무료, 전기 개별 계량",
           "date": "2025-06-27",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "에어컨 방 (개인 화장실)",
@@ -470,7 +473,8 @@
           "terms": "물 무료, 전기 개별 계량",
           "date": "2025-01-11",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "스튜디오 20㎡ (가구 없음)",
@@ -482,7 +486,8 @@
           "terms": "최소 1년, 선불 1 + 보증금 1, 1BR은 ₱7,000",
           "date": "2024-11-19",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "방 (2인, 화장실·주방 공용)",
@@ -494,7 +499,8 @@
           "terms": "전기 ₱15/kWh, 펌프비 ₱200",
           "date": "2024-09-20",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "스튜디오형 하숙",
@@ -506,7 +512,8 @@
           "terms": "침대·개인 욕실, 2인용",
           "date": "2024-06-22",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "에어컨 방 (개인 화장실)",
@@ -518,7 +525,8 @@
           "terms": "보증금 1개월",
           "date": "2024-05-06",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "방 (1~3인)",
@@ -530,7 +538,8 @@
           "terms": "물·인터넷 포함, 전기 개별 계량",
           "date": "2024-05-06",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "House for rent (Pavia)",
@@ -542,7 +551,8 @@
           "terms": "선불 1개월 + 보증금 1개월",
           "date": "2025-07-05",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "House for rent (Lumina, Oton)",
@@ -554,7 +564,8 @@
           "terms": "미표시",
           "date": "2025-08-06",
           "src": "phrentals-iloilo",
-          "check": "page"
+          "check": "page",
+          "stale": true
         }
       ]
     },
@@ -778,7 +789,8 @@
           "terms": "공과금·Wi-Fi 별도, 장기",
           "date": "2026-01-28",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": false
         },
         {
           "name": "Minguez Residences 스튜디오",
@@ -790,7 +802,8 @@
           "terms": "최소 6개월~1년, 광랜 무제한, 전기·수도 개별 계량",
           "date": "2025-08-27",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "새 2BR 집 (물 포함)",
@@ -802,7 +815,8 @@
           "terms": "선불 1 + 보증금 1, 장기만",
           "date": "2025-08-06",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "스튜디오 (가구 없음)",
@@ -814,7 +828,8 @@
           "terms": "선불 1 + 보증금 1, 최소 6개월",
           "date": "2025-03-03",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "1BR 집 (주방)",
@@ -826,7 +841,8 @@
           "terms": "미표시",
           "date": "2025-03-03",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "2BR 집",
@@ -838,7 +854,8 @@
           "terms": "미표시",
           "date": "2025-01-22",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "2BR 아파트 (에어컨, 경비)",
@@ -850,7 +867,8 @@
           "terms": "최소 1년, 보증금 2 + 선불 1",
           "date": "2024-10-14",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "1BR 집",
@@ -862,7 +880,8 @@
           "terms": "최소 1년, 선불 1 + 보증금 2 + 후일자 수표",
           "date": "2024-06-22",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "스튜디오 22㎡",
@@ -874,7 +893,8 @@
           "terms": "개인 화장실·간이주방",
           "date": "2024-06-08",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         },
         {
           "name": "스튜디오 (주방, 전기 개별 계량)",
@@ -886,7 +906,8 @@
           "terms": "선불 1 + 보증금 1",
           "date": "2024-06-08",
           "src": "phrentals-bacolod",
-          "check": "page"
+          "check": "page",
+          "stale": true
         }
       ]
     }

@@ -9,7 +9,7 @@
 ## 핵심 요약
 
 1. **다낭 원룸형 방(phòng trọ) 월세는 중앙값 300만동, 범위 100만~500만동**(n=33, phongtro123+muaban.net) `[열]`. **다낭 스튜디오(căn hộ mini) 중앙값 575만동**(n=12, 390만~1,200만동) `[열]`.
-2. **냐짱 방은 중앙값 230만동, 범위 80만~700만동**(n=16) `[열]`. 스튜디오 중앙값 500만동(n=3, 표본 적음). 도미토리 침대 1.2 triệu도 있다.
+2. **냐짱 방은 중앙값 230만동, 범위 80만~700만동**(n=16) `[열]`. 스튜디오 중앙값 800만동, 범위 450만~1,390만동(n=10, 10절 참고). 도미토리 침대 1.2 triệu도 있다.
 3. **집주인 전기 단가가 kWh당 4,000~4,500동**이다(매물 4건). 2026-11-01 EVN 가정용 최고 단가는 3,844동이고, 정부는 판매가보다 비싸게 받는 집주인에게 벌금 2,000만~3,000만동을 매긴다(시행령 133/2026) `[요약]`.
 4. 계약 관행: **보증금 1개월 또는 200만동, 매달 지불, 월 단위 계약 가능**(냐짱 2건 명시). 수도 1인 10만~15만동/월, 관리비 10만~20만동/월.
 5. **외국인을 받지 않는 집도 있다**(다낭 탄케 매물에 "외국인 손님 안 받음" 명시). 연락은 거의 전부 Zalo·전화(베트남어)다.
@@ -159,6 +159,12 @@
 | [Hòa Xuân studio 35m²](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-quan-ngu-hanh-son-da-nang/cho-thue-can-ho-studio-khu-vuc-hoa-xuan-ngu-hanh-son-id71447506) | Ngũ Hành Sơn | studio | 7,000,000 | 2026-12-16 | 조건 미기재 |
 | [Mỹ An·An Thượng studio 35m²](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-quan-ngu-hanh-son-da-nang/can-ho-studio-hien-dai-tai-my-an-an-thuong-id71419393) | Ngũ Hành Sơn | studio | 8,000,000 | 2026-12-16 | 조건 미기재 |
 | [Thanh Khê 해변 전망 căn hộ 40m², 주방 분리](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-quan-thanh-khe-da-nang/trong-can-ho-mat-tien-view-bien-tt-thanh-khe-tach-bep-rieng-biet-id71437171) | Thanh Khê | studio | 5,000,000 | 2026-12-16 | 조건 미기재 |
+| [Hòa Nam 8 신축 căn hộ 30m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-lien-chieu-da-nang/can-ho-moi-danh-cho-ban-hoa-nam-8-lien-chieu-id71417166) | Liên Chiểu | studio | 4,890,000 | 2026-12-04 | 조건 미기재 |
+| [대학가 근처 풀옵션 căn hộ 45m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-thanh-khe-da-nang/can-ho-full-noi-that-gan-cac-truong-dai-hoc-id71446819) | Thanh Khê | studio | 6,000,000 | 2026-12-16 | 조건 미기재 |
+| [Hòa Xuân 코너 풀옵션 căn hộ 40m²](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-quan-cam-le-da-nang/cc-cho-thue-can-ho-full-noi-that-xin-can-goc-o-ket-hop-kinh-doanh-id71447161) | Cẩm Lệ | studio | 6,000,000 | 2026-12-16 | 조건 미기재 |
+| [Hòa Thọ Đông 도로변 풀옵션 방 30m² (집주인 직접)](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-cam-le-da-nang/phong-mat-tien-full-noi-that-chinh-chu-id71446915) | Cẩm Lệ | room | 4,500,000 | 2026-12-16 | 조건 미기재 |
+| [120 Nguyễn Lương Bằng 방 12m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-lien-chieu-da-nang/phong-tro-120-nguyen-luong-bang-id71446821) | Liên Chiểu | room | 1,000,000 | 2026-12-16 | 조건 미기재 |
+| [Nguyễn Văn Linh 방 20m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-quan-thanh-khe-da-nang/con-1-phong-tai-duong-nguyen-van-linh-id71445247) | Thanh Khê | room | 1,900,000 | 2026-12-15 | 조건 미기재 |
 
 **냐짱 (16건)**
 
@@ -180,6 +186,14 @@
 | [Hoàng Hoa Thám 호텔 방 32m²(일·월 단위)](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-tp-nha-trang-khanh-hoa/cho-thue-phong-khach-san-theo-ngay-thang-hoang-hoa-tham-id71447730) | Lộc Thọ | room | 2,800,000 | 2026-12-16 | 일 단위·월 단위 임대(제목) |
 | [남냐짱 방 30m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-tp-nha-trang-khanh-hoa/cho-thue-phong-30m2-nam-nha-trang-id71424910) | Phước Long | room | 2,800,000 | 2026-12-16 | 조건 미기재 |
 | [Lê Hồng Phong 2 발코니 스튜디오 30m²](https://muaban.net/bat-dong-san/cho-thue-nha-tro-phong-tro-tp-nha-trang-khanh-hoa/chinh-chu-cho-thue-phong-studio-co-ban-cong-rieng-tai-le-hong-phong-2-id71384529) | Phước Hải | studio | 5,000,000 | 2026-12-05 | 집주인 직접(chính chủ) |
+| [Vĩnh Nguyên 신축 studio 40m² (독립층)](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/cho-thue-apartment-can-ho-1-studio-moi-100-1-tang-rieng-biet-khu-trung-tam-gan-bien-thanh-pho-id71433055) | Vĩnh Nguyên | studio | 13,000,000 | 2026-12-10 | 조건 미기재 |
+| [Starcity 아파트 40m², 바다 측면 전망](https://muaban.net/bat-dong-san/cho-thue-can-ho-chung-cu-tp-nha-trang-khanh-hoa/cho-thue-can-ho-starcity-cao-cap-view-xeo-bien-13-9-trieu-id71413883) | Lộc Thọ | studio | 13,900,000 | 2026-12-03 | 조건 미기재 |
+| [해변 근처 신축 căn hộ 25m²](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/cho-thue-can-ho-moi-gan-bien-gia-6-trieu-thang-id71419639) | Vĩnh Hòa | studio | 6,000,000 | 2026-12-05 | 조건 미기재 |
+| [studio 침대 2개·발코니 45m²](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/cho-thue-can-ho-studio-2-giuong-sieu-dep-co-ban-cong-trung-tam-thanh-id71426156) | Tân Lập | studio | 8,000,000 | 2026-12-08 | 조건 미기재 |
+| [Virgo 근처 중심가 studio 35m²](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/can-ho-studio-trung-tam-gan-can-ho-virgo-nha-trang-id71436012) | Tân Lập | studio | 9,000,000 | 2026-12-11 | 조건 미기재 |
+| [Bùi Thị Xuân 풀옵션 căn hộ 45m²](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/cho-thue-can-ho-bui-thi-xuan-nha-trang-full-noi-that-id71429583) | Phước Tiến | studio | 8,000,000 | 2026-12-09 | 조건 미기재 |
+| [Nguyễn Thiện Thuật 풀옵션 căn hộ 20m²](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/cho-thue-can-ho-nguyen-thien-thuat-nha-trang-full-noi-that-id71436010) | Lộc Thọ | studio | 7,000,000 | 2026-12-11 | 조건 미기재 |
+| [중심가 luxury studio 35m² 풀옵션](https://muaban.net/bat-dong-san/khach-san-can-ho-dich-vu-tp-nha-trang-khanh-hoa/can-ho-studio-luxury-cho-thue-full-noi-that-tttp-nha-trang-id71433105) | Lộc Thọ | studio | 13,000,000 | 2026-12-10 | 조건 미기재 |
 
 - muaban 게시일은 목록에 '오늘(Hôm nay)'로 표시된 것을 조사일(2026-12-16)로 적었다.
 - 냐짱은 최근 6개월 글이 적어 2025년 게시분도 넣었다.
@@ -196,3 +210,9 @@
 - (사이트 직접) phongtro123.com/tinh-thanh/da-nang, /tinh-thanh/khanh-hoa/thanh-pho-nha-trang
 - Viettel gói cước data tháng rẻ nhất 2026 / giá cơm bình dân Đà Nẵng 2026 / xe buýt Đà Nẵng giá vé 2026 vé tháng / xe buýt Nha Trang giá vé 2026 sân bay Cam Ranh / giá điện sinh hoạt EVN 2026 bậc 1 nhà trọ
 - (영어 보조) Da Nang monthly rental studio price Airbnb vs local 2026
+
+
+## 10. 보강 (2026-12-16)
+
+- 냐짱 studio·căn hộ mini: muaban.net 칸호아 căn hộ 목록에서 8건을 추가하고 상세 페이지에서 가격과 게시일(12/3~12/11)을 확인했다. 확인된 표본 10건(450만~1,390만동)으로 다시 계산해 **중앙값 800만동**이다. 1베드룸 3건(700만·900만·1,200만동)은 뺐다. 이전 표본의 출처 불명 1,300만동 1건은 중복일 수 있어 뺐다.
+- 다낭: 최근 2주(12/4~12/16)에 올라온 매물 6건(studio 3, 방 3)을 목록에 추가했다. 다낭 studio 통계(중앙값 575만동, n 12)는 기존 표본과 겹칠 수 있어 바꾸지 않았다.

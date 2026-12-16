@@ -432,3 +432,7 @@ Airbnb 매물 예: 일로일로 "아비다 타워 3-1026" ₱53,078, "SM 스타�
 | bacolod | 스튜디오 (주방, 전기 개별 계량) | 바콜로드 | studio | 6,000 | 선불 1 + 보증금 1 | 2024-06-08 | https://ph.rentals/properties/apartment-for-rent-6663b974572997fb840d553d |
 | iloilo | House for rent (Pavia) | Pavia, Iloilo | house | 7,000 | 선불 1개월 + 보증금 1개월 | 2025-07-05 | https://ph.rentals/properties/house-for-rent-68689e6f6fcfd243cb0e52ef |
 | iloilo | House for rent (Lumina, Oton) | Abilay Norte, Oton (시 경계 밖) | house | 15,000 | 미표시 | 2025-08-06 | https://ph.rentals/properties/house-for-rent-6892bf781092b7d7ae0025e5 |
+
+### 매물 갱신 시도 (2026-12-16)
+- 2026-06 이후 글은 0건 추가. PH.rentals 검색의 최신 글이 2026-01이고, Lamudi는 401 접근 거부, Carousell은 Cloudflare 봇 확인(우회 안 함), 검색엔진은 Airbnb만 반환했다. Facebook은 로그인이 필요해 쓰지 않았다.
+- 게시 12개월이 넘은 글(2025-12-16 이전)은 json에 stale:true로 표시했다.

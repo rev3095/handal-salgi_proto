@@ -398,3 +398,4 @@ footer { font-size: .76rem; line-height: 1.7; }
 .bw-list b { white-space: nowrap; }
 .bw-list small { font-weight: 500; color: var(--muted, #6b6b6b); }
 .bw-ch { display: flex; flex-wrap: wrap; gap: .4rem; }
+.stale-tag { color: #b54708; font-weight: 600; }

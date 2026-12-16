@@ -62,57 +62,57 @@
     "chiang-mai": {
       "country": "TH",
       "utility": "กปภ. (Provincial Waterworks Authority)",
-      "value": null,
+      "value": 86.67,
       "currency": "THB",
       "m3": 5,
-      "src": "https://en.pwa.co.th/contents/service/table-price",
+      "src": "https://www.pwa.co.th/en/contents/service/customer-guide",
       "date": "2026-12-16",
-      "check": "summary",
-      "note": "공식 표 검색 요약: 0~10m³ 10.20바트/m³(5m³ 수도료 51바트) + 계량기별 서비스료 + VAT 7%. 서비스료 미확인이라 합계 null. 공식 페이지는 '공사 중'으로 열리지 않음"
+      "check": "page",
+      "note": "PWA 전국 요금. 5m³×10.20=51바트(최저요금 50바트 이상) + 1/2인치 계량기 서비스료 30바트 = 81바트, VAT 7% 포함 86.67바트. 서비스료·최저요금은 공식 안내 페이지에서 확인, 10.20바트/m³는 요금표 검색 요약(https://en.pwa.co.th/contents/service/table-price)"
     },
     "pattaya-jomtien": {
       "country": "TH",
       "utility": "กปภ. (PWA)",
-      "value": null,
+      "value": 86.67,
       "currency": "THB",
       "m3": 5,
-      "src": "https://en.pwa.co.th/contents/service/table-price",
+      "src": "https://www.pwa.co.th/en/contents/service/customer-guide",
       "date": "2026-12-16",
-      "check": "summary",
-      "note": "치앙마이와 같은 PWA 전국 요금"
+      "check": "page",
+      "note": "PWA 전국 요금. 5m³×10.20=51바트(최저요금 50바트 이상) + 1/2인치 계량기 서비스료 30바트 = 81바트, VAT 7% 포함 86.67바트. 서비스료·최저요금은 공식 안내 페이지에서 확인, 10.20바트/m³는 요금표 검색 요약(https://en.pwa.co.th/contents/service/table-price)"
     },
     "hua-hin": {
       "country": "TH",
       "utility": "กปภ. (PWA)",
-      "value": null,
+      "value": 86.67,
       "currency": "THB",
       "m3": 5,
-      "src": "https://en.pwa.co.th/contents/service/table-price",
+      "src": "https://www.pwa.co.th/en/contents/service/customer-guide",
       "date": "2026-12-16",
-      "check": "summary",
-      "note": "치앙마이와 같은 PWA 전국 요금"
+      "check": "page",
+      "note": "PWA 전국 요금. 5m³×10.20=51바트(최저요금 50바트 이상) + 1/2인치 계량기 서비스료 30바트 = 81바트, VAT 7% 포함 86.67바트. 서비스료·최저요금은 공식 안내 페이지에서 확인, 10.20바트/m³는 요금표 검색 요약(https://en.pwa.co.th/contents/service/table-price)"
     },
     "chiang-rai": {
       "country": "TH",
       "utility": "กปภ. (PWA)",
-      "value": null,
+      "value": 86.67,
       "currency": "THB",
       "m3": 5,
-      "src": "https://en.pwa.co.th/contents/service/table-price",
+      "src": "https://www.pwa.co.th/en/contents/service/customer-guide",
       "date": "2026-12-16",
-      "check": "summary",
-      "note": "치앙마이와 같은 PWA 전국 요금"
+      "check": "page",
+      "note": "PWA 전국 요금. 5m³×10.20=51바트(최저요금 50바트 이상) + 1/2인치 계량기 서비스료 30바트 = 81바트, VAT 7% 포함 86.67바트. 서비스료·최저요금은 공식 안내 페이지에서 확인, 10.20바트/m³는 요금표 검색 요약(https://en.pwa.co.th/contents/service/table-price)"
     },
     "udon-thani": {
       "country": "TH",
       "utility": "กปภ. (PWA)",
-      "value": null,
+      "value": 86.67,
       "currency": "THB",
       "m3": 5,
-      "src": "https://en.pwa.co.th/contents/service/table-price",
+      "src": "https://www.pwa.co.th/en/contents/service/customer-guide",
       "date": "2026-12-16",
-      "check": "summary",
-      "note": "치앙마이와 같은 PWA 전국 요금"
+      "check": "page",
+      "note": "PWA 전국 요금. 5m³×10.20=51바트(최저요금 50바트 이상) + 1/2인치 계량기 서비스료 30바트 = 81바트, VAT 7% 포함 86.67바트. 서비스료·최저요금은 공식 안내 페이지에서 확인, 10.20바트/m³는 요금표 검색 요약(https://en.pwa.co.th/contents/service/table-price)"
     },
     "tokyo": {
       "country": "JP",
@@ -200,18 +200,18 @@
       "src": "https://www.detik.com/bali/berita/d-8095211/krisis-air-badung-selatan-pemkab-siapkan-desalinasi-dan-pipa-baru",
       "date": "2026-12-16",
       "check": "summary",
-      "note": "가정용 요금표 못 찾음"
+      "note": "가정용 요금표 못 찾음(2026-12-16 재검색). 탈염수 원가 약 Rp30,000/m³ 언급만 있음(요금 아님)"
     },
     "yogyakarta": {
       "country": "ID",
       "utility": "PDAM Tirtamarta Yogyakarta",
-      "value": null,
+      "value": 34200,
       "currency": "IDR",
       "m3": 5,
-      "src": "https://peraturan.bpk.go.id/Details/325587",
+      "src": "https://jdih.jogjakota.go.id/index.php/Pages/download_file/l6KRow70k3R3D70k3R3D",
       "date": "2026-12-16",
       "check": "summary",
-      "note": "최신 개정 Perwal 32/2025 존재 확인, 금액 미확인"
+      "note": "가정 A-1 0~10m³ Rp3,420/m³, 비상업 최소사용 10m³라 5m³도 10m³ 요금. 고정 관리비 별도·미확인. 2019 Perwal 93 표일 수 있어 2025 개정(Perwal 32/2025) 금액과 다를 수 있음"
     },
     "taipei": {
       "country": "TW",

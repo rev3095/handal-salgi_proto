@@ -8,7 +8,7 @@ import { fmt } from "./ui";
 
 type Rent = { low?: number | null; median: number | null; high?: number | null; n?: number | null; currency: string; date?: string; check?: string };
 type Channel = { kind: string; name: string; url: string; lang?: string; how?: string };
-type Listing = { name: string; area: string; type: string; price: number; currency?: string; date: string; url: string };
+type Listing = { name: string; area: string; type: string; price: number; currency?: string; date: string; url: string; stale?: boolean };
 type LocalListing = { name: string; area?: string; type: string; monthly: number | null; currency: string; url: string | null; terms?: string; date?: string; check?: string };
 const local = localJson as unknown as { regions: Record<string, { channels: Channel[]; localRent?: { studio?: Rent; room?: Rent }; listings?: LocalListing[] }> };
 const direct = directJson as unknown as { regions: Record<string, { searchUrl: string; listings: Listing[] }> };
@@ -74,13 +74,13 @@ export function Browse({ go }: { go: (h: string) => void }) {
         {list.map(({ r, l, cur }) => {
           const d = direct.regions[r.id];
           // 직거래 글(direct.json) + 현지 사이트·커뮤니티 매물(local.json listings), 주소가 같으면 한 번만
-          const all: Listing[] = [...(d?.listings ?? []), ...(l?.listings ?? []).filter((x) => x.monthly != null && x.url).map((x) => ({ name: x.name, area: x.area ?? "", type: x.type, price: x.monthly as number, currency: x.currency, date: x.date ?? "", url: x.url as string }))];
+          const all: Listing[] = [...(d?.listings ?? []), ...(l?.listings ?? []).filter((x) => x.monthly != null && x.url).map((x) => ({ name: x.name, area: x.area ?? "", type: x.type, price: x.monthly as number, currency: x.currency, date: x.date ?? "", url: x.url as string, stale: (x as { stale?: boolean }).stale }))];
           const seen = new Set<string>();
           const uniq = all.filter((x) => !seen.has(x.url) && !!seen.add(x.url));
           const fit = uniq
             .filter((x) => kind === "all" || (kind === "room" ? x.type === "room" : x.type !== "room"))
             .filter((x) => !maxWon || toWon(x.price, x.currency ?? cur) <= maxWon)
-            .sort((a, b) => a.price - b.price);
+            .sort((a, b) => Number(!!a.stale) - Number(!!b.stale) || a.price - b.price); // 오래된 글은 뒤로
           const top = open[r.id] ? fit : fit.slice(0, 5);
           const ch = (l?.channels ?? []).filter((x) => x.kind !== "big").slice(0, 4);
           return (
@@ -96,7 +96,7 @@ export function Browse({ go }: { go: (h: string) => void }) {
                 <ul className="bw-list">
                   {top.map((x) => (
                     <li key={x.url}>
-                      <a href={x.url} target="_blank" rel="noreferrer noopener"><span className="tag">{TYPE_KO[x.type] ?? x.type}</span> {x.name} ↗</a>
+                      <a href={x.url} target="_blank" rel="noreferrer noopener"><span className="tag">{TYPE_KO[x.type] ?? x.type}</span> {x.name} ↗{x.stale && <small className="stale-tag"> 1년 넘은 글</small>}</a>
                       <b>{fmt(x.price)} {x.currency ?? cur} <small>{won(x.price, x.currency ?? cur)}</small></b>
                     </li>
                   ))}
