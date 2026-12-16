@@ -94,7 +94,7 @@ export function Browse({ go }: { go: (h: string) => void }) {
                 room?.median != null ? `방 한 칸 ${won(room.median, cur)} (${fmt(room.median)} ${cur})` : "방 한 칸 미확인",
                 studio?.median != null ? `스튜디오 ${won(studio.median, cur)} (${fmt(studio.median)} ${cur})` : "스튜디오 미확인",
                 b ? `환전: ${b.label} 기준(기준환율 대비 ${b.vsMidPct}%)` : "환전: 기준환율 기준(현지 환전 시세 조사 중)",
-                ...(where ? [`환전할 곳: ${where}`] : []),
+                ...(where ? [`환전할 곳(장소 확인 전): ${where}`] : []),
               ],
               actions: [
                 { label: "지역 자세히", href: `#/region/${r.id}` },

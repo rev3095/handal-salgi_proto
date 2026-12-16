@@ -2,6 +2,8 @@
 import { useMemo, useState } from "react";
 import fxJson from "../data/fx-world.json";
 import { Section, fmt } from "./ui";
+import { exchange, bestRoute, countryKo, regions } from "./data";
+import { mapsSearchUrl } from "./links";
 
 interface Hist { now: number; avg1y: number; min1y: number; max1y: number; avg3y: number; monthly: [string, number][] }
 const fxw = fxJson as unknown as {
@@ -164,6 +166,40 @@ export function Fx() {
 
       <Section title="환전 계산기" sub="기준환율(매매기준율에 가까운 값)로 계산합니다.">
         <Calc />
+      </Section>
+
+      <Section title="나라별 실제 환전: 어디서 바꾸나" sub={`현지 환전소·은행이 공개한 원화 시세 기준(조사일 ${exchange.date ?? "—"}). 앱의 원화 금액은 아래 '앱 계산 기준' 경로로 환산합니다.`}>
+        <div className="fx-ex">
+          {Object.entries(exchange.countries).map(([cc, c]) => {
+            const b = bestRoute(cc);
+            return (
+              <article key={cc} className="fx-ex-card">
+                <h3>{countryKo(cc as never)}</h3>
+                <p className="fx-ex-best">{b ? <>앱 계산 기준: <b>{b.label}</b> · 기준환율 대비 <b>{b.vsMidPct}%</b></> : <>실제 환전 시세 미확인 → 기준환율로 계산</>}</p>
+                <ul>
+                  {c.routes.map((r) => (
+                    <li key={r.id}>
+                      <span>{r.label}</span>
+                      <b>{r.vsMidPct != null ? `${r.vsMidPct}%` : "미확인"}</b>
+                      {r.src && <a href={r.src} target="_blank" rel="noreferrer noopener">출처{r.check === "summary" ? "(검색 요약)" : ""} ↗</a>}
+                    </li>
+                  ))}
+                </ul>
+                {c.regionsWhere && (
+                  <details>
+                    <summary>도시별로 바꿀 곳 (장소는 출처 확인 전, 가기 전에 지도에서 확인)</summary>
+                    <ul>
+                      {Object.entries(c.regionsWhere).map(([rid, w]) => {
+                        const rg = regions.find((x) => x.id === rid);
+                        return <li key={rid}><b>{rg?.nameKo ?? rid}</b> {w} <a href={mapsSearchUrl(`${w.split(/[·,(]/)[0]} ${rg?.nameEn ?? ""}`)} target="_blank" rel="noreferrer noopener">📍 지도</a></li>;
+                      })}
+                    </ul>
+                  </details>
+                )}
+              </article>
+            );
+          })}
+        </div>
       </Section>
 
       <Section title="환전으로 손해 덜 보는 법" sub="일반적인 요령입니다. 환율 전망이나 투자 조언이 아닙니다.">
