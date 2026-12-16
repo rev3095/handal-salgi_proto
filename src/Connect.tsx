@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import connJson from "../data/connectivity.json";
 import connPhJson from "../data/connectivity-ph.json";
 import connJpJson from "../data/connectivity-jp.json";
+import connVnJson from "../data/connectivity-vn.json";
 import { fx } from "./data";
 import { Section, fmt } from "./ui";
 
@@ -18,13 +19,15 @@ const krGroups = connTh.groups.filter((g) => g.id === "kr-roaming" || g.id === "
 const connPh: Conn = { ...connPhRaw, groups: [...krGroups, ...connPhRaw.groups] };
 const connJpRaw = connJpJson as unknown as Conn & { fx: { cur: string; krwPer: number; date: string } };
 const connJp: Conn = { ...connJpRaw, groups: [...krGroups, ...connJpRaw.groups] };
+const connVn: Conn = { ...(connVnJson as unknown as Conn), groups: [...krGroups, ...(connVnJson as unknown as Conn).groups] };
 // fx.json에 엔화가 없어 일본 파일의 환율을 씀.
 const krwPerCur = (cur: string): number | undefined => fx.krwPer[cur] ?? (cur === connJpRaw.fx.cur ? connJpRaw.fx.krwPer : undefined);
-type Ctry = "TH" | "PH" | "JP";
+type Ctry = "TH" | "PH" | "JP" | "VN";
 const META: Record<Ctry, { name: string; cur: string; unit: string; sim: string; localLabel: string }> = {
   TH: { name: "태국", cur: "THB", unit: "바트", sim: "태국 관광객 SIM 30일", localLabel: "로컬(태국 통신사·월세방)" },
   PH: { name: "필리핀", cur: "PHP", unit: "페소", sim: "필리핀 현지 SIM 데이터", localLabel: "로컬(필리핀 통신사)" },
   JP: { name: "일본", cur: "JPY", unit: "엔", sim: "일본 현지 월정액", localLabel: "로컬(일본 통신사)" },
+  VN: { name: "베트남", cur: "VND", unit: "동", sim: "베트남 현지 SIM 30일 팩", localLabel: "로컬(베트남 통신사)" },
 };
 
 // 원화 환산. USD는 usd.KRW, 나머지는 krwPer 사용.
@@ -38,7 +41,7 @@ const per30 = (p: Plan) => {
   if (k == null || p.perDay) return null;
   return p.days >= 30 ? (k * 30) / p.days : null;
 };
-const sym: Record<string, string> = { KRW: "원", USD: "달러", THB: "바트", PHP: "페소", JPY: "엔" };
+const sym: Record<string, string> = { KRW: "원", USD: "달러", THB: "바트", PHP: "페소", JPY: "엔", VND: "동" };
 const priceText = (p: Plan) => (p.cur === "KRW" ? `${fmt(p.price)}원` : `${fmt(p.price, p.cur === "USD" ? 2 : 0)}${sym[p.cur] ?? p.cur}`);
 
 type Filter = "all" | "big" | "local";
@@ -46,7 +49,7 @@ type Filter = "all" | "big" | "local";
 export function Connect() {
   const [filter, setFilter] = useState<Filter>("all");
   const [ctry, setCtry] = useState<Ctry>("TH");
-  const conn = ctry === "PH" ? connPh : ctry === "JP" ? connJp : connTh;
+  const conn = ctry === "PH" ? connPh : ctry === "JP" ? connJp : ctry === "VN" ? connVn : connTh;
   const m = META[ctry];
   const all = useMemo(() => conn.groups.flatMap((g) => g.plans.map((p) => ({ g, p, k30: per30(p) }))), [conn]);
   const ranked = all.filter((x) => x.k30 != null && x.k30 > 0).sort((a, b) => a.k30! - b.k30!);
@@ -69,7 +72,7 @@ export function Connect() {
       </div>
 
       <div className="seg" role="radiogroup" aria-label="나라">
-        {(["TH", "PH", "JP"] as Ctry[]).map((c) => (
+        {(["TH", "PH", "JP", "VN"] as Ctry[]).map((c) => (
           <label key={c} className={ctry === c ? "on" : ""}>
             <input type="radio" name="netc" checked={ctry === c} onChange={() => setCtry(c)} style={{ position: "absolute", opacity: 0 }} />
             {META[c].name}

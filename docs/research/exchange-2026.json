@@ -15,7 +15,7 @@
           "src": "https://wise.com/gb/currency-exchange/cebu",
           "date": "2026-12-16",
           "check": "summary",
-          "note": "환전소 KRW 시세 공개 자료 못 찾음. BDO 고시 페이지는 403"
+          "note": "환전소 KRW 시세 공개 자료 못 찾음. BDO 고시 페이지는 403 | 2026-12-17 재검색에도 환전소 KRW 시세 공개 자료 없음. BDO 은행 매입 0.0430 PHP/원(검색 요약, 약 77일 전) 참고"
         },
         {
           "id": "b",
@@ -64,7 +64,7 @@
           "src": "https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx",
           "date": "2026-12-16",
           "check": "page",
-          "note": "KRW 현금 매입 16.70 VND/원. 금은방(tiệm vàng) 시세는 못 찾음 — 보통 은행보다 좋다고 알려졌으나 미확인"
+          "note": "KRW 현금 매입 16.70 VND/원. 금은방(tiệm vàng) 시세는 못 찾음 — 보통 은행보다 좋다고 알려졌으나 미확인 | 금은방 원화 시세: 최신 공개값 없음(topi.vn 등은 2023·2026-09 자료)"
         },
         {
           "id": "b",
@@ -98,7 +98,7 @@
     },
     "ID": {
       "midKrwPer1000": 13734.53,
-      "best": "a",
+      "best": "a2",
       "routes": [
         {
           "id": "a",
@@ -110,7 +110,7 @@
           "src": "https://www.bca.co.id/id/informasi/kurs",
           "date": "2026-12-16",
           "check": "page",
-          "note": "BCA Bank Notes KRW 매입 12,85 IDR/원(08:09 WIB). 환전소 KRW 시세 미확인. 발리는 '수수료 없음' 간판의 비공인 환전소 사기 주의"
+          "note": "BCA Bank Notes KRW 매입 12,85 IDR/원(08:09 WIB). 환전소 KRW 시세 미확인. 발리는 '수수료 없음' 간판의 비공인 환전소 사기 주의 | 환전소: Mulia Bumi Arta(욕야) 매입 13,25 IDR/원(-3.5%), Central Kuta(발리) 매입 10,00(-27.2%) — kursdollar.org 페이지, 게시일 미표시"
         },
         {
           "id": "b",
@@ -135,28 +135,52 @@
           "date": "2026-12-16",
           "check": "summary",
           "note": "카드사 측 ATM 수수료 무료·환율 우대 100% 홍보(비교 기사 요약, 공식 안내 미확인). 현지 ATM 수수료 금액 미확인"
+        },
+        {
+          "id": "a2",
+          "label": "현지 환전소 원화 직환전(욕야 Mulia Bumi Arta)",
+          "rate": 13250,
+          "vsMidPct": -3.5,
+          "fixedFee": null,
+          "where": "Mulia Bumi Arta (Yogyakarta)",
+          "src": "https://kursdollar.org/money-changer/Yogyakarta/Mulia-Bumi-Arta/",
+          "date": "2026-12-17",
+          "check": "page",
+          "note": "집계 사이트 값, 게시일 미표시"
+        },
+        {
+          "id": "a3",
+          "label": "현지 환전소 원화 직환전(발리 Central Kuta)",
+          "rate": 10000,
+          "vsMidPct": -27.2,
+          "fixedFee": null,
+          "where": "PT Central Kuta Money Exchange (Bali)",
+          "src": "https://kursdollar.org/money-changer/Bali/Central-Kuta-Money-Exchange/",
+          "date": "2026-12-17",
+          "check": "page",
+          "note": "발리는 원화가 매우 불리 — 은행(BCA) 또는 USD 경유 권장. 집계 사이트 값, 게시일 미표시"
         }
       ],
       "regionsWhere": {
         "bali-canggu": "Canggu Jl. Batu Bolong 일대 공인 환전소(PT Central Kuta 지점)",
-        "yogyakarta": "Jl. Malioboro 일대 공인 환전소·BCA 지점"
+        "yogyakarta": "Mulia Bumi Arta 환전소·BCA 지점"
       }
     },
     "MY": {
       "midKrwPer1000": 3.116,
-      "best": null,
+      "best": "a",
       "routes": [
         {
           "id": "a",
           "label": "현지 환전소 원화 직환전",
-          "rate": null,
-          "vsMidPct": null,
+          "rate": 3.06,
+          "vsMidPct": -1.8,
           "fixedFee": null,
-          "where": "KL Mid Valley Megamall·Pavilion 환전소, Jalan Masjid India 환전소",
-          "src": null,
+          "where": "klremit Lot 10 (Bukit Bintang, KL)",
+          "src": "https://www.exchangerate.my/klremit/lot10-bukit-bintang",
           "date": "2026-12-16",
-          "check": "summary",
-          "note": "환전소·Maybank KRW 현금 매입률 공개 자료 못 찾음"
+          "check": "page",
+          "note": "We Buy 1,000원=RM3.06(2026-12-16 15:45). 검색 요약: Max Money·My Money Master(Mid Valley) 3.055~3.065(2026-10, 오래됨)"
         },
         {
           "id": "b",
@@ -184,7 +208,7 @@
         }
       ],
       "regionsWhere": {
-        "kuala-lumpur": "Mid Valley Megamall·Pavilion KL 환전소, Jalan Masjid India 환전소 거리",
+        "kuala-lumpur": "klremit Lot 10 (Bukit Bintang)·Max Money/My Money Master (Mid Valley Megamall)",
         "penang": "Georgetown Lebuh Chulia·Komtar 주변 환전소"
       }
     },
@@ -208,14 +232,19 @@
         {
           "id": "b",
           "label": "한국에서 USD로 바꾼 뒤 현지 USD 현찰 환전",
-          "rate": null,
-          "vsMidPct": null,
+          "rate": 24.07,
+          "vsMidPct": -2.5,
           "fixedFee": null,
           "where": "臺灣銀行 각 지점(USD 현찰 매입)",
-          "src": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
+          "src": [
+            "https://rate.bot.com.tw/xrt?Lang=zh-TW",
+            "https://www.kebhana.com/cms/rate/index.do?contentUrl=/cms/rate/wpfxd651_01i.do"
+          ],
           "date": "2026-12-16",
           "check": "page",
-          "note": "현지 구간만: USD 현금매입 32.70 vs 중간값 33.10 → 약 -1.2%. 국내 은행 USD 매도 스프레드는 미조사라 전체 rate는 null. 국내 우대 90% 기준이면 a보다 유리할 가능성이 큼(추정)"
+          "note": "현지 구간만: USD 현금매입 32.70 vs 중간값 33.10 → 약 -1.2%. 국내 은행 USD 매도 스프레드는 미조사라 전체 rate는 null. 국내 우대 90% 기준이면 a보다 유리할 가능성이 큼(추정) | 국내 하나은행 USD 현찰 살 때 1,379.83(기준 1,356.10, 스프레드 1.75%, 2026-12-16 21:05 고시). rate는 우대 90% 가정, 우대 없으면 rateNoPreference.",
+          "rateNoPreference": 23.7,
+          "vsMidPctNoPreference": -4
         },
         {
           "id": "c",
@@ -228,6 +257,18 @@
           "date": "2026-12-16",
           "check": "page",
           "note": "트래블월렛 공식: 달러·엔·유로만 환전 수수료 0% 명시, TWD 스프레드와 현지 ATM 수수료는 미확인"
+        },
+        {
+          "id": "e",
+          "label": "국내 은행에서 TWD 현찰 직접 환전",
+          "rate": 21.58,
+          "vsMidPct": -12.6,
+          "fixedFee": null,
+          "where": "하나은행 지점·앱 환전 후 출국",
+          "src": "https://www.kebhana.com/cms/rate/index.do?contentUrl=/cms/rate/wpfxd651_01i.do",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "하나은행 현찰 살 때 46.34 (우대 미적용, 앱 우대 시 개선)"
         }
       ],
       "regionsWhere": {
@@ -255,14 +296,19 @@
         {
           "id": "b",
           "label": "한국에서 USD로 바꾼 뒤 현지 USD 환전",
-          "rate": null,
-          "vsMidPct": null,
+          "rate": 24.95,
+          "vsMidPct": -1.5,
           "fixedFee": null,
           "where": "SuperRich Rajdamri 1",
-          "src": "https://www.superrichthailand.com/#!/en/exchange",
+          "src": [
+            "https://www.superrichthailand.com/#!/en/exchange",
+            "https://www.kebhana.com/cms/rate/index.do?contentUrl=/cms/rate/wpfxd651_01i.do"
+          ],
           "date": "2026-12-16",
           "check": "page",
-          "note": "현지 구간: USD 100권 매입 33.90 vs 중간값 약 33.95 → 약 -0.1%. 국내 USD 매도 스프레드가 추가되므로 a보다 불리"
+          "note": "현지 구간: USD 100권 매입 33.90 vs 중간값 약 33.95 → 약 -0.1%. 국내 USD 매도 스프레드가 추가되므로 a보다 불리 | 국내 하나은행 USD 현찰 살 때 1,379.83(기준 1,356.10, 스프레드 1.75%, 2026-12-16 21:05 고시). rate는 우대 90% 가정, 우대 없으면 rateNoPreference.",
+          "rateNoPreference": 24.57,
+          "vsMidPctNoPreference": -3
         },
         {
           "id": "c",
@@ -275,11 +321,23 @@
           "date": "2026-12-16",
           "check": "page",
           "note": "THB 환전 스프레드 미확인. 태국 ATM 외국카드 1회 수수료(흔히 220바트로 알려짐)는 이번에 출처 미확인이라 null"
+        },
+        {
+          "id": "e",
+          "label": "국내 은행에서 THB 현찰 직접 환전",
+          "rate": 23.88,
+          "vsMidPct": -5.7,
+          "fixedFee": null,
+          "where": "하나은행 지점·앱 환전 후 출국",
+          "src": "https://www.kebhana.com/cms/rate/index.do?contentUrl=/cms/rate/wpfxd651_01i.do",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "하나은행 현찰 살 때 41.88 (우대 미적용, 앱 우대 시 개선)"
         }
       ],
       "regionsWhere": {
         "chiang-mai": "Tha Phae Gate·Nimman 일대 사설 환전소 (SuperRich 지점 여부 미확인, 출국 전 방콕 Rajdamri에서 바꾸는 편이 확실)",
-        "pattaya-jomtien": "파타야 시내 사설 환전소 (지점명 미확인)",
+        "pattaya-jomtien": "SuperRich Partner Terminal 21 Pattaya 또는 SuperRich Thailand Central Pattaya (주소 미확인)",
         "hua-hin": "후아힌 시내 사설 환전소 (지점명 미확인)",
         "chiang-rai": "치앙라이 시내 은행·환전소 (지점명 미확인)",
         "udon-thani": "우돈타니 시내 은행·환전소 (지점명 미확인)"
@@ -305,14 +363,19 @@
         {
           "id": "b",
           "label": "한국에서 USD로 바꾼 뒤 현지 USD 환전",
-          "rate": null,
-          "vsMidPct": null,
+          "rate": 116.2,
+          "vsMidPct": -3.8,
           "fixedFee": null,
           "where": "World Currency Shop",
-          "src": "https://www.tokyo-card.co.jp/wcs/rate.php",
+          "src": [
+            "https://www.tokyo-card.co.jp/wcs/rate.php",
+            "https://www.kebhana.com/cms/rate/index.do?contentUrl=/cms/rate/wpfxd651_01i.do"
+          ],
           "date": "2026-12-16",
           "check": "page",
-          "note": "현지 구간: USD 매입 157.85 vs 중간 160.41 → 약 -1.6%. 엔화는 한국에서 바로 바꾸는 편이 일반적으로 유리, 국내 스프레드 미조사"
+          "note": "현지 구간: USD 매입 157.85 vs 중간 160.41 → 약 -1.6%. 엔화는 한국에서 바로 바꾸는 편이 일반적으로 유리, 국내 스프레드 미조사 | 국내 하나은행 USD 현찰 살 때 1,379.83(기준 1,356.10, 스프레드 1.75%, 2026-12-16 21:05 고시). rate는 우대 90% 가정, 우대 없으면 rateNoPreference.",
+          "rateNoPreference": 114.4,
+          "vsMidPctNoPreference": -5.3
         },
         {
           "id": "c",
@@ -325,6 +388,18 @@
           "date": "2026-12-16",
           "check": "page",
           "note": "트래블월렛 공식: 엔화 환전 수수료 0%. 실제 적용 환율은 카드사 고시라 기준환율 근사값. ATM 수수료는 공식 페이지 미확인"
+        },
+        {
+          "id": "e",
+          "label": "국내 은행에서 JPY 현찰 직접 환전",
+          "rate": 117.46,
+          "vsMidPct": -2.8,
+          "fixedFee": null,
+          "where": "하나은행 지점·앱 환전 후 출국",
+          "src": "https://www.kebhana.com/cms/rate/index.do?contentUrl=/cms/rate/wpfxd651_01i.do",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "하나은행 현찰 살 때 851.35/100엔 (우대 미적용, 앱 우대 시 개선)"
         }
       ],
       "regionsWhere": {

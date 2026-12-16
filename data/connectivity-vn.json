@@ -1,0 +1,81 @@
+{
+  "_note": "베트남 한 달 인터넷 비용 비교(로컬 기준). 한국 로밍·알뜰폰 칸은 connectivity.json 것을 그대로 씀. 환율은 fx.json(VND). check: page=페이지 열어 확인, summary=검색 요약만. 조사일 2026-12-17.",
+  "researchedAt": "2026-12-17",
+  "country": "VN",
+  "days": 30,
+  "groups": [
+    {
+      "id": "vn-local",
+      "kind": "local",
+      "title": "베트남 현지 통신사(로컬)",
+      "sub": "공항·대리점에서 여권으로 선불 SIM을 사고, 문자(191로 전송)로 30일 데이터 팩을 켭니다. 아래는 비엣텔 월 데이터 팩 값입니다(SIM 값 별도).",
+      "plans": [
+        {
+          "brand": "Viettel",
+          "name": "ST120K (하루 2GB)",
+          "price": 120000,
+          "cur": "VND",
+          "days": 30,
+          "data": "하루 2GB(30일 60GB)",
+          "after": "미확인",
+          "src": "https://viettelstore.vn/tin-tuc/cac-goi-cuoc-4g-viettel-thang",
+          "check": "page",
+          "date": "2026-12-17",
+          "note": "판매점(ViettelStore) 글 기준. 'ST120K'를 191로 문자 보내 가입"
+        },
+        {
+          "brand": "Viettel",
+          "name": "MXH120 (하루 1GB + SNS 무료)",
+          "price": 120000,
+          "cur": "VND",
+          "days": 30,
+          "data": "하루 1GB + 페이스북·유튜브·틱톡 무료",
+          "after": "미확인",
+          "src": "https://viettelstore.vn/tin-tuc/cac-goi-cuoc-4g-viettel-thang",
+          "check": "page",
+          "date": "2026-12-17",
+          "note": "국내 통화·문자 일부 포함. 가입 문자 번호는 자료마다 다름(191/290)"
+        }
+      ]
+    },
+    {
+      "id": "global-esim",
+      "kind": "big",
+      "title": "해외 eSIM 브랜드",
+      "sub": "출국 전에 사서 QR로 설치. 데이터만 되고 베트남 번호는 없습니다.",
+      "plans": [
+        {
+          "brand": "Ubigi",
+          "name": "베트남 무제한 30일",
+          "price": 54.9,
+          "cur": "USD",
+          "days": 30,
+          "data": "무제한",
+          "after": "공정사용 기준 미공개",
+          "src": "https://cellulardata.ubigi.com/rates-and-coverage/vietnam-data-plans/vietnam-unlimited-30-days/",
+          "check": "summary",
+          "date": "2026-12-17",
+          "note": "할인가일 수 있음(15% 할인 중이라는 요약)"
+        },
+        {
+          "brand": "Holafly",
+          "name": "베트남 무제한 30일",
+          "price": 74.8,
+          "cur": "USD",
+          "days": 30,
+          "data": "무제한(공정사용)",
+          "after": "미확인",
+          "src": "https://esim.holafly.com/data-plans/top-best-esims-vietnam",
+          "check": "summary",
+          "date": "2026-12-17",
+          "note": "자료마다 74.8~76.5달러"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    "베트남은 현지 SIM이 압도적으로 쌉니다. 비엣텔 30일 팩 120,000동(약 6천 원)이면 하루 2GB입니다.",
+    "공항 판매 관광객 SIM은 시내보다 비쌀 수 있습니다(가격 미확인). 여권 등록이 필요합니다.",
+    "Airalo 베트남 전용 30일 무제한 가격은 찾지 못했습니다(10일 무제한 약 35달러만 확인, 요약)."
+  ]
+}

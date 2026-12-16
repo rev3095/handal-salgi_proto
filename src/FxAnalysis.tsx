@@ -23,16 +23,24 @@ export function routesFor(cc: string): ExRouteRow[] {
   const out: ExRouteRow[] = [];
   if (b) out.push({ id: "bank", label: "국내 은행 현찰 환전(우대 없음)", vs: (b.mid / b.cashBuy - 1) * 100, how: `현찰 스프레드 ${b.spreadPct}%. 은행 앱 우대를 받으면 그만큼 줄어듦(우대율 미확인)`, src: bank.src });
   const lu = localUsd[cc];
-  out.push({
+  const exB = exchange.countries[cc]?.routes.find((r) => r.id === "b" && r.vsMidPct != null);
+  out.push(lu ? {
     id: "usd",
     label: "달러로 바꿔 가서 현지에서 환전(이중환전)",
-    vs: lu ? ((usd.mid / usd.cashBuy) * (1 + lu.vsMidPct / 100) - 1) * 100 : null,
-    how: lu ? `국내 달러 현찰 ${usd.spreadPct}% + 현지 달러 매입 ${lu.vsMidPct}%` : "현지 환전소 달러 매입 시세 미확인",
-    src: lu?.src,
+    vs: ((usd.mid / usd.cashBuy) * (1 + lu.vsMidPct / 100) - 1) * 100,
+    how: `국내 달러 현찰 ${usd.spreadPct}%(우대 없음) + 현지 달러 매입 ${lu.vsMidPct}%`,
+    src: lu.src,
+  } : {
+    id: "usd",
+    label: "달러로 바꿔 가서 현지에서 환전(이중환전)",
+    vs: exB?.vsMidPct ?? null,
+    how: exB ? `국내 달러 환전 우대 90% 가정 · ${exB.where ?? ""}` : "현지 환전소 달러 매입 시세 미확인",
+    src: exB?.src,
+    summary: exB?.check === "summary",
   });
   const zero = fa.travelCard.zeroFeeCur.includes(cur);
   out.push({ id: "card", label: "트래블 카드 충전 후 현지 ATM·결제", vs: zero ? 0 : null, how: zero ? "충전 수수료 0%(공식). 현지 ATM이 따로 받는 수수료는 미확인" : "이 통화 충전 수수료 공식 자료 미확인", src: fa.travelCard.src });
-  const a = exchange.countries[cc]?.routes.find((r) => r.id === "a");
+  const a = exchange.countries[cc]?.routes.filter((r) => /^a/.test(r.id) && r.vsMidPct != null).sort((x, y) => y.vsMidPct! - x.vsMidPct!)[0];
   out.push({ id: "local", label: "원화 현금 들고 가서 현지 환전", vs: a?.vsMidPct ?? null, how: a?.vsMidPct != null ? (a.where ?? "") : "현지 원화 매입 시세 공개 자료 없음", src: a?.src, summary: a?.check === "summary" });
   return out;
 }

@@ -129,7 +129,7 @@ sewa bilik deposit 2+1 bulan · Pas My50 RapidKL harga sebulan 2026 · tarif ele
 ## 매물 목록 (로컬, 2026-12-16 수집)
 출처는 로컬 임대 사이트만입니다(태국 RentHub, 말레이시아 Mudah). 태국 날짜는 RentHub 매물 갱신일, 말레이시아 날짜는 목록의 '등록 N일 전'을 날짜로 바꾼 값입니다. 모든 항목은 상세 페이지를 열어 확인했습니다. "광고 본문에 없음"은 페이지를 열었지만 보증금·최소 기간이 적혀 있지 않았다는 뜻입니다.
 
-### 쿠알라룸푸르 (18건, 250–850 MYR)
+### 쿠알라룸푸르 (21건, 250–5,050 MYR)
 | 이름 | 지역 | 유형 | 월세 | 조건 | 갱신·게시일 | 주소 |
 |---|---|---|---|---|---|---|
 | Bilik Nuri Court Apartment dkt LRT Cempaka | Pandan Indah | room | 250 MYR | 보증금 RM100(행사가 RM50) | 2026-12-16 | https://www.mudah.my/bilik-nuri-court-apartment-dkt-lrt-cempaka-44449783.htm |
@@ -150,6 +150,9 @@ sewa bilik deposit 2+1 bulan · Pas My50 RapidKL harga sebulan 2026 · tarif ele
 | Cheras Near Mrt Bandar Tun Hussein Onn Netizen Cheras Junior Book Now | Cheras | room | 750 MYR | 보증금·최소 기간은 광고 본문에 없음(상세 페이지 확인) | 2026-12-16 | https://www.mudah.my/cheras-near-mrt-bandar-tun-hussein-onn-netizen-cheras-junior-book-now-116546997.htm |
 | Medium Room @ M ASTRA Setapak 2 mins walk to Bus stop to LRT | Setapak | room | 800 MYR | 공과금 포함(에어컨 전기 별도). 보증금·최소 기간은 광고 본문에 없음(상세 페이지 확인) | 2026-12-16 | https://www.mudah.my/medium-room-m-astra-setapak-2-mins-walk-to-bus-stop-to-lrt-115228435.htm |
 | Master Room for Rent @ LaVista Condo, Puchong Jaya (Immediate Move-In) | Puchong | room | 850 MYR | 보증금 1개월, 공과금·와이파이 포함 | 2026-12-16 | https://www.mudah.my/master-room-for-rent-lavista-condo-puchong-jaya-immediate-move-in-116546441.htm |
+| a private studio room for long and short term rental, free car park | Taman Desa | studio | 1,300 MYR | 단기·장기 모두 가능, 보증금 없음. 최소 기간 숫자는 미표기 | 2026-12-03 | https://www.mudah.my/a-private-studio-room-for-long-and-short-term-rental-free-car-park-116407136.htm |
+| Short-Term Monthly Rent [No Contract] 2Beds 2Baths Full-furnished | Ampang Hilir (Reizz Residence) | condo | 3,900 MYR | 월 단위, 계약서 없음. 주 1회 청소 포함 | 미확인 | https://www.mudah.my/short-term-monthly-rent-no-contract-2beds-2baths-full-furnished-ready-to-move-in-116007647.htm |
+| Legasi Kampong Bharu – Can Be Rent for 1 Month Only | Kampung Baru | condo | 5,050 MYR | 최소 1개월, 보증금 RM500, 전기·수도 세입자 부담 | 2026-12-10 | https://www.mudah.my/legasi-kampong-bharu-can-be-rent-for-1-month-only-114045130.htm |
 
 ### 페낭(섬) (34건, 270–800 MYR)
 | 이름 | 지역 | 유형 | 월세 | 조건 | 갱신·게시일 | 주소 |

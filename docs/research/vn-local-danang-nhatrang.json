@@ -341,7 +341,49 @@
             "how": "Zalo 0775582126, 세탁기·냉장고·엘리베이터",
             "src": "phongtro123-danang"
           }
-        ]
+        ],
+        "studio": {
+          "total": 11015000,
+          "currency": "VND",
+          "items": [
+            {
+              "label": "studio 월세(다낭 studio 중앙값)",
+              "value": 5750000,
+              "src": "muaban-dn-apt"
+            },
+            {
+              "label": "전기 150kWh×4,500동(사용량 추정)",
+              "value": 675000,
+              "src": "pt123-mykhe-410"
+            },
+            {
+              "label": "수도",
+              "value": 100000,
+              "src": "pt123-mykhe-410"
+            },
+            {
+              "label": "관리비",
+              "value": 100000,
+              "src": "pt123-mykhe-410"
+            },
+            {
+              "label": "식비(한 끼 4만동×90끼)",
+              "value": 3600000,
+              "src": "nomado-danang-food"
+            },
+            {
+              "label": "Viettel 데이터 SD90",
+              "value": 90000,
+              "src": "viettelstore-data"
+            },
+            {
+              "label": "버스 정기권",
+              "value": 700000,
+              "src": "plo-danang-bus"
+            }
+          ],
+          "note": "studio 중앙값 기준. 전기·수도·관리비는 가성비형과 같은 가정"
+        }
       },
       "listings": [
         {
@@ -867,7 +909,44 @@
             "how": "Zalo·카카오톡·WhatsApp, 보증금 1개월, 계약 유연",
             "src": "pt123-xommoi"
           }
-        ]
+        ],
+        "studio": {
+          "total": 12290000,
+          "currency": "VND",
+          "items": [
+            {
+              "label": "studio 월세(냐짱 studio 중앙값)",
+              "value": 8000000,
+              "src": "muaban-kh-apt"
+            },
+            {
+              "label": "전기 150kWh×4,000동(사용량 추정)",
+              "value": 600000,
+              "src": "tuoitre-electricity-fine"
+            },
+            {
+              "label": "수도",
+              "value": null,
+              "src": "muaban-kh-apt"
+            },
+            {
+              "label": "식비(한 끼 4만동×90끼)",
+              "value": 3600000,
+              "src": "vntourism-nt-cost"
+            },
+            {
+              "label": "Viettel 데이터 SD90",
+              "value": 90000,
+              "src": "viettelstore-data"
+            },
+            {
+              "label": "시내 교통",
+              "value": null,
+              "src": "vinpearl-nt-bus"
+            }
+          ],
+          "note": "studio 중앙값 기준. 수도·교통비 미확인, 전기는 집주인 요율 4,000동 가정"
+        }
       },
       "listings": [
         {
