@@ -2,7 +2,7 @@
 // 시드 데이터(data/*.json)를 갱신하면 금액이 달라져 일부가 깨질 수 있습니다.
 // 그때는 바뀐 이유를 확인한 뒤 기대값을 고치세요.
 import { describe, expect, it } from "vitest";
-import { countries, countryCodes, curKo, curOf, countryKo, fx, regions, toManwon, type VisaTier } from "./data";
+import { countries, countryCodes, curKo, curOf, countryKo, fx, regions, toManwon, type VisaTier , krwPerEff } from "./data";
 // 환율은 매주 자동 갱신되므로 금액 기대값은 고정 숫자 대신 fx.json 값으로 계산한다
 const PHP = fx.krwPer.PHP, THB = fx.krwPer.THB;
 /** 2026-11 환율 기준 금액(만원)에서 ±12% 안인지 */
@@ -140,8 +140,10 @@ describe("나라 설정(data/countries.json)", () => {
     for (const r of regions) expect(countries[r.country]).toBeTruthy();
     expect([curOf("TH"), curKo("TH"), countryKo("TH")]).toEqual(["THB", "바트", "태국"]);
     expect([curOf("PH"), curKo("PH"), countryKo("PH")]).toEqual(["PHP", "페소", "필리핀"]);
-    expect(toManwon(10000, "TH")).toBeCloseTo(THB, 6);
-    expect(toManwon(10000, "PH")).toBeCloseTo(PHP, 6);
+    // 원화 환산은 현지 실제 환전 시세(있으면) 기준: 기준환율보다 같거나 비싸다
+    expect(toManwon(10000, "TH")).toBeCloseTo((10000 * krwPerEff("TH")) / 10000, 6);
+    expect(toManwon(10000, "TH")).toBeGreaterThanOrEqual(THB - 1e-9);
+    expect(toManwon(10000, "PH")).toBeGreaterThanOrEqual(PHP - 1e-9);
   });
   it("모든 지역은 자기 나라에 정의된 권역에 속하고 좌표가 있다", () => {
     for (const r of regions) {

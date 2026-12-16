@@ -406,3 +406,4 @@ footer { font-size: .76rem; line-height: 1.7; }
 .pin-price { display: inline-flex; align-items: center; justify-content: center; min-width: 84px; height: 30px; padding: 0 .6rem; border-radius: 999px; background: #fff; color: #0b2e59; font-weight: 800; font-size: .82rem; letter-spacing: -.02em; box-shadow: 0 2px 8px rgba(0,0,0,.25); border: 2px solid #0b2e59; white-space: nowrap; box-sizing: border-box; }
 .pin-price.pin-top { background: #0b2e59; color: #fff; }
 .pin-price.pin-dim { opacity: .55; }
+.costlocal { display: block; font-size: .74rem; font-weight: 600; color: var(--muted, #6b6b6b); }

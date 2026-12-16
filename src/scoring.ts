@@ -1,7 +1,7 @@
 import waterJson from "../docs/research/water-2026.json";
 // 비용 계산과 가성비·가심비 점수. 계산식 설명: docs/기획서.md, 화면의 '계산식' 탭.
 import {
-  regions, flights, gyms, entry, climate, safety, meta, toManwon, curKo, countries, fx, localRentOf, localLivingOf,
+  regions, flights, gyms, entry, climate, safety, meta, toManwon, curKo, countries, fx, localRentOf, localLivingOf, krwPerEff,
   numbeoDatum, airbnbDatum, budgetListing, listingDatum, flightDatum, ptDatum, safetyDatum, factDatum,
   type Region, type Datum, type Country, type VisaTier,
 } from "./data";
@@ -171,7 +171,8 @@ function computeOne(r: Region, p: Prefs): Omit<RegionResult, "gaseongbi" | "fina
     const lr = localRentOf(r.id);
     const krw = lr ? fx.krwPer[lr.currency] : undefined;
     if (lr && lr.median != null && krw) {
-      lodgeDatum = { v: Math.round((lr.median * krw) / 1000) / 10, unit: "만원/월", src: lr.src, date: lr.date, n: lr.n, note: `현지 스튜디오 월세 중앙값 ${lr.median.toLocaleString()} ${lr.currency}${lr.check === "summary" ? ", 검색 요약 기준" : ""}(공과금 별도일 수 있음)` } as Datum;
+      if (lr.n != null && lr.n < 5) warnings.push(`현지 월세 표본이 ${lr.n}건뿐이라 실제와 다를 수 있습니다.`);
+      lodgeDatum = { v: Math.round((lr.median * krwPerEff(r.country)) / 1000) / 10, unit: "만원/월", src: lr.src, date: lr.date, n: lr.n, note: `현지 스튜디오 월세 중앙값 ${lr.median.toLocaleString()} ${lr.currency}${lr.check === "summary" ? ", 검색 요약 기준" : ""}(공과금 별도일 수 있음)` } as Datum;
     } else {
       lodgeDatum = airbnbDatum(r, "median");
       warnings.push("이 지역은 현지 월세 자료가 없어 에어비앤비 중앙값을 썼습니다.");

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { countryKo, flights, type Region } from "./data";
+import { countryKo, flights, fx, curOf, krwPerEff, bestRoute, type Region } from "./data";
 import { ui } from "./copy";
 import { COST_KEYS, COST_LABEL, FACTORS, computeAll, reasons, type Prefs, type RegionResult, type CostKey } from "./scoring";
 import { Bar, Cite, ExtLink, Section, fmt, man } from "./ui";
@@ -101,7 +101,12 @@ export function CostChart({ results, budget, highlight }: { results: RegionResul
   );
 }
 
+/** 원화(만원) → 환전 전 현지 통화. 항공은 원화로 내므로 제외 */
+const localOf = (r: RegionResult, manwon: number) => Math.round((manwon * 10000) / krwPerEff(r.region.country));
 export function CostTable({ r }: { r: RegionResult }) {
+  const cur = curOf(r.region.country);
+  const localSum = r.costs.filter((c) => c.key !== "flight").reduce((a, c) => a + localOf(r, c.manwon), 0);
+  const b = bestRoute(r.region.country);
   return (
     <div className="costlist">
       {r.costs.map((c) => (
@@ -110,7 +115,10 @@ export function CostTable({ r }: { r: RegionResult }) {
             <i className={`sw c-${c.key}`} />
             {COST_LABEL[c.key]}
           </span>
-          <span className="costval">{c.missing && c.manwon === 0 ? "미확인" : man(c.manwon)}</span>
+          <span className="costval">
+            {c.missing && c.manwon === 0 ? "미확인" : man(c.manwon)}
+            {c.key !== "flight" && c.manwon > 0 && <small className="costlocal">{fmt(localOf(r, c.manwon))} {cur}</small>}
+          </span>
           <span className="costmeta">
             {c.formula}
             <br />
@@ -121,8 +129,12 @@ export function CostTable({ r }: { r: RegionResult }) {
       ))}
       <div className="costrow total">
         <span className="costname">합계</span>
-        <span className="costval">{man(r.total)}</span>
-        <span className="costmeta">{r.nights}박 기준</span>
+        <span className="costval">{man(r.total)}<small className="costlocal">현지에서 {fmt(localSum)} {cur}</small></span>
+        <span className="costmeta">
+          {r.nights}박 기준 · 원화는 환전 후 금액(1 {cur} = {krwPerEff(r.region.country).toFixed(2)}원
+          {b ? `, ${b.label} 기준 기준환율 대비 ${b.vsMidPct}%` : ", 기준환율"} · 환율 기준일 {fx.rateDateBy?.[cur] ?? fx.rateDate}).
+          현지 통화 합계는 항공을 뺀 환전 전 금액입니다.
+        </span>
       </div>
     </div>
   );
