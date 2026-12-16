@@ -68,7 +68,7 @@ export default function App() {
   else if (route === "compare") page = <Compare />;
   else if (route === "fx") page = <Fx />;
   else if (route === "guide") page = <Guide key={id ?? ""} />;
-  else if (route === "community") page = <Community />;
+  else if (route === "community") page = <Community key={id ?? ""} />;
   else if (route === "method") page = <Method prefs={prefs} />;
   else if (route === "plan") page = <Plan prefs={prefs} results={results} regionId={id && regionById(id) ? id : undefined} go={go} />;
   else if (route === "input") page = <InputForm prefs={prefs} onChange={setPrefs} onSubmit={() => go("#/result")} />;

@@ -124,7 +124,7 @@ export function Guide() {
     <div className="stack">
       <section className="card">
         <h1>계약·거래 가이드</h1>
-        <p>앱의 가격이 어떻게 나왔는지, 어떻게 연락·결제·계약하는지, 무엇을 준비할지 나라별로 정리했습니다. 문장마다 출처가 붙고, 확인 못 한 것은 '미확인'입니다.</p>
+        <p>앱의 가격이 어떻게 나왔는지, 어떻게 연락·결제·계약하는지, 무엇을 준비할지 나라별로 정리했습니다. 문장마다 출처가 붙고, 확인 못 한 것은 '미확인'입니다. 현지 사이트 바로가기와 집주인에게 보낼 현지어 문장은 <a href={`#/community/${c}`}>해외 커뮤니티</a>에 있습니다.</p>
         <div className="chips" role="group" aria-label="나라 선택">
           {GUIDE_COUNTRIES.map((x) => <button key={x} type="button" className={c === x ? "on" : ""} onClick={() => setC(x)}>{countryKo(x)}</button>)}
         </div>

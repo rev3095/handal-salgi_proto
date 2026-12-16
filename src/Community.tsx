@@ -2,7 +2,8 @@
 // 자료: docs/research/community-2026.json. 앱은 입력한 글을 저장·전송하지 않고, 번역 버튼을 누를 때만 번역 사이트로 넘긴다.
 import { useState } from "react";
 import cm from "../docs/research/community-2026.json";
-import { countryKo } from "./data";
+import localJson from "../data/local.json";
+import { countryKo, regions } from "./data";
 
 type Kr = "ok" | "check" | "blocked";
 interface Site { name: string; url: string; kind: string; read: string; contact: string; kr: Kr }
@@ -10,6 +11,17 @@ interface Cc { lang: string; gt: string; papago: string; messenger: string; keyw
 const data = cm.countries as unknown as Record<string, Cc>;
 const phrases = cm.phrases as unknown as ({ ko: string } & Record<string, string>)[];
 const CODES = Object.keys(data);
+type Ch = { kind: string; name: string; url: string | null; how?: string };
+const localRegions = (localJson as unknown as { regions: Record<string, { channels?: Ch[] }> }).regions;
+/** 나라의 지역별 현지 사이트(local.json channels 중 kind=local, 주소 있는 것) */
+export function cityLinks(cc: string): { id: string; name: string; links: Ch[] }[] {
+  return regions.filter((r) => r.country === cc).map((r) => ({
+    id: r.id,
+    name: r.nameKo,
+    links: (localRegions[r.id]?.channels ?? []).filter((c) => c.kind === "local" && !!c.url && !/naver|daum|kakao/.test(c.url!)),
+  })).filter((x) => x.links.length > 0);
+}
+const fromHash = () => { const m = location.hash.match(/^#\/community\/([A-Z]{2})/); return m && CODES.includes(m[1]) ? m[1] : null; };
 
 export const KR_LABEL: Record<Kr, string> = { ok: "한국에서 열림", check: "보안 확인 후 열림", blocked: "한국 접속 차단" };
 export const gtUrl = (tl: string, text: string, sl = "ko") => `https://translate.google.com/?sl=${sl}&tl=${encodeURIComponent(tl)}&text=${encodeURIComponent(text)}&op=translate`;
@@ -25,7 +37,7 @@ function Copy({ text }: { text: string }) {
 }
 
 export function Community() {
-  const [cc, setCc] = useState<string>(CODES.includes("TH") ? "TH" : CODES[0]);
+  const [cc, setCc] = useState<string>(fromHash() ?? (CODES.includes("TH") ? "TH" : CODES[0]));
   const [mine, setMine] = useState("");
   const c = data[cc];
   return (
@@ -61,6 +73,23 @@ export function Community() {
           ))}
         </div>
       </section>
+
+      {cityLinks(cc).length > 0 && (
+        <section className="card">
+          <h2>도시별 현지 바로가기</h2>
+          <p className="sub">조사 때 실제로 쓴 현지 사이트·게시판·매체를 도시별로 모았습니다. 링크는 그 도시 목록이나 글로 바로 갑니다.</p>
+          <div className="cm-city">
+            {cityLinks(cc).map((x) => (
+              <details key={x.id}>
+                <summary><b>{x.name}</b> · {x.links.length}곳</summary>
+                <ul>
+                  {x.links.map((l) => <li key={l.name}><a href={l.url!} target="_blank" rel="noreferrer noopener">{l.name} ↗</a>{l.how && <span className="fxa-how">{l.how}</span>}</li>)}
+                </ul>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="card">
         <h2>현지어 검색어</h2>

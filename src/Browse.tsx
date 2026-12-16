@@ -73,7 +73,7 @@ export function Browse({ go }: { go: (h: string) => void }) {
             <button key={v} type="button" className={maxWon === v ? "on" : ""} onClick={() => setMaxWon(v)}>{v ? `월 ${v}만원 이하` : "가격 전체"}</button>
           ))}
         </div>
-        <p className="hint">가격이 어떻게 나왔고 어떻게 계약하는지는 <a href="#/guide">계약 가이드</a>를 보세요. 원화는 이번 주 환율 기준 환산값입니다. <a href="#/input">조건 넣고 추천받기 →</a></p>
+        <p className="hint">가격이 어떻게 나왔고 어떻게 계약하는지는 <a href="#/guide">계약 가이드</a>, 현지 사이트에서 직접 찾고 현지어로 문의하려면 <a href={c === "all" ? "#/community" : `#/community/${c}`}>해외 커뮤니티</a>를 보세요. 원화는 이번 주 환율 기준 환산값입니다. <a href="#/input">조건 넣고 추천받기 →</a></p>
       </section>
 
       <section className="card bw-map">

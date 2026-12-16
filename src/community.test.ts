@@ -23,3 +23,14 @@ describe("해외 커뮤니티", () => {
     expect(papagoUrl("vi", "a&b")).toContain("st=a%26b");
   });
 });
+
+import { cityLinks } from "./Community";
+describe("도시별 현지 바로가기", () => {
+  it("태국·베트남은 도시별 현지 링크가 있고 한국 서비스는 없다", () => {
+    for (const cc of ["TH", "VN"]) {
+      const c = cityLinks(cc);
+      expect(c.length, cc).toBeGreaterThan(0);
+      for (const x of c) for (const l of x.links) expect(l.url).not.toMatch(/naver|daum|kakao/);
+    }
+  });
+});
