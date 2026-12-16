@@ -4,6 +4,7 @@ import fxJson from "../data/fx-world.json";
 import { Section, fmt } from "./ui";
 import { exchange, bestRoute, countryKo, regions } from "./data";
 import { mapsSearchUrl } from "./links";
+import { FxAnalysis } from "./FxAnalysis";
 
 interface Hist { now: number; avg1y: number; min1y: number; max1y: number; avg3y: number; monthly: [string, number][] }
 const fxw = fxJson as unknown as {
@@ -200,6 +201,10 @@ export function Fx() {
             );
           })}
         </div>
+      </Section>
+
+      <Section title="환전·환율 분석: 어떤 방법이 이득인가" sub="한국에서 출발할 때 환전 경로별로 실제 손에 쥐는 현지 돈과, 1년·장기 환율 흐름이 두 달 비용에 주는 차이입니다.">
+        <FxAnalysis />
       </Section>
 
       <Section title="환전으로 손해 덜 보는 법" sub="일반적인 요령입니다. 환율 전망이나 투자 조언이 아닙니다.">
