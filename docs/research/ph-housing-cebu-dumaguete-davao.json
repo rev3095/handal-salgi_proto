@@ -159,6 +159,21 @@
       "name": "LiveDavao 블로그 carinderia 가격",
       "type": "unofficial",
       "url": "https://livedavao.pages.dev/blog/cheap-food-davao-carinderia-guide"
+    },
+    "sunstar-veco-200kwh": {
+      "name": "SunStar Cebu Visayan Electric 8월 요금(200kWh 가정 기준)",
+      "type": "guide",
+      "url": "https://www.sunstar.com.ph/cebu/visayan-electric-residential-rate-climbs-for-fifth-straight-month"
+    },
+    "sunstar-davaolight-200kwh": {
+      "name": "SunStar Davao Davao Light 6월 요금(200kWh 가정 기준)",
+      "type": "guide",
+      "url": "https://www.sunstar.com.ph/davao/davao-light-hikes-june-residential-power-rates"
+    },
+    "cdn-dumaguete-budget": {
+      "name": "Cebu Daily News 두마게테 하루 저예산(2024)",
+      "type": "guide",
+      "url": "https://cebudailynews.inquirer.net/568270/activities-food-in-dumaguete-on-budget"
     }
   },
   "regions": {
@@ -291,7 +306,7 @@
               "src": "visayan-electric-oct-2026"
             }
           ],
-          "note": "전기 제외. bedspace는 최소 6개월이라 한두 달 체류에는 그대로 쓰기 어렵다. 전기 단가 ₱15.30/kWh"
+          "note": "전기 제외. bedspace는 최소 6개월이라 한두 달 체류에는 그대로 쓰기 어렵다. 전기 단가 ₱15.30/kWh. 원룸 전기 사용량 근거가 없어 전기는 null로 둔다"
         },
         "value": {
           "total": 31690,
@@ -444,7 +459,7 @@
       ],
       "budget": {
         "cheapest": {
-          "total": null,
+          "total": 8950,
           "currency": "PHP",
           "items": [
             {
@@ -463,9 +478,9 @@
               "src": "dumaguete-com-trike"
             },
             {
-              "label": "식비",
-              "value": null,
-              "src": ""
+              "label": "식비 rice meal ₱30 × 3끼 × 30(2024년 값)",
+              "value": 2700,
+              "src": "cdn-dumaguete-budget"
             },
             {
               "label": "전기·수도",
@@ -473,10 +488,10 @@
               "src": "noreco2-rates"
             }
           ],
-          "note": "식비 근거가 없어 합계를 내지 않는다. 확인된 항목만 더하면 ₱6,250. 전기 단가 ₱16.2829/kWh(세 도시 중 가장 비쌈)"
+          "note": "전기·수도 제외(원룸 사용량 근거 없음). 식비는 2024-04 기사 값이라 실제로는 더 들 수 있다. 전기 단가 ₱16.2829/kWh"
         },
         "value": {
-          "total": null,
+          "total": 21107,
           "currency": "PHP",
           "items": [
             {
@@ -495,17 +510,17 @@
               "src": "dumaguete-com-trike"
             },
             {
-              "label": "식비",
-              "value": null,
-              "src": ""
+              "label": "식비 rice meal ₱90 × 3끼 × 30(2024년 값)",
+              "value": 8100,
+              "src": "cdn-dumaguete-budget"
             },
             {
-              "label": "전기·수도·인터넷",
-              "value": null,
-              "src": "noreco2-rates"
+              "label": "전기 200kWh × ₱16.2829(전력회사 기준 가정 사용량)",
+              "value": 3257,
+              "src": "sunstar-veco-200kwh"
             }
           ],
-          "note": "확인된 항목만 더하면 ₱9,750. 최소 계약 기간은 광고에 없음"
+          "note": "수도·인터넷 제외. 200kWh는 가정 기준이라 원룸 실사용보다 많을 수 있다. 최소 계약 기간은 광고에 없음"
         },
         "picks": [
           {
@@ -688,10 +703,10 @@
               "src": "davao-light-nov-2026"
             }
           ],
-          "note": "전기 제외. 식비는 검색 요약 값이고, 2026-04 가격 인상 보도가 있다. 전기 단가 ₱13.48/kWh(세 도시 중 가장 쌈)"
+          "note": "전기·수도 제외(원룸 사용량 근거 없음). 식비는 검색 요약 값이고 2026-04 가격 인상 보도가 있다. 전기 단가 ₱13.48/kWh"
         },
         "value": {
-          "total": 28390,
+          "total": 31086,
           "currency": "PHP",
           "items": [
             {
@@ -713,9 +728,14 @@
               "label": "carinderia ₱80 × 3끼 × 30",
               "value": 7200,
               "src": "livedavao-food"
+            },
+            {
+              "label": "전기 200kWh × ₱13.48(전력회사 기준 가정 사용량)",
+              "value": 2696,
+              "src": "sunstar-davaolight-200kwh"
             }
           ],
-          "note": "전기 제외. 1년 계약이 되면 Ma-a Road 에어컨 스튜디오 ₱15,000으로 합계 ₱23,390"
+          "note": "수도 제외. 전기 200kWh는 가정 기준값. 1년 계약이 되면 Ma-a Road 에어컨 스튜디오 ₱15,000으로 합계 ₱26,086"
         },
         "picks": [
           {

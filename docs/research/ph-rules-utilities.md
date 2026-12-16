@@ -332,3 +332,52 @@
 - condominium ban short-term rentals Airbnb Cebu Davao Iloilo 2025 2026 transient BIR tax
 - "pila ang bayad sa kuryente" OR "pila inyo bayad kuryente" aircon Cebu reddit (세부아노)
 - (중지된 하위 조사가 쓴 검색: RA 9653 / NHSB rent control 2025-2026 / Visayan Electric, Davao Light, MORE Power, Negros Power, NORECO II 월별 단가 / GFiber·PLDT·Surf2Sawa prepaid / GCash GTourist 등 — 해당 출처 주소는 위 표에 있음)
+
+---
+
+## 3차: 체류 연장 수수료·eTravel 재확인 (조사일 2026-12-16)
+
+### 3차-1. 결론
+- **앱의 "1차 연장 약 3,030페소"는 2014년 수수료표 기준이다.** BI 2026년판 시민헌장(Citizen's Charter 2026 1st Edition)에는 창구 급행 P4,060(세부 사무소), 온라인 P4,060 또는 P3,030(본청 문서 안에서 두 절이 서로 다름)으로 적혀 있다.
+- 금액이 오른 이유: 헌장에 "Express Lane Fees have been updated"라는 주석이 있고, 표의 Express Fee가 P2,000이며, Documentary Stamp Tax P30이 추가됐다.
+
+### 3차-2. 기간 (공식)
+| 항목 | 값 | 출처 주소 | 확인 방법 | 자료 날짜 |
+|---|---|---|---|---|
+| 무비자 입국 | EO 408 무비자 입국 체류 30일 | https://immigration.gov.ph/wp-content/uploads/2026/09/Main-Office-2026-1st-Edition.pdf | 페이지 열어 확인(PDF 본문) | 2026-09 |
+| 첫 연장 | "may request for a visa waiver of twenty-nine (29) days, thereby completing the 59-day maximum initial stay" | 위와 같음 | 페이지 열어 확인 | 2026-09 |
+| 그 뒤 연장 | 59일 이후 1개월 또는 2개월 단위(ACR I-Card 필요), 체류 7개월째부터 별도 요금표, 최대 36개월(무비자국) | 위 + https://immigration.gov.ph/visas/visa-waiver/ | 페이지 열어 확인 | 2026-09 / 2014 |
+
+### 3차-3. 수수료 — 세부 지구 사무소 창구 (BI 2026 헌장)
+출처: https://immigration.gov.ph/wp-content/uploads/2026/10/27-CebuImmigrationDistrictOffice-CC2026-1stEdition-16Sep2026.pdf (페이지 열어 확인, 2026-09-16판)
+
+| 항목 | 값 |
+|---|---|
+| 첫 연장 29일(30일 입국 무비자 관광객) | Visa Waiver P500 + Application P1,000 + Certificate P500 + LRF P30 + Documentary Stamp Tax P30 + Express P2,000 = **P4,060.00** |
+| 59일 이후 연장, 무비자국 성인 | 1개월 **P5,580.00** / 2개월 **P6,080.00** (연장료, 신청비 300, ACR 1,000, ACR 재발급 250, Head Tax 250, 증명 500, Express 2,000, 전자 ECC 700, 인지세 30, LRF 50) |
+| ACR I-Card(관광객) | US$50(표에 P3,000으로 환산 표기) + I-Card Express P1,000. 2개월 연장 합계 줄에 **P10,080.00**으로 적힘 |
+| 정규 2개월 연장 이후 | 1개월 P3,360.00 / 2개월 P3,860.00 |
+| 체류 6개월 이후(7개월째부터) | 1개월 P4,780.00 / 2개월 P5,280.00 |
+| 주의 | PDF 표의 줄 맞춤이 깨져 있어, 미성년·14~16세 칸은 정확히 읽기 어렵다. 성인 합계(5,580/6,080)는 항목 합으로 다시 계산해 맞는 것을 확인했다. |
+
+### 3차-4. 수수료 — 본청(Main Office)·온라인 (BI 2026 헌장)
+출처: https://immigration.gov.ph/wp-content/uploads/2026/09/Main-Office-2026-1st-Edition.pdf (페이지 열어 확인, 2026-09)
+
+| 항목 | 값 | 비고 |
+|---|---|---|
+| 본청 창구 첫 연장 | "TOTAL if processed under Express Lane (1 hour and 4 minutes) PHP 4,160" / "Regular Lane (3 working days) PHP 2,160" | 같은 절의 요금표 칸이 깨져 있어 어느 행 값인지 단정 못 함 |
+| 온라인(e-Services) 첫 연장 — 6번 절 | "Fees to be paid: PHP 4060", Landbank(Link.Biz)·Maya로 결제 | |
+| 온라인(e-Services) 첫 연장 — 7번 절 | "Total Standard Fee: PHP 3030", 원본 여권·e-Services 계정 필요, 승인 결과는 등록 이메일로 | **같은 문서 안에서 6번 절과 어긋남** |
+| 온라인 대상 | "All foreign nationals admitted under Executive Order. No. 408 with less than 59 Days initial stay" | e-services.immigration.gov.ph |
+
+### 3차-5. 2014년 웹페이지(참고, 여전히 게시 중)
+- https://immigration.gov.ph/visas/visa-waiver/ (2026-12-16에 다시 열어 확인): 첫 연장 Php 3,030.00, 59일 이후 성인 4,400 / 4,900 + I-Card $50 + Php 500. "*Fees are updated as of 06 March 2014".
+- → 2026 헌장 금액(세부 P4,060, P5,580/6,080)과 **어긋난다**. 앱에는 2026 헌장 값을 쓰는 것을 권한다.
+
+### 3차-6. eTravel (2026-12-16에 다시 확인)
+| 항목 | 값 | 출처 주소 | 확인 방법 | 자료 날짜 |
+|---|---|---|---|---|
+| 대상 | "Arriving Filipino and foreign passengers; and Departing Filipino passengers" → 외국인은 입국 때만 | https://www.etravel.gov.ph/frequently-asked-questions | 페이지 열어 확인 | 날짜 미표시 |
+| 시점 | "within 72 hours (3 days) prior to your arrival" | 위와 같음 | 페이지 열어 확인 | 날짜 미표시 |
+| 요금 | "absolutely free of charge", 유료 사이트는 사기 | 위와 같음 | 페이지 열어 확인 | 날짜 미표시 |
+| 그 밖의 입국 전 신고 | eTravel 말고 별도 의무 신고는 확인 못 함(미확인) | — | 못 찾음 | — |

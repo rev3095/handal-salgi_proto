@@ -104,6 +104,11 @@
       "name": "Giraffy 유심 요금 비교",
       "type": "guide",
       "url": "https://giraffy.com/th/th/mobile/mobile-sims"
+    },
+    "midea-ac-usage": {
+      "name": "Midea 태국: 에어컨 전기료 계산 예시",
+      "type": "guide",
+      "url": "https://www.midea.com/th/news/calculate-electricity-bills-for-air-conditioners"
     }
   },
   "regions": {
@@ -245,10 +250,10 @@
               "src": "giraffy-sim"
             }
           ],
-          "note": "전기·수도 별도(전기 7–8บาท/หน่วย, 사용량 미확인). 1년 계약 기준 방"
+          "note": "전기·수도 별도(전기 7–8บาท/หน่วย, 사용량 미확인). 1년 계약 기준 방 / 선풍기 방 전기 사용량 근거 없어 전기 null"
         },
         "value": {
-          "total": 10549,
+          "total": 11301,
           "currency": "THB",
           "items": [
             {
@@ -270,9 +275,14 @@
               "label": "데이터 30일(True 20GB, 검색 요약)",
               "value": 249,
               "src": "giraffy-sim"
+            },
+            {
+              "label": "전기(에어컨 9,000BTU 하루 8시간 기준 94หน่วย×8บาท)",
+              "value": 752,
+              "src": "midea-ac-usage"
             }
           ],
-          "note": "전기·수도 별도, 보증금 별도"
+          "note": "전기·수도 별도, 보증금 별도 / 전기는 에어컨만 계산(냉장고·조명 제외), 수도 사용량 근거 없음"
         },
         "picks": [
           {
@@ -426,10 +436,10 @@
               "src": "giraffy-sim"
             }
           ],
-          "note": "전기·교통 별도(교통비 미확인). 식비는 치앙마이 기사 값"
+          "note": "전기·교통 별도(교통비 미확인). 식비는 치앙마이 기사 값 / 선풍기 방 전기 사용량 근거 없어 전기 null"
         },
         "value": {
-          "total": 7099,
+          "total": 7757,
           "currency": "THB",
           "items": [
             {
@@ -451,9 +461,14 @@
               "label": "데이터 30일(True 20GB, 검색 요약)",
               "value": 249,
               "src": "giraffy-sim"
+            },
+            {
+              "label": "전기(에어컨 9,000BTU 하루 8시간 기준 94หน่วย×7บาท)",
+              "value": 658,
+              "src": "midea-ac-usage"
             }
           ],
-          "note": "전기·교통 별도, 에어컨 여부 미확인"
+          "note": "전기·교통 별도, 에어컨 여부 미확인 / 전기는 에어컨만 계산(냉장고·조명 제외), 수도 사용량 근거 없음"
         },
         "picks": [
           {
@@ -591,10 +606,10 @@
               "src": "giraffy-sim"
             }
           ],
-          "note": "여성 전용. 남녀 공용 최저는 ณัฐธิชา 1,700+전기. 교통 미확인"
+          "note": "여성 전용. 남녀 공용 최저는 ณัฐธิชา 1,700+전기. 교통 미확인 / 선풍기 방 전기 사용량 근거 없어 전기 null"
         },
         "value": {
-          "total": 7549,
+          "total": 7912,
           "currency": "THB",
           "items": [
             {
@@ -611,9 +626,14 @@
               "label": "데이터 30일(True 20GB, 검색 요약)",
               "value": 249,
               "src": "giraffy-sim"
+            },
+            {
+              "label": "전기(에어컨 9,000BTU 하루 8시간 기준 94หน่วย×3.86บาท(공식 요금))",
+              "value": 363,
+              "src": "midea-ac-usage"
             }
           ],
-          "note": "전기·수도 공식 요금 그대로 별도, 1개월 계약 가능 여부 미확인"
+          "note": "전기·수도 공식 요금 그대로 별도, 1개월 계약 가능 여부 미확인 / 전기는 에어컨만 계산(냉장고·조명 제외), 수도 사용량 근거 없음"
         },
         "picks": [
           {

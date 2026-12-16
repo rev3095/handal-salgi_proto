@@ -1,66 +1,323 @@
 {
-  "sources": {
-    "renthub-th": { "name": "RentHub (태국어 월세방 매물 사이트)", "type": "listing", "url": "https://www.renthub.in.th/" },
-    "prachachat-lease-2568": { "name": "ประชาชาติ: 임대 계약 통제 고시 2568 정리", "type": "guide", "url": "https://www.prachachat.net/property/news-1958687" },
-    "thaipbs-verify-ocpb": { "name": "Thai PBS Verify: สคบ. 전기·수도·보증금 규정 확인", "type": "guide", "url": "https://www.thaipbs.or.th/verify/content/13497" },
-    "legardy-hotel-act": { "name": "Legardy: 콘도 일 단위 임대와 호텔법", "type": "guide", "url": "https://legardy.com/blogs/condo-daily-rental-airbnb-illegal-thailand" },
-    "bkkinsight-pattaya-raid": { "name": "The Bangkok Insight: 파타야 콘도 일 단위 임대 단속", "type": "unofficial", "url": "https://www.thebangkokinsight.com/news/politics-general/general/1470420/" },
-    "thailawonline-tm30": { "name": "ThaiLawOnline: TM30 해설", "type": "guide", "url": "https://www.thailawonline.com/th/glossary/tm30/" },
-    "posttoday-pea-2569": { "name": "Post Today: PEA 주택용 요금 개편(2026-09)", "type": "official", "url": "https://www.posttoday.com/pr-news/pr-news/748675" },
-    "naewna-ft-2570": { "name": "แนวหน้า: กกพ. 2027년 1~4월 요금", "type": "unofficial", "url": "https://www.naewna.com/n/?p=208818" },
-    "pwa-tariff": { "name": "PWA 지방수도청 요금표", "type": "official", "url": "https://www.pwa.co.th/en/contents/service/table-price" },
-    "true-tourist-sim": { "name": "True/dtac 관광객 SIM 안내", "type": "official", "url": "https://www.true.th/prepaid/sim/tourist" },
-    "thethaiger-sim": { "name": "Thaiger: 태국 SIM 비교", "type": "guide", "url": "https://thethaiger.com/guides/best-of/best-sim-card-thailand" },
-    "scb-fees-2569": { "name": "SCB 카드·전자 수수료표 2026", "type": "official", "url": "https://www.scb.co.th/content/media/personal-banking/rates-fees/others/card-and-electronics-fees/2026/card-and-electronics-fees69-01.pdf" },
-    "thaipost-visa-2569": { "name": "ไทยโพสต์: 무비자 30일 개편", "type": "unofficial", "url": "https://thaipost.net/economy-news/1061260" },
-    "fnnews-korea-90": { "name": "FN News: 한국인 90일 무비자 유지", "type": "unofficial", "url": "https://en.fnnews.com/news/202609020003459802" },
-    "thailawonline-extension": { "name": "ThaiLawOnline: 체류 연장 해설", "type": "guide", "url": "https://www.thailawonline.com/th/glossary/extension-of-stay/" }
+ "sources": {
+  "renthub-th": {
+   "name": "RentHub (태국어 월세방 매물 사이트)",
+   "type": "listing",
+   "url": "https://www.renthub.in.th/"
   },
-  "regions": {
-    "chiang-mai": {
-      "terms": { "deposit": "보증금 1개월(또는 4,000바트) + 선불 1개월이 흔함", "utilities": "전기 5~8바트/단위, 수도 20바트/단위 또는 1인당 월 100바트 정액(매물 4건)", "src": "renthub-th" },
-      "channels": [ { "kind": "local", "name": "RentHub 치앙마이 아파트·หอพัก", "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/เชียงใหม่", "lang": "th", "how": "태국어 매물 목록. 매물마다 전기·수도 단가가 적혀 있고 대부분 전화·LINE으로 연락", "src": "renthub-th" } ]
-    },
-    "udon-thani": {
-      "terms": { "deposit": "보증금 1개월 + 선불 1개월 또는 선불 없음", "utilities": "전기 7~7.5바트/단위, 수도 20~22바트/단위(매물 2건)", "src": "renthub-th" },
-      "channels": [ { "kind": "local", "name": "RentHub 우돈타니", "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/อุดรธานี", "lang": "th", "how": "태국어 매물 목록. 대부분 인터넷 무료", "src": "renthub-th" } ],
-      "tips": [ { "text": "2026-06 สคบ.가 우돈타니 아파트를 현장 점검했다(전기·수도 실비, 보증금 7일 내 반환)", "src": "thaipbs-verify-ocpb" } ]
-    },
-    "chiang-rai": {
-      "terms": { "deposit": "보증금 800~3,000바트 또는 1개월 + 선불 1개월", "utilities": "전기 5~9바트/단위, 수도 22~23바트/단위 또는 1인당 월 120~150바트(매물 5건)", "src": "renthub-th" },
-      "channels": [ { "kind": "local", "name": "RentHub 치앙라이", "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/เชียงราย", "lang": "th", "how": "태국어 매물 목록. 월 2,000~4,000바트대 방이 많음", "src": "renthub-th" } ]
-    },
-    "pattaya-jomtien": {
-      "terms": { "deposit": "보증금 1개월 + 선불 1개월이 흔함", "utilities": "전기 7바트/단위, 수도 30~40바트/단위(매물 3건). 공과금 포함 매물도 있음", "src": "renthub-th" },
-      "channels": [ { "kind": "local", "name": "RentHub 파타야", "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/พัทยา", "lang": "th", "how": "태국어 매물 목록", "src": "renthub-th" } ],
-      "tips": [ { "text": "2025-03 파타야(บางละมุง)에서 콘도 일 단위 임대가 무허가 호텔로 단속됐다. 단기 콘도는 월 계약으로 구하는 것이 안전", "src": "bkkinsight-pattaya-raid" } ]
-    }
+  "prachachat-lease-2568": {
+   "name": "ประชาชาติ: 임대 계약 통제 고시 2568 정리",
+   "type": "guide",
+   "url": "https://www.prachachat.net/property/news-1958687"
   },
-  "country": {
-    "TH": {
-      "tips": [
-        { "text": "3실 이상 임대 사업자는 보증금+선불을 3개월분 이하로만 받을 수 있고, 보증금은 계약 종료 후 7일 안에 돌려줘야 한다(สคบ. 2568 고시, 2025-09-04 시행)", "src": "prachachat-lease-2568" },
-        { "text": "3실 이상 임대 사업자는 전기·수도를 PEA·PWA 청구 단가보다 비싸게 받을 수 없다. 위반하면 징역 1년 이하 또는 벌금 20만 바트 이하, 신고는 1166", "src": "thaipbs-verify-ocpb" },
-        { "text": "콘도 개인 집주인(1~2실)은 임대 고시 대상이 아니라고 보는 출처가 많다(콘도도 3실 이상이면 포함된다는 출처와 어긋남). 보증금·전기 단가를 계약 전에 문자로 받아 둘 것", "src": "thaipbs-verify-ocpb" },
-        { "text": "30일 미만 콘도 임대(Airbnb 등)는 호텔법 위반 소지가 있다. 월 단위 이상 계약은 예외", "src": "legardy-hotel-act" },
-        { "text": "TM30 거주지 신고는 집주인 의무(24시간 이내)다. 체류 연장 때 접수증을 요구받을 수 있으니 입주할 때 신고를 요청할 것", "src": "thailawonline-tm30" },
-        { "text": "계약 전에 'ค่าไฟหน่วยละเท่าไหร่ / มิเตอร์การไฟฟ้าไหม'(전기 단가, 전력청 미터 직결 여부)를 물을 것. 건물 단가는 정부 단가의 약 1.8배", "src": "renthub-th" },
-        { "text": "관광객 SIM은 유효기간이 최대 60일이고 충전으로 연장할 수 없다. 더 오래 머물면 여권으로 일반 선불 SIM을 등록", "src": "true-tourist-sim" },
-        { "text": "한국 여권은 1981년 한-태 협정에 따라 90일 무비자가 유지된다고 한국대사관이 밝혔다(2026-09 30일 개편 목록에 한국 없음). 육로 무비자 입국은 연 2회", "src": "fnnews-korea-90" },
-        { "text": "무비자 체류 연장은 관할 출입국 사무소에서 TM.7 양식과 1,900바트로 한다(보통 30일). 오버스테이는 하루 500바트, 최대 20,000바트", "src": "thailawonline-extension" }
-      ],
-      "costs": [
-        { "label": "가정용 전기 평균 단가(2027-01~04)", "value": 3.86, "unit": "THB/kWh", "src": "naewna-ft-2570", "date": "2026-11-30", "check": "page" },
-        { "label": "PEA 주택 기본 단가(첫 200단위, 2026-09~)", "value": 3.0, "unit": "THB/kWh", "src": "posttoday-pea-2569", "date": "2026-09-01", "check": "page" },
-        { "label": "월세방 건물 전기 단가 중앙값(로컬 매물 13건, 범위 5~9)", "value": 7, "unit": "THB/kWh", "src": "renthub-th", "date": "2026-12-10", "check": "page" },
-        { "label": "PWA 주택 수도 0~10㎥", "value": 10.2, "unit": "THB/m3", "src": "pwa-tariff", "date": "2026-12-10", "check": "page" },
-        { "label": "PWA 주택 수도 최소 요금", "value": 50, "unit": "THB/month", "src": "pwa-tariff", "date": "2026-12-10", "check": "page" },
-        { "label": "관광객 SIM 30일(AIS·True)", "value": 1199, "unit": "THB", "src": "thethaiger-sim", "date": "2026-12-10", "check": "summary" },
-        { "label": "ATM 해외 VISA 카드 인출 수수료(SCB)", "value": 250, "unit": "THB/회", "src": "scb-fees-2569", "date": "2026-03-11", "check": "page" },
-        { "label": "ATM 해외 Mastercard 인출 수수료(SCB)", "value": 350, "unit": "THB/회", "src": "scb-fees-2569", "date": "2026-03-26", "check": "page" },
-        { "label": "체류 연장 수수료(TM.7)", "value": 1900, "unit": "THB", "src": "thailawonline-extension", "date": "2026-12-10", "check": "summary" },
-        { "label": "TM30 미신고 벌금 상한(일반 집주인)", "value": 2000, "unit": "THB", "src": "thailawonline-tm30", "date": "2026-12-06", "check": "page" }
-      ]
-    }
+  "thaipbs-verify-ocpb": {
+   "name": "Thai PBS Verify: สคบ. 전기·수도·보증금 규정 확인",
+   "type": "guide",
+   "url": "https://www.thaipbs.or.th/verify/content/13497"
+  },
+  "legardy-hotel-act": {
+   "name": "Legardy: 콘도 일 단위 임대와 호텔법",
+   "type": "guide",
+   "url": "https://legardy.com/blogs/condo-daily-rental-airbnb-illegal-thailand"
+  },
+  "bkkinsight-pattaya-raid": {
+   "name": "The Bangkok Insight: 파타야 콘도 일 단위 임대 단속",
+   "type": "unofficial",
+   "url": "https://www.thebangkokinsight.com/news/politics-general/general/1470420/"
+  },
+  "thailawonline-tm30": {
+   "name": "ThaiLawOnline: TM30 해설",
+   "type": "guide",
+   "url": "https://www.thailawonline.com/th/glossary/tm30/"
+  },
+  "posttoday-pea-2569": {
+   "name": "Post Today: PEA 주택용 요금 개편(2026-09)",
+   "type": "official",
+   "url": "https://www.posttoday.com/pr-news/pr-news/748675"
+  },
+  "naewna-ft-2570": {
+   "name": "แนวหน้า: กกพ. 2027년 1~4월 요금",
+   "type": "unofficial",
+   "url": "https://www.naewna.com/n/?p=208818"
+  },
+  "pwa-tariff": {
+   "name": "PWA 지방수도청 요금표",
+   "type": "official",
+   "url": "https://www.pwa.co.th/en/contents/service/table-price"
+  },
+  "true-tourist-sim": {
+   "name": "True/dtac 관광객 SIM 안내",
+   "type": "official",
+   "url": "https://www.true.th/prepaid/sim/tourist"
+  },
+  "thethaiger-sim": {
+   "name": "Thaiger: 태국 SIM 비교",
+   "type": "guide",
+   "url": "https://thethaiger.com/guides/best-of/best-sim-card-thailand"
+  },
+  "scb-fees-2569": {
+   "name": "SCB 카드·전자 수수료표 2026",
+   "type": "official",
+   "url": "https://www.scb.co.th/content/media/personal-banking/rates-fees/others/card-and-electronics-fees/2026/card-and-electronics-fees69-01.pdf"
+  },
+  "thaipost-visa-2569": {
+   "name": "ไทยโพสต์: 무비자 30일 개편",
+   "type": "unofficial",
+   "url": "https://thaipost.net/economy-news/1061260"
+  },
+  "fnnews-korea-90": {
+   "name": "FN News: 한국인 90일 무비자 유지",
+   "type": "unofficial",
+   "url": "https://en.fnnews.com/news/202609020003459802"
+  },
+  "thailawonline-extension": {
+   "name": "ThaiLawOnline: 체류 연장 해설",
+   "type": "guide",
+   "url": "https://www.thailawonline.com/th/glossary/extension-of-stay/"
   }
+ },
+ "regions": {
+  "chiang-mai": {
+   "terms": {
+    "deposit": "보증금 1개월(또는 4,000바트) + 선불 1개월이 흔함",
+    "utilities": "전기 5~8바트/단위, 수도 20바트/단위 또는 1인당 월 100바트 정액(매물 4건)",
+    "src": "renthub-th"
+   },
+   "channels": [
+    {
+     "kind": "local",
+     "name": "RentHub 치앙마이 아파트·หอพัก",
+     "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/เชียงใหม่",
+     "lang": "th",
+     "how": "태국어 매물 목록. 매물마다 전기·수도 단가가 적혀 있고 대부분 전화·LINE으로 연락",
+     "src": "renthub-th"
+    }
+   ]
+  },
+  "udon-thani": {
+   "terms": {
+    "deposit": "보증금 1개월 + 선불 1개월 또는 선불 없음",
+    "utilities": "전기 7~7.5바트/단위, 수도 20~22바트/단위(매물 2건)",
+    "src": "renthub-th"
+   },
+   "channels": [
+    {
+     "kind": "local",
+     "name": "RentHub 우돈타니",
+     "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/อุดรธานี",
+     "lang": "th",
+     "how": "태국어 매물 목록. 대부분 인터넷 무료",
+     "src": "renthub-th"
+    }
+   ],
+   "tips": [
+    {
+     "text": "2026-06 สคบ.가 우돈타니 아파트를 현장 점검했다(전기·수도 실비, 보증금 7일 내 반환)",
+     "src": "thaipbs-verify-ocpb"
+    }
+   ]
+  },
+  "chiang-rai": {
+   "terms": {
+    "deposit": "보증금 800~3,000바트 또는 1개월 + 선불 1개월",
+    "utilities": "전기 5~9바트/단위, 수도 22~23바트/단위 또는 1인당 월 120~150바트(매물 5건)",
+    "src": "renthub-th"
+   },
+   "channels": [
+    {
+     "kind": "local",
+     "name": "RentHub 치앙라이",
+     "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/เชียงราย",
+     "lang": "th",
+     "how": "태국어 매물 목록. 월 2,000~4,000바트대 방이 많음",
+     "src": "renthub-th"
+    }
+   ]
+  },
+  "pattaya-jomtien": {
+   "terms": {
+    "deposit": "보증금 1개월 + 선불 1개월이 흔함",
+    "utilities": "전기 7바트/단위, 수도 30~40바트/단위(매물 3건). 공과금 포함 매물도 있음",
+    "src": "renthub-th"
+   },
+   "channels": [
+    {
+     "kind": "local",
+     "name": "RentHub 파타야",
+     "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/พัทยา",
+     "lang": "th",
+     "how": "태국어 매물 목록",
+     "src": "renthub-th"
+    }
+   ],
+   "tips": [
+    {
+     "text": "2025-03 파타야(บางละมุง)에서 콘도 일 단위 임대가 무허가 호텔로 단속됐다. 단기 콘도는 월 계약으로 구하는 것이 안전",
+     "src": "bkkinsight-pattaya-raid"
+    }
+   ]
+  }
+ },
+ "country": {
+  "TH": {
+   "tips": [
+    {
+     "text": "3실 이상 임대 사업자는 보증금+선불을 3개월분 이하로만 받을 수 있고, 보증금은 계약 종료 후 7일 안에 돌려줘야 한다(สคบ. 2568 고시, 2025-09-04 시행)",
+     "src": "prachachat-lease-2568"
+    },
+    {
+     "text": "3실 이상 임대 사업자는 전기·수도를 PEA·PWA 청구 단가보다 비싸게 받을 수 없다. 위반하면 징역 1년 이하 또는 벌금 20만 바트 이하, 신고는 1166",
+     "src": "thaipbs-verify-ocpb"
+    },
+    {
+     "text": "콘도 개인 집주인(1~2실)은 임대 고시 대상이 아니라고 보는 출처가 많다(콘도도 3실 이상이면 포함된다는 출처와 어긋남). 보증금·전기 단가를 계약 전에 문자로 받아 둘 것",
+     "src": "thaipbs-verify-ocpb"
+    },
+    {
+     "text": "30일 미만 콘도 임대(Airbnb 등)는 호텔법 위반 소지가 있다. 월 단위 이상 계약은 예외",
+     "src": "legardy-hotel-act"
+    },
+    {
+     "text": "TM30 거주지 신고는 집주인 의무(24시간 이내)다. 체류 연장 때 접수증을 요구받을 수 있으니 입주할 때 신고를 요청할 것",
+     "src": "thailawonline-tm30"
+    },
+    {
+     "text": "계약 전에 'ค่าไฟหน่วยละเท่าไหร่ / มิเตอร์การไฟฟ้าไหม'(전기 단가, 전력청 미터 직결 여부)를 물을 것. 건물 단가는 정부 단가의 약 1.8배",
+     "src": "renthub-th"
+    },
+    {
+     "text": "관광객 SIM은 유효기간이 최대 60일이고 충전으로 연장할 수 없다. 더 오래 머물면 여권으로 일반 선불 SIM을 등록",
+     "src": "true-tourist-sim"
+    },
+    {
+     "text": "한국 여권은 1981년 한-태 협정에 따라 90일 무비자가 유지된다고 한국대사관이 밝혔다(2026-09 30일 개편 목록에 한국 없음). 육로 무비자 입국은 연 2회",
+     "src": "fnnews-korea-90"
+    },
+    {
+     "text": "무비자 체류 연장은 관할 출입국 사무소에서 TM.7 양식과 1,900바트로 한다(보통 30일). 오버스테이는 하루 500바트, 최대 20,000바트",
+     "src": "thailawonline-extension"
+    }
+   ],
+   "costs": [
+    {
+     "label": "가정용 전기 평균 단가(2027-01~04)",
+     "value": 3.86,
+     "unit": "THB/kWh",
+     "src": "naewna-ft-2570",
+     "date": "2026-11-30",
+     "check": "page"
+    },
+    {
+     "label": "PEA 주택 기본 단가(첫 200단위, 2026-09~)",
+     "value": 3.0,
+     "unit": "THB/kWh",
+     "src": "posttoday-pea-2569",
+     "date": "2026-09-01",
+     "check": "page"
+    },
+    {
+     "label": "월세방 건물 전기 단가 중앙값(로컬 매물 13건, 범위 5~9)",
+     "value": 7,
+     "unit": "THB/kWh",
+     "src": "renthub-th",
+     "date": "2026-12-10",
+     "check": "page"
+    },
+    {
+     "label": "PWA 주택 수도 0~10㎥",
+     "value": 10.2,
+     "unit": "THB/m3",
+     "src": "pwa-tariff",
+     "date": "2026-12-10",
+     "check": "page"
+    },
+    {
+     "label": "PWA 주택 수도 최소 요금",
+     "value": 50,
+     "unit": "THB/month",
+     "src": "pwa-tariff",
+     "date": "2026-12-10",
+     "check": "page"
+    },
+    {
+     "label": "관광객 SIM 30일(AIS·True)",
+     "value": 1199,
+     "unit": "THB",
+     "src": "thethaiger-sim",
+     "date": "2026-12-10",
+     "check": "summary"
+    },
+    {
+     "label": "ATM 해외 VISA 카드 인출 수수료(SCB)",
+     "value": 250,
+     "unit": "THB/회",
+     "src": "scb-fees-2569",
+     "date": "2026-03-11",
+     "check": "page"
+    },
+    {
+     "label": "ATM 해외 Mastercard 인출 수수료(SCB)",
+     "value": 350,
+     "unit": "THB/회",
+     "src": "scb-fees-2569",
+     "date": "2026-03-26",
+     "check": "page"
+    },
+    {
+     "label": "체류 연장 수수료(TM.7)",
+     "value": 1900,
+     "unit": "THB",
+     "src": "thailawonline-extension",
+     "date": "2026-12-10",
+     "check": "summary"
+    },
+    {
+     "label": "TM30 미신고 벌금 상한(일반 집주인)",
+     "value": 2000,
+     "unit": "THB",
+     "src": "thailawonline-tm30",
+     "date": "2026-12-06",
+     "check": "page"
+    }
+   ],
+   "facts": [
+    {
+     "key": "extension-allowed",
+     "value": "무비자 입국 뒤 이민국 사무소에 연장 신청 가능(심사 후 허가)",
+     "src": "https://thailand.go.th/event-detail/009-006",
+     "check": "page",
+     "date": "2026-12-16"
+    },
+    {
+     "key": "extension-fee",
+     "value": 1900,
+     "unit": "THB",
+     "src": "https://www.thailand.go.th/event-detail/001-01-057",
+     "check": "page",
+     "date": "2026-12-16"
+    },
+    {
+     "key": "extension-length-after-90",
+     "value": null,
+     "note": "미확인. 공식 출처에서 기간을 찾지 못함",
+     "check": "none",
+     "date": "2026-12-16"
+    },
+    {
+     "key": "condo-under-30-crackdown",
+     "value": "내무부가 กรมการปกครอง에 무허가 일일 임대 콘도 단속을 계속하라고 지시",
+     "src": "https://www.prd.go.th/th/content/category/detail/id/39/iid/388882",
+     "check": "summary",
+     "date": "2025-05"
+    },
+    {
+     "key": "condo-under-30-penalty",
+     "value": "1년 이하 징역 또는 2만 바트 이하 벌금, 하루 1만 바트 이하 추가",
+     "src": "https://www.khaosod.co.th/breaking-news/news_9662541",
+     "check": "summary",
+     "date": "2025"
+    }
+   ]
+  }
+ }
 }

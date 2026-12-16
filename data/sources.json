@@ -1744,6 +1744,388 @@
       "name": "주태국 대한민국 대사관 공지: 태국 비자면제 제도 개편 관련 공지(2026-09-09)",
       "type": "official",
       "url": "https://overseas.mofa.go.kr/th-ko/brd/m_25795/view.do?seq=1347415"
+    },
+    "lamudi-kayutulang": {
+      "name": "Lamudi 창구 Kayu Tulang kost 광고",
+      "type": "listing",
+      "url": "https://www.lamudi.co.id/properti/41032-73-9204ccd65f1a-94c1-19fef68-a01b-7276"
+    },
+    "rumah123-canggu-kost": {
+      "name": "Rumah123 창구 kost 목록",
+      "type": "listing",
+      "url": "https://www.rumah123.com/kost/di-badung/canggu/"
+    },
+    "rumah123-canggu-monthly": {
+      "name": "Rumah123 창구 월세 방 목록(영문)",
+      "type": "listing",
+      "url": "https://www.rumah123.com/en/rent/badung/canggu/monthly/room/"
+    },
+    "expat-canggu-room": {
+      "name": "expat.com 창구 빌라 개인실",
+      "type": "listing",
+      "url": "https://www.expat.com/en/housing/asia/indonesia/bali/45-rooms-for-rent/789927-private-furnished-room-in-balinese-villa-canggu-area-pool-and-fast-wi-fi.html"
+    },
+    "flatio-canggu": {
+      "name": "Flatio 창구",
+      "type": "listing",
+      "url": "https://www.flatio.com/rent/apartment/128343-canggu"
+    },
+    "mamikos-jogja-avg": {
+      "name": "Mamikos 족자 kos 평균 가격 기사",
+      "type": "guide",
+      "url": "https://mamikos.com/info/berapa-sih-rata-rata-harga-kost-di-jogja/"
+    },
+    "rumah123-diy-kost": {
+      "name": "Rumah123 족자 kost 목록",
+      "type": "listing",
+      "url": "https://www.rumah123.com/kost/di-daerah-istimewa-yogyakarta/"
+    },
+    "rukita-pringgondani": {
+      "name": "Rukita Pringgondani Residence",
+      "type": "listing",
+      "url": "https://rukita.co/place/pringgondani-residence-sleman-yogyakarta"
+    },
+    "rukita-jakal": {
+      "name": "Rukita Jakal 일대 kos",
+      "type": "listing",
+      "url": "https://www.rukita.co/en/place/putri-madam-kost-exclusive-syariah-jakal-yogyakarta"
+    },
+    "metrotv-pln-dec": {
+      "name": "Metro TV PLN 전기요금 2026-12",
+      "type": "stat",
+      "url": "https://www.metrotvnews.com/read/N4ECvxXY-tarif-listrik-pln-per-kwh-7-13-desember-2026-cek-daftarnya"
+    },
+    "hnp-onecoin-2023": {
+      "name": "北海道新聞 札幌 ワンコインランチ 특집(2023-09)",
+      "type": "unofficial",
+      "url": "https://www.hokkaido-np.co.jp/article/905287/"
+    },
+    "sukiya-2026": {
+      "name": "すき家 牛丼 값 인상 기사(2026-07)",
+      "type": "unofficial",
+      "url": "https://www.watch.impress.co.jp/img/ipw/docs/2122/351/html/sukiya_01_o.jpg.html"
+    },
+    "ekiten-oroku": {
+      "name": "エキテン 那覇 小禄 도시락 가게",
+      "type": "listing",
+      "url": "https://www.ekiten.jp/shop_2893503/"
+    },
+    "anytime-sapporoodori": {
+      "name": "エニタイムフィットネス 札幌大通店",
+      "type": "official",
+      "url": "https://www.anytimefitness.co.jp/sapporoodori/"
+    },
+    "sapporo-gym-fee": {
+      "name": "札幌市 체육시설 개인 이용 요금",
+      "type": "official",
+      "url": "https://www.city.sapporo.jp/sports/sisetsu/institution/ryokin/kojin.html"
+    },
+    "anytime-nahashintoshin": {
+      "name": "エニタイムフィットネス 那覇新都心店",
+      "type": "official",
+      "url": "https://www.anytimefitness.co.jp/nahashintoshin/"
+    },
+    "anytime-makishi": {
+      "name": "エニタイムフィットネス 牧志店",
+      "type": "official",
+      "url": "https://www.anytimefitness.co.jp/makishi/"
+    },
+    "chocozap": {
+      "name": "chocoZAP 공식",
+      "type": "official",
+      "url": "https://chocozap.jp/"
+    },
+    "mudah-kl-rooms": {
+      "name": "Mudah.my KL 방 임대",
+      "type": "listing",
+      "url": "https://www.mudah.my/kuala-lumpur/rooms-for-rent"
+    },
+    "mudah-kl-studio": {
+      "name": "Mudah.my KL 스튜디오 임대",
+      "type": "listing",
+      "url": "https://www.mudah.my/kuala-lumpur/apartment-condominium-for-rent?q=studio"
+    },
+    "mudah-pg-rooms": {
+      "name": "Mudah.my 페낭 방 임대",
+      "type": "listing",
+      "url": "https://www.mudah.my/penang/rooms-for-rent"
+    },
+    "mudah-pg-studio": {
+      "name": "Mudah.my 페낭 스튜디오 임대",
+      "type": "listing",
+      "url": "https://www.mudah.my/penang/apartment-condominium-for-rent?q=studio"
+    },
+    "ibilik-kl": {
+      "name": "iBilik KL 방 임대",
+      "type": "listing",
+      "url": "https://www.ibilik.com/locations/malaysia/kuala-lumpur"
+    },
+    "ibilik-pg": {
+      "name": "iBilik 페낭 방 임대",
+      "type": "listing",
+      "url": "https://www.ibilik.com/locations/malaysia/penang"
+    },
+    "ibilik-deposit": {
+      "name": "iBilik 말레이시아 임대 보증금 안내",
+      "type": "guide",
+      "url": "https://www.ibilik.com/blog/rental-deposits-in-malaysia-explained-security-deposit-utility-deposit-and-advance-rental"
+    },
+    "airbnb-kl": {
+      "name": "Airbnb KL 30박 검색",
+      "type": "listing",
+      "url": "https://www.airbnb.com/s/Kuala-Lumpur--Malaysia/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=MYR"
+    },
+    "airbnb-pg": {
+      "name": "Airbnb 조지타운 30박 검색",
+      "type": "listing",
+      "url": "https://www.airbnb.com/s/George-Town--Penang--Malaysia/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=MYR"
+    },
+    "paultan-rapid": {
+      "name": "Paul Tan Rapid Bulanan RM150 보도",
+      "type": "unofficial",
+      "url": "https://paultan.org/bm/2025/12/16/pas-rapid-bulanan-bagi-perkhidmatan-rel-dan-bas-rapid-kl-tanpa-had-diperkenalkan-rm150-sebulan/"
+    },
+    "thestar-rapidpg": {
+      "name": "The Star Rapid Penang 요금 보도",
+      "type": "unofficial",
+      "url": "https://www.thestar.com.my/metro/metro-news/2026/04/01/more-motorists-leaving-cars-at-home-hopping-on-buses"
+    },
+    "yahoo-dosm-food": {
+      "name": "Yahoo 통계청(DOSM) 음식값 지도 기사",
+      "type": "stat",
+      "url": "https://malaysia.news.yahoo.com/where-teh-tarik-roti-canai-230000628.html"
+    },
+    "priceshop-prepaid": {
+      "name": "PriceShop 선불 요금제 가이드",
+      "type": "guide",
+      "url": "https://my.priceshop.com/en/news/most-affordable-prepaid-plans-malaysia/"
+    },
+    "sunstar-veco-200kwh": {
+      "name": "SunStar Cebu Visayan Electric 8월 요금(200kWh 가정 기준)",
+      "type": "guide",
+      "url": "https://www.sunstar.com.ph/cebu/visayan-electric-residential-rate-climbs-for-fifth-straight-month"
+    },
+    "sunstar-davaolight-200kwh": {
+      "name": "SunStar Davao Davao Light 6월 요금(200kWh 가정 기준)",
+      "type": "guide",
+      "url": "https://www.sunstar.com.ph/davao/davao-light-hikes-june-residential-power-rates"
+    },
+    "cdn-dumaguete-budget": {
+      "name": "Cebu Daily News 두마게테 하루 저예산(2024)",
+      "type": "guide",
+      "url": "https://cebudailynews.inquirer.net/568270/activities-food-in-dumaguete-on-budget"
+    },
+    "3d-iloilo-cost": {
+      "name": "3D Academy: 일로일로 학생 생활비",
+      "type": "guide",
+      "url": "https://3d-universal.com/en/blogs/cost-of-living-in-iloilo-for-students.html"
+    },
+    "negros-meal-prices": {
+      "name": "NegrosIsland: 네그로스 실제 식사 가격(2026 중반)",
+      "type": "guide",
+      "url": "https://negrosisland.com/how-much-a-local-meal-really-costs-in-negros/"
+    },
+    "context-power-nov2026": {
+      "name": "Context.ph: MORE Power·Negros Power 11월 요금(200kWh 가구 기준)",
+      "type": "stat",
+      "url": "https://context.ph/2026/12/03/more-power-negros-power-post-lowest-electricity-rates-in-panay-negros/"
+    },
+    "mb-mpiw-water-2026": {
+      "name": "Manila Bulletin: 메트로 일로일로 수도 요금 동결(2026-03)",
+      "type": "stat",
+      "url": "https://mb.com.ph/2026/03/16/no-water-rate-hike-for-metro-iloilo-mpiw"
+    },
+    "bi-cc2026-cebu": {
+      "name": "BI 2026 시민헌장 세부 지구 사무소",
+      "type": "official",
+      "url": "https://immigration.gov.ph/wp-content/uploads/2026/10/27-CebuImmigrationDistrictOffice-CC2026-1stEdition-16Sep2026.pdf"
+    },
+    "bi-cc2026-main": {
+      "name": "BI 2026 시민헌장 본청",
+      "type": "official",
+      "url": "https://immigration.gov.ph/wp-content/uploads/2026/09/Main-Office-2026-1st-Edition.pdf"
+    },
+    "midea-ac-usage": {
+      "name": "Midea 태국: 에어컨 전기료 계산 예시",
+      "type": "guide",
+      "url": "https://www.midea.com/th/news/calculate-electricity-bills-for-air-conditioners"
+    },
+    "591-tpe-suite": {
+      "name": "591租屋網 台北市 獨立套房",
+      "url": "https://rent.591.com.tw/list?region=1&kind=2",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-tpe-suite-lease": {
+      "name": "591租屋網 台北市 獨立套房 可短期租賃",
+      "url": "https://rent.591.com.tw/list?region=1&kind=2&other=lease",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-tpe-share": {
+      "name": "591租屋網 台北市 分租套房",
+      "url": "https://rent.591.com.tw/list?region=1&kind=3",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-tpe-room": {
+      "name": "591租屋網 台北市 雅房",
+      "url": "https://rent.591.com.tw/list?region=1&kind=4",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-tpe-room-lease": {
+      "name": "591租屋網 台北市 雅房 可短期租賃",
+      "url": "https://rent.591.com.tw/list?region=1&kind=4&other=lease",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-khh-suite": {
+      "name": "591租屋網 高雄市 獨立套房",
+      "url": "https://rent.591.com.tw/list?region=17&kind=2",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-khh-suite-lease": {
+      "name": "591租屋網 高雄市 獨立套房 可短期租賃",
+      "url": "https://rent.591.com.tw/list?region=17&kind=2&other=lease",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-khh-share": {
+      "name": "591租屋網 高雄市 分租套房",
+      "url": "https://rent.591.com.tw/list?region=17&kind=3",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "591-khh-room": {
+      "name": "591租屋網 高雄市 雅房",
+      "url": "https://rent.591.com.tw/list?region=17&kind=4",
+      "type": "listing",
+      "check": "page",
+      "date": "2026-12-16"
+    },
+    "udn-illegal-str-200": {
+      "name": "聯合報 非法旅宿 罰鍰 200萬元 보도",
+      "url": "https://udn.com/news/story/7326/8916806",
+      "type": "guide",
+      "check": "summary"
+    },
+    "udn-taipei-str-2026": {
+      "name": "經濟日報 北市觀傳局 2026 日租套房 집행 강화",
+      "url": "https://money.udn.com/money/story/5621/9267342",
+      "type": "guide",
+      "check": "summary"
+    },
+    "ltn-rent-contract": {
+      "name": "自由時報 新版 租屋 定型化契約(전기료 규정)",
+      "url": "https://ec.ltn.com.tw/article/paper/1642629",
+      "type": "guide",
+      "check": "summary"
+    },
+    "104-tpass-1200": {
+      "name": "104 職場力 1200 定期票·TPASS 정리",
+      "url": "https://blog.104.com.tw/1200-time-ticket-taiwan/",
+      "type": "guide",
+      "check": "summary"
+    },
+    "phongtro123-danang": {
+      "name": "Phongtro123 다낭 방 매물 목록",
+      "type": "listing",
+      "url": "https://phongtro123.com/tinh-thanh/da-nang"
+    },
+    "phongtro123-nhatrang": {
+      "name": "Phongtro123 냐짱 방 매물 목록",
+      "type": "listing",
+      "url": "https://phongtro123.com/tinh-thanh/khanh-hoa/thanh-pho-nha-trang"
+    },
+    "pt123-mykhe-410": {
+      "name": "Phongtro123 미케 해변 방(410 Võ Nguyên Giáp)",
+      "type": "listing",
+      "url": "https://phongtro123.com/phong-dep-chi-3-4-trieu-thang-doi-dien-bien-my-khe-pr717830.html"
+    },
+    "pt123-thanhkhe": {
+      "name": "Phongtro123 탄케 풀옵션 방",
+      "type": "listing",
+      "url": "https://phongtro123.com/cho-thue-phong-full-noi-that-tai-khu-vuc-thanh-khe-pr717043.html"
+    },
+    "pt123-hoaquy": {
+      "name": "Phongtro123 응우하인선 학생 방",
+      "type": "listing",
+      "url": "https://phongtro123.com/cho-thue-phong-tro-gia-sinh-vien-2033-pr717590.html"
+    },
+    "pt123-tranphu96": {
+      "name": "Phongtro123 냐짱 96 Trần Phú 월세 방",
+      "type": "listing",
+      "url": "https://phongtro123.com/cho-thue-phong-gia-re-o-thang-duong-tran-phu-gan-bien-gan-trung-tam-gia-chi-tu-2-8-trieu-pr681103.html"
+    },
+    "pt123-xommoi": {
+      "name": "Phongtro123 냐짱 쏨모이 스튜디오",
+      "type": "listing",
+      "url": "https://phongtro123.com/cho-thue-phong-ngay-trung-tam-nha-trang-gan-cho-xom-moi-pr707795.html"
+    },
+    "pt123-phuoclong": {
+      "name": "Phongtro123 냐짱 Phước Long 방",
+      "type": "listing",
+      "url": "https://phongtro123.com/cho-thue-phong-tro-o-phuoc-long-nha-trang-khanh-hoa-2-700-000vnd-thang-nguoi-pr715727.html"
+    },
+    "vietnamspot-danang": {
+      "name": "Vietnamspot 다낭 월세 분석(검색 요약)",
+      "type": "guide",
+      "url": "https://vietnamspot.ru/en/blog/da-nang-rent"
+    },
+    "evn-2026-tariff": {
+      "name": "SGGP 2026-11-01 전기 소매가 기사(검색 요약)",
+      "type": "unofficial",
+      "url": "https://www.sggp.org.vn/chi-tiet-gia-ban-le-dien-ap-dung-tu-ngay-1-11-2026-post880092.html"
+    },
+    "tuoitre-electricity-fine": {
+      "name": "Tuổi Trẻ 집주인 전기료 과다 징수 처벌 기사(검색 요약)",
+      "type": "unofficial",
+      "url": "https://tuoitre.vn/chu-tro-thu-tien-dien-sai-se-bi-phat-nang-nguoi-thue-va-chu-nha-deu-co-noi-niem-rieng-20260503075052179.htm"
+    },
+    "viettelstore-data": {
+      "name": "ViettelStore 월 데이터 요금제(검색 요약)",
+      "type": "unofficial",
+      "url": "https://viettelstore.vn/tin-tuc/goi-cuoc-5g-viettel-thang-re-nhat"
+    },
+    "plo-danang-bus": {
+      "name": "PLO 다낭 버스 요금 기사(검색 요약)",
+      "type": "unofficial",
+      "url": "https://plo.vn/da-nang-hop-nhat-2-tuyen-xe-buyt-noi-tinh-quang-nam-cu-post860816.html"
+    },
+    "nomado-danang-food": {
+      "name": "Nomado 다낭 음식 안내(검색 요약)",
+      "type": "guide",
+      "url": "https://www.nomadotravel.app/vi/guides/what-to-eat-in-da-nang"
+    },
+    "vinpearl-nt-bus": {
+      "name": "Vinpearl 냐짱 버스 안내(검색 요약)",
+      "type": "guide",
+      "url": "https://vinpearl.com/vi/xe-buyt-vinpearl-nha-trang"
+    },
+    "vntourism-camranh-taxi": {
+      "name": "Vietnamtourism 깜라인 공항 이동(검색 요약)",
+      "type": "guide",
+      "url": "https://www.vietnamtourism.com/vi/airports/cam-ranh/transfer"
+    },
+    "bi-cebu-cc-2026": {
+      "name": "필리핀 이민국 세부 지구 사무소 시민헌장 2026(2026-09-16판)",
+      "type": "official",
+      "url": "https://immigration.gov.ph/wp-content/uploads/2026/10/27-CebuImmigrationDistrictOffice-CC2026-1stEdition-16Sep2026.pdf"
+    },
+    "th-gov-fee-2026": {
+      "name": "thailand.go.th 이민국 수수료(체류 연장 1,900바트)",
+      "type": "official",
+      "url": "https://www.thailand.go.th/event-detail/001-01-057"
     }
   }
 }

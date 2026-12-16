@@ -43,8 +43,8 @@ describe("기본 조건 (58박, 400만원, 인천, PT 없음)", () => {
       expect(r.subs.map((s) => s.key)).toEqual(FACTORS.map((f) => f.key));
     }
   });
-  it("필리핀은 59일 체류에 1차 연장 3,030페소가 붙고 태국은 비자 비용이 없다", () => {
-    expect(cost(byId(rs, "cebu-city"), "visa")?.manwon).toBeCloseTo((3030 * PHP) / 10000, 6);
+  it("필리핀은 59일 체류에 1차 연장 4,060페소가 붙고 태국은 비자 비용이 없다", () => {
+    expect(cost(byId(rs, "cebu-city"), "visa")?.manwon).toBeCloseTo((4060 * PHP) / 10000, 6);
     expect(cost(byId(rs, "chiang-mai"), "visa")).toBeUndefined();
   });
 });
@@ -124,8 +124,8 @@ describe("비자 규칙과 날짜 계산", () => {
     expect(visaInfo("TH", 30)).toMatchObject({ score: 100, feeLocal: 0 });
   });
   it("필리핀: 59일까지 1차 연장, 60일부터 2차 연장과 ACR I-Card", () => {
-    expect(visaInfo("PH", 59)).toMatchObject({ score: 60, feeLocal: 3030 });
-    expect(visaInfo("PH", 60)).toMatchObject({ score: 30, feeLocal: 3030 + 3030 + 3600 });
+    expect(visaInfo("PH", 59)).toMatchObject({ score: 60, feeLocal: 4060 });
+    expect(visaInfo("PH", 60)).toMatchObject({ score: 30, feeLocal: 4060 + 10080 });
   });
   it("태국: 31일 이상은 미확정으로 표시하고 비용은 0", () => {
     expect(visaInfo("TH", 59)).toMatchObject({ score: 100, feeLocal: 0, uncertain: false }); // 한·태 협정 90일(대사관 공지 2026-09-09)

@@ -13,6 +13,7 @@ import { FlightsForm } from "./forms/FlightsForm";
 import { GymsForm } from "./forms/GymsForm";
 import { ClimateForm, FxForm, SafetyForm } from "./forms/AutoForms";
 import { RefsCtx, type EdRefs } from "./forms/common";
+import { CompareForm, ConnectivityForm, DirectForm, FxWorldForm, LocalForm } from "./forms/NewForms";
 
 type Tab = "form" | "text" | "tree" | "raw";
 const FILE_INFO: Record<string, string> = {
@@ -27,8 +28,14 @@ const FILE_INFO: Record<string, string> = {
   "safety.json": "치안(자동 갱신)",
   "ui.json": "화면 문구",
   "local.json": "로컬 정보(현지 월세·커뮤니티·요령)",
+  "connectivity.json": "통신 요금제(태국)",
+  "connectivity-ph.json": "통신 요금제(필리핀)",
+  "connectivity-jp.json": "통신 요금제(일본)",
+  "direct.json": "직거래 매물",
+  "compare-net-transport.json": "통신·공항 교통 비교",
+  "fx-world.json": "세계 환율(자동 생성, 읽기 전용)",
 };
-const FORM_FILES = new Set(["regions.json", "countries.json", "sources.json", "entry.json", "flights.json", "gyms.json", "fx.json", "climate.json", "safety.json"]);
+const FORM_FILES = new Set(["regions.json", "countries.json", "sources.json", "entry.json", "flights.json", "gyms.json", "fx.json", "climate.json", "safety.json", "local.json", "connectivity.json", "connectivity-ph.json", "connectivity-jp.json", "direct.json", "compare-net-transport.json", "fx-world.json"]);
 const defaultTab = (f: string): Tab => (FORM_FILES.has(f) ? "form" : f === "ui.json" ? "text" : "tree");
 
 interface Report { check?: CheckResult; lints: string[]; changes: string[]; saved?: string; error?: string }
@@ -214,6 +221,11 @@ export function App() {
                   {tab === "form" && file === "fx.json" && <FxForm doc={doc} set={setFromForm} />}
                   {tab === "form" && file === "climate.json" && <ClimateForm doc={doc} set={setFromForm} />}
                   {tab === "form" && file === "safety.json" && <SafetyForm doc={doc} set={setFromForm} />}
+                  {tab === "form" && file === "local.json" && <LocalForm doc={doc} set={setFromForm} />}
+                  {tab === "form" && /^connectivity(-[a-z]+)?\.json$/.test(file) && <ConnectivityForm doc={doc} set={setFromForm} />}
+                  {tab === "form" && file === "direct.json" && <DirectForm doc={doc} set={setFromForm} />}
+                  {tab === "form" && file === "compare-net-transport.json" && <CompareForm doc={doc} set={setFromForm} />}
+                  {tab === "form" && file === "fx-world.json" && <FxWorldForm doc={doc} set={setFromForm} />}
                 </RefsCtx.Provider>
                 {tab === "text" && <TextForm doc={doc} set={setFromForm} />}
                 {tab === "tree" && (isObj(doc) || Array.isArray(doc) ? <JsonTree value={doc} onChange={setFromForm} /> : <p>값이 비어 있습니다.</p>)}

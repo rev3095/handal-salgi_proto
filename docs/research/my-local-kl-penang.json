@@ -1,0 +1,517 @@
+{
+  "sources": {
+    "mudah-kl-rooms": {
+      "name": "Mudah.my KL 방 임대",
+      "type": "listing",
+      "url": "https://www.mudah.my/kuala-lumpur/rooms-for-rent"
+    },
+    "mudah-kl-studio": {
+      "name": "Mudah.my KL 스튜디오 임대",
+      "type": "listing",
+      "url": "https://www.mudah.my/kuala-lumpur/apartment-condominium-for-rent?q=studio"
+    },
+    "mudah-pg-rooms": {
+      "name": "Mudah.my 페낭 방 임대",
+      "type": "listing",
+      "url": "https://www.mudah.my/penang/rooms-for-rent"
+    },
+    "mudah-pg-studio": {
+      "name": "Mudah.my 페낭 스튜디오 임대",
+      "type": "listing",
+      "url": "https://www.mudah.my/penang/apartment-condominium-for-rent?q=studio"
+    },
+    "ibilik-kl": {
+      "name": "iBilik KL 방 임대",
+      "type": "listing",
+      "url": "https://www.ibilik.com/locations/malaysia/kuala-lumpur"
+    },
+    "ibilik-pg": {
+      "name": "iBilik 페낭 방 임대",
+      "type": "listing",
+      "url": "https://www.ibilik.com/locations/malaysia/penang"
+    },
+    "ibilik-deposit": {
+      "name": "iBilik 말레이시아 임대 보증금 안내",
+      "type": "guide",
+      "url": "https://www.ibilik.com/blog/rental-deposits-in-malaysia-explained-security-deposit-utility-deposit-and-advance-rental"
+    },
+    "airbnb-kl": {
+      "name": "Airbnb KL 30박 검색",
+      "type": "listing",
+      "url": "https://www.airbnb.com/s/Kuala-Lumpur--Malaysia/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=MYR"
+    },
+    "airbnb-pg": {
+      "name": "Airbnb 조지타운 30박 검색",
+      "type": "listing",
+      "url": "https://www.airbnb.com/s/George-Town--Penang--Malaysia/homes?checkin=2027-01-10&checkout=2027-02-09&adults=1&currency=MYR"
+    },
+    "paultan-rapid": {
+      "name": "Paul Tan Rapid Bulanan RM150 보도",
+      "type": "unofficial",
+      "url": "https://paultan.org/bm/2025/12/16/pas-rapid-bulanan-bagi-perkhidmatan-rel-dan-bas-rapid-kl-tanpa-had-diperkenalkan-rm150-sebulan/"
+    },
+    "thestar-rapidpg": {
+      "name": "The Star Rapid Penang 요금 보도",
+      "type": "unofficial",
+      "url": "https://www.thestar.com.my/metro/metro-news/2026/04/01/more-motorists-leaving-cars-at-home-hopping-on-buses"
+    },
+    "yahoo-dosm-food": {
+      "name": "Yahoo 통계청(DOSM) 음식값 지도 기사",
+      "type": "stat",
+      "url": "https://malaysia.news.yahoo.com/where-teh-tarik-roti-canai-230000628.html"
+    },
+    "priceshop-prepaid": {
+      "name": "PriceShop 선불 요금제 가이드",
+      "type": "guide",
+      "url": "https://my.priceshop.com/en/news/most-affordable-prepaid-plans-malaysia/"
+    }
+  },
+  "regions": {
+    "kuala-lumpur": {
+      "localRent": {
+        "studio": {
+          "low": 1000,
+          "median": 1600,
+          "high": 2700,
+          "n": 36,
+          "currency": "MYR",
+          "src": "mudah-kl-studio",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "Mudah 스튜디오 광고(집 전체), 대부분 장기 계약"
+        },
+        "room": {
+          "low": 250,
+          "median": 565,
+          "high": 1180,
+          "n": 80,
+          "currency": "MYR",
+          "src": "mudah-kl-rooms",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "쉐어 아파트·콘도 방 한 칸. 성별 제한 매물이 많고 공과금 포함 광고가 흔함"
+        }
+      },
+      "vsBig": {
+        "text": "Airbnb 1월 30박 집 전체 중앙값 RM3,390 대비 로컬 스튜디오(RM1,600)는 약 53%, 방 한 칸(RM565)은 약 83% 싸다.",
+        "src": "airbnb-kl",
+        "check": "page"
+      },
+      "terms": {
+        "deposit": "집 전체는 '2+1+½'(보증금 2개월, 선불 1개월, 공과금 보증금 반 달)가 표준. 방 한 칸은 더 유연하고, co-living은 보증금 없는 상품도 있음",
+        "minStay": "Mudah 광고는 대부분 장기 기준이라 1개월 가능 여부는 미확인. co-living은 월 단위 광고",
+        "utilities": "방 임대는 공과금·와이파이 포함 광고가 많음. TNB 기본 요금 평균 45.40센/kWh(검색 요약)",
+        "src": "ibilik-deposit"
+      },
+      "channels": [
+        {
+          "kind": "local",
+          "name": "Mudah.my 방 임대",
+          "url": "https://www.mudah.my/kuala-lumpur/rooms-for-rent",
+          "lang": "en",
+          "how": "3,334건, 말레이어 광고가 많다(Bilik sewa). 판매자 연락 버튼으로 전화나 WhatsApp. 외국인도 이용 가능",
+          "src": "mudah-kl-rooms"
+        },
+        {
+          "kind": "local",
+          "name": "iBilik",
+          "url": "https://www.ibilik.com/locations/malaysia/kuala-lumpur",
+          "lang": "en",
+          "how": "13,108건, 최저 RM180. co-living 업체와 개인 집주인 매물",
+          "src": "ibilik-kl"
+        },
+        {
+          "kind": "local",
+          "name": "Mudah.my 스튜디오",
+          "url": "https://www.mudah.my/kuala-lumpur/apartment-condominium-for-rent?q=studio",
+          "lang": "en",
+          "how": "스튜디오 445건, 집 전체 장기 계약 위주",
+          "src": "mudah-kl-studio"
+        },
+        {
+          "kind": "big",
+          "name": "Airbnb",
+          "url": "https://www.airbnb.com",
+          "lang": "en",
+          "how": "30박 월간 할인, 공과금 포함",
+          "src": "airbnb-kl"
+        }
+      ],
+      "areas": [
+        {
+          "name": "세타팍·왕사마주",
+          "text": "LRT 근처에 RM300~650 방이 가장 많은 대학가",
+          "good": true,
+          "src": "mudah-kl-rooms"
+        },
+        {
+          "name": "체라스(MRT 노선)",
+          "text": "RM550~900 콘도 방이 많고 MRT로 시내 이동",
+          "good": true,
+          "src": "mudah-kl-rooms"
+        },
+        {
+          "name": "초우킷",
+          "text": "co-living 개인 욕실 방 RM966부터, LRT·재래시장 도보권",
+          "good": true,
+          "src": "ibilik-kl"
+        },
+        {
+          "name": "깜풍바루",
+          "text": "RM300 쉐어방은 대부분 남성 전용이라 맞지 않는 경우가 많다",
+          "good": false,
+          "src": "mudah-kl-rooms"
+        }
+      ],
+      "tips": [
+        {
+          "text": "광고 제목의 'Bilik LELAKI'(남성)·'Perempuan sahaja'(여성 전용)·'Kemasukan segera'(즉시 입주)를 확인한다",
+          "src": "mudah-kl-rooms"
+        },
+        {
+          "text": "외국인은 Rapid Bulanan 30일권 RM150으로 LRT·MRT·버스를 무제한 탄다(TNG eWallet이나 역 창구에서 구매)",
+          "src": "paultan-rapid"
+        }
+      ],
+      "budget": {
+        "cheapest": {
+          "total": 1054,
+          "currency": "MYR",
+          "items": [
+            {
+              "label": "에어컨 쉐어방(Desa Dua, Kepong)",
+              "value": 400,
+              "src": "mudah-kl-rooms"
+            },
+            {
+              "label": "교통 월간권",
+              "value": 150,
+              "src": "paultan-rapid"
+            },
+            {
+              "label": "데이터 unifi mobile RM10",
+              "value": 10,
+              "src": "priceshop-prepaid"
+            },
+            {
+              "label": "식비 하루 2끼×RM8.24(KL 덮밥 평균, 2023)",
+              "value": 494,
+              "src": "yahoo-dosm-food"
+            }
+          ],
+          "note": "식비는 2023년 통계. 공과금 포함 여부는 광고 목록 기준. 보증금 제외"
+        },
+        "value": {
+          "total": 1620,
+          "currency": "MYR",
+          "items": [
+            {
+              "label": "co-living 개인 욕실 방(Swing & Pillow Hankyu, 초우킷)",
+              "value": 966,
+              "src": "ibilik-kl"
+            },
+            {
+              "label": "교통 월간권",
+              "value": 150,
+              "src": "paultan-rapid"
+            },
+            {
+              "label": "데이터 unifi mobile RM10",
+              "value": 10,
+              "src": "priceshop-prepaid"
+            },
+            {
+              "label": "식비 하루 2끼×RM8.24(KL 덮밥 평균, 2023)",
+              "value": 494,
+              "src": "yahoo-dosm-food"
+            }
+          ],
+          "note": "와이파이·청소·공용 공과금 포함 광고. 보증금 제외"
+        },
+        "picks": [
+          {
+            "name": "Desa Dua Apartment 에어컨 단독 방(Kepong)",
+            "kind": "cheapest",
+            "monthly": 400,
+            "url": "https://www.mudah.my/kuala-lumpur/rooms-for-rent",
+            "how": "Mudah 개인 광고. 판매자에게 연락. 최소 기간 미확인",
+            "src": "mudah-kl-rooms"
+          },
+          {
+            "name": "Platinum Lake PV15 에어컨 방(Setapak)",
+            "kind": "cheapest",
+            "monthly": 600,
+            "url": "https://www.mudah.my/kuala-lumpur/rooms-for-rent",
+            "how": "Mudah 광고, TARUMT 근처",
+            "src": "mudah-kl-rooms"
+          },
+          {
+            "name": "Swing & Pillow Hankyu(초우킷)",
+            "kind": "value",
+            "monthly": 966,
+            "url": "https://www.ibilik.com/locations/malaysia/kuala-lumpur",
+            "how": "iBilik co-living. 개인 욕실·와이파이·청소 포함. LRT 도보 5분",
+            "src": "ibilik-kl"
+          },
+          {
+            "name": "Swing & Pillow Bintang Park(부킷빈탕)",
+            "kind": "value",
+            "monthly": 1188,
+            "url": "https://www.ibilik.com/locations/malaysia/kuala-lumpur",
+            "how": "보증금 없음 광고. 개인 욕실, MRT 도보 5분",
+            "src": "ibilik-kl"
+          }
+        ]
+      }
+    },
+    "penang": {
+      "localRent": {
+        "studio": {
+          "low": 600,
+          "median": 1400,
+          "high": 3500,
+          "n": 34,
+          "currency": "MYR",
+          "src": "mudah-pg-studio",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "Mudah 스튜디오 광고. 싼 쪽은 본토 바투까완"
+        },
+        "room": {
+          "low": 270,
+          "median": 550,
+          "high": 800,
+          "n": 37,
+          "currency": "MYR",
+          "src": "mudah-pg-rooms",
+          "date": "2026-12-16",
+          "check": "page",
+          "note": "섬 쪽(조지타운·글루골·바얀르빠스 등) 방 한 칸. 본토 포함 76건은 중앙값 RM540"
+        }
+      },
+      "vsBig": {
+        "text": "Airbnb 조지타운 1월 30박 집 전체 중앙값 RM4,540 대비 로컬 스튜디오(RM1,400)는 약 69%, 섬 쪽 방 한 칸(RM550)은 약 88% 싸다.",
+        "src": "airbnb-pg",
+        "check": "page"
+      },
+      "terms": {
+        "deposit": "집 전체 '2+1+½'가 표준이고 방은 더 유연. co-living은 보증금 없는 상품 광고",
+        "minStay": "1개월 가능 여부는 광고만으로는 미확인",
+        "utilities": "'All Bill included' 광고가 많음",
+        "src": "ibilik-deposit"
+      },
+      "channels": [
+        {
+          "kind": "local",
+          "name": "Mudah.my 페낭 방 임대",
+          "url": "https://www.mudah.my/penang/rooms-for-rent",
+          "lang": "en",
+          "how": "1,336건. 섬과 본토(스버랑 쁘라이)가 섞여 있으니 지역명을 확인한다",
+          "src": "mudah-pg-rooms"
+        },
+        {
+          "kind": "local",
+          "name": "iBilik 페낭",
+          "url": "https://www.ibilik.com/locations/malaysia/penang",
+          "lang": "en",
+          "how": "2,175건, 최저 RM200",
+          "src": "ibilik-pg"
+        },
+        {
+          "kind": "local",
+          "name": "Mudah.my 페낭 스튜디오",
+          "url": "https://www.mudah.my/penang/apartment-condominium-for-rent?q=studio",
+          "lang": "en",
+          "how": "300건",
+          "src": "mudah-pg-studio"
+        },
+        {
+          "kind": "big",
+          "name": "Airbnb",
+          "url": "https://www.airbnb.com",
+          "lang": "en",
+          "how": "30박 월간 할인",
+          "src": "airbnb-pg"
+        }
+      ],
+      "areas": [
+        {
+          "name": "조지타운",
+          "text": "RM350~650 방이 있고 구시가와 노점 음식이 가깝다",
+          "good": true,
+          "src": "mudah-pg-rooms"
+        },
+        {
+          "name": "바얀르빠스·숭아이아라",
+          "text": "공항과 공장지대(FIZ) 근처에 RM380~800 콘도 방이 많다",
+          "good": true,
+          "src": "mudah-pg-rooms"
+        },
+        {
+          "name": "딴중붕아",
+          "text": "co-living RM637~700, 해변 도보권",
+          "good": true,
+          "src": "ibilik-pg"
+        },
+        {
+          "name": "본토(스버랑자야·바투까완)",
+          "text": "RM190~450로 가장 싸지만 섬 생활권과 떨어져 있다",
+          "good": false,
+          "src": "mudah-pg-rooms"
+        }
+      ],
+      "tips": [
+        {
+          "text": "외국인은 Rapid Penang 월간권(Rapid Preferred) RM110, 단기 여행자는 7일권 RM30",
+          "src": "thestar-rapidpg"
+        }
+      ],
+      "budget": {
+        "cheapest": {
+          "total": 964,
+          "currency": "MYR",
+          "items": [
+            {
+              "label": "방 한 칸(The Rise, Georgetown)",
+              "value": 350,
+              "src": "mudah-pg-rooms"
+            },
+            {
+              "label": "교통 월간권",
+              "value": 110,
+              "src": "thestar-rapidpg"
+            },
+            {
+              "label": "데이터 unifi mobile RM10",
+              "value": 10,
+              "src": "priceshop-prepaid"
+            },
+            {
+              "label": "식비 하루 2끼×RM8.24(KL 덮밥 평균, 2023)",
+              "value": 494,
+              "src": "yahoo-dosm-food"
+            }
+          ],
+          "note": "식비는 KL 2023년 통계를 빌림(페낭 값 미확인). 보증금 제외"
+        },
+        "value": {
+          "total": 1404,
+          "currency": "MYR",
+          "items": [
+            {
+              "label": "스튜디오형 방, 개인 화장실(Mutiara Court, Gelugor)",
+              "value": 790,
+              "src": "mudah-pg-rooms"
+            },
+            {
+              "label": "교통 월간권",
+              "value": 110,
+              "src": "thestar-rapidpg"
+            },
+            {
+              "label": "데이터 unifi mobile RM10",
+              "value": 10,
+              "src": "priceshop-prepaid"
+            },
+            {
+              "label": "식비 하루 2끼×RM8.24(KL 덮밥 평균, 2023)",
+              "value": 494,
+              "src": "yahoo-dosm-food"
+            }
+          ],
+          "note": "식비는 KL 값을 빌림. 보증금 제외"
+        },
+        "picks": [
+          {
+            "name": "The Rise, Georgetown 방",
+            "kind": "cheapest",
+            "monthly": 350,
+            "url": "https://www.mudah.my/penang/rooms-for-rent",
+            "how": "Mudah 광고. 판매자에게 연락",
+            "src": "mudah-pg-rooms"
+          },
+          {
+            "name": "Bilik Non Sharing, Georgetown",
+            "kind": "cheapest",
+            "monthly": 400,
+            "url": "https://www.mudah.my/penang/rooms-for-rent",
+            "how": "Mudah 광고, 혼자 쓰는 방",
+            "src": "mudah-pg-rooms"
+          },
+          {
+            "name": "Swing & Pillows Bunga Park(딴중붕아)",
+            "kind": "value",
+            "monthly": 637,
+            "url": "https://www.ibilik.com/locations/malaysia/penang",
+            "how": "iBilik co-living, 보증금 없음 광고, 와이파이·청소 포함",
+            "src": "ibilik-pg"
+          },
+          {
+            "name": "Gelugor Mutiara Court 스튜디오형 방",
+            "kind": "value",
+            "monthly": 790,
+            "url": "https://www.mudah.my/penang/rooms-for-rent",
+            "how": "개인 화장실, 주차 가능",
+            "src": "mudah-pg-rooms"
+          }
+        ]
+      }
+    }
+  },
+  "country": {
+    "MY": {
+      "tips": [
+        {
+          "text": "집 전체 임대 보증금은 '2+1+½'(보증금 2개월, 선불 1개월, 공과금 보증금 반 달)가 표준",
+          "src": "ibilik-deposit"
+        },
+        {
+          "text": "KL Rapid Bulanan 30일권은 RM150으로 내외국인 모두 살 수 있다. 내국인용 My50(RM50)은 MyKad가 필요하다",
+          "src": "paultan-rapid"
+        }
+      ],
+      "costs": [
+        {
+          "label": "KL Rapid Bulanan 30일권",
+          "value": 150,
+          "unit": "MYR/30일",
+          "src": "paultan-rapid",
+          "date": "2025-12-16",
+          "check": "page"
+        },
+        {
+          "label": "페낭 Rapid Preferred 월간권(외국인)",
+          "value": 110,
+          "unit": "MYR/월",
+          "src": "thestar-rapidpg",
+          "date": "2026-04-01",
+          "check": "page"
+        },
+        {
+          "label": "KL 나시짬뿌르 평균",
+          "value": 8.24,
+          "unit": "MYR/접시",
+          "src": "yahoo-dosm-food",
+          "date": "2023-02-08",
+          "check": "page"
+        },
+        {
+          "label": "KL 로띠짜나이 평균",
+          "value": 1.43,
+          "unit": "MYR/장",
+          "src": "yahoo-dosm-food",
+          "date": "2023-02-08",
+          "check": "page"
+        },
+        {
+          "label": "unifi mobile 최저 요금제(10GB)",
+          "value": 10,
+          "unit": "MYR",
+          "src": "priceshop-prepaid",
+          "date": "2025",
+          "check": "summary"
+        }
+      ]
+    }
+  }
+}

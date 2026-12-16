@@ -1,0 +1,124 @@
+# 말레이시아 쿠알라룸푸르·페낭 로컬 한달살기 조사
+조사일: 2026-12-16 · 상태: 완료 · 통화: 링깃(RM, MYR)
+
+## 핵심 요약
+1. 현지인이 방을 구하는 주요 경로는 **Mudah.my**(말레이어 광고가 많음: "Bilik sewa", "Kemasukan segera")와 **iBilik**입니다. 매물 수는 KL Mudah 3,334건, iBilik 13,108건, 페낭 Mudah 1,336건, iBilik 2,175건입니다.
+2. KL 방 한 칸 월세는 중앙값 **RM565**(n=80, 범위 250–1,180)이고, 페낭 섬은 중앙값 **RM550**(n=37, 범위 270–800)입니다.
+3. 스튜디오(집 전체)는 Mudah 기준 KL 중앙값 RM1,600(n=36), 페낭 RM1,400(n=34)입니다. 페낭의 싼 스튜디오는 본토(바투 까완)에 몰려 있습니다.
+4. Airbnb 1월 30박(집 전체) 중앙값은 KL RM3,390, 조지타운 RM4,540입니다. 로컬 방은 이보다 약 83~88% 싸고, 로컬 스튜디오도 53~69% 쌉니다.
+5. 보증금 관행은 "2+1+½"(보증금 2개월, 선불 1개월, 공과금 보증금 반 달)입니다. 방 한 칸은 조건이 더 유연합니다. co-living 업체(Swing & Pillow)는 보증금 없는 상품도 있습니다.
+6. 교통: KL Rapid Bulanan 30일권이 RM150(외국인도 가능)입니다. 페낭 Rapid Preferred 월간권은 외국인 RM110입니다.
+7. 최저가형 월 총액은 KL 약 RM1,054, 페낭 약 RM964입니다. 가성비형(개인 욕실·에어컨·와이파이)은 KL 약 RM1,620, 페낭 약 RM1,404입니다(식비 포함, 보증금 제외).
+
+---
+
+## 0. 분류
+- **로컬**: Mudah.my(말레이시아 최대 중고·임대 광고 사이트, 말레이어·영어), iBilik(말레이시아 방 임대 전문, 집주인이 직접 올림), 말레이어 광고문.
+- **대형 업체**: Airbnb(비교용).
+- 확인 방법: 목록 페이지를 직접 받아 본문에서 가격·제목·지역을 뽑았습니다(2026-12-16 조회). 개별 매물 상세 페이지는 열지 않았습니다.
+
+## 1. 쿠알라룸푸르 (kuala-lumpur)
+
+### 1-1. 방 구하는 경로
+| 구분 | 이름 | 주소 | 언어 | 쓰는 방법 |
+|---|---|---|---|---|
+| 로컬 | Mudah.my 방 임대 | https://www.mudah.my/kuala-lumpur/rooms-for-rent | 말레이어·영어 | 3,334건. 집주인(Private advertiser)과 중개인 광고가 섞여 있다. "CONTACT SELLER"로 전화나 WhatsApp 연락 |
+| 로컬 | iBilik KL | https://www.ibilik.com/locations/malaysia/kuala-lumpur | 영어(말레이어 섞임) | 13,108건, 최저 RM180. co-living 업체 광고가 상단에 많다 |
+| 로컬 | Mudah 스튜디오 | https://www.mudah.my/kuala-lumpur/apartment-condominium-for-rent?q=studio | 영어 | 스튜디오 445건 |
+| 대형 | Airbnb | https://www.airbnb.com | 영어 | 30박 월간 할인. 공과금 포함, 보증금 없음 |
+
+### 1-2. Mudah 방 시세(로컬)
+- 1·2페이지 80건(중복 제외). 중앙값 **RM565**, 1사분위 RM400, 3사분위 RM750, 범위 RM250–1,180. 출처: 위 Mudah 주소, 2026-12-16 조회.
+- 가장 싼 쪽(RM250–400)은 깜풍바루·세타팍·왕사마주·쁜단인다 일대입니다. 대부분 "Bilik LELAKI"(남성 전용)나 "Perempuan sahaja"(여성 전용)처럼 성별이 정해진 쉐어 아파트입니다.
+- 에어컨 단독 방 예: Desa Dua Apartment, Kepong RM400 / Platinum Lake PV15, Setapak RM600.
+- 공과금·와이파이 포함을 광고하는 매물이 많습니다("FreeWiFi+Utility", "FREE UTILITIES").
+
+### 1-3. 스튜디오(집 전체, 로컬)
+- Mudah 스튜디오 36건: 중앙값 **RM1,600**, 범위 RM1,000–2,700.
+- 예: Neu Suites Ampang RM1,000 / Platinum OUG RM1,200(풀가구·에어컨) / Maxim Citylights Sentul RM1,200.
+- 대부분 장기(1년) 계약 광고입니다. 1개월 계약 가능 여부는 광고만으로는 확인하지 못했습니다.
+
+### 1-4. Airbnb 비교(대형)
+- 2027-01-10~02-09(30박), 1인, 집 전체, 링깃 표시. 첫 페이지 24건의 할인 후 총액: 중앙값 **RM3,390**(범위 782–5,391). 내장 브라우저에서 카드 가격을 읽었고, 사이트가 airbnb.co.kr로 넘어갔습니다. 2026-12-16 조회.
+- 비교: 로컬 방 중앙값 RM565는 약 **83%** 싸고, 로컬 스튜디오 RM1,600은 약 **53%** 쌉니다. 같은 유형끼리 비교하면 집 전체 대 집 전체로 53%입니다.
+
+### 1-5. 동네
+| 동네 | 내용 | 출처 |
+|---|---|---|
+| 세타팍·왕사마주 | 대학가(TARUMT). LRT 근처에 RM300–650 방이 가장 많다 | Mudah 목록 |
+| 체라스(MRT 노선) | RM550–900의 콘도 방(You City, M Vertica, Connaught)이 많다 | Mudah 목록 |
+| 초우킷 | co-living 방(개인 욕실) RM966부터, LRT·재래시장 도보권 | iBilik 목록 |
+| 깜풍바루 | RM300 남성 전용 쉐어방이 많다. 외국인·여성은 맞지 않는 경우가 많다 | Mudah 목록 |
+- 침수·치안 자료는 이번 조사에서 찾지 못했습니다.
+
+## 2. 페낭 (penang)
+
+### 2-1. 방 구하는 경로
+| 구분 | 이름 | 주소 | 언어 | 쓰는 방법 |
+|---|---|---|---|---|
+| 로컬 | Mudah.my 페낭 방 임대 | https://www.mudah.my/penang/rooms-for-rent | 말레이어·영어 | 1,336건. 섬과 본토(스버랑 쁘라이)가 섞여 있으니 지역명을 확인해야 한다 |
+| 로컬 | iBilik 페낭 | https://www.ibilik.com/locations/malaysia/penang | 영어 | 2,175건, 최저 RM200 |
+| 로컬 | Mudah 페낭 스튜디오 | https://www.mudah.my/penang/apartment-condominium-for-rent?q=studio | 영어 | 300건 |
+| 대형 | Airbnb | https://www.airbnb.com | 영어 | 30박 할인 |
+
+### 2-2. Mudah 방 시세(로컬)
+- 페낭 전체 76건: 중앙값 RM540, 범위 RM190–1,350.
+- 섬 쪽만(조지타운·글루골·즐루통·바얀르빠스·숭아이아라·딴중또꽁 등) 37건: 중앙값 **RM550**, 범위 RM270–800.
+- 본토(스버랑자야·쁘라이·바투까완)는 RM190–450으로 더 쌉니다. 다만 다리나 페리로 섬까지 건너야 합니다.
+- 예: The Rise, Georgetown RM350 / Bilik Non Sharing, Georgetown RM400 / Gelugor Mutiara Court 스튜디오형 방(개인 화장실) RM790.
+
+### 2-3. 스튜디오(로컬)
+- Mudah 스튜디오 34건: 중앙값 **RM1,400**, 범위 RM600–3,500. 싼 쪽(RM600–1,050)은 본토 바투까완·심빵암빳입니다.
+
+### 2-4. Airbnb 비교(대형)
+- 조지타운, 같은 조건 24건: 중앙값 **RM4,540**(범위 2,455–6,572).
+- 비교: 섬 쪽 로컬 방 RM550은 약 **88%**, 로컬 스튜디오 RM1,400은 약 **69%** 쌉니다.
+
+### 2-5. 동네
+| 동네 | 내용 | 출처 |
+|---|---|---|
+| 조지타운 | RM350–650 방이 있고 구시가와 노점 음식이 가깝다 | Mudah 목록 |
+| 바얀르빠스·숭아이아라 | 공장지대(FIZ)와 공항이 가깝다. RM380–800 콘도 방이 많다 | Mudah 목록 |
+| 딴중붕아 | co-living RM637–700. 해변 도보 8~10분 | iBilik 목록 |
+| 본토(스버랑자야·바투까완) | 가장 싸지만(RM190–450) 섬 생활권과 떨어져 있다 | Mudah 목록 |
+
+## 3. 계약·공과금(두 도시 공통)
+- **보증금 "2+1+½"**: 보증금 2개월, 선불 1개월, 공과금 보증금 반 달. iBilik 안내 글에 따르면 집 전체 임대의 표준이고, 방 한 칸은 집주인에 따라 더 유연합니다. 출처: https://www.ibilik.com/blog/rental-deposits-in-malaysia-explained-security-deposit-utility-deposit-and-advance-rental (페이지 열어 확인, 2026-12-16).
+- 보증금 상한을 정한 법은 없다는 설명이 있습니다(SpeedHome 블로그, 검색 요약에서만 봄).
+- co-living 업체 Swing & Pillow는 보증금 없는 상품을 광고합니다("Zero Deposit / Tanpa Deposit"). 출처: iBilik 목록.
+- **전기**: TNB 기본 요금은 2025-07-01부터 평균 45.40센/kWh입니다(검색 요약에서만 봄. TNB 보도 자료 모음 기준). 방 임대는 공과금 포함 광고가 많아 따로 계산하지 않았습니다.
+- 1개월 단기 계약: Mudah 광고만으로는 판단하지 못했습니다. co-living 업체는 월 단위로 영업합니다(광고 문구 기준, 미확인).
+
+## 4. 생활비 최저가
+| 항목 | 값 | 출처 | 확인 방법 | 자료 날짜 |
+|---|---|---|---|---|
+| KL 대중교통 30일 무제한(Rapid Bulanan, 철도+버스, 외국인 가능) | RM150 | https://paultan.org/bm/2025/12/16/pas-rapid-bulanan-bagi-perkhidmatan-rel-dan-bas-rapid-kl-tanpa-had-diperkenalkan-rm150-sebulan/ | 페이지 열어 확인 | 2025-12-16 |
+| KL My50(내국인 전용) | RM50 | 같은 기사 계열(검색 요약) | 검색 결과 요약에서만 봄 | 2025-12 |
+| 페낭 Rapid Preferred 월간권(외국인) | RM110 | https://www.thestar.com.my/metro/metro-news/2026/04/01/more-motorists-leaving-cars-at-home-hopping-on-buses | 페이지 열어 확인 | 2026-04-01 |
+| 페낭 관광객 7일권(Rapid Passport) | RM30 | 같은 기사 | 페이지 열어 확인 | 2026-04-01 |
+| 덮밥(나시짬뿌르) 평균, KL | RM8.24/접시(통계청 DOSM 지도 인용) | https://malaysia.news.yahoo.com/where-teh-tarik-roti-canai-230000628.html | 페이지 열어 확인 | 2023-02-08(오래됨) |
+| 로띠짜나이 평균, KL | RM1.43/장 | 같은 기사 | 페이지 열어 확인 | 2023-02-08 |
+| 페낭 식비 | 미확인 | — | 못 찾음 | — |
+| 가장 싼 데이터 요금제 | unifi mobile WOW 10: RM10, 10GB / Hotlink 30일 무제한 RM50(200GB) | priceshop 가이드, Hotlink FAQ | 검색 결과 요약에서만 봄 | 2025 |
+| 재래시장·할인 슈퍼 | 미확인 | — | 못 찾음 | — |
+
+## 5. 한 달 생활비 시나리오(RM, 보증금 제외)
+가정(실측 아님): 하루 2끼 × 30일 × RM8.24 = **RM494**. 페낭도 KL 덮밥값을 빌렸습니다. 공과금은 광고에 포함된 매물을 골랐습니다. 데이터는 RM10 요금제입니다.
+
+| 시나리오 | 항목 | 합계 |
+|---|---|---|
+| KL 최저가형 | Desa Dua Apartment(Kepong) 에어컨 방 400 + 교통 150 + 데이터 10 + 식비 494 | **1,054** |
+| KL 가성비형 | Swing & Pillow Hankyu(초우킷), 개인 욕실·와이파이·청소 포함 966 + 교통 150 + 데이터 10 + 식비 494 | **1,620** |
+| 페낭 최저가형 | The Rise, Georgetown 방 350 + 교통 110 + 데이터 10 + 식비 494 | **964** |
+| 페낭 가성비형 | Gelugor Mutiara Court 스튜디오형 방(개인 화장실) 790 + 교통 110 + 데이터 10 + 식비 494 | **1,404** |
+- 대형 업체 비교: Airbnb 집 전체 30박 중앙값은 KL RM3,390, 조지타운 RM4,540(방값만)입니다. 가성비형 월 총액이 Airbnb 방값의 약 1/3~1/2입니다.
+- 최저가형 방은 공과금 포함 여부를 광고 목록에서만 봤으므로 계약 전에 확인해야 합니다.
+
+## 6. 한계
+- 매물 상세 페이지를 열지 않아 보증금·1개월 계약 가능 여부·공과금 조건은 목록 문구 수준입니다.
+- 중국어 사이트(예: 페낭 화교 커뮤니티 게시판)는 이번 조사에서 보지 못했습니다.
+- 식비 통계는 2023년 자료이고, 페낭 값은 찾지 못했습니다.
+- 침수·치안 자료가 없습니다.
+
+## 7. 사용한 검색어(현지어)
+sewa bilik deposit 2+1 bulan · Pas My50 RapidKL harga sebulan 2026 · tarif elektrik TNB domestik 2026 · harga nasi campur purata 2026 · Rapid Penang pas bulanan harga 2026 · pelan prabayar internet termurah 30 hari

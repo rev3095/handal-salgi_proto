@@ -169,6 +169,26 @@
       "name": "블로그: 알뜰폰 로밍",
       "type": "unofficial",
       "url": "https://tilnote.io/pages/6ac51d561bc5b55a94afdad9"
+    },
+    "3d-iloilo-cost": {
+      "name": "3D Academy: 일로일로 학생 생활비",
+      "type": "guide",
+      "url": "https://3d-universal.com/en/blogs/cost-of-living-in-iloilo-for-students.html"
+    },
+    "negros-meal-prices": {
+      "name": "NegrosIsland: 네그로스 실제 식사 가격(2026 중반)",
+      "type": "guide",
+      "url": "https://negrosisland.com/how-much-a-local-meal-really-costs-in-negros/"
+    },
+    "context-power-nov2026": {
+      "name": "Context.ph: MORE Power·Negros Power 11월 요금(200kWh 가구 기준)",
+      "type": "stat",
+      "url": "https://context.ph/2026/12/03/more-power-negros-power-post-lowest-electricity-rates-in-panay-negros/"
+    },
+    "mb-mpiw-water-2026": {
+      "name": "Manila Bulletin: 메트로 일로일로 수도 요금 동결(2026-03)",
+      "type": "stat",
+      "url": "https://mb.com.ph/2026/03/16/no-water-rate-hike-for-metro-iloilo-mpiw"
     }
   },
   "regions": {
@@ -300,7 +320,7 @@
       ],
       "budget": {
         "cheapest": {
-          "total": 4839,
+          "total": 12475,
           "currency": "PHP",
           "items": [
             {
@@ -322,12 +342,22 @@
               "label": "데이터(Globe GoSURF299, 2GB/30일)",
               "value": 299,
               "src": "globe-30day-promos"
+            },
+            {
+              "label": "식비(카린데리아 밥+반찬 1개 하단 ₱50 × 하루 3끼 × 30일, 3끼는 가정값)",
+              "value": 4500,
+              "src": "3d-iloilo-cost"
+            },
+            {
+              "label": "전기(₱15.6819/kWh × 200kWh. 200kWh는 전력회사가 쓰는 '표준 가구' 예시라 혼자 쓰는 방이면 과다)",
+              "value": 3136,
+              "src": "context-power-nov2026"
             }
           ],
-          "note": "식비·전기 사용량 제외(미확인). 전기는 방마다 따로 계량하며 집주인 재판매 단가는 약 ₱15/kWh"
+          "note": "식비·전기 포함(3차). 전기는 200kWh 표준 가구 예시로 계산해 1인 방에는 높게 잡힘"
         },
         "value": {
-          "total": 6139,
+          "total": 17375,
           "currency": "PHP",
           "items": [
             {
@@ -344,9 +374,19 @@
               "label": "데이터(Globe GoSURF299, 2GB/30일)",
               "value": 299,
               "src": "globe-30day-promos"
+            },
+            {
+              "label": "식비(밥+반찬 1개 상단 ₱90 × 하루 3끼 × 30일, 3끼는 가정값)",
+              "value": 8100,
+              "src": "3d-iloilo-cost"
+            },
+            {
+              "label": "전기(₱15.6819/kWh × 200kWh. 200kWh는 전력회사가 쓰는 '표준 가구' 예시라 혼자 쓰는 방이면 과다)",
+              "value": 3136,
+              "src": "context-power-nov2026"
             }
           ],
-          "note": "식비·전기 사용량 제외(미확인). 전기는 방마다 따로 계량하며 집주인 재판매 단가는 약 ₱15/kWh"
+          "note": "식비·전기 포함(3차). 전기는 200kWh 표준 가구 예시로 계산해 1인 방에는 높게 잡힘"
         },
         "picks": [
           {
@@ -490,7 +530,7 @@
       ],
       "budget": {
         "cheapest": {
-          "total": 6139,
+          "total": 13687,
           "currency": "PHP",
           "items": [
             {
@@ -507,12 +547,22 @@
               "label": "데이터(Globe GoSURF299, 2GB/30일)",
               "value": 299,
               "src": "globe-30day-promos"
+            },
+            {
+              "label": "식비(반찬 1개+밥 하단 ₱50 × 하루 3끼 × 30일, 3끼는 가정값)",
+              "value": 4500,
+              "src": "negros-meal-prices"
+            },
+            {
+              "label": "전기(₱15.2401/kWh × 200kWh. 200kWh는 전력회사가 쓰는 '표준 가구' 예시라 혼자 쓰는 방이면 과다)",
+              "value": 3048,
+              "src": "context-power-nov2026"
             }
           ],
-          "note": "식비·전기 사용량 제외(미확인). 전기는 방마다 따로 계량하며 집주인 재판매 단가는 약 ₱15/kWh. 장기 계약 전용"
+          "note": "식비·전기 포함(3차). 전기는 200kWh 표준 가구 예시로 계산해 1인 방에는 높게 잡힘"
         },
         "value": {
-          "total": 8139,
+          "total": 18387,
           "currency": "PHP",
           "items": [
             {
@@ -529,9 +579,24 @@
               "label": "데이터(Globe GoSURF299, 2GB/30일)",
               "value": 299,
               "src": "globe-30day-promos"
+            },
+            {
+              "label": "식비(반찬 1개+밥 상단 ₱80 × 하루 3끼 × 30일, 3끼는 가정값)",
+              "value": 7200,
+              "src": "negros-meal-prices"
+            },
+            {
+              "label": "전기(₱15.2401/kWh × 200kWh. 200kWh는 전력회사가 쓰는 '표준 가구' 예시라 혼자 쓰는 방이면 과다)",
+              "value": 3048,
+              "src": "context-power-nov2026"
+            },
+            {
+              "label": "수도(개별 계량, 바콜로드 현재 요금 미확인)",
+              "value": null,
+              "src": ""
             }
           ],
-          "note": "식비·전기 사용량 제외(미확인). 전기는 방마다 따로 계량하며 집주인 재판매 단가는 약 ₱15/kWh. 최소 6개월"
+          "note": "식비·전기 포함(3차). 전기는 200kWh 표준 가구 예시로 계산해 1인 방에는 높게 잡힘. 수도 미확인"
         },
         "picks": [
           {

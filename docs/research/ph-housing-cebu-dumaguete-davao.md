@@ -332,3 +332,29 @@
 - WebSearch: "carinderia meal price rice and viand pesos 2026 Davao OR Dumaguete"
 - 직접 연 페이지: TPLBuy 도시별 목록 3개와 개별 광고 12건, Visayan Electric·NORECO II·Davao Light 요금 페이지, Globe GoUNLI, SunStar 요금 인상 기사, Suroy.ph 세부 식비, Dumaguete.com 트라이시클 요금
 - 못 연 곳: MindaNews(봇 확인 화면)
+
+---
+
+## 4차: budget 빈칸 채우기 (식비·전기·수도, 조사일 2026-12-16)
+
+### 근거
+| 항목 | 값 | 출처 | 확인 | 자료 날짜 |
+|---|---|---|---|---|
+| 전력회사가 기준으로 쓰는 가정 사용량 | **월 200kWh**("a household consuming 200 kWh a month") | SunStar Cebu(Visayan Electric) https://www.sunstar.com.ph/cebu/visayan-electric-residential-rate-climbs-for-fifth-straight-month · SunStar Davao(Davao Light) https://www.sunstar.com.ph/davao/davao-light-hikes-june-residential-power-rates | 열어 확인 | 2026-08 · 2026-06 |
+| 두마게테 rice meal(밥 포함 한 끼, 길거리 노점) | ₱30~90. 시장 아침 bodbod ₱10~20, puto ₱10~15 | Cebu Daily News https://cebudailynews.inquirer.net/568270/activities-food-in-dumaguete-on-budget | 열어 확인 | **2024-04-22(2년 전 값)** |
+| 두마게테 시장 bodbod·kwek-kwek | bodbod ₱12~20, kwek-kwek 개당 ₱4 | DumagueteInfo https://dumagueteinfo.com/local-businesses/dining-nightlife/delectable-but-inexpensive-food-and-delicacies/ | 열어 확인 | 날짜 미표시 |
+| 수도 기본요금(세 도시 수도국) | 미확인 | 검색에서 못 찾음 | 못 찾음 | — |
+
+- 200kWh는 **가정 기준값**이라 원룸보다 많을 수 있다. 원룸 사용량 근거는 찾지 못했으므로, 에어컨을 쓰는 가성비형에만 상한 기준으로 적용하고 최저가형(선풍기 방·bedspace) 전기는 계속 null로 둔다.
+- 다바오 식비는 여전히 블로그 검색 요약 값(₱50~80/접시)이다. MindaNews 2026-04 보도로는 그 뒤에 반찬 값이 ₱10~15 올랐다.
+- 두마게테 식비는 2024년 값이라 실제로는 더 들 가능성이 크다.
+
+### 다시 계산한 월 총액 (1인, 보증금 제외)
+| 도시 | 시나리오 | 바뀐 항목 | 이전 | **새 합계** | 아직 빠진 것 |
+|---|---|---|---|---|---|
+| 세부 | 최저가형 | 없음 | ₱12,540 | **₱12,540** | 전기(bedspace 포함 여부 미확인)·수도 |
+| 세부 | 가성비형 | 없음(all-in이라 공과금 포함) | ₱31,690 | **₱31,690** | — |
+| 두마게테 | 최저가형 | 식비 ₱30×3끼×30 = ₱2,700 | 미산정 | **₱8,950** | 전기·수도 |
+| 두마게테 | 가성비형 | 식비 ₱90×3끼×30 = ₱8,100, 전기 200kWh×₱16.2829 = ₱3,257 | 미산정 | **₱21,107** | 수도·인터넷 |
+| 다바오 | 최저가형 | 없음 | ₱11,690 | **₱11,690** | 전기·수도 |
+| 다바오 | 가성비형 | 전기 200kWh×₱13.48 = ₱2,696 | ₱28,390 | **₱31,086** | 수도 |

@@ -1,101 +1,502 @@
 {
   "sources": {
-    "ra9653-lawphil": { "name": "Rent Control Act RA 9653 법문(lawphil)", "type": "official", "url": "https://lawphil.net/statutes/repacts/ra2009/ra_9653_2009.html" },
-    "nhsb-2024-01": { "name": "NHSB 결의 2024-01 임대료 통제 2025~2026", "type": "official", "url": "https://philpropertyexpert.com/public/NHSB_Resolution_2024-01_Rent-Control-2025-2026.pdf" },
-    "inquirer-rent-cap-2025": { "name": "Inquirer 임대료 상한 인하 기사", "type": "guide", "url": "https://newsinfo.inquirer.net/2021978/govt-cuts-rent-cap-for-units-leased-at-p10000-and-below" },
-    "visayan-electric-oct-2026": { "name": "Visayan Electric 2026년 10월 요금 공지", "type": "official", "url": "https://www.visayanelectric.com/post/visayan-electric-implements-erc-safeguards-to-cushion-october-rate-adjustment" },
-    "davao-light-nov-2026": { "name": "Davao Light 2026년 11월 요금 공지", "type": "official", "url": "https://www.davaolight.com/post/davao-light-november-2026-power-rates-advisory" },
-    "iloilotoday-more-nov-2026": { "name": "Iloilo Today MORE Power 11월 요금", "type": "guide", "url": "https://www.iloilotoday.com/more-power-rate-hike-this-november/" },
-    "dailyguardian-negros-nov-2026": { "name": "Daily Guardian Negros Power 11월 요금", "type": "guide", "url": "https://www.dailyguardian.com.ph/blog/spot-market-prices-spike-pushes-negros-power-bills-up-in-november" },
-    "noreco2-rates": { "name": "NORECO II 현재 요금표", "type": "official", "url": "https://www.noreco2.com.ph/unbundled-rates" },
-    "respicio-submeter": { "name": "서브미터 추가 요금 법률 해설", "type": "unofficial", "url": "https://www.respicio.ph/commentaries/legality-of-additional-electricity-charges-by-lessors-with-submeters" },
-    "cebuwater-refill": { "name": "세부 생수 리필 업체 홍보 페이지", "type": "unofficial", "url": "https://cebuwater-site.pages.dev/" },
-    "livedavao-water": { "name": "다바오 세입자 수도요금 블로그", "type": "unofficial", "url": "https://livedavao-a9l.pages.dev/blog/davao-water-bill-dcwd-renters" },
-    "livedavao-electric": { "name": "다바오 세입자 전기요금 블로그", "type": "unofficial", "url": "https://livedavao-a9l.pages.dev/blog/davao-electricity-bill-renters" },
-    "globe-gfiber-prepaid": { "name": "Globe GFiber Prepaid 상품 페이지", "type": "official", "url": "https://www.globe.com.ph/broadband/gfiber-prepaid" },
-    "globe-gfiber-faq": { "name": "Globe GFiber Prepaid 도움말", "type": "official", "url": "https://www.globe.com.ph/help/broadband/gfiber-prepaid" },
-    "pldt-fiber-prepaid": { "name": "PLDT Home Fiber Prepaid", "type": "official", "url": "https://www.pldthome.com/fiberprepaid" },
-    "globe-sim-reg": { "name": "Globe SIM 등록법 안내", "type": "official", "url": "https://www.globe.com.ph/help/sim-registration-act" },
-    "globe-gounli": { "name": "Globe GoUNLI 프로모", "type": "official", "url": "https://www.globe.com.ph/prepaid/gounli.html" },
-    "gcash-gtourist": { "name": "GCash GTourist 가입 안내", "type": "official", "url": "https://help.gcash.com/hc/en-us/articles/53417886058521-How-to-create-a-GTourist-account-on-GCash" },
-    "gcash-limits": { "name": "GCash 지갑·거래 한도", "type": "official", "url": "https://help.gcash.com/hc/en-us/articles/360021112894-What-are-my-GCash-wallet-and-transaction-limits" },
-    "gcash-cashin-fees": { "name": "GCash 충전 수수료", "type": "official", "url": "https://help.gcash.com/hc/en-us/articles/360017595774-Cash-in-fees" },
-    "bdo-atm": { "name": "BDO ATM 수수료·한도", "type": "official", "url": "https://www.bdo.com.ph/personal/digital/atm" },
-    "bi-visa-waiver": { "name": "출입국관리국(BI) 체류 연장 수수료", "type": "official", "url": "https://immigration.gov.ph/visas/visa-waiver/" },
-    "bi-directory": { "name": "출입국관리국(BI) 사무소 목록", "type": "official", "url": "https://immigration.gov.ph/resources/directory-map/" },
-    "etravel-faq": { "name": "eTravel 공식 FAQ", "type": "official", "url": "https://www.etravel.gov.ph/frequently-asked-questions" },
-    "tieza-exemption": { "name": "TIEZA 여행세 면제", "type": "official", "url": "https://tieza.gov.ph/travel-tax-exemption" }
+    "ra9653-lawphil": {
+      "name": "Rent Control Act RA 9653 법문(lawphil)",
+      "type": "official",
+      "url": "https://lawphil.net/statutes/repacts/ra2009/ra_9653_2009.html"
+    },
+    "nhsb-2024-01": {
+      "name": "NHSB 결의 2024-01 임대료 통제 2025~2026",
+      "type": "official",
+      "url": "https://philpropertyexpert.com/public/NHSB_Resolution_2024-01_Rent-Control-2025-2026.pdf"
+    },
+    "inquirer-rent-cap-2025": {
+      "name": "Inquirer 임대료 상한 인하 기사",
+      "type": "guide",
+      "url": "https://newsinfo.inquirer.net/2021978/govt-cuts-rent-cap-for-units-leased-at-p10000-and-below"
+    },
+    "visayan-electric-oct-2026": {
+      "name": "Visayan Electric 2026년 10월 요금 공지",
+      "type": "official",
+      "url": "https://www.visayanelectric.com/post/visayan-electric-implements-erc-safeguards-to-cushion-october-rate-adjustment"
+    },
+    "davao-light-nov-2026": {
+      "name": "Davao Light 2026년 11월 요금 공지",
+      "type": "official",
+      "url": "https://www.davaolight.com/post/davao-light-november-2026-power-rates-advisory"
+    },
+    "iloilotoday-more-nov-2026": {
+      "name": "Iloilo Today MORE Power 11월 요금",
+      "type": "guide",
+      "url": "https://www.iloilotoday.com/more-power-rate-hike-this-november/"
+    },
+    "dailyguardian-negros-nov-2026": {
+      "name": "Daily Guardian Negros Power 11월 요금",
+      "type": "guide",
+      "url": "https://www.dailyguardian.com.ph/blog/spot-market-prices-spike-pushes-negros-power-bills-up-in-november"
+    },
+    "noreco2-rates": {
+      "name": "NORECO II 현재 요금표",
+      "type": "official",
+      "url": "https://www.noreco2.com.ph/unbundled-rates"
+    },
+    "respicio-submeter": {
+      "name": "서브미터 추가 요금 법률 해설",
+      "type": "unofficial",
+      "url": "https://www.respicio.ph/commentaries/legality-of-additional-electricity-charges-by-lessors-with-submeters"
+    },
+    "cebuwater-refill": {
+      "name": "세부 생수 리필 업체 홍보 페이지",
+      "type": "unofficial",
+      "url": "https://cebuwater-site.pages.dev/"
+    },
+    "livedavao-water": {
+      "name": "다바오 세입자 수도요금 블로그",
+      "type": "unofficial",
+      "url": "https://livedavao-a9l.pages.dev/blog/davao-water-bill-dcwd-renters"
+    },
+    "livedavao-electric": {
+      "name": "다바오 세입자 전기요금 블로그",
+      "type": "unofficial",
+      "url": "https://livedavao-a9l.pages.dev/blog/davao-electricity-bill-renters"
+    },
+    "globe-gfiber-prepaid": {
+      "name": "Globe GFiber Prepaid 상품 페이지",
+      "type": "official",
+      "url": "https://www.globe.com.ph/broadband/gfiber-prepaid"
+    },
+    "globe-gfiber-faq": {
+      "name": "Globe GFiber Prepaid 도움말",
+      "type": "official",
+      "url": "https://www.globe.com.ph/help/broadband/gfiber-prepaid"
+    },
+    "pldt-fiber-prepaid": {
+      "name": "PLDT Home Fiber Prepaid",
+      "type": "official",
+      "url": "https://www.pldthome.com/fiberprepaid"
+    },
+    "globe-sim-reg": {
+      "name": "Globe SIM 등록법 안내",
+      "type": "official",
+      "url": "https://www.globe.com.ph/help/sim-registration-act"
+    },
+    "globe-gounli": {
+      "name": "Globe GoUNLI 프로모",
+      "type": "official",
+      "url": "https://www.globe.com.ph/prepaid/gounli.html"
+    },
+    "gcash-gtourist": {
+      "name": "GCash GTourist 가입 안내",
+      "type": "official",
+      "url": "https://help.gcash.com/hc/en-us/articles/53417886058521-How-to-create-a-GTourist-account-on-GCash"
+    },
+    "gcash-limits": {
+      "name": "GCash 지갑·거래 한도",
+      "type": "official",
+      "url": "https://help.gcash.com/hc/en-us/articles/360021112894-What-are-my-GCash-wallet-and-transaction-limits"
+    },
+    "gcash-cashin-fees": {
+      "name": "GCash 충전 수수료",
+      "type": "official",
+      "url": "https://help.gcash.com/hc/en-us/articles/360017595774-Cash-in-fees"
+    },
+    "bdo-atm": {
+      "name": "BDO ATM 수수료·한도",
+      "type": "official",
+      "url": "https://www.bdo.com.ph/personal/digital/atm"
+    },
+    "bi-visa-waiver": {
+      "name": "출입국관리국(BI) 체류 연장 수수료",
+      "type": "official",
+      "url": "https://immigration.gov.ph/visas/visa-waiver/"
+    },
+    "bi-directory": {
+      "name": "출입국관리국(BI) 사무소 목록",
+      "type": "official",
+      "url": "https://immigration.gov.ph/resources/directory-map/"
+    },
+    "etravel-faq": {
+      "name": "eTravel 공식 FAQ",
+      "type": "official",
+      "url": "https://www.etravel.gov.ph/frequently-asked-questions"
+    },
+    "tieza-exemption": {
+      "name": "TIEZA 여행세 면제",
+      "type": "official",
+      "url": "https://tieza.gov.ph/travel-tax-exemption"
+    },
+    "bi-cc2026-cebu": {
+      "name": "BI 2026 시민헌장 세부 지구 사무소",
+      "type": "official",
+      "url": "https://immigration.gov.ph/wp-content/uploads/2026/10/27-CebuImmigrationDistrictOffice-CC2026-1stEdition-16Sep2026.pdf"
+    },
+    "bi-cc2026-main": {
+      "name": "BI 2026 시민헌장 본청",
+      "type": "official",
+      "url": "https://immigration.gov.ph/wp-content/uploads/2026/09/Main-Office-2026-1st-Edition.pdf"
+    }
   },
   "regions": {
     "cebu-city": {
-      "terms": { "deposit": "월 1만 페소 이하 방은 선불 1개월·보증금 2개월이 법정 상한(RA 9653)", "utilities": "Visayan Electric 주택용 2026-10 ₱15.30/kWh. 서브미터로 이보다 비싸게 받으면 위법이라는 해설", "src": "visayan-electric-oct-2026" },
+      "terms": {
+        "deposit": "월 1만 페소 이하 방은 선불 1개월·보증금 2개월이 법정 상한(RA 9653)",
+        "utilities": "Visayan Electric 주택용 2026-10 ₱15.30/kWh. 서브미터로 이보다 비싸게 받으면 위법이라는 해설",
+        "src": "visayan-electric-oct-2026"
+      },
       "channels": [
-        { "kind": "local", "name": "BI Cebu District Office (Gmall of Cebu 4층)", "url": null, "lang": "en", "how": "관광 체류 연장 창구, 09:00~19:30, (032) 345-6441", "src": "bi-directory" },
-        { "kind": "local", "name": "BI Gaisano Mactan 위성 사무소", "url": null, "lang": "en", "how": "막탄 Gaisano Mactan Island Mall 별관, 08:00~18:30", "src": "bi-directory" }
+        {
+          "kind": "local",
+          "name": "BI Cebu District Office (Gmall of Cebu 4층)",
+          "url": null,
+          "lang": "en",
+          "how": "관광 체류 연장 창구, 09:00~19:30, (032) 345-6441",
+          "src": "bi-directory"
+        },
+        {
+          "kind": "local",
+          "name": "BI Gaisano Mactan 위성 사무소",
+          "url": null,
+          "lang": "en",
+          "how": "막탄 Gaisano Mactan Island Mall 별관, 08:00~18:30",
+          "src": "bi-directory"
+        }
       ],
       "tips": [
-        { "text": "생수는 동네 리필 가게에서 5갤런 ₱25 수준(업체 한 곳 기준), 배달 포함 ₱65", "src": "cebuwater-refill" }
+        {
+          "text": "생수는 동네 리필 가게에서 5갤런 ₱25 수준(업체 한 곳 기준), 배달 포함 ₱65",
+          "src": "cebuwater-refill"
+        }
       ]
     },
     "dumaguete": {
-      "terms": { "utilities": "NORECO II 주택용 현재 단가 ₱16.2829/kWh(5개 도시 중 가장 비쌈)", "src": "noreco2-rates" },
+      "terms": {
+        "utilities": "NORECO II 주택용 현재 단가 ₱16.2829/kWh(5개 도시 중 가장 비쌈)",
+        "src": "noreco2-rates"
+      },
       "channels": [
-        { "kind": "local", "name": "BI Dumaguete Field Office", "url": null, "lang": "en", "how": "Dr. V. Locsin St. Lu Pega Bldg., 07:00~17:30, 체류 연장 창구", "src": "bi-directory" }
+        {
+          "kind": "local",
+          "name": "BI Dumaguete Field Office",
+          "url": null,
+          "lang": "en",
+          "how": "Dr. V. Locsin St. Lu Pega Bldg., 07:00~17:30, 체류 연장 창구",
+          "src": "bi-directory"
+        }
       ]
     },
     "davao": {
-      "terms": { "utilities": "Davao Light 2026-11 ₱13.48/kWh(5개 도시 중 가장 쌈). 스튜디오 인버터 에어컨 4~5시간 사용 시 월 ₱2,000~3,500(블로그 추정)", "src": "davao-light-nov-2026" },
+      "terms": {
+        "utilities": "Davao Light 2026-11 ₱13.48/kWh(5개 도시 중 가장 쌈). 스튜디오 인버터 에어컨 4~5시간 사용 시 월 ₱2,000~3,500(블로그 추정)",
+        "src": "davao-light-nov-2026"
+      },
       "channels": [
-        { "kind": "local", "name": "BI Davao District Office (NCCC-Victoria Plaza 2층)", "url": null, "lang": "en", "how": "J.P. Laurel Ave., 08:00~17:00, 체류 연장 창구", "src": "bi-directory" }
+        {
+          "kind": "local",
+          "name": "BI Davao District Office (NCCC-Victoria Plaza 2층)",
+          "url": null,
+          "lang": "en",
+          "how": "J.P. Laurel Ave., 08:00~17:00, 체류 연장 창구",
+          "src": "bi-directory"
+        }
       ],
       "tips": [
-        { "text": "생수 리필 5갤런 ₱25~40(블로그 추정)", "src": "livedavao-water" },
-        { "text": "에어컨이 세입자 전기료의 50~70%를 차지하니 인버터 에어컨 있는 방을 고른다(블로그)", "src": "livedavao-electric" }
+        {
+          "text": "생수 리필 5갤런 ₱25~40(블로그 추정)",
+          "src": "livedavao-water"
+        },
+        {
+          "text": "에어컨이 세입자 전기료의 50~70%를 차지하니 인버터 에어컨 있는 방을 고른다(블로그)",
+          "src": "livedavao-electric"
+        }
       ]
     },
     "iloilo": {
-      "terms": { "utilities": "MORE Power 2026-11 ₱15.68/kWh", "src": "iloilotoday-more-nov-2026" },
+      "terms": {
+        "utilities": "MORE Power 2026-11 ₱15.68/kWh",
+        "src": "iloilotoday-more-nov-2026"
+      },
       "channels": [
-        { "kind": "local", "name": "BI Iloilo District Office (Festive Mall 별관)", "url": null, "lang": "en", "how": "Iloilo Business Park, Mandurriao, 08:00~17:30", "src": "bi-directory" }
+        {
+          "kind": "local",
+          "name": "BI Iloilo District Office (Festive Mall 별관)",
+          "url": null,
+          "lang": "en",
+          "how": "Iloilo Business Park, Mandurriao, 08:00~17:30",
+          "src": "bi-directory"
+        }
       ]
     },
     "bacolod": {
-      "terms": { "utilities": "Negros Power 2026-11 ₱15.25/kWh(출처별 15.2401~15.2513)", "src": "dailyguardian-negros-nov-2026" },
+      "terms": {
+        "utilities": "Negros Power 2026-11 ₱15.25/kWh(출처별 15.2401~15.2513)",
+        "src": "dailyguardian-negros-nov-2026"
+      },
       "channels": [
-        { "kind": "local", "name": "BI Bacolod Field Office", "url": null, "lang": "en", "how": "Aguinaldo Street, 07:00~17:30", "src": "bi-directory" }
+        {
+          "kind": "local",
+          "name": "BI Bacolod Field Office",
+          "url": null,
+          "lang": "en",
+          "how": "Aguinaldo Street, 07:00~17:30",
+          "src": "bi-directory"
+        }
       ]
     }
   },
   "country": {
     "PH": {
       "tips": [
-        { "text": "월세 1만 페소 이하 방은 법정 상한: 선불 1개월·보증금 2개월, 보증금은 은행 예치 후 이자와 함께 반환", "src": "ra9653-lawphil" },
-        { "text": "임대료 인상 상한(2026년 1%)은 계속 사는 임차인에게만 해당, 새로 들어가는 사람에게는 적용 안 됨", "src": "nhsb-2024-01" },
-        { "text": "관광객 SIM은 여권·필리핀 주소 증빙·출국 항공권으로 등록하고 30일 뒤 자동 정지, 비자 연장 승인서로 연장", "src": "globe-sim-reg" },
-        { "text": "GCash GTourist는 한국 번호로 가입, 여권 인증 가능하지만 30일짜리라 60박이면 중간에 끊김", "src": "gcash-gtourist" },
-        { "text": "한국인 무비자 30일, 30일 안에 BI에서 29일 연장(Php 3,030)하면 59일까지 체류", "src": "bi-visa-waiver" },
-        { "text": "59일을 넘기면 연장비 외에 ACR I-Card(US$50 + Php 500)가 필요", "src": "bi-visa-waiver" },
-        { "text": "eTravel은 무료이고 외국인은 입국 72시간 전부터 등록, 출국 때는 등록 대상 아님", "src": "etravel-faq" },
-        { "text": "1년 미만 체류 외국인은 여행세 면제, 6개월 미만은 출국허가증(ECC)도 필요 없음", "src": "tieza-exemption" },
-        { "text": "집주인 서브미터 전기는 전력회사 단가를 넘겨 받을 수 없다는 해설: 계약 전에 kWh당 얼마인지 확인", "src": "respicio-submeter" },
-        { "text": "선불 광랜(GFiber·PLDT Fiber Prepaid)은 약정·서류 없이 앱으로 신청, 결제는 GCash 중심", "src": "globe-gfiber-faq" }
+        {
+          "text": "월세 1만 페소 이하 방은 법정 상한: 선불 1개월·보증금 2개월, 보증금은 은행 예치 후 이자와 함께 반환",
+          "src": "ra9653-lawphil"
+        },
+        {
+          "text": "임대료 인상 상한(2026년 1%)은 계속 사는 임차인에게만 해당, 새로 들어가는 사람에게는 적용 안 됨",
+          "src": "nhsb-2024-01"
+        },
+        {
+          "text": "관광객 SIM은 여권·필리핀 주소 증빙·출국 항공권으로 등록하고 30일 뒤 자동 정지, 비자 연장 승인서로 연장",
+          "src": "globe-sim-reg"
+        },
+        {
+          "text": "GCash GTourist는 한국 번호로 가입, 여권 인증 가능하지만 30일짜리라 60박이면 중간에 끊김",
+          "src": "gcash-gtourist"
+        },
+        {
+          "text": "한국인 무비자 30일, BI에서 29일 첫 연장을 하면 59일까지 체류(2026 헌장 기준 세부 창구 P4,060)",
+          "src": "bi-cc2026-cebu"
+        },
+        {
+          "text": "59일을 넘기면 연장비 외에 ACR I-Card(US$50 + Php 500)가 필요",
+          "src": "bi-visa-waiver"
+        },
+        {
+          "text": "eTravel은 무료이고 외국인은 입국 72시간 전부터 등록, 출국 때는 등록 대상 아님",
+          "src": "etravel-faq"
+        },
+        {
+          "text": "1년 미만 체류 외국인은 여행세 면제, 6개월 미만은 출국허가증(ECC)도 필요 없음",
+          "src": "tieza-exemption"
+        },
+        {
+          "text": "집주인 서브미터 전기는 전력회사 단가를 넘겨 받을 수 없다는 해설: 계약 전에 kWh당 얼마인지 확인",
+          "src": "respicio-submeter"
+        },
+        {
+          "text": "선불 광랜(GFiber·PLDT Fiber Prepaid)은 약정·서류 없이 앱으로 신청, 결제는 GCash 중심",
+          "src": "globe-gfiber-faq"
+        }
       ],
       "costs": [
-        { "label": "전기 단가 다바오(Davao Light, 2026-11)", "value": 13.48, "unit": "PHP/kWh", "src": "davao-light-nov-2026", "date": "2026-12-01", "check": "page" },
-        { "label": "전기 단가 세부(Visayan Electric, 2026-10)", "value": 15.30, "unit": "PHP/kWh", "src": "visayan-electric-oct-2026", "date": "2026-10-29", "check": "page" },
-        { "label": "전기 단가 일로일로(MORE Power, 2026-11)", "value": 15.68, "unit": "PHP/kWh", "src": "iloilotoday-more-nov-2026", "date": "2026-11-18", "check": "page" },
-        { "label": "전기 단가 바콜로드(Negros Power, 2026-11)", "value": 15.2513, "unit": "PHP/kWh", "src": "dailyguardian-negros-nov-2026", "date": "2026-11-21", "check": "page" },
-        { "label": "전기 단가 두마게테(NORECO II, 현재)", "value": 16.2829, "unit": "PHP/kWh", "src": "noreco2-rates", "date": "2026-12-10", "check": "page" },
-        { "label": "생수 리필 5갤런(세부 업체 한 곳)", "value": 25, "unit": "PHP/통", "src": "cebuwater-refill", "date": "2026-12-10", "check": "summary" },
-        { "label": "GFiber Prepaid 설치비(모뎀 포함)", "value": 1499, "unit": "PHP", "src": "globe-gfiber-faq", "date": "2026-12-10", "check": "page" },
-        { "label": "GFiber Prepaid 50Mbps 30일", "value": 749, "unit": "PHP", "src": "globe-gfiber-prepaid", "date": "2026-12-10", "check": "page" },
-        { "label": "PLDT Fiber Prepaid 설치비(첫 30일 무료)", "value": 1699, "unit": "PHP", "src": "pldt-fiber-prepaid", "date": "2026-11-05", "check": "page" },
-        { "label": "PLDT Fiber Prepaid 50Mbps 30일", "value": 699, "unit": "PHP", "src": "pldt-fiber-prepaid", "date": "2026-12-10", "check": "page" },
-        { "label": "Globe GoUNLI350(3GB+무제한 통화·문자) 30일", "value": 350, "unit": "PHP", "src": "globe-gounli", "date": "2026-12-10", "check": "summary" },
-        { "label": "해외 카드 ATM 인출 수수료(BDO, 1회)", "value": 250, "unit": "PHP", "src": "bdo-atm", "date": "2026-12-10", "check": "summary" },
-        { "label": "관광 체류 첫 연장 29일(BI, 2014 기준표)", "value": 3030, "unit": "PHP", "src": "bi-visa-waiver", "date": "2014-03-06", "check": "page" },
-        { "label": "59일 초과 1개월 연장(성인, BI 2014 기준표, I-Card 별도)", "value": 4400, "unit": "PHP", "src": "bi-visa-waiver", "date": "2014-03-06", "check": "page" },
-        { "label": "GCash 창구 충전 무료 한도(월)", "value": 8000, "unit": "PHP", "src": "gcash-cashin-fees", "date": "2026-10-29", "check": "page" }
+        {
+          "label": "전기 단가 다바오(Davao Light, 2026-11)",
+          "value": 13.48,
+          "unit": "PHP/kWh",
+          "src": "davao-light-nov-2026",
+          "date": "2026-12-01",
+          "check": "page"
+        },
+        {
+          "label": "전기 단가 세부(Visayan Electric, 2026-10)",
+          "value": 15.3,
+          "unit": "PHP/kWh",
+          "src": "visayan-electric-oct-2026",
+          "date": "2026-10-29",
+          "check": "page"
+        },
+        {
+          "label": "전기 단가 일로일로(MORE Power, 2026-11)",
+          "value": 15.68,
+          "unit": "PHP/kWh",
+          "src": "iloilotoday-more-nov-2026",
+          "date": "2026-11-18",
+          "check": "page"
+        },
+        {
+          "label": "전기 단가 바콜로드(Negros Power, 2026-11)",
+          "value": 15.2513,
+          "unit": "PHP/kWh",
+          "src": "dailyguardian-negros-nov-2026",
+          "date": "2026-11-21",
+          "check": "page"
+        },
+        {
+          "label": "전기 단가 두마게테(NORECO II, 현재)",
+          "value": 16.2829,
+          "unit": "PHP/kWh",
+          "src": "noreco2-rates",
+          "date": "2026-12-10",
+          "check": "page"
+        },
+        {
+          "label": "생수 리필 5갤런(세부 업체 한 곳)",
+          "value": 25,
+          "unit": "PHP/통",
+          "src": "cebuwater-refill",
+          "date": "2026-12-10",
+          "check": "summary"
+        },
+        {
+          "label": "GFiber Prepaid 설치비(모뎀 포함)",
+          "value": 1499,
+          "unit": "PHP",
+          "src": "globe-gfiber-faq",
+          "date": "2026-12-10",
+          "check": "page"
+        },
+        {
+          "label": "GFiber Prepaid 50Mbps 30일",
+          "value": 749,
+          "unit": "PHP",
+          "src": "globe-gfiber-prepaid",
+          "date": "2026-12-10",
+          "check": "page"
+        },
+        {
+          "label": "PLDT Fiber Prepaid 설치비(첫 30일 무료)",
+          "value": 1699,
+          "unit": "PHP",
+          "src": "pldt-fiber-prepaid",
+          "date": "2026-11-05",
+          "check": "page"
+        },
+        {
+          "label": "PLDT Fiber Prepaid 50Mbps 30일",
+          "value": 699,
+          "unit": "PHP",
+          "src": "pldt-fiber-prepaid",
+          "date": "2026-12-10",
+          "check": "page"
+        },
+        {
+          "label": "Globe GoUNLI350(3GB+무제한 통화·문자) 30일",
+          "value": 350,
+          "unit": "PHP",
+          "src": "globe-gounli",
+          "date": "2026-12-10",
+          "check": "summary"
+        },
+        {
+          "label": "해외 카드 ATM 인출 수수료(BDO, 1회)",
+          "value": 250,
+          "unit": "PHP",
+          "src": "bdo-atm",
+          "date": "2026-12-10",
+          "check": "summary"
+        },
+        {
+          "label": "관광 체류 첫 연장 29일(BI 2026 헌장, 세부 창구)",
+          "value": 4060,
+          "unit": "PHP",
+          "src": "bi-cc2026-cebu",
+          "date": "2026-09-16",
+          "check": "page"
+        },
+        {
+          "label": "59일 초과 1개월 연장(성인, BI 2026 헌장, I-Card 별도)",
+          "value": 5580,
+          "unit": "PHP",
+          "src": "bi-cc2026-cebu",
+          "date": "2026-09-16",
+          "check": "page"
+        },
+        {
+          "label": "GCash 창구 충전 무료 한도(월)",
+          "value": 8000,
+          "unit": "PHP",
+          "src": "gcash-cashin-fees",
+          "date": "2026-10-29",
+          "check": "page"
+        }
+      ],
+      "facts": [
+        {
+          "label": "한국인 무비자 체류",
+          "value": 30,
+          "unit": "일",
+          "src": "bi-cc2026-main",
+          "date": "2026-09-01",
+          "check": "page",
+          "note": "EO 408"
+        },
+        {
+          "label": "첫 연장 기간(합계 59일)",
+          "value": 29,
+          "unit": "일",
+          "src": "bi-cc2026-main",
+          "date": "2026-09-01",
+          "check": "page"
+        },
+        {
+          "label": "첫 연장 수수료(세부 사무소 창구, 급행)",
+          "value": 4060,
+          "unit": "PHP",
+          "src": "bi-cc2026-cebu",
+          "date": "2026-09-16",
+          "check": "page",
+          "note": "2014 웹페이지 3,030과 다름"
+        },
+        {
+          "label": "첫 연장 수수료(온라인 e-Services)",
+          "value": 4060,
+          "unit": "PHP",
+          "src": "bi-cc2026-main",
+          "date": "2026-09-01",
+          "check": "page",
+          "note": "같은 문서의 다른 절에는 PHP 3,030으로 적혀 있어 어긋남"
+        },
+        {
+          "label": "첫 연장 수수료(본청 창구 일반, 3영업일)",
+          "value": 2160,
+          "unit": "PHP",
+          "src": "bi-cc2026-main",
+          "date": "2026-09-01",
+          "check": "page",
+          "note": "급행 4,160. 요금표 칸이 깨져 있어 어느 행 값인지 단정 못 함"
+        },
+        {
+          "label": "59일 이후 1개월 연장(성인, 세부)",
+          "value": 5580,
+          "unit": "PHP",
+          "src": "bi-cc2026-cebu",
+          "date": "2026-09-16",
+          "check": "page",
+          "note": "ACR I-Card 별도"
+        },
+        {
+          "label": "59일 이후 2개월 연장(성인, 세부)",
+          "value": 6080,
+          "unit": "PHP",
+          "src": "bi-cc2026-cebu",
+          "date": "2026-09-16",
+          "check": "page",
+          "note": "I-Card 포함 합계 10,080"
+        },
+        {
+          "label": "ACR I-Card(관광객)",
+          "value": 50,
+          "unit": "USD",
+          "src": "bi-cc2026-cebu",
+          "date": "2026-09-16",
+          "check": "page",
+          "note": "+ I-Card 급행 PHP 1,000"
+        },
+        {
+          "label": "정규 2개월 이후 1개월 연장",
+          "value": 3360,
+          "unit": "PHP",
+          "src": "bi-cc2026-cebu",
+          "date": "2026-09-16",
+          "check": "page"
+        },
+        {
+          "label": "eTravel 등록(입국 72시간 이내, 무료, 외국인은 입국 때만)",
+          "value": 0,
+          "unit": "PHP",
+          "src": "etravel-faq",
+          "date": "2026-12-16",
+          "check": "page"
+        }
       ]
     }
   }
