@@ -188,3 +188,14 @@ describe("새 나라 규칙 (2026-11-12 추가)", () => {
     expect(visaInfo("TW", 59)).toMatchObject({ feeLocal: 0, score: 100 });
   });
 });
+
+describe("숙소 기준: 현지 월세(data/local.json)", () => {
+  it("현지 월세 기준이면 모든 지역의 숙소비가 에어비앤비 중앙값보다 싸거나 같다", () => {
+    const loc = computeAll(prefs({ lodgingBasis: "local" }));
+    const med = computeAll(prefs({ lodgingBasis: "median" }));
+    for (const r of loc) {
+      const a = cost(r, "lodging")!.manwon, b = cost(byId(med, r.region.id), "lodging")!.manwon;
+      expect(a).toBeLessThanOrEqual(b + 1e-6);
+    }
+  });
+});

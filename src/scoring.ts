@@ -1,6 +1,6 @@
 // 비용 계산과 가성비·가심비 점수. 계산식 설명: docs/기획서.md, 화면의 '계산식' 탭.
 import {
-  regions, flights, gyms, entry, climate, safety, meta, toManwon, curKo, countries,
+  regions, flights, gyms, entry, climate, safety, meta, toManwon, curKo, countries, fx, localRentOf,
   numbeoDatum, airbnbDatum, budgetListing, listingDatum, flightDatum, ptDatum, safetyDatum, factDatum,
   type Region, type Datum, type Country, type VisaTier,
 } from "./data";
@@ -24,7 +24,7 @@ export interface Prefs {
   ptPerWeek: number;
   beach: "must" | "nice" | "any";
   city: "big" | "mid" | "small" | "any";
-  lodgingBasis: "median" | "budget";
+  lodgingBasis: "median" | "budget" | "local";
   weights: Record<FactorKey, number>;
   alpha: number; // 종합 점수에서 가성비 비중(%)
 }
@@ -164,7 +164,18 @@ function computeOne(r: Region, p: Prefs): Omit<RegionResult, "gaseongbi" | "fina
 
   // 숙소
   const listing = budgetListing(r);
-  const lodgeDatum = p.lodgingBasis === "median" ? airbnbDatum(r, "median") : listingDatum(listing);
+  let lodgeDatum = p.lodgingBasis === "median" ? airbnbDatum(r, "median") : listingDatum(listing);
+  if (p.lodgingBasis === "local") {
+    // 현지 직접 계약 스튜디오 월세 중앙값(data/local.json). 없으면 에어비앤비 중앙값으로 대신하고 경고
+    const lr = localRentOf(r.id);
+    const krw = lr ? fx.krwPer[lr.currency] : undefined;
+    if (lr && lr.median != null && krw) {
+      lodgeDatum = { v: Math.round((lr.median * krw) / 1000) / 10, unit: "만원/월", src: lr.src, date: lr.date, n: lr.n, note: `현지 스튜디오 월세 중앙값 ${lr.median.toLocaleString()} ${lr.currency}${lr.check === "summary" ? ", 검색 요약 기준" : ""}(공과금 별도일 수 있음)` } as Datum;
+    } else {
+      lodgeDatum = airbnbDatum(r, "median");
+      warnings.push("이 지역은 현지 월세 자료가 없어 에어비앤비 중앙값을 썼습니다.");
+    }
+  }
   const monthly = lodgeDatum.v as number;
   costs.push({ key: "lodging", manwon: (monthly * nights) / 30, formula: `월 ${monthly}만원 × ${nights}박 ÷ 30`, datum: lodgeDatum });
   if (p.lodgingBasis === "budget" && listing.reviews === 0) warnings.push("저가 매물에 후기가 없습니다.");

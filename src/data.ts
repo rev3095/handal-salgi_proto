@@ -91,6 +91,14 @@ export const meta = sourcesJson as unknown as {
   sources: Record<string, { name: string; type: SourceType; url: string | null }>;
 };
 export const fx = fxJson as { source: string; fetchedAt: string; rateDate: string; rateDateBy?: Record<string, string>; usd: Record<string, number>; krwPer: Record<string, number> };
+
+import localJson from "../data/local.json";
+type LocalRent = { median: number | null; currency: string; src: string; date: string; n: number | null; check: string };
+/** 현지 직접 계약 스튜디오(없으면 방 한 칸) 월세. data/local.json */
+export const localRentOf = (id: string): LocalRent | undefined => {
+  const lr = (localJson as unknown as { regions: Record<string, { localRent?: { studio?: LocalRent; room?: LocalRent } }> }).regions[id]?.localRent;
+  return lr?.studio?.median != null ? lr.studio : lr?.room?.median != null ? lr.room : undefined;
+};
 export const flights = flightsJson as unknown as {
   source: string; date: string; origin: string; out: string; back: string; note: string;
   origins: { code: string; name: string; hasData: boolean }[];

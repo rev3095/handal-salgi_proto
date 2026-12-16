@@ -237,7 +237,7 @@ export function Result({ prefs, results, go }: Props) {
     <div className="stack">
       <div className="summarybar">
         <span>
-          {prefs.checkin} ~ {prefs.checkout} ({top.nights}박) · 예산 {fmt(prefs.budget)}만원 · {prefs.origin} 출발 · PT 주 {prefs.ptPerWeek}회 · 숙소 {prefs.lodgingBasis === "median" ? "중앙값" : "저가 매물"} 기준
+          {prefs.checkin} ~ {prefs.checkout} ({top.nights}박) · 예산 {fmt(prefs.budget)}만원 · {prefs.origin} 출발 · PT 주 {prefs.ptPerWeek}회 · 숙소 {prefs.lodgingBasis === "median" ? "중앙값" : prefs.lodgingBasis === "local" ? "현지 월세" : "저가 매물"} 기준
         </span>
         <button className="btn ghost sm" onClick={() => go("#/")}>조건 바꾸기</button>
       </div>

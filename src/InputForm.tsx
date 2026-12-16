@@ -62,7 +62,7 @@ export function InputForm({ prefs, onChange, onSubmit }: Props) {
         <fieldset>
           <legend>숙소 비용 기준</legend>
           <div className="seg">
-            {([["median", "에어비앤비 중앙값"], ["budget", "후기 있는 최저가 매물"]] as const).map(([v, l]) => (
+            {([["local", "현지 월세 (로컬 직접 계약)"], ["median", "에어비앤비 중앙값"], ["budget", "후기 있는 최저가 매물"]] as const).map(([v, l]) => (
               <label key={v} className={prefs.lodgingBasis === v ? "on" : ""}>
                 <input type="radio" name="basis" checked={prefs.lodgingBasis === v} onChange={() => set("lodgingBasis", v)} />
                 {l}
