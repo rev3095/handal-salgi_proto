@@ -4,7 +4,7 @@ import { useMemo } from "react";
 import kr from "../docs/research/kr-local-2026.json";
 import { fmt } from "./ui";
 
-interface Area { id: string; group: string; name: string; province: string; rent: { low: number; median: number; high: number; n: number }; gym: number | null; access: string; towns: string; infra: string; nature: number; seoul: number; infraScore: number; lat: number; lon: number }
+interface Area { id: string; group: string; name: string; province: string; rent: { low: number; median: number; high: number; n: number }; gym: number | null; gymSrc?: { url: string; note: string; date: string }; access: string; towns: string; infra: string; nature: number; seoul: number; infraScore: number; lat: number; lon: number }
 export const krAreas = kr.areas as unknown as Area[];
 const areas = krAreas;
 export const krGroups = kr.groups;
@@ -111,7 +111,7 @@ export function KrLocal() {
                     <tbody>
                       <tr><td>방(4주) 중앙값<span className="fxa-how">{man(r.a.rent.low)}~{man(r.a.rent.high)} · 매물 {r.a.rent.n}건 · {r.a.towns}</span></td><td className="num"><b>{man(r.a.rent.median)}</b></td></tr>
                       <tr><td>식비(하루 2끼 외식)<span className="fxa-how">{r.a.province} 김치찌개 백반 {food[r.a.province] ? `${fmt(food[r.a.province]!)}원` : "미확인"} × 2 × 28일</span></td><td className="num">{r.foodM != null ? man(r.foodM) : "미확인"}</td></tr>
-                      <tr><td>헬스장(공공 체육센터 월)</td><td className="num">{r.a.gym != null ? man(r.a.gym) : "미확인"}</td></tr>
+                      <tr><td>헬스장(공공 체육센터 월){r.a.gymSrc && <span className="fxa-how"><a href={r.a.gymSrc.url} target="_blank" rel="noreferrer noopener">{r.a.gymSrc.note}</a> · {r.a.gymSrc.date}</span>}</td><td className="num">{r.a.gym != null ? man(r.a.gym) : "미확인"}</td></tr>
                       <tr className="best"><td><b>4주 합계(방+식비)</b>{r.incomplete && <span className="fxa-how">식비 미확인이라 방값만</span>}</td><td className="num"><b>{man(r.total)}</b></td></tr>
                     </tbody>
                   </table>
@@ -130,8 +130,8 @@ export function KrLocal() {
         <ul className="fxa-facts">
           <li>방값: <a href={kr.sources.rent.url} target="_blank" rel="noreferrer noopener">{kr.sources.rent.name}</a> · {kr.sources.rent.date} · 지역 범위 안 방 1개 매물 전체의 중앙값</li>
           <li>식비: <a href={kr.sources.food.url} target="_blank" rel="noreferrer noopener">{kr.sources.food.name}</a>. {kr.sources.food.note}. 세종은 표에 없어 미확인.</li>
-          <li>헬스장: {kr.sources.gym.name} · {kr.sources.gym.date}. 원주·춘천·충주만 확인, 나머지는 미확인.</li>
-          <li>비교 합계는 방+식비입니다. 헬스장은 원주·춘천·충주만 확인돼 합계에서 빼고 따로 적었습니다.</li>
+          <li>헬스장: 원주·춘천·충주는 {kr.sources.gym.name}, 세종·군산은 시청 요금표({kr.sources.gym.date}). 확인된 곳: {krAreas.filter((a) => a.gym != null).map((a) => a.name).join(", ")}. 나머지는 미확인.</li>
+          <li>비교 합계는 방+식비입니다. 헬스장은 일부 지역만 확인돼 합계에서 빼고 따로 적었습니다.</li>
           <li>가성비: 4주 합계가 가장 싼 곳을 100점으로 한 비율. 가심비: {kr.scoreNote}</li>
           <li>교통비·통신비·공과금 초과분은 넣지 않았습니다. 성수기(제주·강릉 여름)에는 단기임대 값이 오릅니다.</li>
         </ul>

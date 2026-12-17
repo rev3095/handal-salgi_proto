@@ -288,7 +288,7 @@
         "high": 1800000,
         "n": 45
       },
-      "gym": null,
+      "gym": 60000,
       "access": "KTX 오송역에서 BRT",
       "towns": "보람동·어진동·도담동·나성동·고운동·대평동",
       "infra": "새 아파트·공원·호수공원, 상가는 나성동에 몰려 있고 빈 상가가 많다",
@@ -297,7 +297,13 @@
       "choice": 3,
       "infraScore": 3,
       "lat": 36.4925,
-      "lon": 127.27
+      "lon": 127.27,
+      "gymSrc": {
+        "url": "https://www.sejong.go.kr/facility/sub03_02.do",
+        "note": "세종시 시설관리사업소 체력단련장 월 회원(자유이용) 일반",
+        "date": "2026-12-17",
+        "check": "official-page"
+      }
     },
     {
       "id": "wonju-innocity",
@@ -397,7 +403,7 @@
         "high": 1400000,
         "n": 45
       },
-      "gym": null,
+      "gym": 30000,
       "access": "장항선 군산역, 익산역에서 KTX 환승",
       "towns": "경암동·지곡동·나운동·조촌동·수송동",
       "infra": "수송동 신시가지와 근대 거리 구도심, 금강·서해 바다가 가깝다",
@@ -405,7 +411,13 @@
       "seoul": 2,
       "infraScore": 3,
       "lat": 35.9725,
-      "lon": 126.72
+      "lon": 126.72,
+      "gymSrc": {
+        "url": "https://www.gunsan.go.kr/main/m2569",
+        "note": "군산시 장애인체육관 체력단련실 성인 1개월(군산시민 요금, 평일 09~18시만). 시민이 아니면 이용 가능 여부 미확인",
+        "date": "2026-12-17",
+        "check": "official-page"
+      }
     },
     {
       "id": "mokpo",
