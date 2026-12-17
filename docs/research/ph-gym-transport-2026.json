@@ -1,0 +1,27 @@
+{
+  "_note": "필리핀 5개 도시 헬스장 월 회원권 + 현지 교통 한 달 비용. 확인일 2026-12-17. conf: high=공식/현지 언론 기사 본문 요약, mid=현지 언론 요약만, low=크라우드소싱·간접. 모든 값은 검색 요약 기준(check: summary), 페이지 직접 확인 아님. 못 찾은 값은 '미확인'.",
+  "checkedAt": "2026-12-17",
+  "gym": {
+    "cebu": { "monthlyPHP": 1792, "what": "비즈니스 지구 헬스장 1개월 평균(7개 응답)", "src": "https://expatistan.com/price/gym/cebu-city", "conf": "low", "check": "summary", "note": "사이트 스스로 '추정'이라고 표시" },
+    "dumaguete": { "monthlyPHP": "미확인", "src": "https://addagio.io/directory/philippines/dumaguete/gyms", "conf": "low", "note": "디렉터리에 34곳 있으나 월 회원권 값 없음" },
+    "davao": { "monthlyPHP": 1929, "what": "비즈니스 지구 헬스장 1개월 평균", "src": "https://www.expatistan.com/price/gym/davao", "conf": "low", "check": "summary", "note": "페이지 갱신 2025-08-12" },
+    "iloilo": { "monthlyPHP": 1052, "what": "비즈니스 지구 헬스장 1개월 평균", "src": "https://expatistan.com/price/gym/iloilo", "conf": "low", "check": "summary" },
+    "bacolod": { "monthlyPHP": "미확인", "src": null, "conf": null },
+    "chainsNationwide": [
+      { "brand": "Fitness First", "monthlyPHP": 2650, "what": "단일 지점 플랜 '부터'", "src": "https://www.fitnessfirst.com/ph/en/Membership", "conf": "mid", "check": "summary", "note": "공식 사이트. 5개 도시 지점 유무 미확인" },
+      { "brand": "Anytime Fitness 등 24시간 체인", "monthlyPHP": "1500~2500", "src": "https://gymnavigator.com/gyms/philippines/14/", "conf": "low", "check": "summary", "note": "대개 12개월 약정 + 가입비 1,500~3,000페소" }
+    ]
+  },
+  "transport": {
+    "jeepneyNationwide": { "traditionalMinPHP": 14, "modernMinPHP": 17, "what": "첫 4km 최저요금, LTFRB 2026-03 인상안", "src": "https://www.philstar.com/the-freeman/cebu-news/2026/03/18/2515167/take-effect-thursday-fare-hike-approved", "conf": "mid", "check": "summary", "note": "시행일이 보도마다 다름(2026-03-19 / 정지 후 2026-09-28 재시행, https://philstar.com/headlines/2026/09/26/2558947/dotr-lifts-suspension-puv-fare-hike). 추가 km당 요금은 자료마다 다름" },
+    "davao": { "jeepneyMinPHP": 14, "tricycleMinPHP": 10, "src": ["https://www.sunstar.com.ph/davao/rising-fuel-costs-force-fare-hikes-across-davao-region", "https://mb.com.ph/2026/03/24/davao-city-tricycle-drivers-seek-p10-fare-hike"], "conf": "mid", "check": "summary", "note": "트라이시클 10페소는 2020년 결정값. 2026-03 인상 청원(20페소) 결과 미확인" },
+    "cebu": { "jeepneyMinPHP": 14, "tricycleMinPHP": "미확인", "src": "https://www.philstar.com/the-freeman/cebu-news/2026/03/18/2515167/take-effect-thursday-fare-hike-approved", "conf": "mid" },
+    "iloilo": { "jeepneyMinPHP": "미확인(전국 기준 14 적용 추정 불가)", "tricycleMinPHP": "미확인", "src": "https://www.dailyguardian.com.ph/blog/city-council-okays-tricycle-fare-hike", "conf": "low", "note": "2026-03-18 트라이시클 요금 인상 조례 1차 통과 보도, 금액 미확인" },
+    "bacolod": { "jeepneyMinPHP": "미확인", "tricycleMinPHP": "미확인", "conf": null },
+    "dumaguete": { "jeepneyMinPHP": "미확인", "tricycleMinPHP": "미확인", "conf": null, "note": "찾은 자료는 2015년(7.5페소)뿐이라 쓰지 않음" },
+    "grab": { "allCities": "미확인", "note": "5개 도시 Grab 요금표를 찾지 못함" },
+    "monthlyEstimate": {
+      "jeepneyOnly": { "PHP": 840, "calc": "전통 지프니 최저 14페소 × 하루 2회 × 30일", "conf": "계산값(가정 포함)", "note": "최저구간만 탄다는 가정. 트라이시클·Grab 포함 한 달 비용은 미확인" }
+    }
+  }
+}

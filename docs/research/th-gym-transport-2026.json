@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "checked": "2026-12-17",
+    "assumption": "월 교통비 추정 = 하루 2회 탑승×30일×1회 요금(본인 계산, 실측 아님)",
+    "confidence": "high=공식/운영 주체 페이지에서 직접 확인, medium=현지 언론·현지 리뷰, low=검색 요약·날짜 불명"
+  },
+  "nationwide": {
+    "fitnessFirstSingleClub": {
+      "value": 2011.6,
+      "currency": "THB",
+      "url": "https://www.fitnessfirst.com/th/en/Membership",
+      "checked": "2026-12-17",
+      "confidence": "medium",
+      "note": "공식 페이지, 월 2,011.60바트부터, 가입비 0. 지점별 가격 미표시"
+    },
+    "fitness24sevenPrepaid1m": {
+      "value": 3000,
+      "currency": "THB",
+      "url": "https://th.fitness24seven.com/en/membership",
+      "checked": "2026-12-17",
+      "confidence": "low",
+      "note": "검색 요약 기준. 직접 열었을 때 가격 텍스트 미추출. 지방 지점 존재 미확인"
+    }
+  },
+  "cities": {
+    "chiang-mai": {
+      "gym": [
+        {
+          "value": 900,
+          "currency": "THB",
+          "url": "https://www.wongnai.com/listings/Fitness-in-chiang-mai-cm",
+          "checked": "2026-12-17",
+          "confidence": "low",
+          "note": "Go GYM Chiangmai 월 900(일 60, 3개월 2,000). Wongnai 리뷰, 날짜 불명"
+        },
+        {
+          "value": 10500,
+          "currency": "THB",
+          "url": "https://www.wongnai.com/businesses/240652tN-fitness-thailand",
+          "checked": "2026-12-17",
+          "confidence": "low",
+          "note": "Fitness Thailand(구시가 해자 근처 몰) 연회원 10,500 = 월 환산 875"
+        }
+      ],
+      "transport": {
+        "rtcBusPerTrip": {
+          "value": 50,
+          "currency": "THB",
+          "url": "https://chiangmai.airportthai.co.th/service/transportation/detail/139",
+          "checked": "2026-12-17",
+          "confidence": "high",
+          "note": "공항 공식 페이지: 시내 1회 50바트 균일(직접 열어 확인)"
+        },
+        "songthaewPerTrip": {
+          "value": "미확인",
+          "note": "공식 요금표 못 찾음. 기사와 흥정 구조(trueid 기사)"
+        },
+        "bolt": {
+          "value": "미확인",
+          "note": ""
+        },
+        "monthlyEstimate": {
+          "value": 3000,
+          "currency": "THB",
+          "url": "https://chiangmai.airportthai.co.th/service/transportation/detail/139",
+          "checked": "2026-12-17",
+          "confidence": "low",
+          "note": "RTC 50×60회 본인 계산"
+        }
+      }
+    },
+    "chiang-rai": {
+      "gym": [
+        {
+          "value": "미확인",
+          "note": "현지 체육관 가격 못 찾음"
+        }
+      ],
+      "transport": {
+        "songthaewPerTrip": {
+          "value": "미확인",
+          "note": ""
+        },
+        "bus": {
+          "value": "미확인",
+          "note": ""
+        },
+        "bolt": {
+          "value": "미확인",
+          "note": ""
+        },
+        "monthlyEstimate": {
+          "value": "미확인",
+          "note": ""
+        }
+      }
+    },
+    "udon-thani": {
+      "gym": [
+        {
+          "value": 2574,
+          "currency": "THB",
+          "url": "https://www.combien-coute.net/fitness/thailande/udon-thani/",
+          "checked": "2026-12-17",
+          "confidence": "low",
+          "note": "Numbeo 기반 평균(2026-10-28 갱신). 현지 사이트 아님, 참고용"
+        },
+        {
+          "value": "미확인",
+          "note": "Fitness First CentralPlaza Udonthani 지점 있음, 지점 가격 미표시: https://www.fitnessfirst.com/th/en/clubs/centralplaza-udonthani"
+        }
+      ],
+      "transport": {
+        "songthaewPerTrip": {
+          "value": 15,
+          "currency": "THB",
+          "url": "https://www.udonthaniattractions.com/udon-thani-songthaew-buses.html",
+          "checked": "2026-12-17",
+          "confidence": "low",
+          "note": "시내 끝에서 끝까지 약 15바트 이하. 영문 안내 사이트, 날짜 불명"
+        },
+        "bolt": {
+          "value": "미확인",
+          "note": ""
+        },
+        "monthlyEstimate": {
+          "value": 900,
+          "currency": "THB",
+          "url": "https://www.udonthaniattractions.com/udon-thani-songthaew-buses.html",
+          "checked": "2026-12-17",
+          "confidence": "low",
+          "note": "15×60회 본인 계산"
+        }
+      }
+    },
+    "pattaya": {
+      "gym": [
+        {
+          "value": 3800,
+          "currency": "THB",
+          "url": "https://www.hotels-g.com/pattaya/?p=477",
+          "checked": "2026-12-17",
+          "confidence": "low",
+          "note": "EnerGy Fitness 월 3,800(3개월 8,500, 1년 19,500). 호텔 프로모 페이지"
+        },
+        {
+          "value": 3900,
+          "currency": "THB",
+          "url": "https://hotel.hardrock.com/pattaya/body-rock-fitness.aspx",
+          "checked": "2026-12-17",
+          "confidence": "medium",
+          "note": "Hard Rock 호텔 Body Rock 외부 회원 월 3,900(동네 체육관 아님)"
+        }
+      ],
+      "transport": {
+        "songthaewPerTrip": {
+          "value": [
+            15,
+            20
+          ],
+          "currency": "THB",
+          "url": "https://www.pattayamail.com/?p=543326",
+          "checked": "2026-12-17",
+          "confidence": "medium",
+          "note": "Pattaya Mail: 4/10부터 10→15~20바트(30년 만 인상). 직접 열어 확인"
+        },
+        "bolt": {
+          "value": "미확인",
+          "note": ""
+        },
+        "monthlyEstimate": {
+          "value": [
+            900,
+            1200
+          ],
+          "currency": "THB",
+          "url": "https://www.pattayamail.com/?p=543326",
+          "checked": "2026-12-17",
+          "confidence": "low",
+          "note": "15~20×60회 본인 계산"
+        }
+      }
+    },
+    "hua-hin": {
+      "gym": [
+        {
+          "value": "미확인",
+          "note": "현지 체육관 가격 못 찾음"
+        }
+      ],
+      "transport": {
+        "songthaewPerTrip": {
+          "value": "미확인",
+          "note": "검색으로 공식·현지 요금 못 찾음"
+        },
+        "bolt": {
+          "value": "미확인",
+          "note": ""
+        },
+        "monthlyEstimate": {
+          "value": "미확인",
+          "note": ""
+        }
+      }
+    }
+  },
+  "limits": [
+    "Bolt 요금은 앱 안에서만 보이고 공개 요금표가 없어 전 도시 미확인",
+    "치앙라이·후아힌은 태국어 검색으로 동네 체육관·썽태우 요금을 찾지 못함",
+    "페이스북 페이지는 로그인 필요로 열지 않음"
+  ]
+}

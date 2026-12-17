@@ -1,0 +1,110 @@
+{
+  "checked": "2026-12-17",
+  "reference": {
+    "BSP": {
+      "USD_PHP": "미확인",
+      "src": "https://www.bsp.gov.ph/statistics/external/day99_data.aspx",
+      "confidence": null,
+      "note": "BSP 페이지 403 응답, 12-16 고시값 못 찾음. 가장 가까운 값은 12-03 종가 64.155(ADB 요약, https://asianbondsonline.adb.org/economy/?economy=PH&page=14)"
+    },
+    "mid_fallback": {
+      "KRW_PHP_per1": 0.04774,
+      "USD_PHP": 64.0,
+      "src": "https://open.er-api.com/v6/latest/KRW",
+      "date": "2026-12-16",
+      "confidence": "medium",
+      "note": "BSP 대신 쓰는 시장 중간값(USD는 KRW 기준 환율로 계산)"
+    }
+  },
+  "cities": {
+    "cebu-city": {
+      "changers": "미확인",
+      "KRW_PHP_buy": "미확인",
+      "USD_PHP_buy": "미확인",
+      "src": null,
+      "checked": "2026-12-17",
+      "confidence": null,
+      "note": "세부 환전소 공식 페이지·페이스북 오늘 환율 게시물을 검색으로 못 찾음"
+    },
+    "iloilo": {
+      "changers": "미확인",
+      "KRW_PHP_buy": "미확인",
+      "USD_PHP_buy": "미확인",
+      "src": null,
+      "checked": "2026-12-17",
+      "confidence": null,
+      "note": "일로일로 환전소 공식 페이지·페이스북 오늘 환율 게시물을 검색으로 못 찾음"
+    },
+    "davao": {
+      "changers": "미확인",
+      "KRW_PHP_buy": "미확인",
+      "USD_PHP_buy": "미확인",
+      "src": null,
+      "checked": "2026-12-17",
+      "confidence": null,
+      "note": "다바오 환전소 공식 페이지·페이스북 오늘 환율 게시물을 검색으로 못 찾음"
+    }
+  },
+  "otherReference": [
+    {
+      "name": "Naila's Money Changer (마닐라 Malate, 대상 도시 아님)",
+      "KRW_PHP_buy": 0.046,
+      "USD_PHP_buy": 63.95,
+      "src": "https://www.nailasmoneychanger.com/",
+      "date": "2026-12-16",
+      "confidence": "low",
+      "note": "검색 결과 요약값. 페이지를 열었지만 환율이 스크립트로 표시돼 확인 못 함. 중간값 대비 KRW 약 -3.6%, USD 약 -0.1%"
+    },
+    {
+      "name": "BDO 은행 고시",
+      "KRW_PHP_buy": 0.0422,
+      "USD_PHP_buy": 63.65,
+      "src": "https://www.bdo.com.ph/forex",
+      "date": "약 2026-09-30(78일 전)",
+      "confidence": "low",
+      "note": "검색 요약, 오래된 값"
+    }
+  ],
+  "atmFees": [
+    {
+      "bank": "BDO",
+      "feePHP": 250,
+      "src": "https://www.bdo.com.ph/personal/digital/atm",
+      "checked": "2026-12-17",
+      "confidence": "medium",
+      "note": "해외 발급 카드 1회당. 페이지가 403이라 검색 요약으로만 확인. wise.com 가이드도 같은 값"
+    },
+    {
+      "bank": "BPI",
+      "feePHP": "미확인",
+      "src": "https://www.you.co/sg/blog/philippines-atm-withdrawal-guide/",
+      "checked": "2026-12-17",
+      "confidence": "low",
+      "note": "제3자 가이드에 'USD 3.50 또는 1.75%'라고 나옴. BPI 공식 확인 안 됨"
+    },
+    {
+      "bank": "Metrobank",
+      "feePHP": "미확인",
+      "src": "https://www.you.co/sg/blog/philippines-atm-withdrawal-guide/",
+      "checked": "2026-12-17",
+      "confidence": null,
+      "note": "금액 없음"
+    },
+    {
+      "bank": "Landbank",
+      "feePHP": "미확인",
+      "src": null,
+      "checked": "2026-12-17",
+      "confidence": null,
+      "note": "해외 카드 수수료 못 찾음"
+    },
+    {
+      "bank": "Security Bank",
+      "feePHP": 250,
+      "src": "https://www.you.co/sg/blog/philippines-atm-withdrawal-guide/",
+      "checked": "2026-12-17",
+      "confidence": "low",
+      "note": "제3자 가이드"
+    }
+  ]
+}

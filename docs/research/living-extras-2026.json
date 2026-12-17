@@ -1,0 +1,38 @@
+{
+  "_note": "하위 조사 세션 결과(th/ph/jp-gym-transport-2026.json, ph-fx-local-2026.json)에서 출처 있는 값만 추렸습니다. conf: high=공식 페이지 본문 확인, mid=공식·현지 언론의 검색 요약, low=사용자 입력 평균·홍보 페이지. 월 교통비는 1회 요금×하루 2회×30일로 직접 계산한 값입니다.",
+  "date": "2026-12-17",
+  "rows": {
+    "TH": [
+      { "city": "치앙마이", "item": "헬스장 월 회원권", "value": "900바트", "src": "https://www.wongnai.com/listings/Fitness-in-chiang-mai-cm", "conf": "low", "note": "Go GYM, Wongnai 리뷰(날짜 불명)" },
+      { "city": "치앙마이", "item": "RTC 시내버스 1회", "value": "50바트", "src": "https://chiangmai.airportthai.co.th/service/transportation/detail/139", "conf": "high", "note": "공항 공식 페이지. 하루 2회면 월 약 3,000바트(계산)" },
+      { "city": "우돈타니", "item": "썽태우 1회", "value": "15바트 이하", "src": "https://www.udonthaniattractions.com/udon-thani-songthaew-buses.html", "conf": "low", "note": "영문 안내 사이트. 월 약 900바트(계산)" },
+      { "city": "파타야", "item": "썽태우 1회", "value": "15~20바트", "src": "https://www.pattayamail.com/?p=543326", "conf": "mid", "note": "Pattaya Mail: 2026-04-10부터 10바트에서 인상. 월 약 900~1,200바트(계산)" },
+      { "city": "파타야", "item": "헬스장 월 회원권", "value": "3,800바트", "src": "https://www.hotels-g.com/pattaya/?p=477", "conf": "low", "note": "EnerGy Fitness, 호텔 홍보 페이지" },
+      { "city": "전국", "item": "Fitness First 월", "value": "2,011.6바트부터", "src": "https://www.fitnessfirst.com/th/en/Membership", "conf": "mid", "note": "공식 페이지, 가입비 0, 지점 1곳만 이용" },
+      { "city": "치앙라이·후아힌", "item": "헬스장·교통", "value": "미확인", "src": null, "conf": null, "note": "현지 요금 자료를 못 찾음. Bolt 요금은 앱에서만 보여 전 도시 미확인" }
+    ],
+    "PH": [
+      { "city": "전국", "item": "지프니 최저요금(첫 4km)", "value": "14페소(현대식 17)", "src": "https://www.philstar.com/the-freeman/cebu-news/2026/03/18/2515167/take-effect-thursday-fare-hike-approved", "conf": "mid", "note": "LTFRB 2026-03 인상. 하루 2회면 월 약 840페소(계산)" },
+      { "city": "다바오", "item": "트라이시클 최저요금", "value": "10페소", "src": "https://mb.com.ph/2026/03/24/davao-city-tricycle-drivers-seek-p10-fare-hike", "conf": "mid", "note": "2020년 결정값, 2026-03 인상 청원 결과 미확인" },
+      { "city": "세부", "item": "헬스장 월(평균)", "value": "1,792페소", "src": "https://expatistan.com/price/gym/cebu-city", "conf": "low", "note": "사용자 입력 평균 7건" },
+      { "city": "다바오", "item": "헬스장 월(평균)", "value": "1,929페소", "src": "https://www.expatistan.com/price/gym/davao", "conf": "low", "note": "사용자 입력 평균, 2025-08 갱신" },
+      { "city": "일로일로", "item": "헬스장 월(평균)", "value": "1,052페소", "src": "https://expatistan.com/price/gym/iloilo", "conf": "low", "note": "사용자 입력 평균" },
+      { "city": "전국", "item": "Fitness First 월", "value": "2,650페소부터", "src": "https://www.fitnessfirst.com/ph/en/Membership", "conf": "mid", "note": "공식 사이트, 지점 1곳" },
+      { "city": "전국", "item": "해외 카드 ATM 출금 1회", "value": "250페소(BDO)", "src": "https://www.bdo.com.ph/personal/digital/atm", "conf": "mid", "note": "공식 페이지 403이라 검색 요약. Security Bank도 250(제3자 가이드). BPI·Metrobank·Landbank 미확인" },
+      { "city": "세부·일로일로·다바오", "item": "현지 환전소 환율", "value": "미확인", "src": null, "conf": null, "note": "웹에 공개된 환율이 없어 현장 게시판 확인 필요" },
+      { "city": "두마게테·바콜로드", "item": "헬스장·교통", "value": "미확인", "src": null, "conf": null, "note": "Grab 요금도 전 도시 미확인" }
+    ],
+    "JP": [
+      { "city": "삿포로", "item": "구립 체육관 트레이닝실", "value": "1회 430엔 · 1개월 6,300엔", "src": "https://www.city.sapporo.jp/sports/sisetsu/institution/ryokin/kojin.html", "conf": "high", "note": "삿포로시 공식 요금표" },
+      { "city": "삿포로", "item": "지하철 1개월 정기권(1구)", "value": "8,820엔", "src": "https://www.city.sapporo.jp/st/josyaken/teiki/teikiryoukin.html", "conf": "mid", "note": "통근 정기" },
+      { "city": "오사카", "item": "시립 스포츠센터 트레이닝장", "value": "1회 600엔(11회권 6,000엔)", "src": "https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000599/599342/09-tennouji.pdf", "conf": "mid", "note": "덴노지 스포츠센터, 2023년 자료" },
+      { "city": "오사카", "item": "Osaka Metro 1개월 정기권(1구)", "value": "7,930엔", "src": "https://subway.osakametro.co.jp/guide/fare/fare/price.php", "conf": "high", "note": "~3km 통근" },
+      { "city": "후쿠오카", "item": "시 총합체육관 트레이닝실", "value": "500엔", "src": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00001378.html", "conf": "mid", "note": "시간 단위 불명" },
+      { "city": "후쿠오카", "item": "시 지하철 1개월 정기권(1구)", "value": "8,170엔", "src": "https://subway.city.fukuoka.lg.jp/fare/teikiken/tsukin.php", "conf": "mid", "note": "통근 정기" },
+      { "city": "도쿄", "item": "도 운영 트레이닝룸", "value": "2시간 610엔", "src": "https://www.sports-tokyo-info.metro.tokyo.lg.jp/policyinformation/kokuchir04/data/materials3/01.pdf", "conf": "mid", "note": "도쿄 아쿠아틱스센터. 구립 체육관은 미확인" },
+      { "city": "도쿄", "item": "도에이 지하철 1개월 정기권(1km)", "value": "6,510엔", "src": "https://www.kotsu.metro.tokyo.jp/subway/fare/pass.html", "conf": "mid", "note": "IC 통근. 도쿄메트로 단독은 미확인" },
+      { "city": "나하", "item": "유이레일 1개월 정기권", "value": "8,580~13,770엔", "src": "https://www.yui-rail.co.jp/common/uploads/23828373343a3dd694ab34ce023ac556.pdf", "conf": "mid", "note": "최단~최장 구간. 시영 체육관은 당일권제, 금액 미확인" },
+      { "city": "전국", "item": "chocoZAP 월", "value": "3,278엔", "src": "https://chocozap.jp/price", "conf": "high", "note": "전국 동일, 입회금 0" }
+    ]
+  }
+}

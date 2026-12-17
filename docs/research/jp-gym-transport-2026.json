@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-17",
+  "currency": "JPY",
+  "note": "숫자는 모두 공식/현지 사이트에서 확인. 못 찾은 값은 '미확인'. confidence: high=공식 페이지 본문 확인, medium=공식 자료이나 시설 대표값/검색 요약 기반, low=단위·적용대상 불명확",
+  "chainGyms": {
+    "chocoZAP": {"monthly": 3278, "note": "전국 동일, 입회금 0원", "src": "https://chocozap.jp/price", "date": "2026-12-17", "confidence": "high"},
+    "AnytimeFitness": {"monthlyRange": [7678, 8778], "note": "점포별 상이(예: 南品川店 7,678 / 名古屋栄店 8,778), 키 발급 5,500원 별도. 5개 도시별 점포 가격은 미확인", "src": ["https://www.anytimefitness.co.jp/shinagawa/price/", "https://www.anytimefitness.co.jp/nagoyasakae/price/"], "date": "2026-12-17", "confidence": "medium"}
+  },
+  "cities": {
+    "tokyo": {
+      "publicGym": {"facility": "東京アクアティクスセンター トレーニングルーム (도 운영)", "perVisit": 610, "unit": "2시간", "monthly": "미확인", "src": "https://www.sports-tokyo-info.metro.tokyo.lg.jp/policyinformation/kokuchir04/data/materials3/01.pdf", "date": "2026-12-17", "confidence": "medium", "note": "東京体育館은 트레이닝+풀 700엔/2시간30분 언급(https://tef.or.jp/R7eiyousoudann.pdf, low). 구립(新宿区 등) 요금 미확인"},
+      "localGymMonthly": {"value": "chainGyms 참조", "confidence": "medium"},
+      "commuterPass1m": {"operator": "都営地下鉄", "value": 6510, "section": "1km 구간 IC 통근", "src": "https://www.kotsu.metro.tokyo.jp/subway/fare/pass.html", "date": "2026-12-17", "confidence": "medium", "note": "검색 요약 기준, 2km 7,730 / 3km 8,960. 도쿄메트로 단독 금액 미확인"}
+    },
+    "osaka": {
+      "publicGym": {"facility": "大阪市立 天王寺スポーツセンター 등 トレーニング場", "perVisit": 600, "unit": "1회(18~64세)", "monthly": "미확인", "pack": {"label": "11회권", "price": 6000}, "src": "https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000599/599342/09-tennouji.pdf", "date": "2026-12-17", "confidence": "medium", "note": "2023년 7월 지정관리자 모집요항 기준, 현행가 다를 수 있음"},
+      "localGymMonthly": {"value": "chainGyms 참조", "confidence": "medium"},
+      "commuterPass1m": {"operator": "Osaka Metro", "value": 7930, "section": "1구(~3km) 통근 대인", "src": "https://subway.osakametro.co.jp/guide/fare/fare/price.php", "date": "2026-12-17", "confidence": "high", "note": "2구 9,480 / 3구 11,030"}
+    },
+    "fukuoka": {
+      "publicGym": {"facility": "福岡市総合体育館 トレーニング室", "perVisit": 500, "unit": "단위 불명(표상 2시간당 가능성)", "monthly": "미확인", "src": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00001378.html", "date": "2026-12-17", "confidence": "medium", "note": "2018-12-01 이후 공고 요금, 일반 500/고교생 250"},
+      "localGymMonthly": {"value": "chainGyms 참조", "confidence": "medium"},
+      "commuterPass1m": {"operator": "福岡市地下鉄", "value": 8170, "section": "1구 통근", "src": "https://subway.city.fukuoka.lg.jp/fare/teikiken/tsukin.php", "date": "2026-12-17", "confidence": "medium", "note": "검색 요약 기준. 3개월 23,290 / 6개월 44,120"}
+    },
+    "sapporo": {
+      "publicGym": {"facility": "札幌市 各区体育館(트레이닝실 포함 개인이용)", "perVisit": 430, "unit": "당일권", "monthly": 6300, "pack": {"label": "6회권", "price": 2150}, "src": "https://www.city.sapporo.jp/sports/sisetsu/institution/ryokin/kojin.html", "date": "2026-12-17", "confidence": "high", "note": "1개월권 6,300엔 공식 표 확인"},
+      "localGymMonthly": {"value": "chainGyms 참조", "confidence": "medium"},
+      "commuterPass1m": {"operator": "札幌市営地下鉄", "value": 8820, "section": "1구 통근", "src": "https://www.city.sapporo.jp/st/josyaken/teiki/teikiryoukin.html", "date": "2026-12-17", "confidence": "medium", "note": "검색 요약 기준, 2구 10,500 / 3구 12,180"}
+    },
+    "naha": {
+      "publicGym": {"facility": "那覇市営奥武山体育施設 トレーニング室", "perVisit": "미확인", "monthly": "미확인", "src": "https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/006/015/213-1-06.pdf", "date": "2026-12-17", "confidence": "low", "note": "월회비 없이 당일 티켓제(현지 사이트 fitmap.jp 언급). 금액 미확인"},
+      "localGymMonthly": {"value": "chainGyms 참조", "confidence": "medium"},
+      "commuterPass1m": {"operator": "ゆいレール", "value": 8580, "valueMax": 13770, "section": "최단~최장 구간 통근", "src": "https://www.yui-rail.co.jp/common/uploads/23828373343a3dd694ab34ce023ac556.pdf", "date": "2026-12-17", "confidence": "medium", "note": "2025-02-01 운임 개정 기준"}
+    }
+  }
+}

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import cm from "../docs/research/community-2026.json";
 import localJson from "../data/local.json";
+import extras from "../docs/research/living-extras-2026.json";
 import { countryKo, regions } from "./data";
 
 type Kr = "ok" | "check" | "blocked";
@@ -88,6 +89,23 @@ export function Community() {
               </details>
             ))}
           </div>
+        </section>
+      )}
+
+      {(extras.rows as Record<string, { city: string; item: string; value: string; src: string | null; conf: string | null; note: string }[]>)[cc] && (
+        <section className="card">
+          <h2>현지 헬스장·교통·현금</h2>
+          <p className="sub">현지 공식·현지 매체 기준 · {extras.date} 확인. 신뢰도: 높음=공식 페이지 본문, 중간=공식·현지 언론 요약, 낮음=사용자 평균·홍보 페이지. 월 교통비는 하루 2회×30일로 계산한 값입니다.</p>
+          <table className="fxa-t">
+            <tbody>
+              {(extras.rows as Record<string, { city: string; item: string; value: string; src: string | null; conf: string | null; note: string }[]>)[cc].map((r) => (
+                <tr key={r.city + r.item}>
+                  <td>{r.city} · {r.item}<span className="fxa-how">{r.note}{r.conf && ` · 신뢰도 ${({ high: "높음", mid: "중간", low: "낮음" } as Record<string, string>)[r.conf]}`}</span></td>
+                  <td className="num">{r.src ? <a href={r.src} target="_blank" rel="noreferrer noopener">{r.value}</a> : r.value}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </section>
       )}
 
