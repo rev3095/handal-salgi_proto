@@ -20,6 +20,19 @@
       "url": null,
       "date": "2026-12-17",
       "check": "summary"
+    },
+    "transport": {
+      "name": "모두의카드(K-패스) 공식 누리집 환급기준",
+      "url": "https://korea-pass.kr/info/intro.do",
+      "date": "2026-12-18",
+      "check": "official-page",
+      "capByZone": {
+        "capital": 62000,
+        "nonCapital": 55000,
+        "preferred": 50000,
+        "special": 45000
+      },
+      "note": "일반형 월 기준금액. 한 달 대중교통비가 이 금액을 넘으면 넘은 만큼 환급(시내버스·지하철 등 기본요금 3천원 미만 수단). 우대·특별지원 지역은 더 낮음(지역 지정 목록은 미확인). 카드 발급·회원가입 필요"
     }
   },
   "foodByProvince": {

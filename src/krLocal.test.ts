@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import kr from "../docs/research/kr-local-2026.json";
-import { krRows, choiceScore, foodMonth } from "./KrLocal";
+import { krRows, choiceScore, foodMonth, krTransportCap } from "./KrLocal";
 
 describe("국내 한달살기", () => {
   it("네 비교군 모두 지역이 있다", () => {
@@ -30,4 +30,9 @@ describe("추천 화면의 국내 비교", () => {
     expect(krCheapestByGroup(58).length).toBe(4);
     for (const a of krAreas) expect(a.lat).toBeGreaterThan(33);
   });
+});
+
+it("모두의카드 상한: 수도권 6.2만, 비수도권 5.5만", () => {
+  expect(krTransportCap("경기")).toBe(62000);
+  expect(krTransportCap("강원")).toBe(55000);
 });
