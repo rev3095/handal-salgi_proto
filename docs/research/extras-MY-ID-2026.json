@@ -1,0 +1,118 @@
+{
+  "_note": "conf: high=공식 페이지·기사 본문 확인, mid=현지 언론 검색 요약, low=미확인·간접. 월 교통비 계산은 1회 요금×2회×30일.",
+  "date": "2026-12-18",
+  "rows": {
+    "MY": [
+      {
+        "city": "쿠알라룸푸르",
+        "item": "My50 월 정기권",
+        "value": "RM50",
+        "src": "https://www.malaymail.com/news/malaysia/2025/12/16/rapid-kl-transport-passes-prices-go-up-from-jan-1-but-my50-pass-stays-at-rm50/202162",
+        "conf": "mid",
+        "note": "30일 무제한(LRT·MRT·모노레일·BRT·버스). 말레이시아 국민(MyKad)만 구매 가능 → 외국인 한달살기에는 해당 없음",
+        "date": "2026-12-18"
+      },
+      {
+        "city": "쿠알라룸푸르",
+        "item": "Rapid Bulanan 월 정기권(외국인 가능)",
+        "value": "RM150",
+        "src": "https://paultan.org/2025/12/16/pas-rapid-bulanan-bagi-perkhidmatan-rel-dan-bas-rapid-kl-tanpa-had-diperkenalkan-rm150-sebulan/",
+        "conf": "mid",
+        "note": "2026-01-01 시행, 30일 무제한, 외국인도 구매 가능. 2026-06부터 TNG eWallet 디지털판(Malay Mail 2026-06-20). Rapid Penang에서는 못 씀(TNG 고객센터)",
+        "date": "2026-12-18"
+      },
+      {
+        "city": "쿠알라룸푸르",
+        "item": "DBKL 운영 공공 헬스장 1회 입장",
+        "value": "RM2",
+        "src": "https://www.malaymail.com/news/malaysia/2026/12/11/rm1-for-bangsar-pool-rm2-for-gyms-as-dbkl-cuts-sports-fees-from-jan-1/246778",
+        "conf": "high",
+        "note": "기사 본문 확인. 2027-01-01부터 적용되는 1회 상한. 월 회원권 아님",
+        "date": "2026-12-18"
+      },
+      {
+        "city": "쿠알라룸푸르",
+        "item": "동네 헬스장 월 회원권",
+        "value": "미확인",
+        "src": "",
+        "conf": "low",
+        "note": "현지 매체·공식 페이지에서 2026년 월 요금을 찾지 못함(The Vibes \"RM100 이하 헬스장\" 기사는 403으로 열리지 않음)",
+        "date": "2026-12-18"
+      },
+      {
+        "city": "페낭",
+        "item": "Rapid Penang 외국인 월 정기권(Rapid Preferred)",
+        "value": "RM110",
+        "src": "https://www.thestar.com.my/metro/metro-news/2026/04/01/more-motorists-leaving-cars-at-home-hopping-on-buses",
+        "conf": "mid",
+        "note": "The Star 2026-04 기사 검색 요약. 본문은 열어 보지 않음",
+        "date": "2026-12-18"
+      },
+      {
+        "city": "페낭",
+        "item": "Rapid Passport 7일권(관광객)",
+        "value": "RM30",
+        "src": "https://www.thestar.com.my/metro/metro-news/2026/04/01/more-motorists-leaving-cars-at-home-hopping-on-buses",
+        "conf": "mid",
+        "note": "같은 기사. 7일 무제한",
+        "date": "2026-12-18"
+      },
+      {
+        "city": "페낭",
+        "item": "Pas Mutiara(국민 전용 월 정기권)",
+        "value": "미확인",
+        "src": "https://thesun.my/local_news/penang-to-continue-mutiara-pass-with-allocation-of-rm75-million-EA11889159",
+        "conf": "low",
+        "note": "주정부가 계속 운영한다고 보도됨. MyKad 소지자만 가능해 외국인은 해당 없음. 2026년 가격은 확인 못 함",
+        "date": "2026-12-18"
+      },
+      {
+        "city": "페낭",
+        "item": "동네 헬스장 월 회원권",
+        "value": "미확인",
+        "src": "",
+        "conf": "low",
+        "note": "현지 매체에서 2026년 값을 찾지 못함. 참고로 비교 사이트 평균 RM159은 집계 추정치라 넣지 않음",
+        "date": "2026-12-18"
+      }
+    ],
+    "ID": [
+      {
+        "city": "발리(덴파사르)",
+        "item": "Trans Metro Dewata 1회",
+        "value": "Rp4.400",
+        "src": "https://www.metrotvnews.com/read/NleC97Aw-jadwal-dan-rute-terbaru-trans-metro-dewata-bali",
+        "conf": "mid",
+        "note": "Metro TV 2026-01 보도, 모든 노선 균일 요금(학생·노인 Rp2.000). 하루 2회면 월 약 Rp264.000(계산)",
+        "date": "2026-12-18"
+      },
+      {
+        "city": "발리(덴파사르)",
+        "item": "동네 헬스장 월 회원권",
+        "value": "Rp250.000부터",
+        "src": "https://www.detik.com/bali/berita/d-8324284/10-tempat-gym-terbaik-dan-lengkap-di-bali",
+        "conf": "mid",
+        "note": "detikBali: Dewata Gym(Renon) 월 Rp250.000부터. 같은 기사 Rai Fitness Sunset 월 Rp700.000부터. 기사 날짜는 확인 못 함",
+        "date": "2026-12-18"
+      },
+      {
+        "city": "욕야카르타",
+        "item": "Trans Jogja 1회(비현금)",
+        "value": "Rp2.700",
+        "src": "https://www.kompas.tv/info-publik/654812/rute-trans-jogja-terbaru-2026-lengkap-semua-jalur",
+        "conf": "mid",
+        "note": "2026-01-01부터 비현금 Rp2.700, 현금 Rp3.500(Kompas TV·Gridoto). 하루 2회면 월 약 Rp162.000(계산)",
+        "date": "2026-12-18"
+      },
+      {
+        "city": "욕야카르타",
+        "item": "동네 헬스장 월 회원권",
+        "value": "미확인",
+        "src": "",
+        "conf": "low",
+        "note": "현지 매체에 가격이 없음(Popmama Rp200.000은 도시가 특정되지 않아 넣지 않음)",
+        "date": "2026-12-18"
+      }
+    ]
+  }
+}

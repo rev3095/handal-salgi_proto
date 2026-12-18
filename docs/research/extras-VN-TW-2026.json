@@ -1,0 +1,22 @@
+{
+  "_note": "베트남·대만 헬스장·교통 보충 조사. conf: high=공식 본문 확인, mid=공식·현지 언론 검색 요약, low=사용자 리뷰·홍보 페이지. 페이지 본문 직접 확인 없음(모두 검색 요약).",
+  "date": "2026-12-18",
+  "rows": {
+    "VN": [
+      { "city": "다낭", "item": "헬스장 월 회원권", "value": "300,000동", "src": "https://www.foody.vn/da-nang/beauty/the-duc-tham-my", "conf": "low", "note": "Foody 사용자 리뷰, 날짜 불명. 학생 250,000동" },
+      { "city": "다낭", "item": "시내버스 1회", "value": "8,000~30,000동", "src": "https://plo.vn/da-nang-hop-nhat-2-tuyen-xe-buyt-noi-tinh-quang-nam-cu-post860816.html", "conf": "mid", "note": "02번 노선(46.7km) 거리별 요금, 2025-07 통합 시점 보도" },
+      { "city": "다낭", "item": "시내버스 월 정기권", "value": "700,000동", "src": "https://plo.vn/da-nang-hop-nhat-2-tuyen-xe-buyt-noi-tinh-quang-nam-cu-post860816.html", "conf": "mid", "note": "02번 노선 일반 승객 기준. 노선마다 다름(21번 850,000동)" },
+      { "city": "냐짱", "item": "헬스장 월 회원권", "value": "미확인", "src": "", "conf": "low", "note": "현지 매체·공식 가격표 못 찾음" },
+      { "city": "냐짱", "item": "시내버스 1회", "value": "7,000동", "src": "https://vinwonders.com/vi/bai-viet-du-lich/xe-buyt-nha-trang-lo-trinh-gia-ve-thoi-gian-hoat-dong/", "conf": "low", "note": "06번 노선 참고가, Vinwonders 홍보 페이지. VinBus 4번은 4,000동" },
+      { "city": "냐짱", "item": "시내버스 월 정기권", "value": "미확인", "src": "", "conf": "low", "note": "시내 노선 정기권 정보 없음(깜란 노선 1,200,000동만 확인)" }
+    ],
+    "TW": [
+      { "city": "타이베이", "item": "헬스장 월 회원권", "value": "미확인", "src": "", "conf": "low", "note": "체인 가격 비공개, 공식 출처 못 찾음" },
+      { "city": "타이베이", "item": "구립 운동센터 헬스장 1회", "value": "50대만달러/시간", "src": "https://newcv101.gov.taipei/Upload/BoardNews/240626091146149502VJP2R.pdf", "conf": "mid", "note": "2024-06 시 공문, 신이·중산 등 운동센터. 06~08시 30달러(징메이 예시)" },
+      { "city": "타이베이", "item": "TPASS 기북북도 월정기권", "value": "1,200대만달러", "src": "https://www.bnext.com.tw/article/74230/1200-taipei-teaffic", "conf": "mid", "note": "개시 후 30일 MRT·버스·대철·YouBike 무제한. 2023 보도 기준" },
+      { "city": "가오슝", "item": "헬스장 월 회원권", "value": "미확인", "src": "", "conf": "low", "note": "공식 출처 못 찾음" },
+      { "city": "가오슝", "item": "구립 운동센터 헬스장 1회", "value": "미확인", "src": "", "conf": "low", "note": "운동발전국 요금표 못 찾음" },
+      { "city": "가오슝", "item": "TPASS 가오슝시 월정기권", "value": "399대만달러", "src": "https://www.bnext.com.tw/article/74230/1200-taipei-teaffic", "conf": "mid", "note": "시내 전용. 남고병 광역은 999달러. 2023 보도 기준" }
+    ]
+  }
+}

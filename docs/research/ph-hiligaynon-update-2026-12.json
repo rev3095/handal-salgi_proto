@@ -1,0 +1,87 @@
+{
+  "_note": "일로일로·바콜로드 보충 조사(2026-12-18). 1개월 계약 가능이 명시된 새 매물은 0건이다. PH.rentals의 최신 글은 2026-01이고, Lamudi(401)와 Carousell(봇 확인)은 열지 못했다. 기존 json에 없는 매물만 넣었다. 신뢰도 high=상세 페이지에서 확인, low=검색 요약 또는 생활비 집계 사이트",
+  "checked": "2026-12-18",
+  "listings": [
+    {
+      "region": "iloilo",
+      "name": "House for rent - Airbnb style, fully equipped (2BR duplex)",
+      "area": "Balabago, Jaro, Iloilo City (Jaro Grand Estates)",
+      "type": "house",
+      "monthly": 13500,
+      "currency": "PHP",
+      "deposit": "미확인",
+      "minTerm": "미확인(1개월 가능 여부 표시 없음)",
+      "terms": "에어컨 2대·가전 포함, PLDT 광랜 별도",
+      "url": "https://ph.rentals/properties/house-for-rent---fully-equipped-68db4303594229f3220c0c58",
+      "posted": "2025-09-30",
+      "checked": "2026-12-18",
+      "confidence": "high",
+      "stale": true
+    },
+    {
+      "region": "iloilo",
+      "name": "Room for rent (Gonzaga St.)",
+      "area": "Gonzaga St., Purok 4 (시·동 미표시)",
+      "type": "room",
+      "monthly": 5500,
+      "currency": "PHP",
+      "deposit": "미확인",
+      "minTerm": "미확인",
+      "terms": "입주 가능일이 '1월 첫 주'라고만 적힘(게시 2024-01)",
+      "url": "https://ph.rentals/properties/room-for-rent-65b479b9ea3e50cab102ba7c",
+      "posted": "2024-01-27",
+      "checked": "2026-12-18",
+      "confidence": "high",
+      "stale": true
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://ph.rentals/properties/house-for-rent-69250d831cf34ca79800bf2e",
+      "why": "기존 Cabug 집(6892c4d2)과 본문이 같은 재게시. 2025-11 게시, ₱5,000, 선불 1 + 보증금 1"
+    },
+    {
+      "url": "https://ph.rentals/properties/house-for-rent-689d73ee39eff5fedb0a9dbe",
+      "why": "같은 Cabug 집 재게시"
+    }
+  ],
+  "tricycle": [
+    {
+      "city": "dumaguete",
+      "minFare": 15,
+      "currency": "PHP",
+      "note": "기사 날짜 미표시. 운전기사들이 ₱5 인상을 요청 중",
+      "url": "https://www.gmanetwork.com/regionaltv/news/113282/p5-increase-in-tricycle-fare-in-dumaguete-city-sought/story",
+      "checked": "2026-12-18",
+      "confidence": "low"
+    },
+    {
+      "city": "bacolod",
+      "minFare": "미확인",
+      "currency": "PHP",
+      "note": "2026년 요금 조례를 찾지 못함. 2026-04 연료 보조금(운전기사 9,617명에게 ₱5,000) 기사만 있음",
+      "url": "https://mb.com.ph/2026/04/07/9617-bacolod-tricycle-drivers-set-to-receive-p5000-fuel-subsidy",
+      "checked": "2026-12-18",
+      "confidence": "low"
+    }
+  ],
+  "gym": [
+    {
+      "city": "dumaguete",
+      "monthly": "₱800~3,499 (평균 ₱1,505)",
+      "note": "생활비 집계 사이트의 추정값이며 현지 업체 가격이 아님. CityCost는 평균 ₱2,340으로 집계",
+      "url": "https://www.combien-coute.net/fitness/philippines/dumaguete/",
+      "checked": "2026-12-18",
+      "confidence": "low",
+      "altUrl": "https://citycost.org/dumaguete/"
+    },
+    {
+      "city": "bacolod",
+      "monthly": "미확인",
+      "note": "Anytime Fitness 바콜로드 지점이 있다는 것만 확인",
+      "url": null,
+      "checked": "2026-12-18",
+      "confidence": "low"
+    }
+  ]
+}
