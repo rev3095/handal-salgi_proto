@@ -2,7 +2,7 @@
 # GitHub Pages 배포(아래 deploy 작업)는 꺼 두었습니다. 켜려면 (1) 저장소 Settings → Pages → Source 를 "GitHub Actions" 로 바꾸고
 # (2) Settings → Secrets and variables → Actions → Variables 에 PAGES_ENABLED=true 를 추가하세요.
 # 비공개 저장소의 Pages 는 GitHub 유료 요금제(Pro 이상)가 필요합니다.
-# 매주 월요일 09:00(한국 시간)에는 환율(data/fx-world.json, 비용 계산용 data/fx.json)을 새로 받아, 바뀌었으면 커밋·푸시한 뒤 같은 실행에서 배포합니다.
+# 매주 월요일 09:00(한국 시간)에는 국내 단기임대 시세(scripts/sync-33m2.mjs)와 환율(data/fx-world.json, 비용 계산용 data/fx.json)을 새로 받아, 바뀌었으면 커밋·푸시한 뒤 같은 실행에서 배포합니다.
 name: CI
 on:
   push:
@@ -46,6 +46,22 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/fx-world.json data/fx.json
           git commit -m "환율 자동 갱신 $(date -u +%Y-%m-%d)"
+          git push
+      - name: 국내 단기임대 시세 갱신 (매주 예약 실행·수동 실행 때만)
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        run: |
+          git pull --ff-only || true
+          if ! node scripts/sync-33m2.mjs; then echo "::warning::삼삼엠투 시세 갱신 실패, 기존 값 유지"; git checkout -- docs/research/kr-local-2026.json; exit 0; fi
+          if git diff --quiet -- docs/research/kr-local-2026.json; then echo "시세 변화 없음"; exit 0; fi
+          if ! npm run verify; then
+            echo "::warning::새 시세로 점검이 실패해 갱신을 건너뜁니다."
+            git checkout -- docs/research/kr-local-2026.json
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/research/kr-local-2026.json
+          git commit -m "국내 단기임대 시세 자동 갱신 $(date -u +%Y-%m-%d)"
           git push
       - run: npm run verify
       # Cloudflare Pages 자동 배포 (https://handal-salgi.pages.dev)

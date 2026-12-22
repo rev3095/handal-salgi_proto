@@ -9,7 +9,7 @@ describe("국내 한달살기", () => {
   it("4주 합계 = 방 중앙값 + 식비, 가성비 최고는 100", () => {
     const rows = krRows();
     const w = rows.find((r) => r.a.id === "wonju")!;
-    expect(w.total).toBe(680000 + 9000 * 2 * 28);
+    expect(w.total).toBe(w.a.rent.median + 9000 * 2 * 28);
     expect(Math.max(...rows.filter((r) => !r.incomplete).map((r) => r.gyeongbi))).toBe(100);
   });
   it("세종 식비는 미확인, 선택지 점수는 매물 수 기준", () => {
@@ -23,7 +23,7 @@ import { krStayTotal, krCheapestByGroup, krAreas } from "./KrLocal";
 describe("추천 화면의 국내 비교", () => {
   it("58박이면 방은 4주 값을 일할, 식비는 하루 2끼", () => {
     const w = krAreas.find((a) => a.id === "wonju")!;
-    expect(krStayTotal(w, 58)).toBeCloseTo((680000 * 58) / 28 + 9000 * 2 * 58);
+    expect(krStayTotal(w, 58)).toBeCloseTo((w.rent.median * 58) / 28 + 9000 * 2 * 58);
     expect(krStayTotal(krAreas.find((a) => a.id === "sejong")!, 58)).toBeNull();
   });
   it("네 비교군마다 가장 싼 지역이 하나씩 나오고 좌표가 있다", () => {

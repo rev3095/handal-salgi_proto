@@ -13,7 +13,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "verify": "npm run check && npm test && npm run build",
-    "fx:world": "node scripts/fetch-fx-world.mjs"
+    "fx:world": "node scripts/fetch-fx-world.mjs",
+    "sync:kr": "node scripts/sync-33m2.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

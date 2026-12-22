@@ -6,6 +6,14 @@ import { fmt } from "./ui";
 
 interface Area { id: string; group: string; name: string; province: string; rent: { low: number; median: number; high: number; n: number }; gym: number | null; gymSrc?: { url: string; note: string; date: string }; access: string; towns: string; infra: string; nature: number; seoul: number; infraScore: number; lat: number; lon: number }
 export const krTransportCap = (province: string): number => (["서울", "인천", "경기"].includes(province) ? kr.sources.transport.capByZone.capital : kr.sources.transport.capByZone.nonCapital);
+const SITES = [
+  { name: "삼삼엠투", url: "https://web.33m2.co.kr/guest/search", how: "주 단위 단기임대 전문. 1주~ 계약, 보증금 있음. 이 앱 시세의 출처" },
+  { name: "리브애니웨어", url: "https://www.liveanywhere.me/", how: "한달살기 전용. 지방·제주 숙소형 매물" },
+  { name: "피터팬의 좋은방 구하기", url: "https://www.peterpanz.com/onetworoom", how: "직거래 원룸. '단기' 검색어로 찾기" },
+  { name: "다방", url: "https://www.dabangapp.com/map/onetwo", how: "원룸·투룸 지도. 단기 매물은 적음" },
+  { name: "직방", url: "https://www.zigbang.com/", how: "원룸 지도. 단기 매물은 적음" },
+  { name: "네이버페이 부동산", url: "https://new.land.naver.com/rooms", how: "중개사 매물. 단기 계약은 중개사에게 문의" },
+];
 export const krAreas = kr.areas as unknown as Area[];
 const areas = krAreas;
 export const krGroups = kr.groups;
@@ -127,10 +135,20 @@ export function KrLocal() {
         ))}
       </section>
 
+
+      <section className="card">
+        <h2>매물 사이트 바로가기</h2>
+        <p className="sub">이 앱은 삼삼엠투 공개 지도 API로 시세 통계만 매주 자동 갱신합니다. 다른 사이트는 수집을 금지하거나(직방·다방 robots.txt) 봇 확인이 있어 링크만 둡니다. 사이트 지도에서 아래 동 이름을 검색하세요.</p>
+        <ul className="fxa-facts">
+          {SITES.map((x) => <li key={x.name}><a href={x.url} target="_blank" rel="noreferrer noopener">{x.name} ↗</a> <span className="fxa-how">{x.how}</span></li>)}
+        </ul>
+        <p className="fxa-how">지역별 검색어: {areas.map((a) => `${a.name} ${a.towns.split("·")[0]}`).join(" · ")}</p>
+      </section>
+
       <section className="card">
         <h2>기준과 출처</h2>
         <ul className="fxa-facts">
-          <li>방값: <a href={kr.sources.rent.url} target="_blank" rel="noreferrer noopener">{kr.sources.rent.name}</a> · {kr.sources.rent.date} · 지역 범위 안 방 1개 매물 전체의 중앙값</li>
+          <li>방값: <a href={kr.sources.rent.url} target="_blank" rel="noreferrer noopener">{kr.sources.rent.name}</a> · {kr.sources.rent.date} · 지역 카드에 적힌 동(洞)에 있는 방 1개 매물 전체의 4주 값(최저·중앙값·최고). 매주 자동으로 다시 계산합니다(공개 지도 API, 통계만 저장).</li>
           <li>식비: <a href={kr.sources.food.url} target="_blank" rel="noreferrer noopener">{kr.sources.food.name}</a>. {kr.sources.food.note}. 세종은 표에 없어 미확인.</li>
           <li>헬스장: 원주·춘천·충주는 {kr.sources.gym.name}, 세종·군산은 시청 요금표({kr.sources.gym.date}). 확인된 곳: {krAreas.filter((a) => a.gym != null).map((a) => a.name).join(", ")}. 나머지는 미확인.</li>
           <li>비교 합계는 방+식비입니다. 헬스장은 일부 지역만 확인돼 합계에서 빼고 따로 적었습니다.</li>
