@@ -1,19 +1,23 @@
 // 국내 한달살기(#/korea): 제주 vs 수도권 로컬 vs 비수도권 로컬 vs 비수도권 신도시. 자료: docs/research/kr-local-2026.json
 // 4주(28일) 기준. 합계=방+식비(헬스장은 따로 표시). 방값=삼삼엠투 방 1개 단기임대 (주 임대료+관리비)×4 중앙값, 식비=참가격 김치찌개 백반×2끼×28일, 헬스=공공 체육센터 월 요금(모르면 미확인).
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import kr from "../docs/research/kr-local-2026.json";
 import { fmt } from "./ui";
 
-interface Area { id: string; group: string; name: string; province: string; rent: { low: number; median: number; high: number; n: number }; gym: number | null; gymSrc?: { url: string; note: string; date: string }; access: string; towns: string; infra: string; nature: number; seoul: number; infraScore: number; lat: number; lon: number }
+interface Area { id: string; group: string; name: string; province: string; rent: { low: number; p25?: number; median: number; p75?: number; high: number; n: number; prices?: number[]; discount?: { share: number; medianPer: number; medianAfter: number } }; shared?: Record<string, { low?: number; median?: number; high?: number; n: number }>; gym: number | null; gymSrc?: { url: string; note: string; date: string }; access: string; towns: string; infra: string; nature: number; seoul: number; infraScore: number; lat: number; lon: number }
 export const krTransportCap = (province: string): number => (["서울", "인천", "경기"].includes(province) ? kr.sources.transport.capByZone.capital : kr.sources.transport.capByZone.nonCapital);
 const SITES = [
   { name: "삼삼엠투", url: "https://web.33m2.co.kr/guest/search", how: "주 단위 단기임대 전문. 1주~ 계약, 보증금 있음. 이 앱 시세의 출처" },
   { name: "리브애니웨어", url: "https://www.liveanywhere.me/", how: "한달살기 전용. 지방·제주 숙소형 매물" },
+  { name: "고방", url: "https://www.gobang.kr/", how: "원룸텔·고시원·쉐어하우스 비교(1인 주거, 월 단위)" },
+  { name: "우주(WOOZOO)", url: "https://woozoo.kr/", how: "쉐어하우스·코리빙. 서울 위주라 지방 매물은 적음" },
   { name: "피터팬의 좋은방 구하기", url: "https://www.peterpanz.com/onetworoom", how: "직거래 원룸. '단기' 검색어로 찾기" },
   { name: "다방", url: "https://www.dabangapp.com/map/onetwo", how: "원룸·투룸 지도. 단기 매물은 적음" },
   { name: "직방", url: "https://www.zigbang.com/", how: "원룸 지도. 단기 매물은 적음" },
   { name: "네이버페이 부동산", url: "https://new.land.naver.com/rooms", how: "중개사 매물. 단기 계약은 중개사에게 문의" },
 ];
+/** 예산(원) 이하인 4주 매물 수 */
+export const krUnder = (a: { rent: { prices?: number[] } }, budget: number): number => (a.rent.prices ?? []).filter((p) => p <= budget).length;
 export const krAreas = kr.areas as unknown as Area[];
 const areas = krAreas;
 export const krGroups = kr.groups;
@@ -68,6 +72,9 @@ export function KrLocal() {
   const sortedG = [...groups].sort((x, y) => x.totalMed - y.totalMed);
   const cheapestG = sortedG[0];
   const tied = sortedG.filter((x) => Math.round(x.totalMed / 10000) === Math.round(cheapestG.totalMed / 10000));
+  const [budget, setBudget] = useState(80);
+  const [bg, setBg] = useState("all");
+  const found = areas.filter((a) => bg === "all" || a.group === bg).map((a) => ({ a, k: krUnder(a, budget * 10000) })).sort((x, y) => y.k - x.k || x.a.rent.median - y.a.rent.median);
   const best = [...rows].filter((r) => !r.incomplete).sort((x, y) => y.gyeongbi + y.simbi - (x.gyeongbi + x.simbi))[0];
 
   return (
@@ -75,7 +82,7 @@ export function KrLocal() {
       <div className="hero">
         <p className="kicker">KOREA · 국내 한달살기</p>
         <h1>제주 vs 수도권 로컬 vs 지방 로컬 vs 지방 신도시</h1>
-        <p>비싼 서울 중심가·수도권 신도시는 빼고, 한 달(4주) 동안 실제로 드는 방값·식비·헬스장 값을 지역별로 비교했습니다.</p>
+        <p>비싼 서울 중심가·수도권 신도시는 빼고, 한 달(4주) 동안 실제로 드는 방값·식비·헬스장 값을 지역별로 비교했습니다. 방값은 <b>한 달 살 자취방(주거용 건물)</b>만 셌고 호텔·모텔·펜션·게스트하우스는 뺐습니다. 쉐어하우스·고시원은 따로 적었습니다.</p>
       </div>
 
       <section className="card">
@@ -106,6 +113,36 @@ export function KrLocal() {
         </ul>
       </section>
 
+
+      <section className="card">
+        <h2>예산으로 찾기 (4주 방값)</h2>
+        <p className="sub">방 1개 자취방 4주 값(임대료+관리비, 할인 전) 기준. 지역별로 예산 안에 드는 매물이 몇 건인지 셉니다.</p>
+        <div className="kr-search" style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap", alignItems: "center" }}>
+          <label>예산 <input type="range" min={40} max={160} step={5} value={budget} onChange={(e) => setBudget(Number(e.target.value))} aria-label="4주 방값 예산(만원)" /> <b>{budget}만원 이하</b></label>
+          <label>비교군 <select value={bg} onChange={(e) => setBg(e.target.value)}><option value="all">전체</option>{kr.groups.map((g) => <option key={g.id} value={g.id}>{g.name}</option>)}</select></label>
+        </div>
+        <table className="fxa-t">
+          <thead><tr><th>지역</th><th className="num">예산 안 매물</th><th className="num">전체</th></tr></thead>
+          <tbody>
+            {found.map(({ a, k }) => (
+              <tr key={a.id} className={k > 0 ? "" : "muted"}><td>{a.name}<span className="fxa-how">적정 범위 {a.rent.p25 != null ? `${man(a.rent.p25)}~${man(a.rent.p75!)}` : "미확인"} · 중앙값 {man(a.rent.median)}</span></td><td className="num"><b>{k}건</b>{a.rent.n ? ` (${Math.round((k / a.rent.n) * 100)}%)` : ""}</td><td className="num">{a.rent.n}건</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="fxa-how">실제 매물은 아래 '매물 사이트 바로가기'에서 같은 동 이름으로 찾으세요. 시세는 매주 자동으로 바뀝니다({kr.sources.rent.date} 기준).</p>
+      </section>
+
+      <section className="card">
+        <h2>가격 보는 법·조정 추천</h2>
+        <ul className="fxa-facts">
+          <li><b>적정 범위</b>는 그 지역 자취방 4주 값의 하위 25%~상위 25% 사이입니다. 이 범위 위쪽이면 비싸게 나온 매물입니다.</li>
+          <li><b>장기 계약 할인:</b> 삼삼엠투는 호스트가 '4주 이상 계약 시 몇 % 할인'을 걸어 둡니다(임대료에만 적용, 관리비 제외). 지역마다 매물 대부분이 할인을 걸어 두었으니 4주 이상으로 계약하세요. 할인율은 계약 기간 구간별로 다를 수 있어 표의 값은 '최대' 기준입니다.</li>
+          <li><b>조정 목표:</b> 할인 적용 후 값이 적정 범위 아래쪽(하위 25%)에 가까우면 좋은 가격입니다. 위쪽이면 같은 동의 다른 매물과 비교해 호스트에게 장기 할인 추가·청소비 면제를 문의해 보세요(삼삼엠투 채팅은 로그인 필요).</li>
+          <li><b>따로 드는 돈:</b> 청소비(보통 1회 4~6만원)와 보증금(퇴실 후 반환)은 4주 값에 없습니다.</li>
+          <li><b>쉐어하우스·고시원</b>은 방을 같이 쓰거나 공용 욕실이라 더 싸지만 매물이 적습니다. 지역 카드에 있는 곳만 적었습니다.</li>
+        </ul>
+      </section>
+
       <section className="card">
         <h2>지역별 실제 가격·의식주·인프라</h2>
         <p className="sub">방값은 방 1개 단기임대 매물의 4주 값(임대료+관리비, 공과금 대부분 포함). 청소비(보통 4~6만원)와 보증금(퇴실 후 반환)은 뺐습니다.</p>
@@ -119,6 +156,9 @@ export function KrLocal() {
                   <table className="fxa-t">
                     <tbody>
                       <tr><td>방(4주) 중앙값<span className="fxa-how">{man(r.a.rent.low)}~{man(r.a.rent.high)} · 매물 {r.a.rent.n}건 · {r.a.towns}</span></td><td className="num"><b>{man(r.a.rent.median)}</b></td></tr>
+                      {r.a.rent.p25 != null && <tr><td>적정 범위(하위~상위 25%)<span className="fxa-how">이 범위 아래쪽이면 좋은 가격</span></td><td className="num">{man(r.a.rent.p25)}~{man(r.a.rent.p75!)}</td></tr>}
+                      {r.a.rent.discount && r.a.rent.discount.share > 0 && <tr><td>4주 이상 장기 할인 적용 시<span className="fxa-how">매물 {r.a.rent.discount.share}%가 할인, 보통 최대 {r.a.rent.discount.medianPer}% (임대료에만)</span></td><td className="num">{man(r.a.rent.discount.medianAfter)}</td></tr>}
+                      {Object.entries(r.a.shared ?? {}).filter(([, x]) => x.n > 0).map(([k, x]) => <tr key={k}><td>{k === "share" ? "쉐어하우스" : "고시원"} 4주<span className="fxa-how">{x.n}건 · {man(x.low!)}~{man(x.high!)}</span></td><td className="num">{man(x.median!)}</td></tr>)}
                       <tr><td>식비(하루 2끼 외식)<span className="fxa-how">{r.a.province} 김치찌개 백반 {food[r.a.province] ? `${fmt(food[r.a.province]!)}원` : "미확인"} × 2 × 28일</span></td><td className="num">{r.foodM != null ? man(r.foodM) : "미확인"}</td></tr>
                       <tr><td>헬스장(공공 체육센터 월){r.a.gymSrc && <span className="fxa-how"><a href={r.a.gymSrc.url} target="_blank" rel="noreferrer noopener">{r.a.gymSrc.note}</a> · {r.a.gymSrc.date}</span>}</td><td className="num">{r.a.gym != null ? man(r.a.gym) : "미확인"}</td></tr>
                       <tr><td>교통(모두의카드 월 상한)<span className="fxa-how">버스·지하철을 많이 타도 이 금액을 넘는 만큼 환급</span></td><td className="num">{man(krTransportCap(r.a.province))}</td></tr>

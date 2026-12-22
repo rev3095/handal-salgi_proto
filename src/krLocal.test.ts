@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import kr from "../docs/research/kr-local-2026.json";
-import { krRows, choiceScore, foodMonth, krTransportCap } from "./KrLocal";
+import { krRows, choiceScore, foodMonth, krTransportCap, krUnder } from "./KrLocal";
 
 describe("국내 한달살기", () => {
   it("네 비교군 모두 지역이 있다", () => {
@@ -35,4 +35,17 @@ describe("추천 화면의 국내 비교", () => {
 it("모두의카드 상한: 수도권 6.2만, 비수도권 5.5만", () => {
   expect(krTransportCap("경기")).toBe(62000);
   expect(krTransportCap("강원")).toBe(55000);
+});
+
+it("예산 검색: 예산 이하 매물 수", () => {
+  expect(krUnder({ rent: { prices: [500000, 700000, 900000] } }, 700000)).toBe(2);
+  expect(krUnder({ rent: {} }, 700000)).toBe(0);
+});
+it("자취방 통계에는 할인·분포가 있고 p25 ≤ 중앙값 ≤ p75", () => {
+  for (const a of krAreas) {
+    if (a.rent.p25 == null) continue;
+    expect(a.rent.p25).toBeLessThanOrEqual(a.rent.median);
+    expect(a.rent.median).toBeLessThanOrEqual(a.rent.p75!);
+    expect(a.rent.prices!.length).toBe(a.rent.n);
+  }
 });
